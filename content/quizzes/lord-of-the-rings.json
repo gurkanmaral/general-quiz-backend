@@ -5,10 +5,12 @@
   "category": "Movies",
   "theme": "emerald",
   "title": {
-    "en": "The Lord of the Rings"
+    "en": "The Lord of the Rings",
+    "tr": "Yüzüklerin Efendisi"
   },
   "description": {
-    "en": "Peter Jackson's trilogy, from the Shire to Mount Doom."
+    "en": "Peter Jackson's trilogy, from the Shire to Mount Doom.",
+    "tr": "Shire'dan Hüküm Dağı'na, Peter Jackson'ın üçlemesi."
   },
   "expertShare": 0.3,
   "questions": [
@@ -1258,10 +1260,12 @@
       "slug": "lotr-middle-earth-fan",
       "status": "published",
       "name": {
-        "en": "Middle-earth Fan"
+        "en": "Middle-earth Fan",
+        "tr": "Orta Dünya Hayranı"
       },
       "description": {
-        "en": "Answered 80% of The Lord of the Rings quiz correctly."
+        "en": "Answered 80% of The Lord of the Rings quiz correctly.",
+        "tr": "Soruların %80 kadarını doğru cevapladın."
       },
       "icon": "🏅",
       "unlock": {
@@ -1275,10 +1279,12 @@
       "slug": "lotr-gandalf",
       "status": "published",
       "name": {
-        "en": "Gandalf"
+        "en": "Gandalf",
+        "tr": "Gandalf"
       },
       "description": {
-        "en": "Every Expert question answered correctly. A wizard is never late, nor wrong."
+        "en": "Every Expert question answered correctly. A wizard is never late, nor wrong.",
+        "tr": "Tüm Uzman soruları doğru cevapladın. Bir büyücü asla geç kalmaz, asla yanılmaz."
       },
       "icon": "🧙",
       "unlock": {
@@ -1290,10 +1296,12 @@
       "slug": "lotr-frodo",
       "status": "published",
       "name": {
-        "en": "Frodo"
+        "en": "Frodo",
+        "tr": "Frodo"
       },
       "description": {
-        "en": "Half of the quiz answered correctly: the journey has begun."
+        "en": "Half of the quiz answered correctly: the journey has begun.",
+        "tr": "Soruların yarısını doğru cevapladın: yolculuk başladı."
       },
       "icon": "💍",
       "unlock": {

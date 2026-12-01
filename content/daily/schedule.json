@@ -81,6 +81,56 @@
       "dailyDate": "2026-12-12",
       "question": "qr-code-origin",
       "status": "pending"
+    },
+    {
+      "dailyDate": "2026-12-13",
+      "question": "hamlet-to-be",
+      "status": "pending"
+    },
+    {
+      "dailyDate": "2026-12-14",
+      "question": "boiling-on-mountain",
+      "status": "pending"
+    },
+    {
+      "dailyDate": "2026-12-15",
+      "question": "most-time-zones",
+      "status": "pending"
+    },
+    {
+      "dailyDate": "2026-12-16",
+      "question": "sound-fastest",
+      "status": "pending"
+    },
+    {
+      "dailyDate": "2026-12-17",
+      "question": "wombat-poo",
+      "status": "pending"
+    },
+    {
+      "dailyDate": "2026-12-18",
+      "question": "computer-moth",
+      "status": "pending"
+    },
+    {
+      "dailyDate": "2026-12-19",
+      "question": "disney-first-feature",
+      "status": "pending"
+    },
+    {
+      "dailyDate": "2026-12-20",
+      "question": "theremin-no-touch",
+      "status": "pending"
+    },
+    {
+      "dailyDate": "2026-12-21",
+      "question": "wonder-of-alexandria",
+      "status": "pending"
+    },
+    {
+      "dailyDate": "2026-12-22",
+      "question": "little-prince-author",
+      "status": "pending"
     }
   ]
 }

@@ -5,10 +5,12 @@
   "category": "History",
   "theme": "amber",
   "title": {
-    "en": "Ancient Egypt"
+    "en": "Ancient Egypt",
+    "tr": "Antik Mısır"
   },
   "description": {
-    "en": "Pharaohs, pyramids and the gift of the Nile."
+    "en": "Pharaohs, pyramids and the gift of the Nile.",
+    "tr": "Firavunlar, piramitler ve Nil'in armağanları."
   },
   "expertShare": 0.3,
   "questions": [
@@ -30,13 +32,13 @@
           "en": "Tutankhamun"
         },
         {
-          "en": "Khufu"
+          "en": "Cleopatra"
         },
         {
-          "en": "Cleopatra"
+          "en": "Khufu"
         }
       ],
-      "correctIndex": 2,
+      "correctIndex": 3,
       "answerTitle": {
         "en": "Khufu."
       },
@@ -148,19 +150,19 @@
       },
       "options": [
         {
+          "en": "Hieroglyphs"
+        },
+        {
           "en": "Cuneiform"
         },
         {
           "en": "Runes"
         },
         {
-          "en": "Hieroglyphs"
-        },
-        {
           "en": "Linear B"
         }
       ],
-      "correctIndex": 2,
+      "correctIndex": 0,
       "answerTitle": {
         "en": "Hieroglyphs."
       },
@@ -210,10 +212,10 @@
       },
       "options": [
         {
-          "en": "The Dead Sea Scrolls"
+          "en": "The Rosetta Stone"
         },
         {
-          "en": "The Rosetta Stone"
+          "en": "The Dead Sea Scrolls"
         },
         {
           "en": "The Book of the Dead"
@@ -222,7 +224,7 @@
           "en": "The Narmer Palette"
         }
       ],
-      "correctIndex": 1,
+      "correctIndex": 0,
       "answerTitle": {
         "en": "The Rosetta Stone."
       },
@@ -275,16 +277,16 @@
           "en": "Jean-François Champollion"
         },
         {
-          "en": "Howard Carter"
-        },
-        {
           "en": "Flinders Petrie"
         },
         {
           "en": "Giovanni Belzoni"
+        },
+        {
+          "en": "Howard Carter"
         }
       ],
-      "correctIndex": 1,
+      "correctIndex": 3,
       "answerTitle": {
         "en": "Howard Carter."
       },
@@ -523,16 +525,16 @@
           "en": "The sun"
         },
         {
-          "en": "Mummification and the afterlife"
-        },
-        {
           "en": "Wisdom and writing"
         },
         {
           "en": "The sky"
+        },
+        {
+          "en": "Mummification and the afterlife"
         }
       ],
-      "correctIndex": 1,
+      "correctIndex": 3,
       "answerTitle": {
         "en": "Mummification and the afterlife."
       },
@@ -585,16 +587,16 @@
           "en": "Nefertiti"
         },
         {
-          "en": "Hatshepsut"
+          "en": "Nefertari"
         },
         {
-          "en": "Nefertari"
+          "en": "Hatshepsut"
         },
         {
           "en": "Ankhesenamun"
         }
       ],
-      "correctIndex": 1,
+      "correctIndex": 2,
       "answerTitle": {
         "en": "Hatshepsut."
       },
@@ -644,10 +646,10 @@
       },
       "options": [
         {
-          "en": "Thebes"
+          "en": "Memphis"
         },
         {
-          "en": "Memphis"
+          "en": "Thebes"
         },
         {
           "en": "Alexandria"
@@ -656,7 +658,7 @@
           "en": "Amarna"
         }
       ],
-      "correctIndex": 1,
+      "correctIndex": 0,
       "answerTitle": {
         "en": "Memphis."
       },
@@ -762,10 +764,12 @@
       "slug": "egypt-scribe",
       "status": "pending",
       "name": {
-        "en": "Royal Scribe"
+        "en": "Royal Scribe",
+        "tr": "Kraliyet Kâtibi"
       },
       "description": {
-        "en": "Answered 80% of the Ancient Egypt quiz correctly."
+        "en": "Answered 80% of the Ancient Egypt quiz correctly.",
+        "tr": "Soruların %80 kadarını doğru cevapladın."
       },
       "icon": "📜",
       "unlock": {
@@ -779,10 +783,12 @@
       "slug": "egypt-pharaoh",
       "status": "pending",
       "name": {
-        "en": "Pharaoh"
+        "en": "Pharaoh",
+        "tr": "Firavun"
       },
       "description": {
-        "en": "Every Expert question answered correctly."
+        "en": "Every Expert question answered correctly.",
+        "tr": "Tüm Uzman soruları doğru cevapladın."
       },
       "icon": "👑",
       "unlock": {
@@ -794,10 +800,12 @@
       "slug": "egypt-explorer",
       "status": "pending",
       "name": {
-        "en": "Explorer"
+        "en": "Explorer",
+        "tr": "Kâşif"
       },
       "description": {
-        "en": "Half of the quiz answered correctly."
+        "en": "Half of the quiz answered correctly.",
+        "tr": "Soruların yarısını doğru cevapladın."
       },
       "icon": "🏺",
       "unlock": {

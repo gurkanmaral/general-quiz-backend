@@ -5,10 +5,12 @@
   "category": "Books",
   "theme": "violet",
   "title": {
-    "en": "Classic Novels"
+    "en": "Classic Novels",
+    "tr": "Klasik Romanlar"
   },
   "description": {
-    "en": "The stories that shaped literature."
+    "en": "The stories that shaped literature.",
+    "tr": "Edebiyata yön veren hikâyeler."
   },
   "expertShare": 0.3,
   "questions": [
@@ -27,16 +29,16 @@
           "en": "Charlotte Brontë"
         },
         {
-          "en": "Jane Austen"
+          "en": "George Eliot"
         },
         {
-          "en": "George Eliot"
+          "en": "Jane Austen"
         },
         {
           "en": "Mary Shelley"
         }
       ],
-      "correctIndex": 1,
+      "correctIndex": 2,
       "answerTitle": {
         "en": "Jane Austen."
       },
@@ -92,13 +94,13 @@
           "en": "Ray Bradbury"
         },
         {
-          "en": "George Orwell"
+          "en": "H. G. Wells"
         },
         {
-          "en": "H. G. Wells"
+          "en": "George Orwell"
         }
       ],
-      "correctIndex": 2,
+      "correctIndex": 3,
       "answerTitle": {
         "en": "George Orwell."
       },
@@ -148,10 +150,10 @@
       },
       "options": [
         {
-          "en": "Bram Stoker"
+          "en": "Mary Shelley"
         },
         {
-          "en": "Mary Shelley"
+          "en": "Bram Stoker"
         },
         {
           "en": "Emily Brontë"
@@ -160,7 +162,7 @@
           "en": "Edgar Allan Poe"
         }
       ],
-      "correctIndex": 1,
+      "correctIndex": 0,
       "answerTitle": {
         "en": "Mary Shelley."
       },
@@ -216,13 +218,13 @@
           "en": "Portuguese"
         },
         {
-          "en": "Spanish"
+          "en": "French"
         },
         {
-          "en": "French"
+          "en": "Spanish"
         }
       ],
-      "correctIndex": 2,
+      "correctIndex": 3,
       "answerTitle": {
         "en": "Spanish."
       },
@@ -334,19 +336,19 @@
       },
       "options": [
         {
-          "en": "Harper Lee"
-        },
-        {
           "en": "Truman Capote"
         },
         {
           "en": "John Steinbeck"
         },
         {
+          "en": "Harper Lee"
+        },
+        {
           "en": "Toni Morrison"
         }
       ],
-      "correctIndex": 0,
+      "correctIndex": 2,
       "answerTitle": {
         "en": "Harper Lee."
       },
@@ -396,19 +398,19 @@
       },
       "options": [
         {
+          "en": "Leo Tolstoy"
+        },
+        {
           "en": "Fyodor Dostoevsky"
         },
         {
           "en": "Anton Chekhov"
         },
         {
-          "en": "Leo Tolstoy"
-        },
-        {
           "en": "Alexander Pushkin"
         }
       ],
-      "correctIndex": 2,
+      "correctIndex": 0,
       "answerTitle": {
         "en": "Leo Tolstoy."
       },
@@ -461,16 +463,16 @@
           "en": "Jay Gatsby"
         },
         {
-          "en": "Nick Carraway"
+          "en": "Tom Buchanan"
         },
         {
-          "en": "Tom Buchanan"
+          "en": "Nick Carraway"
         },
         {
           "en": "Daisy Buchanan"
         }
       ],
-      "correctIndex": 1,
+      "correctIndex": 2,
       "answerTitle": {
         "en": "Nick Carraway."
       },
@@ -520,10 +522,10 @@
       },
       "options": [
         {
-          "en": "Dover"
+          "en": "Whitby"
         },
         {
-          "en": "Whitby"
+          "en": "Dover"
         },
         {
           "en": "Brighton"
@@ -532,7 +534,7 @@
           "en": "Liverpool"
         }
       ],
-      "correctIndex": 1,
+      "correctIndex": 0,
       "answerTitle": {
         "en": "Whitby."
       },
@@ -647,16 +649,16 @@
           "en": "The Idiot"
         },
         {
-          "en": "Crime and Punishment"
-        },
-        {
           "en": "The Brothers Karamazov"
         },
         {
           "en": "Oblomov"
+        },
+        {
+          "en": "Crime and Punishment"
         }
       ],
-      "correctIndex": 1,
+      "correctIndex": 3,
       "answerTitle": {
         "en": "Crime and Punishment."
       },
@@ -762,10 +764,12 @@
       "slug": "books-bookworm",
       "status": "pending",
       "name": {
-        "en": "Bookworm"
+        "en": "Bookworm",
+        "tr": "Kitap Kurdu"
       },
       "description": {
-        "en": "Answered 80% of the Classic Novels quiz correctly."
+        "en": "Answered 80% of the Classic Novels quiz correctly.",
+        "tr": "Soruların %80 kadarını doğru cevapladın."
       },
       "icon": "📚",
       "unlock": {
@@ -779,10 +783,12 @@
       "slug": "books-librarian",
       "status": "pending",
       "name": {
-        "en": "Head Librarian"
+        "en": "Head Librarian",
+        "tr": "Baş Kütüphaneci"
       },
       "description": {
-        "en": "Every Expert question answered correctly."
+        "en": "Every Expert question answered correctly.",
+        "tr": "Tüm Uzman soruları doğru cevapladın."
       },
       "icon": "🧐",
       "unlock": {
@@ -794,10 +800,12 @@
       "slug": "books-reader",
       "status": "pending",
       "name": {
-        "en": "Avid Reader"
+        "en": "Avid Reader",
+        "tr": "Hevesli Okur"
       },
       "description": {
-        "en": "Half of the quiz answered correctly."
+        "en": "Half of the quiz answered correctly.",
+        "tr": "Soruların yarısını doğru cevapladın."
       },
       "icon": "🔖",
       "unlock": {

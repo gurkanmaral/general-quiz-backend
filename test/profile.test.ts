@@ -94,8 +94,8 @@ describe('equipped Title (Story 3.3, FR-18)', () => {
   it('equips an earned Title and shows it with the name in /me and on the Profile', async () => {
     const res = await equip(ada, 'lotr-frodo');
     expect(res.status).toBe(200);
-    expect(EquipTitleResponseSchema.parse(await res.json()).title).toEqual({ slug: 'lotr-frodo', name: { en: 'Frodo' }, icon: '💍' });
-    expect((await me(ada)).title).toEqual({ slug: 'lotr-frodo', name: { en: 'Frodo' }, icon: '💍' });
+    expect(EquipTitleResponseSchema.parse(await res.json()).title).toEqual({ slug: 'lotr-frodo', name: { en: 'Frodo', tr: 'Frodo' }, icon: '💍' });
+    expect((await me(ada)).title).toEqual({ slug: 'lotr-frodo', name: { en: 'Frodo', tr: 'Frodo' }, icon: '💍' });
     expect((await profile(ada)).title?.slug).toBe('lotr-frodo');
     expect(EquipTitleResponseSchema.parse(await (await app.request('/api/v1/profile/title', jsonRequest('GET', undefined, ada))).json()).title?.slug).toBe('lotr-frodo');
   });

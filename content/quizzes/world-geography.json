@@ -5,10 +5,12 @@
   "category": "World",
   "theme": "blue",
   "title": {
-    "en": "World Geography"
+    "en": "World Geography",
+    "tr": "Dünya Coğrafyası"
   },
   "description": {
-    "en": "Oceans, capitals and the extremes of the planet."
+    "en": "Oceans, capitals and the extremes of the planet.",
+    "tr": "Okyanuslar, başkentler ve gezegenin uç noktaları."
   },
   "expertShare": 0.3,
   "badges": [
@@ -16,10 +18,12 @@
       "slug": "geo-globetrotter",
       "status": "published",
       "name": {
-        "en": "Globetrotter"
+        "en": "Globetrotter",
+        "tr": "Dünya Gezgini"
       },
       "description": {
-        "en": "Answered 80% of the World Geography quiz correctly."
+        "en": "Answered 80% of the World Geography quiz correctly.",
+        "tr": "Soruların %80 kadarını doğru cevapladın."
       },
       "icon": "🌍",
       "unlock": {
@@ -33,10 +37,12 @@
       "slug": "geo-cartographer",
       "status": "published",
       "name": {
-        "en": "Cartographer"
+        "en": "Cartographer",
+        "tr": "Haritacı"
       },
       "description": {
-        "en": "Every Expert question answered correctly."
+        "en": "Every Expert question answered correctly.",
+        "tr": "Tüm Uzman soruları doğru cevapladın."
       },
       "icon": "🗺️",
       "unlock": {
@@ -48,10 +54,12 @@
       "slug": "geo-explorer",
       "status": "published",
       "name": {
-        "en": "Explorer"
+        "en": "Explorer",
+        "tr": "Kâşif"
       },
       "description": {
-        "en": "Half of the quiz answered correctly."
+        "en": "Half of the quiz answered correctly.",
+        "tr": "Soruların yarısını doğru cevapladın."
       },
       "icon": "🧭",
       "unlock": {
@@ -671,6 +679,254 @@
           "en": "Wikipedia — Lake Baikal"
         },
         "url": "https://en.wikipedia.org/wiki/Lake_Baikal"
+      }
+    },
+    {
+      "slug": "geo-turkiye-capital",
+      "status": "pending",
+      "difficulty": "standard",
+      "eyebrow": {
+        "en": "Not the largest city"
+      },
+      "text": {
+        "en": "What is the capital of Türkiye?"
+      },
+      "options": [
+        {
+          "en": "Ankara"
+        },
+        {
+          "en": "Istanbul"
+        },
+        {
+          "en": "Izmir"
+        },
+        {
+          "en": "Bursa"
+        }
+      ],
+      "correctIndex": 0,
+      "answerTitle": {
+        "en": "Ankara."
+      },
+      "summary": {
+        "en": "Ankara became the capital on 13 October 1923, just before the republic was founded. Istanbul is the country's largest city."
+      },
+      "facts": [
+        {
+          "label": {
+            "en": "Capital since"
+          },
+          "value": {
+            "en": "1923"
+          },
+          "detail": {
+            "en": "The year the republic began."
+          }
+        },
+        {
+          "label": {
+            "en": "Largest city"
+          },
+          "value": {
+            "en": "Istanbul"
+          },
+          "detail": {
+            "en": "On both sides of the Bosphorus."
+          }
+        }
+      ],
+      "source": {
+        "label": {
+          "en": "Wikipedia — Ankara"
+        },
+        "url": "https://en.wikipedia.org/wiki/Ankara"
+      }
+    },
+    {
+      "slug": "geo-greenland",
+      "status": "pending",
+      "difficulty": "standard",
+      "eyebrow": {
+        "en": "Mostly ice"
+      },
+      "text": {
+        "en": "What is the largest island in the world that isn't a continent?"
+      },
+      "options": [
+        {
+          "en": "New Guinea"
+        },
+        {
+          "en": "Borneo"
+        },
+        {
+          "en": "Madagascar"
+        },
+        {
+          "en": "Greenland"
+        }
+      ],
+      "correctIndex": 3,
+      "answerTitle": {
+        "en": "Greenland."
+      },
+      "summary": {
+        "en": "Ice covers about 80% of Greenland. It's a self-governing part of the Kingdom of Denmark."
+      },
+      "facts": [
+        {
+          "label": {
+            "en": "Area"
+          },
+          "value": {
+            "en": "≈ 2.2 million km²"
+          },
+          "detail": {
+            "en": "Including the ice sheet."
+          }
+        },
+        {
+          "label": {
+            "en": "Capital"
+          },
+          "value": {
+            "en": "Nuuk"
+          },
+          "detail": {
+            "en": "On the south-west coast."
+          }
+        }
+      ],
+      "source": {
+        "label": {
+          "en": "Wikipedia — Greenland"
+        },
+        "url": "https://en.wikipedia.org/wiki/Greenland"
+      }
+    },
+    {
+      "slug": "geo-lesotho",
+      "status": "pending",
+      "difficulty": "expert",
+      "eyebrow": {
+        "en": "A country within a country"
+      },
+      "text": {
+        "en": "Which country is completely surrounded by South Africa?"
+      },
+      "options": [
+        {
+          "en": "Eswatini"
+        },
+        {
+          "en": "Botswana"
+        },
+        {
+          "en": "Lesotho"
+        },
+        {
+          "en": "Malawi"
+        }
+      ],
+      "correctIndex": 2,
+      "answerTitle": {
+        "en": "Lesotho."
+      },
+      "summary": {
+        "en": "All of Lesotho is more than 1,000 metres above sea level. Eswatini isn't fully surrounded because it also borders Mozambique."
+      },
+      "facts": [
+        {
+          "label": {
+            "en": "Capital"
+          },
+          "value": {
+            "en": "Maseru"
+          },
+          "detail": {
+            "en": "Near the South African border."
+          }
+        },
+        {
+          "label": {
+            "en": "Lowest point"
+          },
+          "value": {
+            "en": "1,400 m"
+          },
+          "detail": {
+            "en": "The highest lowest point of any country."
+          }
+        }
+      ],
+      "source": {
+        "label": {
+          "en": "Wikipedia — Lesotho"
+        },
+        "url": "https://en.wikipedia.org/wiki/Lesotho"
+      }
+    },
+    {
+      "slug": "geo-angel-falls",
+      "status": "pending",
+      "difficulty": "expert",
+      "eyebrow": {
+        "en": "A very long drop"
+      },
+      "text": {
+        "en": "In which country is Angel Falls, the world's tallest uninterrupted waterfall?"
+      },
+      "options": [
+        {
+          "en": "Brazil"
+        },
+        {
+          "en": "Venezuela"
+        },
+        {
+          "en": "Guyana"
+        },
+        {
+          "en": "Colombia"
+        }
+      ],
+      "correctIndex": 1,
+      "answerTitle": {
+        "en": "Venezuela."
+      },
+      "summary": {
+        "en": "Angel Falls drops from the flat-topped mountain Auyán-tepui. Its English name comes from the American pilot Jimmie Angel."
+      },
+      "facts": [
+        {
+          "label": {
+            "en": "Total height"
+          },
+          "value": {
+            "en": "979 m"
+          },
+          "detail": {
+            "en": "The usual measurement."
+          }
+        },
+        {
+          "label": {
+            "en": "Longest drop"
+          },
+          "value": {
+            "en": "807 m"
+          },
+          "detail": {
+            "en": "Without a break."
+          }
+        }
+      ],
+      "source": {
+        "label": {
+          "en": "Wikipedia — Angel Falls"
+        },
+        "url": "https://en.wikipedia.org/wiki/Angel_Falls"
       }
     }
   ]

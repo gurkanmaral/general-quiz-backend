@@ -1,0 +1,817 @@
+{
+  "slug": "world-history",
+  "status": "pending",
+  "kind": "quiz",
+  "category": "History",
+  "theme": "crimson",
+  "title": {
+    "en": "Moments That Changed the World",
+    "tr": "Dünyayı Değiştiren Anlar"
+  },
+  "description": {
+    "en": "Revolutions, discoveries and turning points in history.",
+    "tr": "Devrimler, keşifler ve tarihin dönüm noktaları."
+  },
+  "expertShare": 0.3,
+  "questions": [
+    {
+      "slug": "history-berlin-wall",
+      "status": "pending",
+      "difficulty": "standard",
+      "eyebrow": {
+        "en": "A city reunited"
+      },
+      "text": {
+        "en": "In which year did the Berlin Wall fall?"
+      },
+      "options": [
+        {
+          "en": "1985"
+        },
+        {
+          "en": "1987"
+        },
+        {
+          "en": "1989"
+        },
+        {
+          "en": "1991"
+        }
+      ],
+      "correctIndex": 2,
+      "answerTitle": {
+        "en": "1989."
+      },
+      "summary": {
+        "en": "The border opened on the night of 9 November 1989. Germany was reunited less than a year later."
+      },
+      "facts": [
+        {
+          "label": {
+            "en": "Built"
+          },
+          "value": {
+            "en": "1961"
+          },
+          "detail": {
+            "en": "It divided Berlin for 28 years."
+          }
+        },
+        {
+          "label": {
+            "en": "Reunited"
+          },
+          "value": {
+            "en": "3 October 1990"
+          },
+          "detail": {
+            "en": "Now a German public holiday."
+          }
+        }
+      ],
+      "source": {
+        "label": {
+          "en": "Wikipedia — Berlin Wall"
+        },
+        "url": "https://en.wikipedia.org/wiki/Berlin_Wall"
+      }
+    },
+    {
+      "slug": "history-titanic",
+      "status": "pending",
+      "difficulty": "standard",
+      "eyebrow": {
+        "en": "A first and final voyage"
+      },
+      "text": {
+        "en": "In which year did the Titanic sink?"
+      },
+      "options": [
+        {
+          "en": "1905"
+        },
+        {
+          "en": "1908"
+        },
+        {
+          "en": "1910"
+        },
+        {
+          "en": "1912"
+        }
+      ],
+      "correctIndex": 3,
+      "answerTitle": {
+        "en": "1912."
+      },
+      "summary": {
+        "en": "The ship hit an iceberg on its first voyage, from Southampton to New York. More than 1,500 people died."
+      },
+      "facts": [
+        {
+          "label": {
+            "en": "Sank"
+          },
+          "value": {
+            "en": "15 April 1912"
+          },
+          "detail": {
+            "en": "In the North Atlantic."
+          }
+        },
+        {
+          "label": {
+            "en": "Wreck found"
+          },
+          "value": {
+            "en": "1985"
+          },
+          "detail": {
+            "en": "About 3,800 metres down."
+          }
+        }
+      ],
+      "source": {
+        "label": {
+          "en": "Wikipedia — Titanic"
+        },
+        "url": "https://en.wikipedia.org/wiki/Titanic"
+      }
+    },
+    {
+      "slug": "history-bastille",
+      "status": "pending",
+      "difficulty": "standard",
+      "eyebrow": {
+        "en": "14 July 1789"
+      },
+      "text": {
+        "en": "Which Paris fortress was stormed at the start of the French Revolution?"
+      },
+      "options": [
+        {
+          "en": "The Bastille"
+        },
+        {
+          "en": "The Louvre"
+        },
+        {
+          "en": "The Conciergerie"
+        },
+        {
+          "en": "The Temple"
+        }
+      ],
+      "correctIndex": 0,
+      "answerTitle": {
+        "en": "The Bastille."
+      },
+      "summary": {
+        "en": "The fortress was used as a prison and stood for royal power. Only seven prisoners were inside when it was stormed."
+      },
+      "facts": [
+        {
+          "label": {
+            "en": "Date"
+          },
+          "value": {
+            "en": "14 July 1789"
+          },
+          "detail": {
+            "en": "France now celebrates on 14 July."
+          }
+        },
+        {
+          "label": {
+            "en": "Prisoners"
+          },
+          "value": {
+            "en": "7"
+          },
+          "detail": {
+            "en": "When it was stormed."
+          }
+        }
+      ],
+      "source": {
+        "label": {
+          "en": "Wikipedia — Storming of the Bastille"
+        },
+        "url": "https://en.wikipedia.org/wiki/Storming_of_the_Bastille"
+      }
+    },
+    {
+      "slug": "history-first-us-president",
+      "status": "pending",
+      "difficulty": "standard",
+      "eyebrow": {
+        "en": "A new country"
+      },
+      "text": {
+        "en": "Who was the first president of the United States?"
+      },
+      "options": [
+        {
+          "en": "Thomas Jefferson"
+        },
+        {
+          "en": "George Washington"
+        },
+        {
+          "en": "John Adams"
+        },
+        {
+          "en": "Benjamin Franklin"
+        }
+      ],
+      "correctIndex": 1,
+      "answerTitle": {
+        "en": "George Washington."
+      },
+      "summary": {
+        "en": "Washington led the Continental Army before becoming president. He stepped down after two terms."
+      },
+      "facts": [
+        {
+          "label": {
+            "en": "President"
+          },
+          "value": {
+            "en": "1789–1797"
+          },
+          "detail": {
+            "en": "Two terms."
+          }
+        },
+        {
+          "label": {
+            "en": "Next"
+          },
+          "value": {
+            "en": "John Adams"
+          },
+          "detail": {
+            "en": "The second president."
+          }
+        }
+      ],
+      "source": {
+        "label": {
+          "en": "Wikipedia — George Washington"
+        },
+        "url": "https://en.wikipedia.org/wiki/George_Washington"
+      }
+    },
+    {
+      "slug": "history-mandela",
+      "status": "pending",
+      "difficulty": "standard",
+      "eyebrow": {
+        "en": "A long walk"
+      },
+      "text": {
+        "en": "Nelson Mandela became president of which country in 1994?"
+      },
+      "options": [
+        {
+          "en": "Kenya"
+        },
+        {
+          "en": "Zimbabwe"
+        },
+        {
+          "en": "Ghana"
+        },
+        {
+          "en": "South Africa"
+        }
+      ],
+      "correctIndex": 3,
+      "answerTitle": {
+        "en": "South Africa."
+      },
+      "summary": {
+        "en": "Mandela spent 27 years in prison for opposing apartheid. He was elected in the first South African election in which people of all races could vote."
+      },
+      "facts": [
+        {
+          "label": {
+            "en": "In prison"
+          },
+          "value": {
+            "en": "27 years"
+          },
+          "detail": {
+            "en": "He was freed in 1990."
+          }
+        },
+        {
+          "label": {
+            "en": "Nobel Peace Prize"
+          },
+          "value": {
+            "en": "1993"
+          },
+          "detail": {
+            "en": "Shared with F. W. de Klerk."
+          }
+        }
+      ],
+      "source": {
+        "label": {
+          "en": "Wikipedia — Nelson Mandela"
+        },
+        "url": "https://en.wikipedia.org/wiki/Nelson_Mandela"
+      }
+    },
+    {
+      "slug": "history-machu-picchu",
+      "status": "pending",
+      "difficulty": "standard",
+      "eyebrow": {
+        "en": "High in the Andes"
+      },
+      "text": {
+        "en": "Which people built Machu Picchu?"
+      },
+      "options": [
+        {
+          "en": "The Aztecs"
+        },
+        {
+          "en": "The Inca"
+        },
+        {
+          "en": "The Maya"
+        },
+        {
+          "en": "The Olmecs"
+        }
+      ],
+      "correctIndex": 1,
+      "answerTitle": {
+        "en": "The Inca."
+      },
+      "summary": {
+        "en": "Machu Picchu was built in the 15th century, high in the mountains of Peru. Many of its stones fit together tightly without mortar."
+      },
+      "facts": [
+        {
+          "label": {
+            "en": "Country"
+          },
+          "value": {
+            "en": "Peru"
+          },
+          "detail": {
+            "en": "In the Andes."
+          }
+        },
+        {
+          "label": {
+            "en": "Height"
+          },
+          "value": {
+            "en": "≈ 2,430 m"
+          },
+          "detail": {
+            "en": "Above sea level."
+          }
+        }
+      ],
+      "source": {
+        "label": {
+          "en": "Wikipedia — Machu Picchu"
+        },
+        "url": "https://en.wikipedia.org/wiki/Machu_Picchu"
+      }
+    },
+    {
+      "slug": "history-constantinople",
+      "status": "pending",
+      "difficulty": "standard",
+      "eyebrow": {
+        "en": "The end of an empire"
+      },
+      "text": {
+        "en": "Which Ottoman sultan captured Constantinople in 1453?"
+      },
+      "options": [
+        {
+          "en": "Mehmed II"
+        },
+        {
+          "en": "Suleiman the Magnificent"
+        },
+        {
+          "en": "Selim I"
+        },
+        {
+          "en": "Osman I"
+        }
+      ],
+      "correctIndex": 0,
+      "answerTitle": {
+        "en": "Mehmed II."
+      },
+      "summary": {
+        "en": "The 21-year-old sultan took the city after a siege of 53 days, ending the Byzantine Empire. He became known as Mehmed the Conqueror."
+      },
+      "facts": [
+        {
+          "label": {
+            "en": "Captured"
+          },
+          "value": {
+            "en": "29 May 1453"
+          },
+          "detail": {
+            "en": "After a 53-day siege."
+          }
+        },
+        {
+          "label": {
+            "en": "Today"
+          },
+          "value": {
+            "en": "Istanbul"
+          },
+          "detail": {
+            "en": "The largest city in Türkiye."
+          }
+        }
+      ],
+      "source": {
+        "label": {
+          "en": "Wikipedia — Fall of Constantinople"
+        },
+        "url": "https://en.wikipedia.org/wiki/Fall_of_Constantinople"
+      }
+    },
+    {
+      "slug": "history-sarajevo",
+      "status": "pending",
+      "difficulty": "standard",
+      "eyebrow": {
+        "en": "The road to war"
+      },
+      "text": {
+        "en": "In which city was Archduke Franz Ferdinand assassinated in 1914?"
+      },
+      "options": [
+        {
+          "en": "Vienna"
+        },
+        {
+          "en": "Belgrade"
+        },
+        {
+          "en": "Budapest"
+        },
+        {
+          "en": "Sarajevo"
+        }
+      ],
+      "correctIndex": 3,
+      "answerTitle": {
+        "en": "Sarajevo."
+      },
+      "summary": {
+        "en": "Gavrilo Princip shot the heir to the Austro-Hungarian throne and his wife, Sophie. The killings set off a crisis that led to the First World War."
+      },
+      "facts": [
+        {
+          "label": {
+            "en": "Date"
+          },
+          "value": {
+            "en": "28 June 1914"
+          },
+          "detail": {
+            "en": "War began a month later."
+          }
+        },
+        {
+          "label": {
+            "en": "Shot by"
+          },
+          "value": {
+            "en": "Gavrilo Princip"
+          },
+          "detail": {
+            "en": "He was 19."
+          }
+        }
+      ],
+      "source": {
+        "label": {
+          "en": "Wikipedia — Assassination of Archduke Franz Ferdinand"
+        },
+        "url": "https://en.wikipedia.org/wiki/Assassination_of_Archduke_Franz_Ferdinand"
+      }
+    },
+    {
+      "slug": "history-magna-carta",
+      "status": "pending",
+      "difficulty": "expert",
+      "eyebrow": {
+        "en": "Limits on a king"
+      },
+      "text": {
+        "en": "Which English king agreed to Magna Carta in 1215?"
+      },
+      "options": [
+        {
+          "en": "Richard I"
+        },
+        {
+          "en": "Henry III"
+        },
+        {
+          "en": "King John"
+        },
+        {
+          "en": "Edward I"
+        }
+      ],
+      "correctIndex": 2,
+      "answerTitle": {
+        "en": "King John."
+      },
+      "summary": {
+        "en": "Rebel barons made John agree to it at Runnymede, near the River Thames. It established that even the king had to follow the law."
+      },
+      "facts": [
+        {
+          "label": {
+            "en": "Date"
+          },
+          "value": {
+            "en": "15 June 1215"
+          },
+          "detail": {
+            "en": "At Runnymede."
+          }
+        },
+        {
+          "label": {
+            "en": "Name"
+          },
+          "value": {
+            "en": "\"Great Charter\""
+          },
+          "detail": {
+            "en": "In Latin."
+          }
+        }
+      ],
+      "source": {
+        "label": {
+          "en": "Wikipedia — Magna Carta"
+        },
+        "url": "https://en.wikipedia.org/wiki/Magna_Carta"
+      }
+    },
+    {
+      "slug": "history-womens-vote",
+      "status": "pending",
+      "difficulty": "expert",
+      "eyebrow": {
+        "en": "A first for the vote"
+      },
+      "text": {
+        "en": "In 1893, which self-governing country became the first to let women vote in national elections?"
+      },
+      "options": [
+        {
+          "en": "New Zealand"
+        },
+        {
+          "en": "The United Kingdom"
+        },
+        {
+          "en": "The United States"
+        },
+        {
+          "en": "Switzerland"
+        }
+      ],
+      "correctIndex": 0,
+      "answerTitle": {
+        "en": "New Zealand."
+      },
+      "summary": {
+        "en": "Kate Sheppard led a campaign that gathered tens of thousands of signatures. She now appears on New Zealand's 10-dollar note."
+      },
+      "facts": [
+        {
+          "label": {
+            "en": "Law passed"
+          },
+          "value": {
+            "en": "19 September 1893"
+          },
+          "detail": {
+            "en": "Women voted that November."
+          }
+        },
+        {
+          "label": {
+            "en": "Campaign leader"
+          },
+          "value": {
+            "en": "Kate Sheppard"
+          },
+          "detail": {
+            "en": "She's on the $10 note."
+          }
+        }
+      ],
+      "source": {
+        "label": {
+          "en": "Wikipedia — Women's suffrage in New Zealand"
+        },
+        "url": "https://en.wikipedia.org/wiki/Women%27s_suffrage_in_New_Zealand"
+      }
+    },
+    {
+      "slug": "history-black-death",
+      "status": "pending",
+      "difficulty": "expert",
+      "eyebrow": {
+        "en": "A deadly pandemic"
+      },
+      "text": {
+        "en": "In which century did the Black Death first sweep across Europe?"
+      },
+      "options": [
+        {
+          "en": "12th century"
+        },
+        {
+          "en": "13th century"
+        },
+        {
+          "en": "14th century"
+        },
+        {
+          "en": "15th century"
+        }
+      ],
+      "correctIndex": 2,
+      "answerTitle": {
+        "en": "The 14th century."
+      },
+      "summary": {
+        "en": "The plague spread across Europe between 1346 and 1353, killing tens of millions of people. It was caused by the bacterium Yersinia pestis."
+      },
+      "facts": [
+        {
+          "label": {
+            "en": "In Europe"
+          },
+          "value": {
+            "en": "1346–1353"
+          },
+          "detail": {
+            "en": "Later outbreaks followed."
+          }
+        },
+        {
+          "label": {
+            "en": "Cause"
+          },
+          "value": {
+            "en": "Yersinia pestis"
+          },
+          "detail": {
+            "en": "The plague bacterium."
+          }
+        }
+      ],
+      "source": {
+        "label": {
+          "en": "Wikipedia — Black Death"
+        },
+        "url": "https://en.wikipedia.org/wiki/Black_Death"
+      }
+    },
+    {
+      "slug": "history-versailles",
+      "status": "pending",
+      "difficulty": "expert",
+      "eyebrow": {
+        "en": "The Hall of Mirrors"
+      },
+      "text": {
+        "en": "Which 1919 treaty formally ended the war between Germany and most of the Allied powers?"
+      },
+      "options": [
+        {
+          "en": "The Treaty of Utrecht"
+        },
+        {
+          "en": "The Treaty of Versailles"
+        },
+        {
+          "en": "The Treaty of Tordesillas"
+        },
+        {
+          "en": "The Treaty of Trianon"
+        }
+      ],
+      "correctIndex": 1,
+      "answerTitle": {
+        "en": "The Treaty of Versailles."
+      },
+      "summary": {
+        "en": "It was signed exactly five years after Franz Ferdinand was assassinated. The Treaty of Trianon, signed in 1920, was with Hungary."
+      },
+      "facts": [
+        {
+          "label": {
+            "en": "Signed"
+          },
+          "value": {
+            "en": "28 June 1919"
+          },
+          "detail": {
+            "en": "In the Palace of Versailles."
+          }
+        },
+        {
+          "label": {
+            "en": "In force"
+          },
+          "value": {
+            "en": "January 1920"
+          },
+          "detail": {
+            "en": "About six months later."
+          }
+        }
+      ],
+      "source": {
+        "label": {
+          "en": "Wikipedia — Treaty of Versailles"
+        },
+        "url": "https://en.wikipedia.org/wiki/Treaty_of_Versailles"
+      }
+    }
+  ],
+  "badges": [
+    {
+      "slug": "history-time-traveller",
+      "status": "pending",
+      "name": {
+        "en": "Time Traveller",
+        "tr": "Zaman Yolcusu"
+      },
+      "description": {
+        "en": "Answered 80% of the Moments That Changed the World quiz correctly.",
+        "tr": "Soruların %80 kadarını doğru cevapladın."
+      },
+      "icon": "⏳",
+      "unlock": {
+        "type": "correctShare",
+        "min": 0.8
+      }
+    }
+  ],
+  "titles": [
+    {
+      "slug": "history-historian",
+      "status": "pending",
+      "name": {
+        "en": "Historian",
+        "tr": "Tarihçi"
+      },
+      "description": {
+        "en": "Every Expert question answered correctly.",
+        "tr": "Tüm Uzman soruları doğru cevapladın."
+      },
+      "icon": "🖋️",
+      "unlock": {
+        "type": "allCorrect",
+        "difficulty": "expert"
+      }
+    },
+    {
+      "slug": "history-archivist",
+      "status": "pending",
+      "name": {
+        "en": "Archivist",
+        "tr": "Arşivci"
+      },
+      "description": {
+        "en": "Half of the quiz answered correctly.",
+        "tr": "Soruların yarısını doğru cevapladın."
+      },
+      "icon": "🗂️",
+      "unlock": {
+        "type": "correctShare",
+        "min": 0.5
+      }
+    }
+  ]
+}

@@ -595,16 +595,16 @@
           "en": "Bread"
         },
         {
-          "en": "Cheese"
+          "en": "Honey"
         },
         {
-          "en": "Honey"
+          "en": "Cheese"
         },
         {
           "en": "Butter"
         }
       ],
-      "correctIndex": 2,
+      "correctIndex": 1,
       "answerTitle": {
         "en": "Honey."
       },
@@ -659,16 +659,16 @@
           "en": "It is repainted"
         },
         {
-          "en": "Its iron expands in the heat"
-        },
-        {
           "en": "Its foundations rise"
         },
         {
           "en": "Its antenna is extended"
+        },
+        {
+          "en": "Its iron expands in the heat"
         }
       ],
-      "correctIndex": 1,
+      "correctIndex": 3,
       "answerTitle": {
         "en": "The iron expands in the heat."
       },
@@ -720,19 +720,19 @@
       },
       "options": [
         {
+          "en": "No"
+        },
+        {
           "en": "Yes, clearly"
         },
         {
           "en": "Only at night"
         },
         {
-          "en": "No"
-        },
-        {
           "en": "Only through clouds"
         }
       ],
-      "correctIndex": 2,
+      "correctIndex": 0,
       "answerTitle": {
         "en": "No, you can't."
       },
@@ -848,10 +848,10 @@
       },
       "options": [
         {
-          "en": "Pablo Picasso"
+          "en": "Vincenzo Peruggia"
         },
         {
-          "en": "Vincenzo Peruggia"
+          "en": "Pablo Picasso"
         },
         {
           "en": "Guillaume Apollinaire"
@@ -860,7 +860,7 @@
           "en": "Arsène Lupin"
         }
       ],
-      "correctIndex": 1,
+      "correctIndex": 0,
       "answerTitle": {
         "en": "Vincenzo Peruggia, a Louvre worker."
       },
@@ -979,16 +979,16 @@
           "en": "The building of the Great Pyramid"
         },
         {
-          "en": "The Moon landing"
-        },
-        {
           "en": "The invention of writing"
         },
         {
           "en": "The end of the last Ice Age"
+        },
+        {
+          "en": "The Moon landing"
         }
       ],
-      "correctIndex": 1,
+      "correctIndex": 3,
       "answerTitle": {
         "en": "The Moon landing."
       },
@@ -1104,10 +1104,10 @@
       },
       "options": [
         {
-          "en": "Under an hour"
+          "en": "Six days"
         },
         {
-          "en": "Six days"
+          "en": "Under an hour"
         },
         {
           "en": "Three weeks"
@@ -1116,7 +1116,7 @@
           "en": "One day"
         }
       ],
-      "correctIndex": 0,
+      "correctIndex": 1,
       "answerTitle": {
         "en": "Under an hour."
       },
@@ -1168,10 +1168,10 @@
       },
       "options": [
         {
-          "en": "Dogs"
+          "en": "Koalas"
         },
         {
-          "en": "Koalas"
+          "en": "Dogs"
         },
         {
           "en": "Dolphins"
@@ -1180,7 +1180,7 @@
           "en": "Parrots"
         }
       ],
-      "correctIndex": 1,
+      "correctIndex": 0,
       "answerTitle": {
         "en": "Koalas."
       },
@@ -1235,16 +1235,16 @@
           "en": "Arthur Conan Doyle"
         },
         {
-          "en": "Agatha Christie"
-        },
-        {
           "en": "Dorothy L. Sayers"
         },
         {
           "en": "Raymond Chandler"
+        },
+        {
+          "en": "Agatha Christie"
         }
       ],
-      "correctIndex": 1,
+      "correctIndex": 3,
       "answerTitle": {
         "en": "Agatha Christie."
       },
@@ -1296,19 +1296,19 @@
       },
       "options": [
         {
-          "en": "Wings"
-        },
-        {
           "en": "Sunrise"
         },
         {
           "en": "The Jazz Singer"
         },
         {
+          "en": "Wings"
+        },
+        {
           "en": "Metropolis"
         }
       ],
-      "correctIndex": 0,
+      "correctIndex": 2,
       "answerTitle": {
         "en": "Wings."
       },
@@ -1360,10 +1360,10 @@
       },
       "options": [
         {
-          "en": "Drums"
+          "en": "Flutes"
         },
         {
-          "en": "Flutes"
+          "en": "Drums"
         },
         {
           "en": "Lyres"
@@ -1372,7 +1372,7 @@
           "en": "Harps"
         }
       ],
-      "correctIndex": 1,
+      "correctIndex": 0,
       "answerTitle": {
         "en": "Flutes."
       },
@@ -1424,10 +1424,10 @@
       },
       "options": [
         {
-          "en": "Track car parts in factories"
+          "en": "Pay in shops"
         },
         {
-          "en": "Pay in shops"
+          "en": "Track car parts in factories"
         },
         {
           "en": "Sell museum tickets"
@@ -1436,7 +1436,7 @@
           "en": "Mark military maps"
         }
       ],
-      "correctIndex": 0,
+      "correctIndex": 1,
       "answerTitle": {
         "en": "Track car parts."
       },
@@ -1475,6 +1475,646 @@
       },
       "category": "Technology",
       "theme": "violet"
+    },
+    {
+      "slug": "hamlet-to-be",
+      "status": "pending",
+      "difficulty": "standard",
+      "eyebrow": {
+        "en": "That is the question"
+      },
+      "text": {
+        "en": "Which Shakespeare play includes the line \"To be, or not to be\"?"
+      },
+      "options": [
+        {
+          "en": "Macbeth"
+        },
+        {
+          "en": "King Lear"
+        },
+        {
+          "en": "Othello"
+        },
+        {
+          "en": "Hamlet"
+        }
+      ],
+      "correctIndex": 3,
+      "answerTitle": {
+        "en": "Hamlet."
+      },
+      "summary": {
+        "en": "Prince Hamlet says it in Act 3 as he thinks about life and death. The play is set in Denmark, at Elsinore."
+      },
+      "facts": [
+        {
+          "label": {
+            "en": "Who says it?"
+          },
+          "value": {
+            "en": "Prince Hamlet"
+          },
+          "detail": {
+            "en": "In Act 3, Scene 1."
+          }
+        },
+        {
+          "label": {
+            "en": "Set in"
+          },
+          "value": {
+            "en": "Denmark"
+          },
+          "detail": {
+            "en": "At Elsinore."
+          }
+        }
+      ],
+      "source": {
+        "label": {
+          "en": "Wikipedia — To be, or not to be"
+        },
+        "url": "https://en.wikipedia.org/wiki/To_be,_or_not_to_be"
+      },
+      "category": "Books",
+      "theme": "violet"
+    },
+    {
+      "slug": "boiling-on-mountain",
+      "status": "pending",
+      "difficulty": "standard",
+      "eyebrow": {
+        "en": "Tea at the top"
+      },
+      "text": {
+        "en": "As you climb a mountain, what happens to the temperature at which water boils?"
+      },
+      "options": [
+        {
+          "en": "It gets higher"
+        },
+        {
+          "en": "It stays the same"
+        },
+        {
+          "en": "It gets lower"
+        },
+        {
+          "en": "It doubles"
+        }
+      ],
+      "correctIndex": 2,
+      "answerTitle": {
+        "en": "It gets lower."
+      },
+      "summary": {
+        "en": "Air pressure drops as you climb, so water boils at a lower temperature. At the top of Mount Everest it boils at about 70 °C."
+      },
+      "facts": [
+        {
+          "label": {
+            "en": "At sea level"
+          },
+          "value": {
+            "en": "≈ 100 °C"
+          },
+          "detail": {
+            "en": "At normal air pressure."
+          }
+        },
+        {
+          "label": {
+            "en": "On top of Everest"
+          },
+          "value": {
+            "en": "≈ 70 °C"
+          },
+          "detail": {
+            "en": "The exact figure changes with air pressure."
+          }
+        }
+      ],
+      "source": {
+        "label": {
+          "en": "Wikipedia — Boiling point"
+        },
+        "url": "https://en.wikipedia.org/wiki/Boiling_point"
+      },
+      "category": "Science",
+      "theme": "cyan"
+    },
+    {
+      "slug": "most-time-zones",
+      "status": "pending",
+      "difficulty": "expert",
+      "eyebrow": {
+        "en": "What time is it?"
+      },
+      "text": {
+        "en": "Counting overseas territories, which country uses the most time zones?"
+      },
+      "options": [
+        {
+          "en": "Russia"
+        },
+        {
+          "en": "The United States"
+        },
+        {
+          "en": "France"
+        },
+        {
+          "en": "China"
+        }
+      ],
+      "correctIndex": 2,
+      "answerTitle": {
+        "en": "France."
+      },
+      "summary": {
+        "en": "France's territories stretch from the Pacific to the Caribbean and the Indian Ocean. Russia uses 11 time zones, while China officially uses just one."
+      },
+      "facts": [
+        {
+          "label": {
+            "en": "France"
+          },
+          "value": {
+            "en": "12"
+          },
+          "detail": {
+            "en": "Or 13, counting its claim in Antarctica."
+          }
+        },
+        {
+          "label": {
+            "en": "China"
+          },
+          "value": {
+            "en": "1"
+          },
+          "detail": {
+            "en": "Despite its width."
+          }
+        }
+      ],
+      "source": {
+        "label": {
+          "en": "Wikipedia — List of time zones by country"
+        },
+        "url": "https://en.wikipedia.org/wiki/List_of_time_zones_by_country"
+      },
+      "category": "World",
+      "theme": "blue"
+    },
+    {
+      "slug": "sound-fastest",
+      "status": "pending",
+      "difficulty": "standard",
+      "eyebrow": {
+        "en": "Listen closely"
+      },
+      "text": {
+        "en": "Through which of these does sound travel fastest?"
+      },
+      "options": [
+        {
+          "en": "Water"
+        },
+        {
+          "en": "Steel"
+        },
+        {
+          "en": "Air"
+        },
+        {
+          "en": "A vacuum"
+        }
+      ],
+      "correctIndex": 1,
+      "answerTitle": {
+        "en": "Steel."
+      },
+      "summary": {
+        "en": "Sound usually travels faster through stiff materials like steel. It can't travel through a vacuum because there's nothing there to vibrate."
+      },
+      "facts": [
+        {
+          "label": {
+            "en": "In air"
+          },
+          "value": {
+            "en": "≈ 343 m/s"
+          },
+          "detail": {
+            "en": "At 20 °C."
+          }
+        },
+        {
+          "label": {
+            "en": "In water"
+          },
+          "value": {
+            "en": "≈ 1,480 m/s"
+          },
+          "detail": {
+            "en": "More than four times faster."
+          }
+        }
+      ],
+      "source": {
+        "label": {
+          "en": "Wikipedia — Speed of sound"
+        },
+        "url": "https://en.wikipedia.org/wiki/Speed_of_sound"
+      },
+      "category": "Science",
+      "theme": "blue"
+    },
+    {
+      "slug": "wombat-poo",
+      "status": "pending",
+      "difficulty": "expert",
+      "eyebrow": {
+        "en": "A very odd shape"
+      },
+      "text": {
+        "en": "What shape is wombat poo famous for?"
+      },
+      "options": [
+        {
+          "en": "Cubes"
+        },
+        {
+          "en": "Spirals"
+        },
+        {
+          "en": "Stars"
+        },
+        {
+          "en": "Rings"
+        }
+      ],
+      "correctIndex": 0,
+      "answerTitle": {
+        "en": "Cubes."
+      },
+      "summary": {
+        "en": "Parts of a wombat's intestine are stiffer than others, which helps form the flat sides and corners. Wombats use their poo to mark territory."
+      },
+      "facts": [
+        {
+          "label": {
+            "en": "Home"
+          },
+          "value": {
+            "en": "Australia"
+          },
+          "detail": {
+            "en": "Wombats live in burrows."
+          }
+        },
+        {
+          "label": {
+            "en": "Used to"
+          },
+          "value": {
+            "en": "Mark territory"
+          },
+          "detail": {
+            "en": "Often on rocks and logs."
+          }
+        }
+      ],
+      "source": {
+        "label": {
+          "en": "Wikipedia — Wombat"
+        },
+        "url": "https://en.wikipedia.org/wiki/Wombat"
+      },
+      "category": "Science",
+      "theme": "emerald"
+    },
+    {
+      "slug": "computer-moth",
+      "status": "pending",
+      "difficulty": "standard",
+      "eyebrow": {
+        "en": "Found: one bug"
+      },
+      "text": {
+        "en": "In 1947, what was found in the Harvard Mark II computer and taped into its logbook?"
+      },
+      "options": [
+        {
+          "en": "A spider"
+        },
+        {
+          "en": "A beetle"
+        },
+        {
+          "en": "A fly"
+        },
+        {
+          "en": "A moth"
+        }
+      ],
+      "correctIndex": 3,
+      "answerTitle": {
+        "en": "A moth."
+      },
+      "summary": {
+        "en": "The team wrote \"First actual case of bug being found\" beside it. It was a joke: engineers were already using \"bug\" to mean a fault."
+      },
+      "facts": [
+        {
+          "label": {
+            "en": "Date"
+          },
+          "value": {
+            "en": "9 September 1947"
+          },
+          "detail": {
+            "en": "As recorded in the logbook."
+          }
+        },
+        {
+          "label": {
+            "en": "Computer"
+          },
+          "value": {
+            "en": "Harvard Mark II"
+          },
+          "detail": {
+            "en": "It used electrical relays."
+          }
+        }
+      ],
+      "source": {
+        "label": {
+          "en": "Wikipedia — Harvard Mark II"
+        },
+        "url": "https://en.wikipedia.org/wiki/Harvard_Mark_II"
+      },
+      "category": "Technology",
+      "theme": "violet"
+    },
+    {
+      "slug": "disney-first-feature",
+      "status": "pending",
+      "difficulty": "standard",
+      "eyebrow": {
+        "en": "Once upon a time"
+      },
+      "text": {
+        "en": "What was Walt Disney's first full-length animated film?"
+      },
+      "options": [
+        {
+          "en": "Snow White and the Seven Dwarfs"
+        },
+        {
+          "en": "Pinocchio"
+        },
+        {
+          "en": "Fantasia"
+        },
+        {
+          "en": "Bambi"
+        }
+      ],
+      "correctIndex": 0,
+      "answerTitle": {
+        "en": "Snow White and the Seven Dwarfs."
+      },
+      "summary": {
+        "en": "Some people called the project \"Disney's Folly\", but it was a huge hit. Disney received a special Oscar: one full-size statuette and seven small ones."
+      },
+      "facts": [
+        {
+          "label": {
+            "en": "Premiere"
+          },
+          "value": {
+            "en": "December 1937"
+          },
+          "detail": {
+            "en": "In Los Angeles."
+          }
+        },
+        {
+          "label": {
+            "en": "Special Oscar"
+          },
+          "value": {
+            "en": "1 big, 7 small"
+          },
+          "detail": {
+            "en": "Like the characters in the film."
+          }
+        }
+      ],
+      "source": {
+        "label": {
+          "en": "Wikipedia — Snow White and the Seven Dwarfs (1937 film)"
+        },
+        "url": "https://en.wikipedia.org/wiki/Snow_White_and_the_Seven_Dwarfs_(1937_film)"
+      },
+      "category": "Movies",
+      "theme": "crimson"
+    },
+    {
+      "slug": "theremin-no-touch",
+      "status": "pending",
+      "difficulty": "expert",
+      "eyebrow": {
+        "en": "Music from thin air"
+      },
+      "text": {
+        "en": "Which instrument is played without touching it?"
+      },
+      "options": [
+        {
+          "en": "Accordion"
+        },
+        {
+          "en": "Harpsichord"
+        },
+        {
+          "en": "Theremin"
+        },
+        {
+          "en": "Glockenspiel"
+        }
+      ],
+      "correctIndex": 2,
+      "answerTitle": {
+        "en": "The theremin."
+      },
+      "summary": {
+        "en": "Players move their hands near two antennas. One controls the pitch and the other controls the volume."
+      },
+      "facts": [
+        {
+          "label": {
+            "en": "Inventor"
+          },
+          "value": {
+            "en": "Leon Theremin"
+          },
+          "detail": {
+            "en": "He created it around 1920."
+          }
+        },
+        {
+          "label": {
+            "en": "Antennas"
+          },
+          "value": {
+            "en": "2"
+          },
+          "detail": {
+            "en": "For pitch and volume."
+          }
+        }
+      ],
+      "source": {
+        "label": {
+          "en": "Wikipedia — Theremin"
+        },
+        "url": "https://en.wikipedia.org/wiki/Theremin"
+      },
+      "category": "Music",
+      "theme": "coral"
+    },
+    {
+      "slug": "wonder-of-alexandria",
+      "status": "pending",
+      "difficulty": "standard",
+      "eyebrow": {
+        "en": "A light for ships"
+      },
+      "text": {
+        "en": "Which of the Seven Wonders of the Ancient World stood in Alexandria?"
+      },
+      "options": [
+        {
+          "en": "The Colossus"
+        },
+        {
+          "en": "The Lighthouse"
+        },
+        {
+          "en": "The Temple of Artemis"
+        },
+        {
+          "en": "The Mausoleum"
+        }
+      ],
+      "correctIndex": 1,
+      "answerTitle": {
+        "en": "The Lighthouse."
+      },
+      "summary": {
+        "en": "Also called the Pharos, it guided ships to the harbour. The Colossus was in Rhodes, the Temple of Artemis in Ephesus and the Mausoleum in Halicarnassus."
+      },
+      "facts": [
+        {
+          "label": {
+            "en": "Built"
+          },
+          "value": {
+            "en": "3rd century BC"
+          },
+          "detail": {
+            "en": "Under the Ptolemies."
+          }
+        },
+        {
+          "label": {
+            "en": "Height"
+          },
+          "value": {
+            "en": "At least 100 m"
+          },
+          "detail": {
+            "en": "By most estimates."
+          }
+        }
+      ],
+      "source": {
+        "label": {
+          "en": "Wikipedia — Lighthouse of Alexandria"
+        },
+        "url": "https://en.wikipedia.org/wiki/Lighthouse_of_Alexandria"
+      },
+      "category": "History",
+      "theme": "amber"
+    },
+    {
+      "slug": "little-prince-author",
+      "status": "pending",
+      "difficulty": "standard",
+      "eyebrow": {
+        "en": "Draw me a sheep"
+      },
+      "text": {
+        "en": "Who wrote The Little Prince?"
+      },
+      "options": [
+        {
+          "en": "Jules Verne"
+        },
+        {
+          "en": "Victor Hugo"
+        },
+        {
+          "en": "Albert Camus"
+        },
+        {
+          "en": "Antoine de Saint-Exupéry"
+        }
+      ],
+      "correctIndex": 3,
+      "answerTitle": {
+        "en": "Antoine de Saint-Exupéry."
+      },
+      "summary": {
+        "en": "Saint-Exupéry was also a pilot, like the story's narrator. He painted the book's illustrations himself."
+      },
+      "facts": [
+        {
+          "label": {
+            "en": "Published"
+          },
+          "value": {
+            "en": "1943"
+          },
+          "detail": {
+            "en": "In New York."
+          }
+        },
+        {
+          "label": {
+            "en": "Other job"
+          },
+          "value": {
+            "en": "Pilot"
+          },
+          "detail": {
+            "en": "He disappeared on a flight in 1944."
+          }
+        }
+      ],
+      "source": {
+        "label": {
+          "en": "Wikipedia — The Little Prince"
+        },
+        "url": "https://en.wikipedia.org/wiki/The_Little_Prince"
+      },
+      "category": "Books",
+      "theme": "amber"
     }
   ]
 }

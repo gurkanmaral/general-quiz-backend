@@ -5,10 +5,12 @@
   "category": "Music",
   "theme": "coral",
   "title": {
-    "en": "Music Legends"
+    "en": "Music Legends",
+    "tr": "Müzik Efsaneleri"
   },
   "description": {
-    "en": "Composers, bands and the songs everyone knows."
+    "en": "Composers, bands and the songs everyone knows.",
+    "tr": "Besteciler, gruplar ve herkesin bildiği şarkılar."
   },
   "expertShare": 0.3,
   "questions": [
@@ -30,13 +32,13 @@
           "en": "Manchester"
         },
         {
-          "en": "Liverpool"
+          "en": "Birmingham"
         },
         {
-          "en": "Birmingham"
+          "en": "Liverpool"
         }
       ],
-      "correctIndex": 2,
+      "correctIndex": 3,
       "answerTitle": {
         "en": "The Beatles came from Liverpool."
       },
@@ -89,16 +91,16 @@
           "en": "Vienna"
         },
         {
-          "en": "Salzburg"
+          "en": "Prague"
         },
         {
-          "en": "Prague"
+          "en": "Salzburg"
         },
         {
           "en": "Munich"
         }
       ],
-      "correctIndex": 1,
+      "correctIndex": 2,
       "answerTitle": {
         "en": "Mozart was born in Salzburg."
       },
@@ -148,19 +150,19 @@
       },
       "options": [
         {
+          "en": "Rock and Roll"
+        },
+        {
           "en": "Pop"
         },
         {
           "en": "Soul"
         },
         {
-          "en": "Rock and Roll"
-        },
-        {
           "en": "Swing"
         }
       ],
-      "correctIndex": 2,
+      "correctIndex": 0,
       "answerTitle": {
         "en": "Elvis is the King of Rock and Roll."
       },
@@ -216,13 +218,13 @@
           "en": "Frédéric Chopin"
         },
         {
-          "en": "Antonio Vivaldi"
+          "en": "Ludwig van Beethoven"
         },
         {
-          "en": "Ludwig van Beethoven"
+          "en": "Antonio Vivaldi"
         }
       ],
-      "correctIndex": 3,
+      "correctIndex": 2,
       "answerTitle": {
         "en": "Ludwig van Beethoven."
       },
@@ -399,16 +401,16 @@
           "en": "George Frideric Handel"
         },
         {
-          "en": "Antonio Vivaldi"
-        },
-        {
           "en": "Joseph Haydn"
         },
         {
           "en": "Johann Sebastian Bach"
+        },
+        {
+          "en": "Antonio Vivaldi"
         }
       ],
-      "correctIndex": 1,
+      "correctIndex": 3,
       "answerTitle": {
         "en": "Antonio Vivaldi."
       },
@@ -458,19 +460,19 @@
       },
       "options": [
         {
+          "en": "Double bass"
+        },
+        {
           "en": "Cello"
         },
         {
           "en": "Viola"
         },
         {
-          "en": "Double bass"
-        },
-        {
           "en": "Violin"
         }
       ],
-      "correctIndex": 2,
+      "correctIndex": 0,
       "answerTitle": {
         "en": "The double bass."
       },
@@ -537,7 +539,7 @@
         "en": "Bob Dylan."
       },
       "summary": {
-        "en": "The Swedish Academy honoured Dylan \"for having created new poetic expressions within the great American song tradition\". He was the first musician to win the literature prize."
+        "en": "The Swedish Academy honoured Dylan \"for having created new poetic expressions within the great American song tradition\". He is best known for his songs rather than his books, so the choice surprised many people."
       },
       "facts": [
         {
@@ -650,13 +652,13 @@
           "en": "Sergei Prokofiev"
         },
         {
-          "en": "Pyotr Ilyich Tchaikovsky"
+          "en": "Sergei Rachmaninoff"
         },
         {
-          "en": "Sergei Rachmaninoff"
+          "en": "Pyotr Ilyich Tchaikovsky"
         }
       ],
-      "correctIndex": 2,
+      "correctIndex": 3,
       "answerTitle": {
         "en": "Pyotr Ilyich Tchaikovsky."
       },
@@ -762,10 +764,12 @@
       "slug": "music-buff",
       "status": "pending",
       "name": {
-        "en": "Music Buff"
+        "en": "Music Buff",
+        "tr": "Müziksever"
       },
       "description": {
-        "en": "Answered 80% of the Music Legends quiz correctly."
+        "en": "Answered 80% of the Music Legends quiz correctly.",
+        "tr": "Soruların %80 kadarını doğru cevapladın."
       },
       "icon": "🎧",
       "unlock": {
@@ -779,10 +783,12 @@
       "slug": "music-maestro",
       "status": "pending",
       "name": {
-        "en": "Maestro"
+        "en": "Maestro",
+        "tr": "Maestro"
       },
       "description": {
-        "en": "Every Expert question answered correctly."
+        "en": "Every Expert question answered correctly.",
+        "tr": "Tüm Uzman soruları doğru cevapladın."
       },
       "icon": "🎼",
       "unlock": {
@@ -794,10 +800,12 @@
       "slug": "music-roadie",
       "status": "pending",
       "name": {
-        "en": "Roadie"
+        "en": "Roadie",
+        "tr": "Turne Görevlisi"
       },
       "description": {
-        "en": "Half of the quiz answered correctly."
+        "en": "Half of the quiz answered correctly.",
+        "tr": "Soruların yarısını doğru cevapladın."
       },
       "icon": "🎸",
       "unlock": {

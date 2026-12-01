@@ -1,0 +1,817 @@
+{
+  "slug": "great-inventions",
+  "status": "pending",
+  "kind": "quiz",
+  "category": "Technology",
+  "theme": "cyan",
+  "title": {
+    "en": "Great Inventions",
+    "tr": "Büyük Buluşlar"
+  },
+  "description": {
+    "en": "Bright ideas, lucky accidents and the people behind them.",
+    "tr": "Parlak fikirler, şanslı tesadüfler ve arkalarındaki insanlar."
+  },
+  "expertShare": 0.3,
+  "questions": [
+    {
+      "slug": "inventions-telephone",
+      "status": "pending",
+      "difficulty": "standard",
+      "eyebrow": {
+        "en": "Hello?"
+      },
+      "text": {
+        "en": "Who received a US patent for the telephone in March 1876?"
+      },
+      "options": [
+        {
+          "en": "Thomas Edison"
+        },
+        {
+          "en": "Nikola Tesla"
+        },
+        {
+          "en": "Alexander Graham Bell"
+        },
+        {
+          "en": "Guglielmo Marconi"
+        }
+      ],
+      "correctIndex": 2,
+      "answerTitle": {
+        "en": "Alexander Graham Bell."
+      },
+      "summary": {
+        "en": "Days after the patent, Bell made a famous call to his assistant, Thomas Watson. Others were working on similar devices, and who was first is still debated."
+      },
+      "facts": [
+        {
+          "label": {
+            "en": "Patent"
+          },
+          "value": {
+            "en": "7 March 1876"
+          },
+          "detail": {
+            "en": "In the United States."
+          }
+        },
+        {
+          "label": {
+            "en": "Assistant"
+          },
+          "value": {
+            "en": "Thomas Watson"
+          },
+          "detail": {
+            "en": "He heard Bell's famous call."
+          }
+        }
+      ],
+      "source": {
+        "label": {
+          "en": "Wikipedia — Alexander Graham Bell"
+        },
+        "url": "https://en.wikipedia.org/wiki/Alexander_Graham_Bell"
+      }
+    },
+    {
+      "slug": "inventions-airplane",
+      "status": "pending",
+      "difficulty": "standard",
+      "eyebrow": {
+        "en": "Twelve seconds"
+      },
+      "text": {
+        "en": "Who made a famous powered, controlled airplane flight near Kitty Hawk in 1903?"
+      },
+      "options": [
+        {
+          "en": "The Wright brothers"
+        },
+        {
+          "en": "The Montgolfier brothers"
+        },
+        {
+          "en": "Louis Blériot"
+        },
+        {
+          "en": "Alberto Santos-Dumont"
+        }
+      ],
+      "correctIndex": 0,
+      "answerTitle": {
+        "en": "The Wright brothers."
+      },
+      "summary": {
+        "en": "Orville Wright's first flight that day lasted 12 seconds. The Montgolfier brothers are famous for hot-air balloons."
+      },
+      "facts": [
+        {
+          "label": {
+            "en": "Date"
+          },
+          "value": {
+            "en": "17 December 1903"
+          },
+          "detail": {
+            "en": "In North Carolina."
+          }
+        },
+        {
+          "label": {
+            "en": "First flight"
+          },
+          "value": {
+            "en": "12 seconds"
+          },
+          "detail": {
+            "en": "It covered about 37 metres."
+          }
+        }
+      ],
+      "source": {
+        "label": {
+          "en": "Wikipedia — Wright brothers"
+        },
+        "url": "https://en.wikipedia.org/wiki/Wright_brothers"
+      }
+    },
+    {
+      "slug": "inventions-gutenberg",
+      "status": "pending",
+      "difficulty": "standard",
+      "eyebrow": {
+        "en": "Letter by letter"
+      },
+      "text": {
+        "en": "Who introduced printing with movable metal type to Europe in the 15th century?"
+      },
+      "options": [
+        {
+          "en": "William Caxton"
+        },
+        {
+          "en": "Aldus Manutius"
+        },
+        {
+          "en": "Albrecht Dürer"
+        },
+        {
+          "en": "Johannes Gutenberg"
+        }
+      ],
+      "correctIndex": 3,
+      "answerTitle": {
+        "en": "Johannes Gutenberg."
+      },
+      "summary": {
+        "en": "Gutenberg's press in Mainz made it much faster to copy books. Movable type had already been used in East Asia."
+      },
+      "facts": [
+        {
+          "label": {
+            "en": "City"
+          },
+          "value": {
+            "en": "Mainz"
+          },
+          "detail": {
+            "en": "In today's Germany."
+          }
+        },
+        {
+          "label": {
+            "en": "Famous book"
+          },
+          "value": {
+            "en": "Gutenberg Bible"
+          },
+          "detail": {
+            "en": "Printed in the 1450s."
+          }
+        }
+      ],
+      "source": {
+        "label": {
+          "en": "Wikipedia — Johannes Gutenberg"
+        },
+        "url": "https://en.wikipedia.org/wiki/Johannes_Gutenberg"
+      }
+    },
+    {
+      "slug": "inventions-penicillin",
+      "status": "pending",
+      "difficulty": "standard",
+      "eyebrow": {
+        "en": "A mouldy dish"
+      },
+      "text": {
+        "en": "Who discovered penicillin in 1928?"
+      },
+      "options": [
+        {
+          "en": "Louis Pasteur"
+        },
+        {
+          "en": "Alexander Fleming"
+        },
+        {
+          "en": "Edward Jenner"
+        },
+        {
+          "en": "Robert Koch"
+        }
+      ],
+      "correctIndex": 1,
+      "answerTitle": {
+        "en": "Alexander Fleming."
+      },
+      "summary": {
+        "en": "Fleming noticed that mould in a dish was stopping bacteria from growing. Howard Florey, Ernst Chain and their team later helped turn penicillin into a medicine."
+      },
+      "facts": [
+        {
+          "label": {
+            "en": "Discovered"
+          },
+          "value": {
+            "en": "1928"
+          },
+          "detail": {
+            "en": "In London."
+          }
+        },
+        {
+          "label": {
+            "en": "Nobel Prize"
+          },
+          "value": {
+            "en": "1945"
+          },
+          "detail": {
+            "en": "Shared with Florey and Chain."
+          }
+        }
+      ],
+      "source": {
+        "label": {
+          "en": "Wikipedia — Alexander Fleming"
+        },
+        "url": "https://en.wikipedia.org/wiki/Alexander_Fleming"
+      }
+    },
+    {
+      "slug": "inventions-dynamite",
+      "status": "pending",
+      "difficulty": "standard",
+      "eyebrow": {
+        "en": "An explosive idea"
+      },
+      "text": {
+        "en": "Who invented dynamite?"
+      },
+      "options": [
+        {
+          "en": "Robert Bunsen"
+        },
+        {
+          "en": "Dmitri Mendeleev"
+        },
+        {
+          "en": "Alfred Nobel"
+        },
+        {
+          "en": "Michael Faraday"
+        }
+      ],
+      "correctIndex": 2,
+      "answerTitle": {
+        "en": "Alfred Nobel."
+      },
+      "summary": {
+        "en": "Dynamite made the explosive nitroglycerine safer to handle. Nobel left most of his fortune to create the Nobel Prizes."
+      },
+      "facts": [
+        {
+          "label": {
+            "en": "Patented"
+          },
+          "value": {
+            "en": "1867"
+          },
+          "detail": {
+            "en": "By the Swedish chemist."
+          }
+        },
+        {
+          "label": {
+            "en": "First prizes"
+          },
+          "value": {
+            "en": "1901"
+          },
+          "detail": {
+            "en": "Five years after he died."
+          }
+        }
+      ],
+      "source": {
+        "label": {
+          "en": "Wikipedia — Alfred Nobel"
+        },
+        "url": "https://en.wikipedia.org/wiki/Alfred_Nobel"
+      }
+    },
+    {
+      "slug": "inventions-velcro",
+      "status": "pending",
+      "difficulty": "standard",
+      "eyebrow": {
+        "en": "Stuck to the dog"
+      },
+      "text": {
+        "en": "What inspired the invention of Velcro?"
+      },
+      "options": [
+        {
+          "en": "Gecko feet"
+        },
+        {
+          "en": "Spider webs"
+        },
+        {
+          "en": "Shark skin"
+        },
+        {
+          "en": "Burrs stuck to clothes and a dog"
+        }
+      ],
+      "correctIndex": 3,
+      "answerTitle": {
+        "en": "Burrs."
+      },
+      "summary": {
+        "en": "Swiss engineer George de Mestral studied burrs under a microscope after a walk with his dog. Their tiny hooks gave him the idea for a hook-and-loop fastener."
+      },
+      "facts": [
+        {
+          "label": {
+            "en": "Inventor"
+          },
+          "value": {
+            "en": "George de Mestral"
+          },
+          "detail": {
+            "en": "A Swiss engineer."
+          }
+        },
+        {
+          "label": {
+            "en": "Idea"
+          },
+          "value": {
+            "en": "Tiny hooks"
+          },
+          "detail": {
+            "en": "They catch on fabric and fur."
+          }
+        }
+      ],
+      "source": {
+        "label": {
+          "en": "Wikipedia — Hook-and-loop fastener"
+        },
+        "url": "https://en.wikipedia.org/wiki/Hook-and-loop_fastener"
+      }
+    },
+    {
+      "slug": "inventions-paper",
+      "status": "pending",
+      "difficulty": "standard",
+      "eyebrow": {
+        "en": "Before notebooks"
+      },
+      "text": {
+        "en": "In which country was papermaking invented?"
+      },
+      "options": [
+        {
+          "en": "Egypt"
+        },
+        {
+          "en": "China"
+        },
+        {
+          "en": "Greece"
+        },
+        {
+          "en": "India"
+        }
+      ],
+      "correctIndex": 1,
+      "answerTitle": {
+        "en": "China."
+      },
+      "summary": {
+        "en": "Court official Cai Lun is traditionally credited with improving papermaking around AD 105. Egyptian papyrus was made differently, from strips of a plant."
+      },
+      "facts": [
+        {
+          "label": {
+            "en": "Cai Lun"
+          },
+          "value": {
+            "en": "c. AD 105"
+          },
+          "detail": {
+            "en": "He worked at the Han court."
+          }
+        },
+        {
+          "label": {
+            "en": "Papyrus"
+          },
+          "value": {
+            "en": "Not true paper"
+          },
+          "detail": {
+            "en": "Made from strips of a plant."
+          }
+        }
+      ],
+      "source": {
+        "label": {
+          "en": "Wikipedia — History of paper"
+        },
+        "url": "https://en.wikipedia.org/wiki/History_of_paper"
+      }
+    },
+    {
+      "slug": "inventions-microwave",
+      "status": "pending",
+      "difficulty": "standard",
+      "eyebrow": {
+        "en": "A melted clue"
+      },
+      "text": {
+        "en": "According to a well-known story, what melted in Percy Spencer's pocket and led to the microwave oven?"
+      },
+      "options": [
+        {
+          "en": "A candy bar"
+        },
+        {
+          "en": "A candle"
+        },
+        {
+          "en": "A crayon"
+        },
+        {
+          "en": "A stick of butter"
+        }
+      ],
+      "correctIndex": 0,
+      "answerTitle": {
+        "en": "A candy bar."
+      },
+      "summary": {
+        "en": "Spencer was working with radar equipment at Raytheon. He went on to test microwaves on other foods, including popcorn."
+      },
+      "facts": [
+        {
+          "label": {
+            "en": "Company"
+          },
+          "value": {
+            "en": "Raytheon"
+          },
+          "detail": {
+            "en": "It made radar equipment."
+          }
+        },
+        {
+          "label": {
+            "en": "Patent filed"
+          },
+          "value": {
+            "en": "1945"
+          },
+          "detail": {
+            "en": "For cooking with microwaves."
+          }
+        }
+      ],
+      "source": {
+        "label": {
+          "en": "Wikipedia — Percy Spencer"
+        },
+        "url": "https://en.wikipedia.org/wiki/Percy_Spencer"
+      }
+    },
+    {
+      "slug": "inventions-first-vaccine",
+      "status": "pending",
+      "difficulty": "expert",
+      "eyebrow": {
+        "en": "Help from cowpox"
+      },
+      "text": {
+        "en": "Edward Jenner's 1796 vaccine protected people from which disease?"
+      },
+      "options": [
+        {
+          "en": "Polio"
+        },
+        {
+          "en": "Smallpox"
+        },
+        {
+          "en": "Rabies"
+        },
+        {
+          "en": "Measles"
+        }
+      ],
+      "correctIndex": 1,
+      "answerTitle": {
+        "en": "Smallpox."
+      },
+      "summary": {
+        "en": "Jenner used material from a milder disease, cowpox, to protect against smallpox. In 1980, smallpox was declared wiped out."
+      },
+      "facts": [
+        {
+          "label": {
+            "en": "Test"
+          },
+          "value": {
+            "en": "1796"
+          },
+          "detail": {
+            "en": "In England."
+          }
+        },
+        {
+          "label": {
+            "en": "Wiped out"
+          },
+          "value": {
+            "en": "1980"
+          },
+          "detail": {
+            "en": "As declared by world health officials."
+          }
+        }
+      ],
+      "source": {
+        "label": {
+          "en": "Wikipedia — Edward Jenner"
+        },
+        "url": "https://en.wikipedia.org/wiki/Edward_Jenner"
+      }
+    },
+    {
+      "slug": "inventions-x-rays",
+      "status": "pending",
+      "difficulty": "expert",
+      "eyebrow": {
+        "en": "A mysterious ray"
+      },
+      "text": {
+        "en": "Who discovered X-rays in 1895?"
+      },
+      "options": [
+        {
+          "en": "Marie Curie"
+        },
+        {
+          "en": "Henri Becquerel"
+        },
+        {
+          "en": "Wilhelm Röntgen"
+        },
+        {
+          "en": "J. J. Thomson"
+        }
+      ],
+      "correctIndex": 2,
+      "answerTitle": {
+        "en": "Wilhelm Röntgen."
+      },
+      "summary": {
+        "en": "Röntgen used \"X\" because the rays were unknown. One of his first X-ray images showed his wife's hand."
+      },
+      "facts": [
+        {
+          "label": {
+            "en": "Discovered"
+          },
+          "value": {
+            "en": "November 1895"
+          },
+          "detail": {
+            "en": "In Würzburg, Germany."
+          }
+        },
+        {
+          "label": {
+            "en": "Nobel Prize"
+          },
+          "value": {
+            "en": "1901"
+          },
+          "detail": {
+            "en": "The first one for physics."
+          }
+        }
+      ],
+      "source": {
+        "label": {
+          "en": "Wikipedia — Wilhelm Röntgen"
+        },
+        "url": "https://en.wikipedia.org/wiki/Wilhelm_R%C3%B6ntgen"
+      }
+    },
+    {
+      "slug": "inventions-hedy-lamarr",
+      "status": "pending",
+      "difficulty": "expert",
+      "eyebrow": {
+        "en": "Hollywood inventor"
+      },
+      "text": {
+        "en": "Which film star co-invented a frequency-hopping system to guide torpedoes?"
+      },
+      "options": [
+        {
+          "en": "Hedy Lamarr"
+        },
+        {
+          "en": "Greta Garbo"
+        },
+        {
+          "en": "Ingrid Bergman"
+        },
+        {
+          "en": "Marlene Dietrich"
+        }
+      ],
+      "correctIndex": 0,
+      "answerTitle": {
+        "en": "Hedy Lamarr."
+      },
+      "summary": {
+        "en": "Lamarr and composer George Antheil patented a way to make radio signals harder to jam by switching frequencies."
+      },
+      "facts": [
+        {
+          "label": {
+            "en": "Patent"
+          },
+          "value": {
+            "en": "1942"
+          },
+          "detail": {
+            "en": "During the Second World War."
+          }
+        },
+        {
+          "label": {
+            "en": "Partner"
+          },
+          "value": {
+            "en": "George Antheil"
+          },
+          "detail": {
+            "en": "A composer."
+          }
+        }
+      ],
+      "source": {
+        "label": {
+          "en": "Wikipedia — Hedy Lamarr"
+        },
+        "url": "https://en.wikipedia.org/wiki/Hedy_Lamarr"
+      }
+    },
+    {
+      "slug": "inventions-transistor",
+      "status": "pending",
+      "difficulty": "expert",
+      "eyebrow": {
+        "en": "Tiny switches"
+      },
+      "text": {
+        "en": "Where was the first working transistor demonstrated in 1947?"
+      },
+      "options": [
+        {
+          "en": "Xerox PARC"
+        },
+        {
+          "en": "CERN"
+        },
+        {
+          "en": "Fairchild Semiconductor"
+        },
+        {
+          "en": "Bell Labs"
+        }
+      ],
+      "correctIndex": 3,
+      "answerTitle": {
+        "en": "Bell Labs."
+      },
+      "summary": {
+        "en": "John Bardeen and Walter Brattain built the first working transistor at Bell Labs. They shared a Nobel Prize with William Shockley, who led their group."
+      },
+      "facts": [
+        {
+          "label": {
+            "en": "Demonstrated"
+          },
+          "value": {
+            "en": "December 1947"
+          },
+          "detail": {
+            "en": "In New Jersey."
+          }
+        },
+        {
+          "label": {
+            "en": "Nobel Prize"
+          },
+          "value": {
+            "en": "1956"
+          },
+          "detail": {
+            "en": "For physics."
+          }
+        }
+      ],
+      "source": {
+        "label": {
+          "en": "Wikipedia — Transistor"
+        },
+        "url": "https://en.wikipedia.org/wiki/Transistor"
+      }
+    }
+  ],
+  "badges": [
+    {
+      "slug": "inventions-tinkerer",
+      "status": "pending",
+      "name": {
+        "en": "Tinkerer",
+        "tr": "Kurcalayan"
+      },
+      "description": {
+        "en": "Answered 80% of the Great Inventions quiz correctly.",
+        "tr": "Soruların %80 kadarını doğru cevapladın."
+      },
+      "icon": "🔧",
+      "unlock": {
+        "type": "correctShare",
+        "min": 0.8
+      }
+    }
+  ],
+  "titles": [
+    {
+      "slug": "inventions-inventor",
+      "status": "pending",
+      "name": {
+        "en": "Inventor",
+        "tr": "Mucit"
+      },
+      "description": {
+        "en": "Every Expert question answered correctly.",
+        "tr": "Tüm Uzman soruları doğru cevapladın."
+      },
+      "icon": "💡",
+      "unlock": {
+        "type": "allCorrect",
+        "difficulty": "expert"
+      }
+    },
+    {
+      "slug": "inventions-apprentice",
+      "status": "pending",
+      "name": {
+        "en": "Apprentice",
+        "tr": "Çırak"
+      },
+      "description": {
+        "en": "Half of the quiz answered correctly.",
+        "tr": "Soruların yarısını doğru cevapladın."
+      },
+      "icon": "⚙️",
+      "unlock": {
+        "type": "correctShare",
+        "min": 0.5
+      }
+    }
+  ]
+}

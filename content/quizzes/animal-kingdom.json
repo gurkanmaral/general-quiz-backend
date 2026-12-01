@@ -5,10 +5,12 @@
   "category": "Science",
   "theme": "emerald",
   "title": {
-    "en": "The Animal Kingdom"
+    "en": "The Animal Kingdom",
+    "tr": "Hayvanlar Âlemi"
   },
   "description": {
-    "en": "Record-breakers and oddballs of the natural world."
+    "en": "Record-breakers and oddballs of the natural world.",
+    "tr": "Doğanın rekortmenleri ve en tuhaf canlıları."
   },
   "expertShare": 0.3,
   "questions": [
@@ -30,13 +32,13 @@
           "en": "Pronghorn"
         },
         {
-          "en": "Cheetah"
+          "en": "Greyhound"
         },
         {
-          "en": "Greyhound"
+          "en": "Cheetah"
         }
       ],
-      "correctIndex": 2,
+      "correctIndex": 3,
       "answerTitle": {
         "en": "The cheetah."
       },
@@ -86,10 +88,10 @@
       },
       "options": [
         {
-          "en": "African elephant"
+          "en": "Blue whale"
         },
         {
-          "en": "Blue whale"
+          "en": "African elephant"
         },
         {
           "en": "Argentinosaurus"
@@ -98,7 +100,7 @@
           "en": "Whale shark"
         }
       ],
-      "correctIndex": 1,
+      "correctIndex": 0,
       "answerTitle": {
         "en": "The blue whale."
       },
@@ -210,10 +212,10 @@
       },
       "options": [
         {
-          "en": "Fish"
+          "en": "Bamboo"
         },
         {
-          "en": "Bamboo"
+          "en": "Fish"
         },
         {
           "en": "Fruit"
@@ -222,7 +224,7 @@
           "en": "Insects"
         }
       ],
-      "correctIndex": 1,
+      "correctIndex": 0,
       "answerTitle": {
         "en": "Bamboo."
       },
@@ -399,16 +401,16 @@
           "en": "African elephant"
         },
         {
-          "en": "Giraffe"
-        },
-        {
           "en": "Ostrich"
         },
         {
           "en": "Moose"
+        },
+        {
+          "en": "Giraffe"
         }
       ],
-      "correctIndex": 1,
+      "correctIndex": 3,
       "answerTitle": {
         "en": "The giraffe."
       },
@@ -526,13 +528,13 @@
           "en": "Armadillo"
         },
         {
-          "en": "Platypus"
+          "en": "Sloth"
         },
         {
-          "en": "Sloth"
+          "en": "Platypus"
         }
       ],
-      "correctIndex": 2,
+      "correctIndex": 3,
       "answerTitle": {
         "en": "The platypus."
       },
@@ -582,10 +584,10 @@
       },
       "options": [
         {
-          "en": "Rotifers"
+          "en": "Tardigrades"
         },
         {
-          "en": "Tardigrades"
+          "en": "Rotifers"
         },
         {
           "en": "Copepods"
@@ -594,7 +596,7 @@
           "en": "Nematodes"
         }
       ],
-      "correctIndex": 1,
+      "correctIndex": 0,
       "answerTitle": {
         "en": "Tardigrades."
       },
@@ -762,10 +764,12 @@
       "slug": "animals-naturalist",
       "status": "pending",
       "name": {
-        "en": "Naturalist"
+        "en": "Naturalist",
+        "tr": "Doğa Bilimci"
       },
       "description": {
-        "en": "Answered 80% of The Animal Kingdom quiz correctly."
+        "en": "Answered 80% of The Animal Kingdom quiz correctly.",
+        "tr": "Soruların %80 kadarını doğru cevapladın."
       },
       "icon": "🌿",
       "unlock": {
@@ -779,10 +783,12 @@
       "slug": "animals-zoologist",
       "status": "pending",
       "name": {
-        "en": "Zoologist"
+        "en": "Zoologist",
+        "tr": "Zoolog"
       },
       "description": {
-        "en": "Every Expert question answered correctly."
+        "en": "Every Expert question answered correctly.",
+        "tr": "Tüm Uzman soruları doğru cevapladın."
       },
       "icon": "🦉",
       "unlock": {
@@ -794,10 +800,12 @@
       "slug": "animals-ranger",
       "status": "pending",
       "name": {
-        "en": "Park Ranger"
+        "en": "Park Ranger",
+        "tr": "Park Bekçisi"
       },
       "description": {
-        "en": "Half of the quiz answered correctly."
+        "en": "Half of the quiz answered correctly.",
+        "tr": "Soruların yarısını doğru cevapladın."
       },
       "icon": "🐾",
       "unlock": {

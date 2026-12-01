@@ -5,10 +5,12 @@
   "category": "Books",
   "theme": "crimson",
   "title": {
-    "en": "Harry Potter"
+    "en": "Harry Potter",
+    "tr": "Harry Potter"
   },
   "description": {
-    "en": "From the cupboard under the stairs to the Battle of Hogwarts."
+    "en": "From the cupboard under the stairs to the Battle of Hogwarts.",
+    "tr": "Merdiven altındaki dolaptan Hogwarts Savaşı'na."
   },
   "expertShare": 0.3,
   "badges": [
@@ -16,10 +18,12 @@
       "slug": "hp-hogwarts-graduate",
       "status": "published",
       "name": {
-        "en": "Hogwarts Graduate"
+        "en": "Hogwarts Graduate",
+        "tr": "Hogwarts Mezunu"
       },
       "description": {
-        "en": "Answered 80% of the Harry Potter quiz correctly."
+        "en": "Answered 80% of the Harry Potter quiz correctly.",
+        "tr": "Soruların %80 kadarını doğru cevapladın."
       },
       "icon": "🎓",
       "unlock": {
@@ -33,10 +37,12 @@
       "slug": "hp-dumbledore",
       "status": "published",
       "name": {
-        "en": "Dumbledore"
+        "en": "Dumbledore",
+        "tr": "Dumbledore"
       },
       "description": {
-        "en": "Every Expert question answered correctly."
+        "en": "Every Expert question answered correctly.",
+        "tr": "Tüm Uzman soruları doğru cevapladın."
       },
       "icon": "🧙",
       "unlock": {
@@ -48,10 +54,12 @@
       "slug": "hp-hermione",
       "status": "published",
       "name": {
-        "en": "Hermione"
+        "en": "Hermione",
+        "tr": "Hermione"
       },
       "description": {
-        "en": "Half of the quiz answered correctly."
+        "en": "Half of the quiz answered correctly.",
+        "tr": "Soruların yarısını doğru cevapladın."
       },
       "icon": "📚",
       "unlock": {

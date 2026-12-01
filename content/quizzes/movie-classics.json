@@ -1,0 +1,817 @@
+{
+  "slug": "movie-classics",
+  "status": "pending",
+  "kind": "quiz",
+  "category": "Movies",
+  "theme": "crimson",
+  "title": {
+    "en": "Movie Classics",
+    "tr": "Sinema Klasikleri"
+  },
+  "description": {
+    "en": "Famous films, the people who made them and the scenes we remember.",
+    "tr": "Ünlü filmler, yaratıcıları ve unutulmaz sahneler."
+  },
+  "expertShare": 0.3,
+  "questions": [
+    {
+      "slug": "movies-titanic-director",
+      "status": "pending",
+      "difficulty": "standard",
+      "eyebrow": {
+        "en": "King of the world"
+      },
+      "text": {
+        "en": "Who directed the 1997 film Titanic?"
+      },
+      "options": [
+        {
+          "en": "Steven Spielberg"
+        },
+        {
+          "en": "James Cameron"
+        },
+        {
+          "en": "Ridley Scott"
+        },
+        {
+          "en": "Peter Jackson"
+        }
+      ],
+      "correctIndex": 1,
+      "answerTitle": {
+        "en": "James Cameron."
+      },
+      "summary": {
+        "en": "Titanic won 11 Academy Awards, including Best Picture and Best Director. Cameron also made dives to the real wreck while preparing the film."
+      },
+      "facts": [
+        {
+          "label": {
+            "en": "Released"
+          },
+          "value": {
+            "en": "1997"
+          },
+          "detail": {
+            "en": "In cinemas."
+          }
+        },
+        {
+          "label": {
+            "en": "Oscars"
+          },
+          "value": {
+            "en": "11"
+          },
+          "detail": {
+            "en": "From 14 nominations."
+          }
+        }
+      ],
+      "source": {
+        "label": {
+          "en": "Wikipedia — Titanic (1997 film)"
+        },
+        "url": "https://en.wikipedia.org/wiki/Titanic_(1997_film)"
+      }
+    },
+    {
+      "slug": "movies-jaws-director",
+      "status": "pending",
+      "difficulty": "standard",
+      "eyebrow": {
+        "en": "Out of the water"
+      },
+      "text": {
+        "en": "Who directed Jaws?"
+      },
+      "options": [
+        {
+          "en": "George Lucas"
+        },
+        {
+          "en": "Francis Ford Coppola"
+        },
+        {
+          "en": "Martin Scorsese"
+        },
+        {
+          "en": "Steven Spielberg"
+        }
+      ],
+      "correctIndex": 3,
+      "answerTitle": {
+        "en": "Steven Spielberg."
+      },
+      "summary": {
+        "en": "The mechanical sharks kept breaking down, so Spielberg often hinted at the shark instead of showing it. That made the film even more tense."
+      },
+      "facts": [
+        {
+          "label": {
+            "en": "Released"
+          },
+          "value": {
+            "en": "1975"
+          },
+          "detail": {
+            "en": "A huge summer hit."
+          }
+        },
+        {
+          "label": {
+            "en": "Music"
+          },
+          "value": {
+            "en": "John Williams"
+          },
+          "detail": {
+            "en": "It won him an Oscar."
+          }
+        }
+      ],
+      "source": {
+        "label": {
+          "en": "Wikipedia — Jaws (film)"
+        },
+        "url": "https://en.wikipedia.org/wiki/Jaws_(film)"
+      }
+    },
+    {
+      "slug": "movies-ruby-slippers",
+      "status": "pending",
+      "difficulty": "standard",
+      "eyebrow": {
+        "en": "No place like home"
+      },
+      "text": {
+        "en": "What colour are Dorothy's slippers in the 1939 film The Wizard of Oz?"
+      },
+      "options": [
+        {
+          "en": "Silver"
+        },
+        {
+          "en": "Emerald green"
+        },
+        {
+          "en": "Ruby red"
+        },
+        {
+          "en": "Gold"
+        }
+      ],
+      "correctIndex": 2,
+      "answerTitle": {
+        "en": "Ruby red."
+      },
+      "summary": {
+        "en": "In L. Frank Baum's book the shoes are silver. The film made them ruby red to stand out in Technicolor."
+      },
+      "facts": [
+        {
+          "label": {
+            "en": "In the book"
+          },
+          "value": {
+            "en": "Silver"
+          },
+          "detail": {
+            "en": "Published in 1900."
+          }
+        },
+        {
+          "label": {
+            "en": "Dorothy"
+          },
+          "value": {
+            "en": "Judy Garland"
+          },
+          "detail": {
+            "en": "She sang \"Over the Rainbow\"."
+          }
+        }
+      ],
+      "source": {
+        "label": {
+          "en": "Wikipedia — Ruby slippers"
+        },
+        "url": "https://en.wikipedia.org/wiki/Ruby_slippers"
+      }
+    },
+    {
+      "slug": "movies-luke-father",
+      "status": "pending",
+      "difficulty": "standard",
+      "eyebrow": {
+        "en": "A famous twist"
+      },
+      "text": {
+        "en": "In Star Wars, who is Luke Skywalker's father?"
+      },
+      "options": [
+        {
+          "en": "Darth Vader"
+        },
+        {
+          "en": "Obi-Wan Kenobi"
+        },
+        {
+          "en": "Han Solo"
+        },
+        {
+          "en": "Emperor Palpatine"
+        }
+      ],
+      "correctIndex": 0,
+      "answerTitle": {
+        "en": "Darth Vader."
+      },
+      "summary": {
+        "en": "The twist comes in The Empire Strikes Back. Darth Vader was once the Jedi Anakin Skywalker."
+      },
+      "facts": [
+        {
+          "label": {
+            "en": "Revealed"
+          },
+          "value": {
+            "en": "1980"
+          },
+          "detail": {
+            "en": "In The Empire Strikes Back."
+          }
+        },
+        {
+          "label": {
+            "en": "Former name"
+          },
+          "value": {
+            "en": "Anakin Skywalker"
+          },
+          "detail": {
+            "en": "Before he became Vader."
+          }
+        }
+      ],
+      "source": {
+        "label": {
+          "en": "Wikipedia — Darth Vader"
+        },
+        "url": "https://en.wikipedia.org/wiki/Darth_Vader"
+      }
+    },
+    {
+      "slug": "movies-toy-story",
+      "status": "pending",
+      "difficulty": "standard",
+      "eyebrow": {
+        "en": "To infinity and beyond"
+      },
+      "text": {
+        "en": "Which was the first feature film made entirely with computer animation?"
+      },
+      "options": [
+        {
+          "en": "Toy Story"
+        },
+        {
+          "en": "Shrek"
+        },
+        {
+          "en": "A Bug's Life"
+        },
+        {
+          "en": "Antz"
+        }
+      ],
+      "correctIndex": 0,
+      "answerTitle": {
+        "en": "Toy Story."
+      },
+      "summary": {
+        "en": "Pixar's first feature follows Woody and Buzz Lightyear. Its success helped change how animated films were made."
+      },
+      "facts": [
+        {
+          "label": {
+            "en": "Released"
+          },
+          "value": {
+            "en": "1995"
+          },
+          "detail": {
+            "en": "Pixar's first feature."
+          }
+        },
+        {
+          "label": {
+            "en": "Director"
+          },
+          "value": {
+            "en": "John Lasseter"
+          },
+          "detail": {
+            "en": "His first feature film."
+          }
+        }
+      ],
+      "source": {
+        "label": {
+          "en": "Wikipedia — Toy Story"
+        },
+        "url": "https://en.wikipedia.org/wiki/Toy_Story"
+      }
+    },
+    {
+      "slug": "movies-psycho-director",
+      "status": "pending",
+      "difficulty": "standard",
+      "eyebrow": {
+        "en": "The Bates Motel"
+      },
+      "text": {
+        "en": "Who directed Psycho?"
+      },
+      "options": [
+        {
+          "en": "Stanley Kubrick"
+        },
+        {
+          "en": "Alfred Hitchcock"
+        },
+        {
+          "en": "Orson Welles"
+        },
+        {
+          "en": "Billy Wilder"
+        }
+      ],
+      "correctIndex": 1,
+      "answerTitle": {
+        "en": "Alfred Hitchcock."
+      },
+      "summary": {
+        "en": "The shower scene in Psycho is one of the most studied scenes in film. Bernard Herrmann wrote its screeching violin music."
+      },
+      "facts": [
+        {
+          "label": {
+            "en": "Released"
+          },
+          "value": {
+            "en": "1960"
+          },
+          "detail": {
+            "en": "In black and white."
+          }
+        },
+        {
+          "label": {
+            "en": "Music"
+          },
+          "value": {
+            "en": "Bernard Herrmann"
+          },
+          "detail": {
+            "en": "Written for strings alone."
+          }
+        }
+      ],
+      "source": {
+        "label": {
+          "en": "Wikipedia — Psycho (1960 film)"
+        },
+        "url": "https://en.wikipedia.org/wiki/Psycho_(1960_film)"
+      }
+    },
+    {
+      "slug": "movies-simba-father",
+      "status": "pending",
+      "difficulty": "standard",
+      "eyebrow": {
+        "en": "The circle of life"
+      },
+      "text": {
+        "en": "In The Lion King, what is the name of Simba's father?"
+      },
+      "options": [
+        {
+          "en": "Scar"
+        },
+        {
+          "en": "Rafiki"
+        },
+        {
+          "en": "Zazu"
+        },
+        {
+          "en": "Mufasa"
+        }
+      ],
+      "correctIndex": 3,
+      "answerTitle": {
+        "en": "Mufasa."
+      },
+      "summary": {
+        "en": "Mufasa rules the Pride Lands until his brother Scar betrays him. James Earl Jones, the voice of Darth Vader, voiced Mufasa."
+      },
+      "facts": [
+        {
+          "label": {
+            "en": "Released"
+          },
+          "value": {
+            "en": "1994"
+          },
+          "detail": {
+            "en": "By Disney."
+          }
+        },
+        {
+          "label": {
+            "en": "Voice"
+          },
+          "value": {
+            "en": "James Earl Jones"
+          },
+          "detail": {
+            "en": "Also the voice of Darth Vader."
+          }
+        }
+      ],
+      "source": {
+        "label": {
+          "en": "Wikipedia — The Lion King"
+        },
+        "url": "https://en.wikipedia.org/wiki/The_Lion_King"
+      }
+    },
+    {
+      "slug": "movies-forrest-gump",
+      "status": "pending",
+      "difficulty": "standard",
+      "eyebrow": {
+        "en": "A box of chocolates"
+      },
+      "text": {
+        "en": "Who played the title role in Forrest Gump?"
+      },
+      "options": [
+        {
+          "en": "Robin Williams"
+        },
+        {
+          "en": "Kevin Costner"
+        },
+        {
+          "en": "Tom Hanks"
+        },
+        {
+          "en": "Bill Murray"
+        }
+      ],
+      "correctIndex": 2,
+      "answerTitle": {
+        "en": "Tom Hanks."
+      },
+      "summary": {
+        "en": "Hanks won the Best Actor Oscar for the role. He had also won it the year before, for Philadelphia."
+      },
+      "facts": [
+        {
+          "label": {
+            "en": "Released"
+          },
+          "value": {
+            "en": "1994"
+          },
+          "detail": {
+            "en": "Directed by Robert Zemeckis."
+          }
+        },
+        {
+          "label": {
+            "en": "Best Actor"
+          },
+          "value": {
+            "en": "Two in a row"
+          },
+          "detail": {
+            "en": "After Philadelphia."
+          }
+        }
+      ],
+      "source": {
+        "label": {
+          "en": "Wikipedia — Forrest Gump"
+        },
+        "url": "https://en.wikipedia.org/wiki/Forrest_Gump"
+      }
+    },
+    {
+      "slug": "movies-parasite",
+      "status": "pending",
+      "difficulty": "expert",
+      "eyebrow": {
+        "en": "Oscar history"
+      },
+      "text": {
+        "en": "Which was the first film not in English to win the Academy Award for Best Picture?"
+      },
+      "options": [
+        {
+          "en": "Roma"
+        },
+        {
+          "en": "Parasite"
+        },
+        {
+          "en": "Amour"
+        },
+        {
+          "en": "Crouching Tiger, Hidden Dragon"
+        }
+      ],
+      "correctIndex": 1,
+      "answerTitle": {
+        "en": "Parasite."
+      },
+      "summary": {
+        "en": "Bong Joon Ho's South Korean film won four Oscars in 2020, including Best Picture. The other three films here were nominated for Best Picture but didn't win it."
+      },
+      "facts": [
+        {
+          "label": {
+            "en": "Director"
+          },
+          "value": {
+            "en": "Bong Joon Ho"
+          },
+          "detail": {
+            "en": "From South Korea."
+          }
+        },
+        {
+          "label": {
+            "en": "Oscars"
+          },
+          "value": {
+            "en": "4"
+          },
+          "detail": {
+            "en": "At the 2020 ceremony."
+          }
+        }
+      ],
+      "source": {
+        "label": {
+          "en": "Wikipedia — Parasite (2019 film)"
+        },
+        "url": "https://en.wikipedia.org/wiki/Parasite_(2019_film)"
+      }
+    },
+    {
+      "slug": "movies-casablanca-song",
+      "status": "pending",
+      "difficulty": "expert",
+      "eyebrow": {
+        "en": "Play it, Sam"
+      },
+      "text": {
+        "en": "Which song does Sam play at the piano in Casablanca?"
+      },
+      "options": [
+        {
+          "en": "\"Over the Rainbow\""
+        },
+        {
+          "en": "\"Moon River\""
+        },
+        {
+          "en": "\"As Time Goes By\""
+        },
+        {
+          "en": "\"Cheek to Cheek\""
+        }
+      ],
+      "correctIndex": 2,
+      "answerTitle": {
+        "en": "\"As Time Goes By\"."
+      },
+      "summary": {
+        "en": "Herman Hupfeld wrote the song in 1931, years before the film. Nobody in the film actually says \"Play it again, Sam\"."
+      },
+      "facts": [
+        {
+          "label": {
+            "en": "Song written"
+          },
+          "value": {
+            "en": "1931"
+          },
+          "detail": {
+            "en": "By Herman Hupfeld."
+          }
+        },
+        {
+          "label": {
+            "en": "Sam"
+          },
+          "value": {
+            "en": "Dooley Wilson"
+          },
+          "detail": {
+            "en": "He sang the song in the film."
+          }
+        }
+      ],
+      "source": {
+        "label": {
+          "en": "Wikipedia — As Time Goes By (song)"
+        },
+        "url": "https://en.wikipedia.org/wiki/As_Time_Goes_By_(song)"
+      }
+    },
+    {
+      "slug": "movies-spirited-away",
+      "status": "pending",
+      "difficulty": "expert",
+      "eyebrow": {
+        "en": "The bathhouse"
+      },
+      "text": {
+        "en": "Who directed Spirited Away?"
+      },
+      "options": [
+        {
+          "en": "Hayao Miyazaki"
+        },
+        {
+          "en": "Isao Takahata"
+        },
+        {
+          "en": "Satoshi Kon"
+        },
+        {
+          "en": "Mamoru Hosoda"
+        }
+      ],
+      "correctIndex": 0,
+      "answerTitle": {
+        "en": "Hayao Miyazaki."
+      },
+      "summary": {
+        "en": "The Studio Ghibli film follows Chihiro, a girl trapped in a world of spirits. It won the Academy Award for Best Animated Feature."
+      },
+      "facts": [
+        {
+          "label": {
+            "en": "Released"
+          },
+          "value": {
+            "en": "2001"
+          },
+          "detail": {
+            "en": "In Japan."
+          }
+        },
+        {
+          "label": {
+            "en": "Studio"
+          },
+          "value": {
+            "en": "Studio Ghibli"
+          },
+          "detail": {
+            "en": "Co-founded by Miyazaki."
+          }
+        }
+      ],
+      "source": {
+        "label": {
+          "en": "Wikipedia — Spirited Away"
+        },
+        "url": "https://en.wikipedia.org/wiki/Spirited_Away"
+      }
+    },
+    {
+      "slug": "movies-godfather-author",
+      "status": "pending",
+      "difficulty": "expert",
+      "eyebrow": {
+        "en": "From page to screen"
+      },
+      "text": {
+        "en": "Who wrote the novel The Godfather, which the film is based on?"
+      },
+      "options": [
+        {
+          "en": "Elmore Leonard"
+        },
+        {
+          "en": "Peter Benchley"
+        },
+        {
+          "en": "Raymond Chandler"
+        },
+        {
+          "en": "Mario Puzo"
+        }
+      ],
+      "correctIndex": 3,
+      "answerTitle": {
+        "en": "Mario Puzo."
+      },
+      "summary": {
+        "en": "Puzo's novel was a bestseller. He and director Francis Ford Coppola wrote the screenplay together and won an Oscar for it."
+      },
+      "facts": [
+        {
+          "label": {
+            "en": "Novel"
+          },
+          "value": {
+            "en": "1969"
+          },
+          "detail": {
+            "en": "Three years before the film."
+          }
+        },
+        {
+          "label": {
+            "en": "Film"
+          },
+          "value": {
+            "en": "1972"
+          },
+          "detail": {
+            "en": "Directed by Coppola."
+          }
+        }
+      ],
+      "source": {
+        "label": {
+          "en": "Wikipedia — The Godfather (novel)"
+        },
+        "url": "https://en.wikipedia.org/wiki/The_Godfather_(novel)"
+      }
+    }
+  ],
+  "badges": [
+    {
+      "slug": "movies-film-buff",
+      "status": "pending",
+      "name": {
+        "en": "Film Buff",
+        "tr": "Sinemasever"
+      },
+      "description": {
+        "en": "Answered 80% of the Movie Classics quiz correctly.",
+        "tr": "Soruların %80 kadarını doğru cevapladın."
+      },
+      "icon": "🎬",
+      "unlock": {
+        "type": "correctShare",
+        "min": 0.8
+      }
+    }
+  ],
+  "titles": [
+    {
+      "slug": "movies-director",
+      "status": "pending",
+      "name": {
+        "en": "Director",
+        "tr": "Yönetmen"
+      },
+      "description": {
+        "en": "Every Expert question answered correctly.",
+        "tr": "Tüm Uzman soruları doğru cevapladın."
+      },
+      "icon": "🎥",
+      "unlock": {
+        "type": "allCorrect",
+        "difficulty": "expert"
+      }
+    },
+    {
+      "slug": "movies-extra",
+      "status": "pending",
+      "name": {
+        "en": "Movie Extra",
+        "tr": "Figüran"
+      },
+      "description": {
+        "en": "Half of the quiz answered correctly.",
+        "tr": "Soruların yarısını doğru cevapladın."
+      },
+      "icon": "🍿",
+      "unlock": {
+        "type": "correctShare",
+        "min": 0.5
+      }
+    }
+  ]
+}

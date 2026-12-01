@@ -1,0 +1,817 @@
+{
+  "slug": "space-exploration",
+  "status": "pending",
+  "kind": "quiz",
+  "category": "Science",
+  "theme": "blue",
+  "title": {
+    "en": "Space Exploration",
+    "tr": "Uzayın Keşfi"
+  },
+  "description": {
+    "en": "The people, probes and missions that left Earth behind.",
+    "tr": "Dünya'dan ayrılan insanlar, sondalar ve görevler."
+  },
+  "expertShare": 0.3,
+  "questions": [
+    {
+      "slug": "space-sputnik",
+      "status": "pending",
+      "difficulty": "standard",
+      "eyebrow": {
+        "en": "Beep, beep"
+      },
+      "text": {
+        "en": "What was the first artificial satellite?"
+      },
+      "options": [
+        {
+          "en": "Sputnik 1"
+        },
+        {
+          "en": "Explorer 1"
+        },
+        {
+          "en": "Telstar 1"
+        },
+        {
+          "en": "Vanguard 1"
+        }
+      ],
+      "correctIndex": 0,
+      "answerTitle": {
+        "en": "Sputnik 1."
+      },
+      "summary": {
+        "en": "The Soviet Union launched Sputnik 1 in 1957. Its radio beeps were picked up around the world, and it helped start the Space Race."
+      },
+      "facts": [
+        {
+          "label": {
+            "en": "Launched"
+          },
+          "value": {
+            "en": "4 October 1957"
+          },
+          "detail": {
+            "en": "By the Soviet Union."
+          }
+        },
+        {
+          "label": {
+            "en": "Width"
+          },
+          "value": {
+            "en": "58 cm"
+          },
+          "detail": {
+            "en": "Not counting its antennas."
+          }
+        }
+      ],
+      "source": {
+        "label": {
+          "en": "Wikipedia — Sputnik 1"
+        },
+        "url": "https://en.wikipedia.org/wiki/Sputnik_1"
+      }
+    },
+    {
+      "slug": "space-gagarin",
+      "status": "pending",
+      "difficulty": "standard",
+      "eyebrow": {
+        "en": "Let's go!"
+      },
+      "text": {
+        "en": "Who was the first human in space?"
+      },
+      "options": [
+        {
+          "en": "Alan Shepard"
+        },
+        {
+          "en": "Yuri Gagarin"
+        },
+        {
+          "en": "John Glenn"
+        },
+        {
+          "en": "Gherman Titov"
+        }
+      ],
+      "correctIndex": 1,
+      "answerTitle": {
+        "en": "Yuri Gagarin."
+      },
+      "summary": {
+        "en": "The Soviet cosmonaut orbited Earth once in Vostok 1. The flight lasted 108 minutes from launch to landing."
+      },
+      "facts": [
+        {
+          "label": {
+            "en": "Date"
+          },
+          "value": {
+            "en": "12 April 1961"
+          },
+          "detail": {
+            "en": "Aboard Vostok 1."
+          }
+        },
+        {
+          "label": {
+            "en": "Flight"
+          },
+          "value": {
+            "en": "108 minutes"
+          },
+          "detail": {
+            "en": "One orbit of Earth."
+          }
+        }
+      ],
+      "source": {
+        "label": {
+          "en": "Wikipedia — Yuri Gagarin"
+        },
+        "url": "https://en.wikipedia.org/wiki/Yuri_Gagarin"
+      }
+    },
+    {
+      "slug": "space-apollo-11",
+      "status": "pending",
+      "difficulty": "standard",
+      "eyebrow": {
+        "en": "The Eagle has landed"
+      },
+      "text": {
+        "en": "Which mission was the first to land people on the Moon?"
+      },
+      "options": [
+        {
+          "en": "Apollo 11"
+        },
+        {
+          "en": "Apollo 8"
+        },
+        {
+          "en": "Apollo 13"
+        },
+        {
+          "en": "Apollo 17"
+        }
+      ],
+      "correctIndex": 0,
+      "answerTitle": {
+        "en": "Apollo 11."
+      },
+      "summary": {
+        "en": "Neil Armstrong and Buzz Aldrin landed in July 1969 while Michael Collins stayed in lunar orbit. Apollo 8 had orbited the Moon without landing."
+      },
+      "facts": [
+        {
+          "label": {
+            "en": "Landing"
+          },
+          "value": {
+            "en": "20 July 1969"
+          },
+          "detail": {
+            "en": "In the Sea of Tranquility."
+          }
+        },
+        {
+          "label": {
+            "en": "Crew"
+          },
+          "value": {
+            "en": "3"
+          },
+          "detail": {
+            "en": "Two walked on the Moon."
+          }
+        }
+      ],
+      "source": {
+        "label": {
+          "en": "Wikipedia — Apollo 11"
+        },
+        "url": "https://en.wikipedia.org/wiki/Apollo_11"
+      }
+    },
+    {
+      "slug": "space-iss-orbit",
+      "status": "pending",
+      "difficulty": "standard",
+      "eyebrow": {
+        "en": "Sixteen sunrises"
+      },
+      "text": {
+        "en": "About how long does the International Space Station take to orbit Earth?"
+      },
+      "options": [
+        {
+          "en": "90 minutes"
+        },
+        {
+          "en": "6 hours"
+        },
+        {
+          "en": "24 hours"
+        },
+        {
+          "en": "7 days"
+        }
+      ],
+      "correctIndex": 0,
+      "answerTitle": {
+        "en": "About 90 minutes."
+      },
+      "summary": {
+        "en": "The station travels at about 28,000 km/h. Its crew can see around 16 sunrises and 16 sunsets a day."
+      },
+      "facts": [
+        {
+          "label": {
+            "en": "Speed"
+          },
+          "value": {
+            "en": "≈ 28,000 km/h"
+          },
+          "detail": {
+            "en": "Relative to Earth."
+          }
+        },
+        {
+          "label": {
+            "en": "Crewed since"
+          },
+          "value": {
+            "en": "November 2000"
+          },
+          "detail": {
+            "en": "When its first long-stay crew arrived."
+          }
+        }
+      ],
+      "source": {
+        "label": {
+          "en": "Wikipedia — International Space Station"
+        },
+        "url": "https://en.wikipedia.org/wiki/International_Space_Station"
+      }
+    },
+    {
+      "slug": "space-laika",
+      "status": "pending",
+      "difficulty": "standard",
+      "eyebrow": {
+        "en": "A passenger on Sputnik 2"
+      },
+      "text": {
+        "en": "Laika was one of the first animals in space and the first to orbit Earth. What was she?"
+      },
+      "options": [
+        {
+          "en": "A monkey"
+        },
+        {
+          "en": "A cat"
+        },
+        {
+          "en": "A mouse"
+        },
+        {
+          "en": "A dog"
+        }
+      ],
+      "correctIndex": 3,
+      "answerTitle": {
+        "en": "A dog."
+      },
+      "summary": {
+        "en": "Laika was a stray from Moscow. She flew on Sputnik 2 in 1957 but didn't survive; there was no way to bring her back."
+      },
+      "facts": [
+        {
+          "label": {
+            "en": "Flight"
+          },
+          "value": {
+            "en": "November 1957"
+          },
+          "detail": {
+            "en": "On Sputnik 2."
+          }
+        },
+        {
+          "label": {
+            "en": "Found in"
+          },
+          "value": {
+            "en": "Moscow"
+          },
+          "detail": {
+            "en": "She was a stray."
+          }
+        }
+      ],
+      "source": {
+        "label": {
+          "en": "Wikipedia — Laika"
+        },
+        "url": "https://en.wikipedia.org/wiki/Laika"
+      }
+    },
+    {
+      "slug": "space-webb-infrared",
+      "status": "pending",
+      "difficulty": "standard",
+      "eyebrow": {
+        "en": "Seeing the invisible"
+      },
+      "text": {
+        "en": "The James Webb Space Telescope mainly observes which kind of light?"
+      },
+      "options": [
+        {
+          "en": "X-rays"
+        },
+        {
+          "en": "Ultraviolet"
+        },
+        {
+          "en": "Infrared"
+        },
+        {
+          "en": "Gamma rays"
+        }
+      ],
+      "correctIndex": 2,
+      "answerTitle": {
+        "en": "Infrared."
+      },
+      "summary": {
+        "en": "Infrared light can pass through dust clouds and lets Webb study very distant galaxies. A sunshield keeps the telescope cold."
+      },
+      "facts": [
+        {
+          "label": {
+            "en": "Launched"
+          },
+          "value": {
+            "en": "25 December 2021"
+          },
+          "detail": {
+            "en": "From French Guiana."
+          }
+        },
+        {
+          "label": {
+            "en": "Main mirror"
+          },
+          "value": {
+            "en": "6.5 m wide"
+          },
+          "detail": {
+            "en": "Made of 18 segments."
+          }
+        }
+      ],
+      "source": {
+        "label": {
+          "en": "Wikipedia — James Webb Space Telescope"
+        },
+        "url": "https://en.wikipedia.org/wiki/James_Webb_Space_Telescope"
+      }
+    },
+    {
+      "slug": "space-tereshkova",
+      "status": "pending",
+      "difficulty": "standard",
+      "eyebrow": {
+        "en": "Call sign: Seagull"
+      },
+      "text": {
+        "en": "Who was the first woman in space?"
+      },
+      "options": [
+        {
+          "en": "Sally Ride"
+        },
+        {
+          "en": "Valentina Tereshkova"
+        },
+        {
+          "en": "Svetlana Savitskaya"
+        },
+        {
+          "en": "Mae Jemison"
+        }
+      ],
+      "correctIndex": 1,
+      "answerTitle": {
+        "en": "Valentina Tereshkova."
+      },
+      "summary": {
+        "en": "Tereshkova flew alone on Vostok 6 and orbited Earth 48 times. Her call sign was Chaika, Russian for \"seagull\"."
+      },
+      "facts": [
+        {
+          "label": {
+            "en": "Flight"
+          },
+          "value": {
+            "en": "June 1963"
+          },
+          "detail": {
+            "en": "On Vostok 6."
+          }
+        },
+        {
+          "label": {
+            "en": "Orbits"
+          },
+          "value": {
+            "en": "48"
+          },
+          "detail": {
+            "en": "In almost three days."
+          }
+        }
+      ],
+      "source": {
+        "label": {
+          "en": "Wikipedia — Valentina Tereshkova"
+        },
+        "url": "https://en.wikipedia.org/wiki/Valentina_Tereshkova"
+      }
+    },
+    {
+      "slug": "space-ingenuity",
+      "status": "pending",
+      "difficulty": "standard",
+      "eyebrow": {
+        "en": "Flying on Mars"
+      },
+      "text": {
+        "en": "What was the helicopter that flew on Mars called?"
+      },
+      "options": [
+        {
+          "en": "Opportunity"
+        },
+        {
+          "en": "Sojourner"
+        },
+        {
+          "en": "Ingenuity"
+        },
+        {
+          "en": "Curiosity"
+        }
+      ],
+      "correctIndex": 2,
+      "answerTitle": {
+        "en": "Ingenuity."
+      },
+      "summary": {
+        "en": "Ingenuity travelled to Mars with the Perseverance rover. It was built for up to five test flights and made 72."
+      },
+      "facts": [
+        {
+          "label": {
+            "en": "First flight"
+          },
+          "value": {
+            "en": "19 April 2021"
+          },
+          "detail": {
+            "en": "The first powered flight on another planet."
+          }
+        },
+        {
+          "label": {
+            "en": "Flights"
+          },
+          "value": {
+            "en": "72"
+          },
+          "detail": {
+            "en": "The last was in January 2024."
+          }
+        }
+      ],
+      "source": {
+        "label": {
+          "en": "Wikipedia — Ingenuity (helicopter)"
+        },
+        "url": "https://en.wikipedia.org/wiki/Ingenuity_(helicopter)"
+      }
+    },
+    {
+      "slug": "space-voyager-1",
+      "status": "pending",
+      "difficulty": "expert",
+      "eyebrow": {
+        "en": "Far from home"
+      },
+      "text": {
+        "en": "Which spacecraft has travelled the farthest from Earth?"
+      },
+      "options": [
+        {
+          "en": "Pioneer 10"
+        },
+        {
+          "en": "New Horizons"
+        },
+        {
+          "en": "Cassini"
+        },
+        {
+          "en": "Voyager 1"
+        }
+      ],
+      "correctIndex": 3,
+      "answerTitle": {
+        "en": "Voyager 1."
+      },
+      "summary": {
+        "en": "Voyager 1 flew past Jupiter and Saturn, then entered interstellar space in 2012. It carries a Golden Record of sounds and images from Earth."
+      },
+      "facts": [
+        {
+          "label": {
+            "en": "Launched"
+          },
+          "value": {
+            "en": "1977"
+          },
+          "detail": {
+            "en": "After its twin, Voyager 2."
+          }
+        },
+        {
+          "label": {
+            "en": "Interstellar space"
+          },
+          "value": {
+            "en": "2012"
+          },
+          "detail": {
+            "en": "The first spacecraft to get there."
+          }
+        }
+      ],
+      "source": {
+        "label": {
+          "en": "Wikipedia — Voyager 1"
+        },
+        "url": "https://en.wikipedia.org/wiki/Voyager_1"
+      }
+    },
+    {
+      "slug": "space-philae",
+      "status": "pending",
+      "difficulty": "expert",
+      "eyebrow": {
+        "en": "Bouncing on a comet"
+      },
+      "text": {
+        "en": "Which lander made the first soft landing on a comet?"
+      },
+      "options": [
+        {
+          "en": "Huygens"
+        },
+        {
+          "en": "Beagle 2"
+        },
+        {
+          "en": "Philae"
+        },
+        {
+          "en": "Schiaparelli"
+        }
+      ],
+      "correctIndex": 2,
+      "answerTitle": {
+        "en": "Philae."
+      },
+      "summary": {
+        "en": "The Rosetta spacecraft released Philae over Comet 67P. Its anchoring harpoons didn't fire, so it bounced before coming to rest."
+      },
+      "facts": [
+        {
+          "label": {
+            "en": "Landing"
+          },
+          "value": {
+            "en": "12 November 2014"
+          },
+          "detail": {
+            "en": "On Comet 67P."
+          }
+        },
+        {
+          "label": {
+            "en": "Carried by"
+          },
+          "value": {
+            "en": "Rosetta"
+          },
+          "detail": {
+            "en": "A European Space Agency mission."
+          }
+        }
+      ],
+      "source": {
+        "label": {
+          "en": "Wikipedia — Philae (spacecraft)"
+        },
+        "url": "https://en.wikipedia.org/wiki/Philae_(spacecraft)"
+      }
+    },
+    {
+      "slug": "space-first-spacewalk",
+      "status": "pending",
+      "difficulty": "expert",
+      "eyebrow": {
+        "en": "Outside the airlock"
+      },
+      "text": {
+        "en": "Who made the first spacewalk?"
+      },
+      "options": [
+        {
+          "en": "Ed White"
+        },
+        {
+          "en": "Gherman Titov"
+        },
+        {
+          "en": "Buzz Aldrin"
+        },
+        {
+          "en": "Alexei Leonov"
+        }
+      ],
+      "correctIndex": 3,
+      "answerTitle": {
+        "en": "Alexei Leonov."
+      },
+      "summary": {
+        "en": "Leonov spent about 12 minutes outside Voskhod 2. His suit stiffened, and he had to let out some air to get back in."
+      },
+      "facts": [
+        {
+          "label": {
+            "en": "Date"
+          },
+          "value": {
+            "en": "18 March 1965"
+          },
+          "detail": {
+            "en": "From Voskhod 2."
+          }
+        },
+        {
+          "label": {
+            "en": "Outside"
+          },
+          "value": {
+            "en": "≈ 12 minutes"
+          },
+          "detail": {
+            "en": "Attached by a tether."
+          }
+        }
+      ],
+      "source": {
+        "label": {
+          "en": "Wikipedia — Alexei Leonov"
+        },
+        "url": "https://en.wikipedia.org/wiki/Alexei_Leonov"
+      }
+    },
+    {
+      "slug": "space-new-horizons",
+      "status": "pending",
+      "difficulty": "expert",
+      "eyebrow": {
+        "en": "A heart on Pluto"
+      },
+      "text": {
+        "en": "Which spacecraft made the first flyby of Pluto?"
+      },
+      "options": [
+        {
+          "en": "Voyager 2"
+        },
+        {
+          "en": "New Horizons"
+        },
+        {
+          "en": "Juno"
+        },
+        {
+          "en": "Galileo"
+        }
+      ],
+      "correctIndex": 1,
+      "answerTitle": {
+        "en": "New Horizons."
+      },
+      "summary": {
+        "en": "New Horizons flew past Pluto after a journey of more than nine years. Its photos showed a bright, heart-shaped region."
+      },
+      "facts": [
+        {
+          "label": {
+            "en": "Launched"
+          },
+          "value": {
+            "en": "January 2006"
+          },
+          "detail": {
+            "en": "By NASA."
+          }
+        },
+        {
+          "label": {
+            "en": "Flyby"
+          },
+          "value": {
+            "en": "14 July 2015"
+          },
+          "detail": {
+            "en": "The first visit to Pluto."
+          }
+        }
+      ],
+      "source": {
+        "label": {
+          "en": "Wikipedia — New Horizons"
+        },
+        "url": "https://en.wikipedia.org/wiki/New_Horizons"
+      }
+    }
+  ],
+  "badges": [
+    {
+      "slug": "space-mission-control",
+      "status": "pending",
+      "name": {
+        "en": "Mission Control",
+        "tr": "Görev Kontrol"
+      },
+      "description": {
+        "en": "Answered 80% of the Space Exploration quiz correctly.",
+        "tr": "Soruların %80 kadarını doğru cevapladın."
+      },
+      "icon": "🛰️",
+      "unlock": {
+        "type": "correctShare",
+        "min": 0.8
+      }
+    }
+  ],
+  "titles": [
+    {
+      "slug": "space-commander",
+      "status": "pending",
+      "name": {
+        "en": "Commander",
+        "tr": "Komutan"
+      },
+      "description": {
+        "en": "Every Expert question answered correctly.",
+        "tr": "Tüm Uzman soruları doğru cevapladın."
+      },
+      "icon": "🚀",
+      "unlock": {
+        "type": "allCorrect",
+        "difficulty": "expert"
+      }
+    },
+    {
+      "slug": "space-cadet",
+      "status": "pending",
+      "name": {
+        "en": "Space Cadet",
+        "tr": "Uzay Öğrencisi"
+      },
+      "description": {
+        "en": "Half of the quiz answered correctly.",
+        "tr": "Soruların yarısını doğru cevapladın."
+      },
+      "icon": "🧑‍🚀",
+      "unlock": {
+        "type": "correctShare",
+        "min": 0.5
+      }
+    }
+  ]
+}

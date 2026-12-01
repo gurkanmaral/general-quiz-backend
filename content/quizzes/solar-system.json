@@ -5,10 +5,12 @@
   "category": "Science",
   "theme": "blue",
   "title": {
-    "en": "The Solar System"
+    "en": "The Solar System",
+    "tr": "Güneş Sistemi"
   },
   "description": {
-    "en": "Planets, moons and records from our corner of space."
+    "en": "Planets, moons and records from our corner of space.",
+    "tr": "Uzaydaki köşemizden gezegenler, uydular ve rekorlar."
   },
   "expertShare": 0.3,
   "questions": [
@@ -948,10 +950,12 @@
       "slug": "solar-stargazer",
       "status": "published",
       "name": {
-        "en": "Stargazer"
+        "en": "Stargazer",
+        "tr": "Yıldız Gözlemcisi"
       },
       "description": {
-        "en": "Answered 80% of The Solar System quiz correctly."
+        "en": "Answered 80% of The Solar System quiz correctly.",
+        "tr": "Soruların %80 kadarını doğru cevapladın."
       },
       "icon": "🔭",
       "unlock": {
@@ -965,10 +969,12 @@
       "slug": "solar-voyager",
       "status": "published",
       "name": {
-        "en": "Voyager"
+        "en": "Voyager",
+        "tr": "Voyager"
       },
       "description": {
-        "en": "Every Expert question answered correctly — you have been to the edge of the Solar System."
+        "en": "Every Expert question answered correctly — you have been to the edge of the Solar System.",
+        "tr": "Tüm Uzman soruları doğru cevapladın: Güneş Sistemi'nin sınırına kadar gittin."
       },
       "icon": "🛰️",
       "unlock": {

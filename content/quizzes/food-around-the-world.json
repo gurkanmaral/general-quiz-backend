@@ -1,0 +1,817 @@
+{
+  "slug": "food-around-the-world",
+  "status": "pending",
+  "kind": "quiz",
+  "category": "World",
+  "theme": "coral",
+  "title": {
+    "en": "Food Around the World",
+    "tr": "Dünya Mutfağı"
+  },
+  "description": {
+    "en": "Famous dishes, surprising ingredients and where they come from.",
+    "tr": "Ünlü yemekler, şaşırtan malzemeler ve geldikleri yerler."
+  },
+  "expertShare": 0.3,
+  "questions": [
+    {
+      "slug": "food-sushi-rice",
+      "status": "pending",
+      "difficulty": "standard",
+      "eyebrow": {
+        "en": "More than fish"
+      },
+      "text": {
+        "en": "What gives sushi rice its tangy taste?"
+      },
+      "options": [
+        {
+          "en": "Soy sauce"
+        },
+        {
+          "en": "Sesame oil"
+        },
+        {
+          "en": "Vinegar"
+        },
+        {
+          "en": "Lemon juice"
+        }
+      ],
+      "correctIndex": 2,
+      "answerTitle": {
+        "en": "Vinegar."
+      },
+      "summary": {
+        "en": "Sushi rice is usually seasoned with rice vinegar, sugar and salt. Sushi doesn't have to include raw fish."
+      },
+      "facts": [
+        {
+          "label": {
+            "en": "Seasoning"
+          },
+          "value": {
+            "en": "Rice vinegar"
+          },
+          "detail": {
+            "en": "Usually with sugar and salt."
+          }
+        },
+        {
+          "label": {
+            "en": "Without rice"
+          },
+          "value": {
+            "en": "Sashimi"
+          },
+          "detail": {
+            "en": "Sliced raw fish or meat."
+          }
+        }
+      ],
+      "source": {
+        "label": {
+          "en": "Wikipedia — Sushi"
+        },
+        "url": "https://en.wikipedia.org/wiki/Sushi"
+      }
+    },
+    {
+      "slug": "food-hummus",
+      "status": "pending",
+      "difficulty": "standard",
+      "eyebrow": {
+        "en": "A dip to share"
+      },
+      "text": {
+        "en": "What is the main ingredient in traditional hummus?"
+      },
+      "options": [
+        {
+          "en": "Lentils"
+        },
+        {
+          "en": "Chickpeas"
+        },
+        {
+          "en": "White beans"
+        },
+        {
+          "en": "Aubergine"
+        }
+      ],
+      "correctIndex": 1,
+      "answerTitle": {
+        "en": "Chickpeas."
+      },
+      "summary": {
+        "en": "Hummus mixes chickpeas with tahini, lemon juice and garlic. \"Hummus\" is also the Arabic word for chickpeas."
+      },
+      "facts": [
+        {
+          "label": {
+            "en": "Name"
+          },
+          "value": {
+            "en": "\"Chickpeas\""
+          },
+          "detail": {
+            "en": "In Arabic."
+          }
+        },
+        {
+          "label": {
+            "en": "Tahini"
+          },
+          "value": {
+            "en": "Sesame paste"
+          },
+          "detail": {
+            "en": "It makes hummus creamy."
+          }
+        }
+      ],
+      "source": {
+        "label": {
+          "en": "Wikipedia — Hummus"
+        },
+        "url": "https://en.wikipedia.org/wiki/Hummus"
+      }
+    },
+    {
+      "slug": "food-guacamole",
+      "status": "pending",
+      "difficulty": "standard",
+      "eyebrow": {
+        "en": "Green and creamy"
+      },
+      "text": {
+        "en": "What is the main ingredient in guacamole?"
+      },
+      "options": [
+        {
+          "en": "Avocado"
+        },
+        {
+          "en": "Green pepper"
+        },
+        {
+          "en": "Peas"
+        },
+        {
+          "en": "Courgette"
+        }
+      ],
+      "correctIndex": 0,
+      "answerTitle": {
+        "en": "Avocado."
+      },
+      "summary": {
+        "en": "Guacamole comes from Mexico. Its name comes from a Nahuatl word that means \"avocado sauce\"."
+      },
+      "facts": [
+        {
+          "label": {
+            "en": "From"
+          },
+          "value": {
+            "en": "Mexico"
+          },
+          "detail": {
+            "en": "It was made before the Spanish arrived."
+          }
+        },
+        {
+          "label": {
+            "en": "Language"
+          },
+          "value": {
+            "en": "Nahuatl"
+          },
+          "detail": {
+            "en": "Spoken by the Aztecs."
+          }
+        }
+      ],
+      "source": {
+        "label": {
+          "en": "Wikipedia — Guacamole"
+        },
+        "url": "https://en.wikipedia.org/wiki/Guacamole"
+      }
+    },
+    {
+      "slug": "food-paella",
+      "status": "pending",
+      "difficulty": "standard",
+      "eyebrow": {
+        "en": "One big pan"
+      },
+      "text": {
+        "en": "Which Spanish region does paella come from?"
+      },
+      "options": [
+        {
+          "en": "Galicia"
+        },
+        {
+          "en": "Andalusia"
+        },
+        {
+          "en": "The Basque Country"
+        },
+        {
+          "en": "Valencia"
+        }
+      ],
+      "correctIndex": 3,
+      "answerTitle": {
+        "en": "Valencia."
+      },
+      "summary": {
+        "en": "The dish takes its name from the pan it's cooked in. Traditional Valencian paella often includes chicken, rabbit and beans."
+      },
+      "facts": [
+        {
+          "label": {
+            "en": "Name"
+          },
+          "value": {
+            "en": "\"Frying pan\""
+          },
+          "detail": {
+            "en": "In Valencian."
+          }
+        },
+        {
+          "label": {
+            "en": "Main ingredient"
+          },
+          "value": {
+            "en": "Rice"
+          },
+          "detail": {
+            "en": "Cooked in a wide, shallow pan."
+          }
+        }
+      ],
+      "source": {
+        "label": {
+          "en": "Wikipedia — Paella"
+        },
+        "url": "https://en.wikipedia.org/wiki/Paella"
+      }
+    },
+    {
+      "slug": "food-saffron",
+      "status": "pending",
+      "difficulty": "standard",
+      "eyebrow": {
+        "en": "Red gold"
+      },
+      "text": {
+        "en": "Which spice comes from part of a crocus flower and is among the world's most expensive by weight?"
+      },
+      "options": [
+        {
+          "en": "Vanilla"
+        },
+        {
+          "en": "Cardamom"
+        },
+        {
+          "en": "Saffron"
+        },
+        {
+          "en": "Cinnamon"
+        }
+      ],
+      "correctIndex": 2,
+      "answerTitle": {
+        "en": "Saffron."
+      },
+      "summary": {
+        "en": "Each flower has just three tiny red threads, called stigmas. They're usually picked by hand."
+      },
+      "facts": [
+        {
+          "label": {
+            "en": "Flower"
+          },
+          "value": {
+            "en": "Crocus sativus"
+          },
+          "detail": {
+            "en": "The saffron crocus."
+          }
+        },
+        {
+          "label": {
+            "en": "Threads"
+          },
+          "value": {
+            "en": "3 per flower"
+          },
+          "detail": {
+            "en": "Usually picked by hand."
+          }
+        }
+      ],
+      "source": {
+        "label": {
+          "en": "Wikipedia — Saffron"
+        },
+        "url": "https://en.wikipedia.org/wiki/Saffron"
+      }
+    },
+    {
+      "slug": "food-tofu",
+      "status": "pending",
+      "difficulty": "standard",
+      "eyebrow": {
+        "en": "From bean to block"
+      },
+      "text": {
+        "en": "What is tofu usually made from?"
+      },
+      "options": [
+        {
+          "en": "Rice"
+        },
+        {
+          "en": "Soybeans"
+        },
+        {
+          "en": "Coconut"
+        },
+        {
+          "en": "Chickpeas"
+        }
+      ],
+      "correctIndex": 1,
+      "answerTitle": {
+        "en": "Soybeans."
+      },
+      "summary": {
+        "en": "Tofu is made by thickening soy milk into curds and pressing them into blocks. It ranges from silken to extra firm."
+      },
+      "facts": [
+        {
+          "label": {
+            "en": "Starts as"
+          },
+          "value": {
+            "en": "Soy milk"
+          },
+          "detail": {
+            "en": "Which thickens into curds."
+          }
+        },
+        {
+          "label": {
+            "en": "From"
+          },
+          "value": {
+            "en": "China"
+          },
+          "detail": {
+            "en": "Later popular across East Asia."
+          }
+        }
+      ],
+      "source": {
+        "label": {
+          "en": "Wikipedia — Tofu"
+        },
+        "url": "https://en.wikipedia.org/wiki/Tofu"
+      }
+    },
+    {
+      "slug": "food-margherita",
+      "status": "pending",
+      "difficulty": "standard",
+      "eyebrow": {
+        "en": "Red, white and green"
+      },
+      "text": {
+        "en": "Which city is known as the home of pizza Margherita?"
+      },
+      "options": [
+        {
+          "en": "Naples"
+        },
+        {
+          "en": "Rome"
+        },
+        {
+          "en": "Milan"
+        },
+        {
+          "en": "Florence"
+        }
+      ],
+      "correctIndex": 0,
+      "answerTitle": {
+        "en": "Naples."
+      },
+      "summary": {
+        "en": "Its tomato, mozzarella and basil match the colours of the Italian flag. A popular story says it was named after Queen Margherita in 1889, but historians doubt it."
+      },
+      "facts": [
+        {
+          "label": {
+            "en": "Toppings"
+          },
+          "value": {
+            "en": "Tomato, mozzarella, basil"
+          },
+          "detail": {
+            "en": "Red, white and green."
+          }
+        },
+        {
+          "label": {
+            "en": "The legend"
+          },
+          "value": {
+            "en": "1889"
+          },
+          "detail": {
+            "en": "Named after Queen Margherita."
+          }
+        }
+      ],
+      "source": {
+        "label": {
+          "en": "Wikipedia — Pizza Margherita"
+        },
+        "url": "https://en.wikipedia.org/wiki/Pizza_Margherita"
+      }
+    },
+    {
+      "slug": "food-chocolate",
+      "status": "pending",
+      "difficulty": "standard",
+      "eyebrow": {
+        "en": "It grows on trees"
+      },
+      "text": {
+        "en": "Chocolate is made from the seeds of which tree?"
+      },
+      "options": [
+        {
+          "en": "Carob"
+        },
+        {
+          "en": "Coffee"
+        },
+        {
+          "en": "Kola"
+        },
+        {
+          "en": "Cacao"
+        }
+      ],
+      "correctIndex": 3,
+      "answerTitle": {
+        "en": "Cacao."
+      },
+      "summary": {
+        "en": "Cacao seeds grow inside large pods. They're fermented, dried and roasted before they become chocolate."
+      },
+      "facts": [
+        {
+          "label": {
+            "en": "Tree"
+          },
+          "value": {
+            "en": "Theobroma cacao"
+          },
+          "detail": {
+            "en": "Theobroma means \"food of the gods\"."
+          }
+        },
+        {
+          "label": {
+            "en": "Grows in"
+          },
+          "value": {
+            "en": "Pods"
+          },
+          "detail": {
+            "en": "They grow straight from the trunk."
+          }
+        }
+      ],
+      "source": {
+        "label": {
+          "en": "Wikipedia — Chocolate"
+        },
+        "url": "https://en.wikipedia.org/wiki/Chocolate"
+      }
+    },
+    {
+      "slug": "food-kimjang",
+      "status": "pending",
+      "difficulty": "expert",
+      "eyebrow": {
+        "en": "Made together"
+      },
+      "text": {
+        "en": "In Korea, kimjang is the tradition of making and sharing large amounts of what?"
+      },
+      "options": [
+        {
+          "en": "Soy sauce"
+        },
+        {
+          "en": "Kimchi"
+        },
+        {
+          "en": "Rice cakes"
+        },
+        {
+          "en": "Rice wine"
+        }
+      ],
+      "correctIndex": 1,
+      "answerTitle": {
+        "en": "Kimchi."
+      },
+      "summary": {
+        "en": "Families and neighbours traditionally make kimchi together in late autumn, so there's enough for winter."
+      },
+      "facts": [
+        {
+          "label": {
+            "en": "Season"
+          },
+          "value": {
+            "en": "Late autumn"
+          },
+          "detail": {
+            "en": "Ready for winter."
+          }
+        },
+        {
+          "label": {
+            "en": "UNESCO"
+          },
+          "value": {
+            "en": "2013"
+          },
+          "detail": {
+            "en": "When South Korea's tradition was listed."
+          }
+        }
+      ],
+      "source": {
+        "label": {
+          "en": "Wikipedia — Kimjang"
+        },
+        "url": "https://en.wikipedia.org/wiki/Gimjang"
+      }
+    },
+    {
+      "slug": "food-injera",
+      "status": "pending",
+      "difficulty": "expert",
+      "eyebrow": {
+        "en": "Bread for a plate"
+      },
+      "text": {
+        "en": "Which tiny grain is traditionally used to make Ethiopian injera?"
+      },
+      "options": [
+        {
+          "en": "Quinoa"
+        },
+        {
+          "en": "Buckwheat"
+        },
+        {
+          "en": "Teff"
+        },
+        {
+          "en": "Rye"
+        }
+      ],
+      "correctIndex": 2,
+      "answerTitle": {
+        "en": "Teff."
+      },
+      "summary": {
+        "en": "Injera is a soft, slightly sour flatbread. Stews are served on top, and people tear off pieces to scoop up the food."
+      },
+      "facts": [
+        {
+          "label": {
+            "en": "Texture"
+          },
+          "value": {
+            "en": "Spongy"
+          },
+          "detail": {
+            "en": "With lots of tiny holes."
+          }
+        },
+        {
+          "label": {
+            "en": "Taste"
+          },
+          "value": {
+            "en": "Slightly sour"
+          },
+          "detail": {
+            "en": "Because the batter ferments."
+          }
+        }
+      ],
+      "source": {
+        "label": {
+          "en": "Wikipedia — Injera"
+        },
+        "url": "https://en.wikipedia.org/wiki/Injera"
+      }
+    },
+    {
+      "slug": "food-roquefort",
+      "status": "pending",
+      "difficulty": "expert",
+      "eyebrow": {
+        "en": "Cheese from the caves"
+      },
+      "text": {
+        "en": "Roquefort cheese is made with milk from which animal?"
+      },
+      "options": [
+        {
+          "en": "Cow"
+        },
+        {
+          "en": "Goat"
+        },
+        {
+          "en": "Buffalo"
+        },
+        {
+          "en": "Sheep"
+        }
+      ],
+      "correctIndex": 3,
+      "answerTitle": {
+        "en": "Sheep."
+      },
+      "summary": {
+        "en": "This French blue cheese must be aged in the caves of Roquefort-sur-Soulzon. The mould Penicillium roqueforti makes its blue veins."
+      },
+      "facts": [
+        {
+          "label": {
+            "en": "From"
+          },
+          "value": {
+            "en": "Southern France"
+          },
+          "detail": {
+            "en": "Aged in natural caves."
+          }
+        },
+        {
+          "label": {
+            "en": "Blue veins"
+          },
+          "value": {
+            "en": "Mould"
+          },
+          "detail": {
+            "en": "Penicillium roqueforti."
+          }
+        }
+      ],
+      "source": {
+        "label": {
+          "en": "Wikipedia — Roquefort"
+        },
+        "url": "https://en.wikipedia.org/wiki/Roquefort"
+      }
+    },
+    {
+      "slug": "food-vanilla",
+      "status": "pending",
+      "difficulty": "expert",
+      "eyebrow": {
+        "en": "A flower's flavour"
+      },
+      "text": {
+        "en": "Natural vanilla comes from what kind of plant?"
+      },
+      "options": [
+        {
+          "en": "An orchid"
+        },
+        {
+          "en": "A lily"
+        },
+        {
+          "en": "A palm"
+        },
+        {
+          "en": "A cactus"
+        }
+      ],
+      "correctIndex": 0,
+      "answerTitle": {
+        "en": "An orchid."
+      },
+      "summary": {
+        "en": "Vanilla \"beans\" are the seed pods of a climbing orchid. Most farmed vanilla flowers are pollinated by hand."
+      },
+      "facts": [
+        {
+          "label": {
+            "en": "Edmond Albius"
+          },
+          "value": {
+            "en": "1841"
+          },
+          "detail": {
+            "en": "At 12, while enslaved, he found a quick way to pollinate vanilla by hand."
+          }
+        },
+        {
+          "label": {
+            "en": "First grown in"
+          },
+          "value": {
+            "en": "Mexico and nearby"
+          },
+          "detail": {
+            "en": "Long before it reached Europe."
+          }
+        }
+      ],
+      "source": {
+        "label": {
+          "en": "Wikipedia — Vanilla"
+        },
+        "url": "https://en.wikipedia.org/wiki/Vanilla"
+      }
+    }
+  ],
+  "badges": [
+    {
+      "slug": "food-foodie",
+      "status": "pending",
+      "name": {
+        "en": "Foodie",
+        "tr": "Gurme"
+      },
+      "description": {
+        "en": "Answered 80% of the Food Around the World quiz correctly.",
+        "tr": "Soruların %80 kadarını doğru cevapladın."
+      },
+      "icon": "🍜",
+      "unlock": {
+        "type": "correctShare",
+        "min": 0.8
+      }
+    }
+  ],
+  "titles": [
+    {
+      "slug": "food-head-chef",
+      "status": "pending",
+      "name": {
+        "en": "Head Chef",
+        "tr": "Baş Şef"
+      },
+      "description": {
+        "en": "Every Expert question answered correctly.",
+        "tr": "Tüm Uzman soruları doğru cevapladın."
+      },
+      "icon": "🧑‍🍳",
+      "unlock": {
+        "type": "allCorrect",
+        "difficulty": "expert"
+      }
+    },
+    {
+      "slug": "food-taste-tester",
+      "status": "pending",
+      "name": {
+        "en": "Taste Tester",
+        "tr": "Çeşnici"
+      },
+      "description": {
+        "en": "Half of the quiz answered correctly.",
+        "tr": "Soruların yarısını doğru cevapladın."
+      },
+      "icon": "🥄",
+      "unlock": {
+        "type": "correctShare",
+        "min": 0.5
+      }
+    }
+  ]
+}

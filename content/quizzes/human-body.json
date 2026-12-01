@@ -5,10 +5,12 @@
   "category": "Science",
   "theme": "cyan",
   "title": {
-    "en": "The Human Body"
+    "en": "The Human Body",
+    "tr": "İnsan Vücudu"
   },
   "description": {
-    "en": "Bones, blood and the brain: how you work."
+    "en": "Bones, blood and the brain: how you work.",
+    "tr": "Kemikler, kan ve beyin: vücudun nasıl çalışıyor?"
   },
   "expertShare": 0.3,
   "badges": [
@@ -16,10 +18,12 @@
       "slug": "body-anatomy-ace",
       "status": "published",
       "name": {
-        "en": "Anatomy Ace"
+        "en": "Anatomy Ace",
+        "tr": "Anatomi Ustası"
       },
       "description": {
-        "en": "Answered 80% of The Human Body quiz correctly."
+        "en": "Answered 80% of The Human Body quiz correctly.",
+        "tr": "Soruların %80 kadarını doğru cevapladın."
       },
       "icon": "🫀",
       "unlock": {
@@ -33,10 +37,12 @@
       "slug": "body-surgeon",
       "status": "published",
       "name": {
-        "en": "Surgeon"
+        "en": "Surgeon",
+        "tr": "Cerrah"
       },
       "description": {
-        "en": "Every Expert question answered correctly."
+        "en": "Every Expert question answered correctly.",
+        "tr": "Tüm Uzman soruları doğru cevapladın."
       },
       "icon": "🩺",
       "unlock": {
@@ -48,10 +54,12 @@
       "slug": "body-medic",
       "status": "published",
       "name": {
-        "en": "Medic"
+        "en": "Medic",
+        "tr": "Sağlıkçı"
       },
       "description": {
-        "en": "Half of the quiz answered correctly."
+        "en": "Half of the quiz answered correctly.",
+        "tr": "Soruların yarısını doğru cevapladın."
       },
       "icon": "🩹",
       "unlock": {
@@ -671,6 +679,254 @@
           "en": "Wikipedia — Sinoatrial node"
         },
         "url": "https://en.wikipedia.org/wiki/Sinoatrial_node"
+      }
+    },
+    {
+      "slug": "body-tooth-enamel",
+      "status": "pending",
+      "difficulty": "standard",
+      "eyebrow": {
+        "en": "A tough outer layer"
+      },
+      "text": {
+        "en": "What is the hardest substance in the human body?"
+      },
+      "options": [
+        {
+          "en": "Tooth enamel"
+        },
+        {
+          "en": "Bone"
+        },
+        {
+          "en": "Cartilage"
+        },
+        {
+          "en": "Fingernail"
+        }
+      ],
+      "correctIndex": 0,
+      "answerTitle": {
+        "en": "Tooth enamel."
+      },
+      "summary": {
+        "en": "Enamel covers the visible part of your teeth and is mostly made of minerals. The body can't grow it back once it's lost."
+      },
+      "facts": [
+        {
+          "label": {
+            "en": "Minerals"
+          },
+          "value": {
+            "en": "≈ 96%"
+          },
+          "detail": {
+            "en": "By weight."
+          }
+        },
+        {
+          "label": {
+            "en": "Grows back?"
+          },
+          "value": {
+            "en": "No"
+          },
+          "detail": {
+            "en": "The cells that make it are gone."
+          }
+        }
+      ],
+      "source": {
+        "label": {
+          "en": "Wikipedia — Tooth enamel"
+        },
+        "url": "https://en.wikipedia.org/wiki/Tooth_enamel"
+      }
+    },
+    {
+      "slug": "body-patella",
+      "status": "pending",
+      "difficulty": "standard",
+      "eyebrow": {
+        "en": "Bend it"
+      },
+      "text": {
+        "en": "What is the medical name for the kneecap?"
+      },
+      "options": [
+        {
+          "en": "Scapula"
+        },
+        {
+          "en": "Sternum"
+        },
+        {
+          "en": "Clavicle"
+        },
+        {
+          "en": "Patella"
+        }
+      ],
+      "correctIndex": 3,
+      "answerTitle": {
+        "en": "The patella."
+      },
+      "summary": {
+        "en": "The patella protects the front of the knee and helps straighten the leg. The scapula is the shoulder blade, the sternum is the breastbone and the clavicle is the collarbone."
+      },
+      "facts": [
+        {
+          "label": {
+            "en": "Type"
+          },
+          "value": {
+            "en": "Sesamoid bone"
+          },
+          "detail": {
+            "en": "A bone set inside a tendon."
+          }
+        },
+        {
+          "label": {
+            "en": "Size"
+          },
+          "value": {
+            "en": "Largest of its kind"
+          },
+          "detail": {
+            "en": "In the human body."
+          }
+        }
+      ],
+      "source": {
+        "label": {
+          "en": "Wikipedia — Patella"
+        },
+        "url": "https://en.wikipedia.org/wiki/Patella"
+      }
+    },
+    {
+      "slug": "body-o-negative",
+      "status": "pending",
+      "difficulty": "expert",
+      "eyebrow": {
+        "en": "Ready for emergencies"
+      },
+      "text": {
+        "en": "Which blood type is known as the universal donor for red blood cells?"
+      },
+      "options": [
+        {
+          "en": "O positive"
+        },
+        {
+          "en": "O negative"
+        },
+        {
+          "en": "AB negative"
+        },
+        {
+          "en": "AB positive"
+        }
+      ],
+      "correctIndex": 1,
+      "answerTitle": {
+        "en": "O negative."
+      },
+      "summary": {
+        "en": "O-negative red cells don't have A, B or RhD antigens, so hospitals often use them in emergencies when a patient's blood type isn't known."
+      },
+      "facts": [
+        {
+          "label": {
+            "en": "No"
+          },
+          "value": {
+            "en": "A, B or RhD"
+          },
+          "detail": {
+            "en": "The main antigens checked."
+          }
+        },
+        {
+          "label": {
+            "en": "Can receive any type"
+          },
+          "value": {
+            "en": "AB positive"
+          },
+          "detail": {
+            "en": "For red blood cells."
+          }
+        }
+      ],
+      "source": {
+        "label": {
+          "en": "Wikipedia — Blood type"
+        },
+        "url": "https://en.wikipedia.org/wiki/Blood_type"
+      }
+    },
+    {
+      "slug": "body-chromosomes",
+      "status": "pending",
+      "difficulty": "expert",
+      "eyebrow": {
+        "en": "Packed with DNA"
+      },
+      "text": {
+        "en": "How many chromosomes do most human body cells have?"
+      },
+      "options": [
+        {
+          "en": "23"
+        },
+        {
+          "en": "44"
+        },
+        {
+          "en": "46"
+        },
+        {
+          "en": "48"
+        }
+      ],
+      "correctIndex": 2,
+      "answerTitle": {
+        "en": "46."
+      },
+      "summary": {
+        "en": "They come in 23 pairs, with one of each pair from each biological parent. Egg and sperm cells usually have 23 each."
+      },
+      "facts": [
+        {
+          "label": {
+            "en": "Pairs"
+          },
+          "value": {
+            "en": "23"
+          },
+          "detail": {
+            "en": "One of each from each parent."
+          }
+        },
+        {
+          "label": {
+            "en": "Egg or sperm"
+          },
+          "value": {
+            "en": "23"
+          },
+          "detail": {
+            "en": "Half the usual number."
+          }
+        }
+      ],
+      "source": {
+        "label": {
+          "en": "Wikipedia — Chromosome"
+        },
+        "url": "https://en.wikipedia.org/wiki/Chromosome"
       }
     }
   ]

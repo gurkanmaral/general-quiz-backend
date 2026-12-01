@@ -5,10 +5,12 @@
   "category": "History",
   "theme": "amber",
   "title": {
-    "en": "Ancient Rome"
+    "en": "Ancient Rome",
+    "tr": "Antik Roma"
   },
   "description": {
-    "en": "Emperors, legions and the city that ruled the Mediterranean."
+    "en": "Emperors, legions and the city that ruled the Mediterranean.",
+    "tr": "İmparatorlar, lejyonlar ve Akdeniz'e hükmeden şehir."
   },
   "expertShare": 0.3,
   "badges": [
@@ -16,10 +18,12 @@
       "slug": "rome-citizen",
       "status": "published",
       "name": {
-        "en": "Roman Citizen"
+        "en": "Roman Citizen",
+        "tr": "Roma Vatandaşı"
       },
       "description": {
-        "en": "Answered 80% of the Ancient Rome quiz correctly."
+        "en": "Answered 80% of the Ancient Rome quiz correctly.",
+        "tr": "Soruların %80 kadarını doğru cevapladın."
       },
       "icon": "🏛️",
       "unlock": {
@@ -33,10 +37,12 @@
       "slug": "rome-caesar",
       "status": "published",
       "name": {
-        "en": "Caesar"
+        "en": "Caesar",
+        "tr": "Sezar"
       },
       "description": {
-        "en": "Every Expert question answered correctly."
+        "en": "Every Expert question answered correctly.",
+        "tr": "Tüm Uzman soruları doğru cevapladın."
       },
       "icon": "🦅",
       "unlock": {
@@ -48,10 +54,12 @@
       "slug": "rome-centurion",
       "status": "published",
       "name": {
-        "en": "Centurion"
+        "en": "Centurion",
+        "tr": "Centurio"
       },
       "description": {
-        "en": "Half of the quiz answered correctly."
+        "en": "Half of the quiz answered correctly.",
+        "tr": "Soruların yarısını doğru cevapladın."
       },
       "icon": "🛡️",
       "unlock": {
@@ -671,6 +679,254 @@
           "en": "Wikipedia — Londinium"
         },
         "url": "https://en.wikipedia.org/wiki/Londinium"
+      }
+    },
+    {
+      "slug": "rome-numeral-l",
+      "status": "pending",
+      "difficulty": "standard",
+      "eyebrow": {
+        "en": "Counting in letters"
+      },
+      "text": {
+        "en": "In Roman numerals, what number is L?"
+      },
+      "options": [
+        {
+          "en": "5"
+        },
+        {
+          "en": "10"
+        },
+        {
+          "en": "50"
+        },
+        {
+          "en": "100"
+        }
+      ],
+      "correctIndex": 2,
+      "answerTitle": {
+        "en": "L is 50."
+      },
+      "summary": {
+        "en": "V is 5, X is 10, L is 50 and C is 100. A smaller numeral before a larger one is usually subtracted, so XL is 40."
+      },
+      "facts": [
+        {
+          "label": {
+            "en": "XL"
+          },
+          "value": {
+            "en": "40"
+          },
+          "detail": {
+            "en": "50 minus 10."
+          }
+        },
+        {
+          "label": {
+            "en": "LX"
+          },
+          "value": {
+            "en": "60"
+          },
+          "detail": {
+            "en": "50 plus 10."
+          }
+        }
+      ],
+      "source": {
+        "label": {
+          "en": "Wikipedia — Roman numerals"
+        },
+        "url": "https://en.wikipedia.org/wiki/Roman_numerals"
+      }
+    },
+    {
+      "slug": "rome-aqueducts",
+      "status": "pending",
+      "difficulty": "standard",
+      "eyebrow": {
+        "en": "Built to flow"
+      },
+      "text": {
+        "en": "What were Roman aqueducts built to carry?"
+      },
+      "options": [
+        {
+          "en": "Grain"
+        },
+        {
+          "en": "Water"
+        },
+        {
+          "en": "Soldiers"
+        },
+        {
+          "en": "Olive oil"
+        }
+      ],
+      "correctIndex": 1,
+      "answerTitle": {
+        "en": "Water."
+      },
+      "summary": {
+        "en": "Gravity carried water along a gentle slope to baths, fountains and some homes. Most of the channels ran underground."
+      },
+      "facts": [
+        {
+          "label": {
+            "en": "Powered by"
+          },
+          "value": {
+            "en": "Gravity"
+          },
+          "detail": {
+            "en": "Using a gentle slope."
+          }
+        },
+        {
+          "label": {
+            "en": "First in Rome"
+          },
+          "value": {
+            "en": "312 BC"
+          },
+          "detail": {
+            "en": "The Aqua Appia."
+          }
+        }
+      ],
+      "source": {
+        "label": {
+          "en": "Wikipedia — Roman aqueduct"
+        },
+        "url": "https://en.wikipedia.org/wiki/Roman_aqueduct"
+      }
+    },
+    {
+      "slug": "rome-spartacus",
+      "status": "pending",
+      "difficulty": "expert",
+      "eyebrow": {
+        "en": "Breaking free"
+      },
+      "text": {
+        "en": "Which gladiator helped lead a major slave uprising against Rome from 73 BC?"
+      },
+      "options": [
+        {
+          "en": "Commodus"
+        },
+        {
+          "en": "Flamma"
+        },
+        {
+          "en": "Verus"
+        },
+        {
+          "en": "Spartacus"
+        }
+      ],
+      "correctIndex": 3,
+      "answerTitle": {
+        "en": "Spartacus."
+      },
+      "summary": {
+        "en": "Spartacus and other gladiators escaped from a training school in Capua. Their army defeated several Roman forces before Crassus beat them in 71 BC."
+      },
+      "facts": [
+        {
+          "label": {
+            "en": "Escaped from"
+          },
+          "value": {
+            "en": "Capua"
+          },
+          "detail": {
+            "en": "A gladiator school."
+          }
+        },
+        {
+          "label": {
+            "en": "Defeated by"
+          },
+          "value": {
+            "en": "Crassus"
+          },
+          "detail": {
+            "en": "In 71 BC."
+          }
+        }
+      ],
+      "source": {
+        "label": {
+          "en": "Wikipedia — Spartacus"
+        },
+        "url": "https://en.wikipedia.org/wiki/Spartacus"
+      }
+    },
+    {
+      "slug": "rome-hadrians-wall",
+      "status": "pending",
+      "difficulty": "expert",
+      "eyebrow": {
+        "en": "The northern frontier"
+      },
+      "text": {
+        "en": "In which Roman province was Hadrian's Wall built?"
+      },
+      "options": [
+        {
+          "en": "Britannia"
+        },
+        {
+          "en": "Gaul"
+        },
+        {
+          "en": "Dacia"
+        },
+        {
+          "en": "Hispania"
+        }
+      ],
+      "correctIndex": 0,
+      "answerTitle": {
+        "en": "Britannia."
+      },
+      "summary": {
+        "en": "The wall crossed what is now northern England, almost from coast to coast. Work began in AD 122, during Emperor Hadrian's rule."
+      },
+      "facts": [
+        {
+          "label": {
+            "en": "Started"
+          },
+          "value": {
+            "en": "AD 122"
+          },
+          "detail": {
+            "en": "Under Emperor Hadrian."
+          }
+        },
+        {
+          "label": {
+            "en": "Length"
+          },
+          "value": {
+            "en": "≈ 117 km"
+          },
+          "detail": {
+            "en": "Or 73 modern miles."
+          }
+        }
+      ],
+      "source": {
+        "label": {
+          "en": "Wikipedia — Hadrian's Wall"
+        },
+        "url": "https://en.wikipedia.org/wiki/Hadrian%27s_Wall"
       }
     }
   ]

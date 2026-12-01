@@ -1,0 +1,817 @@
+{
+  "slug": "greek-mythology",
+  "status": "pending",
+  "kind": "quiz",
+  "category": "Books",
+  "theme": "amber",
+  "title": {
+    "en": "Greek Mythology",
+    "tr": "Yunan Mitolojisi"
+  },
+  "description": {
+    "en": "Gods, heroes and monsters from the stories of ancient Greece.",
+    "tr": "Antik Yunan hikâyelerinden tanrılar, kahramanlar ve canavarlar."
+  },
+  "expertShare": 0.3,
+  "questions": [
+    {
+      "slug": "myths-zeus",
+      "status": "pending",
+      "difficulty": "standard",
+      "eyebrow": {
+        "en": "Thunder on Olympus"
+      },
+      "text": {
+        "en": "Who is the king of the Greek gods?"
+      },
+      "options": [
+        {
+          "en": "Poseidon"
+        },
+        {
+          "en": "Apollo"
+        },
+        {
+          "en": "Zeus"
+        },
+        {
+          "en": "Ares"
+        }
+      ],
+      "correctIndex": 2,
+      "answerTitle": {
+        "en": "Zeus."
+      },
+      "summary": {
+        "en": "Zeus rules the sky and throws thunderbolts. The Romans linked him with their own god, Jupiter."
+      },
+      "facts": [
+        {
+          "label": {
+            "en": "Roman match"
+          },
+          "value": {
+            "en": "Jupiter"
+          },
+          "detail": {
+            "en": "Also king of the gods."
+          }
+        },
+        {
+          "label": {
+            "en": "Home"
+          },
+          "value": {
+            "en": "Mount Olympus"
+          },
+          "detail": {
+            "en": "Where the main gods lived."
+          }
+        }
+      ],
+      "source": {
+        "label": {
+          "en": "Wikipedia — Zeus"
+        },
+        "url": "https://en.wikipedia.org/wiki/Zeus"
+      }
+    },
+    {
+      "slug": "myths-medusa",
+      "status": "pending",
+      "difficulty": "standard",
+      "eyebrow": {
+        "en": "Don't look"
+      },
+      "text": {
+        "en": "What does Medusa have instead of hair?"
+      },
+      "options": [
+        {
+          "en": "Flames"
+        },
+        {
+          "en": "Snakes"
+        },
+        {
+          "en": "Thorns"
+        },
+        {
+          "en": "Seaweed"
+        }
+      ],
+      "correctIndex": 1,
+      "answerTitle": {
+        "en": "Snakes."
+      },
+      "summary": {
+        "en": "Anyone who looked at Medusa turned to stone. Perseus used a shiny shield as a mirror so he could defeat her without looking at her directly."
+      },
+      "facts": [
+        {
+          "label": {
+            "en": "One of"
+          },
+          "value": {
+            "en": "3 Gorgons"
+          },
+          "detail": {
+            "en": "The only one who could die."
+          }
+        },
+        {
+          "label": {
+            "en": "Defeated by"
+          },
+          "value": {
+            "en": "Perseus"
+          },
+          "detail": {
+            "en": "With help from the gods."
+          }
+        }
+      ],
+      "source": {
+        "label": {
+          "en": "Wikipedia — Medusa"
+        },
+        "url": "https://en.wikipedia.org/wiki/Medusa"
+      }
+    },
+    {
+      "slug": "myths-minotaur",
+      "status": "pending",
+      "difficulty": "standard",
+      "eyebrow": {
+        "en": "Lost in the Labyrinth"
+      },
+      "text": {
+        "en": "The Minotaur is part human and part which animal?"
+      },
+      "options": [
+        {
+          "en": "Lion"
+        },
+        {
+          "en": "Horse"
+        },
+        {
+          "en": "Goat"
+        },
+        {
+          "en": "Bull"
+        }
+      ],
+      "correctIndex": 3,
+      "answerTitle": {
+        "en": "Bull."
+      },
+      "summary": {
+        "en": "The Minotaur lived in the Labyrinth on Crete. Theseus killed it and followed Ariadne's thread back out."
+      },
+      "facts": [
+        {
+          "label": {
+            "en": "Island"
+          },
+          "value": {
+            "en": "Crete"
+          },
+          "detail": {
+            "en": "Ruled by King Minos."
+          }
+        },
+        {
+          "label": {
+            "en": "Maze builder"
+          },
+          "value": {
+            "en": "Daedalus"
+          },
+          "detail": {
+            "en": "The father of Icarus."
+          }
+        }
+      ],
+      "source": {
+        "label": {
+          "en": "Wikipedia — Minotaur"
+        },
+        "url": "https://en.wikipedia.org/wiki/Minotaur"
+      }
+    },
+    {
+      "slug": "myths-trojan-horse",
+      "status": "pending",
+      "difficulty": "standard",
+      "eyebrow": {
+        "en": "Beware of gifts"
+      },
+      "text": {
+        "en": "How did Greek soldiers finally get into the city of Troy?"
+      },
+      "options": [
+        {
+          "en": "Inside a wooden horse"
+        },
+        {
+          "en": "Through a tunnel"
+        },
+        {
+          "en": "Disguised as priests"
+        },
+        {
+          "en": "On the backs of eagles"
+        }
+      ],
+      "correctIndex": 0,
+      "answerTitle": {
+        "en": "Inside a wooden horse."
+      },
+      "summary": {
+        "en": "The Trojans pulled the horse into their city. That night, the soldiers hiding inside climbed out and opened the gates."
+      },
+      "facts": [
+        {
+          "label": {
+            "en": "Whose idea?"
+          },
+          "value": {
+            "en": "Odysseus"
+          },
+          "detail": {
+            "en": "He's usually given credit."
+          }
+        },
+        {
+          "label": {
+            "en": "Told in"
+          },
+          "value": {
+            "en": "The Aeneid"
+          },
+          "detail": {
+            "en": "And briefly in the Odyssey."
+          }
+        }
+      ],
+      "source": {
+        "label": {
+          "en": "Wikipedia — Trojan Horse"
+        },
+        "url": "https://en.wikipedia.org/wiki/Trojan_Horse"
+      }
+    },
+    {
+      "slug": "myths-hades",
+      "status": "pending",
+      "difficulty": "standard",
+      "eyebrow": {
+        "en": "Below the earth"
+      },
+      "text": {
+        "en": "Which god rules the underworld?"
+      },
+      "options": [
+        {
+          "en": "Hermes"
+        },
+        {
+          "en": "Hades"
+        },
+        {
+          "en": "Hephaestus"
+        },
+        {
+          "en": "Dionysus"
+        }
+      ],
+      "correctIndex": 1,
+      "answerTitle": {
+        "en": "Hades."
+      },
+      "summary": {
+        "en": "Hades and his brothers divided the world: Zeus got the sky, Poseidon the sea and Hades the underworld."
+      },
+      "facts": [
+        {
+          "label": {
+            "en": "Brothers"
+          },
+          "value": {
+            "en": "Zeus and Poseidon"
+          },
+          "detail": {
+            "en": "Rulers of the sky and sea."
+          }
+        },
+        {
+          "label": {
+            "en": "Queen"
+          },
+          "value": {
+            "en": "Persephone"
+          },
+          "detail": {
+            "en": "Daughter of Demeter."
+          }
+        }
+      ],
+      "source": {
+        "label": {
+          "en": "Wikipedia — Hades"
+        },
+        "url": "https://en.wikipedia.org/wiki/Hades"
+      }
+    },
+    {
+      "slug": "myths-achilles-heel",
+      "status": "pending",
+      "difficulty": "standard",
+      "eyebrow": {
+        "en": "One weak spot"
+      },
+      "text": {
+        "en": "In the famous story, which part of Achilles' body could be hurt?"
+      },
+      "options": [
+        {
+          "en": "His shoulder"
+        },
+        {
+          "en": "His eye"
+        },
+        {
+          "en": "His heel"
+        },
+        {
+          "en": "His hand"
+        }
+      ],
+      "correctIndex": 2,
+      "answerTitle": {
+        "en": "His heel."
+      },
+      "summary": {
+        "en": "His mother, Thetis, held him by the heel as she dipped him in the River Styx, so the water never touched it. This part isn't in Homer's Iliad; it comes from later stories."
+      },
+      "facts": [
+        {
+          "label": {
+            "en": "Mother"
+          },
+          "value": {
+            "en": "Thetis"
+          },
+          "detail": {
+            "en": "A sea nymph."
+          }
+        },
+        {
+          "label": {
+            "en": "Today"
+          },
+          "value": {
+            "en": "\"Achilles heel\""
+          },
+          "detail": {
+            "en": "It means a weak point."
+          }
+        }
+      ],
+      "source": {
+        "label": {
+          "en": "Wikipedia — Achilles"
+        },
+        "url": "https://en.wikipedia.org/wiki/Achilles"
+      }
+    },
+    {
+      "slug": "myths-icarus",
+      "status": "pending",
+      "difficulty": "standard",
+      "eyebrow": {
+        "en": "A father's warning"
+      },
+      "text": {
+        "en": "Icarus fell into the sea after flying too close to what?"
+      },
+      "options": [
+        {
+          "en": "The Moon"
+        },
+        {
+          "en": "Mount Olympus"
+        },
+        {
+          "en": "A volcano"
+        },
+        {
+          "en": "The Sun"
+        }
+      ],
+      "correctIndex": 3,
+      "answerTitle": {
+        "en": "The Sun."
+      },
+      "summary": {
+        "en": "The Sun melted the wax in his wings. His father, Daedalus, had made them so they could escape from Crete."
+      },
+      "facts": [
+        {
+          "label": {
+            "en": "Father"
+          },
+          "value": {
+            "en": "Daedalus"
+          },
+          "detail": {
+            "en": "A master craftsman."
+          }
+        },
+        {
+          "label": {
+            "en": "Escaping from"
+          },
+          "value": {
+            "en": "Crete"
+          },
+          "detail": {
+            "en": "And its king, Minos."
+          }
+        }
+      ],
+      "source": {
+        "label": {
+          "en": "Wikipedia — Icarus"
+        },
+        "url": "https://en.wikipedia.org/wiki/Icarus"
+      }
+    },
+    {
+      "slug": "myths-athena-owl",
+      "status": "pending",
+      "difficulty": "standard",
+      "eyebrow": {
+        "en": "Wisdom with wings"
+      },
+      "text": {
+        "en": "Which bird is most closely linked with Athena?"
+      },
+      "options": [
+        {
+          "en": "Owl"
+        },
+        {
+          "en": "Peacock"
+        },
+        {
+          "en": "Eagle"
+        },
+        {
+          "en": "Dove"
+        }
+      ],
+      "correctIndex": 0,
+      "answerTitle": {
+        "en": "The owl."
+      },
+      "summary": {
+        "en": "Athena is the goddess of wisdom. The peacock is linked with Hera, the eagle with Zeus and the dove with Aphrodite."
+      },
+      "facts": [
+        {
+          "label": {
+            "en": "Goddess of"
+          },
+          "value": {
+            "en": "Wisdom"
+          },
+          "detail": {
+            "en": "And strategy in war."
+          }
+        },
+        {
+          "label": {
+            "en": "City"
+          },
+          "value": {
+            "en": "Athens"
+          },
+          "detail": {
+            "en": "Its coins showed her owl."
+          }
+        }
+      ],
+      "source": {
+        "label": {
+          "en": "Wikipedia — Owl of Athena"
+        },
+        "url": "https://en.wikipedia.org/wiki/Owl_of_Athena"
+      }
+    },
+    {
+      "slug": "myths-orpheus",
+      "status": "pending",
+      "difficulty": "expert",
+      "eyebrow": {
+        "en": "Don't look back"
+      },
+      "text": {
+        "en": "Which instrument is Orpheus famous for playing?"
+      },
+      "options": [
+        {
+          "en": "Drum"
+        },
+        {
+          "en": "Trumpet"
+        },
+        {
+          "en": "Lyre"
+        },
+        {
+          "en": "Panpipes"
+        }
+      ],
+      "correctIndex": 2,
+      "answerTitle": {
+        "en": "The lyre."
+      },
+      "summary": {
+        "en": "His music persuaded the rulers of the underworld to let his wife, Eurydice, leave. But he looked back too soon and lost her again."
+      },
+      "facts": [
+        {
+          "label": {
+            "en": "Wife"
+          },
+          "value": {
+            "en": "Eurydice"
+          },
+          "detail": {
+            "en": "She died from a snake bite."
+          }
+        },
+        {
+          "label": {
+            "en": "The rule"
+          },
+          "value": {
+            "en": "Don't look back"
+          },
+          "detail": {
+            "en": "Until they had both got out."
+          }
+        }
+      ],
+      "source": {
+        "label": {
+          "en": "Wikipedia — Orpheus"
+        },
+        "url": "https://en.wikipedia.org/wiki/Orpheus"
+      }
+    },
+    {
+      "slug": "myths-cerberus",
+      "status": "pending",
+      "difficulty": "expert",
+      "eyebrow": {
+        "en": "A very good guard dog"
+      },
+      "text": {
+        "en": "What does Cerberus guard?"
+      },
+      "options": [
+        {
+          "en": "The Golden Fleece"
+        },
+        {
+          "en": "The underworld"
+        },
+        {
+          "en": "The Labyrinth"
+        },
+        {
+          "en": "The golden apples of the Hesperides"
+        }
+      ],
+      "correctIndex": 1,
+      "answerTitle": {
+        "en": "The underworld."
+      },
+      "summary": {
+        "en": "Cerberus, usually shown with three heads, stops the dead from leaving. Capturing him was one of Heracles' twelve labours."
+      },
+      "facts": [
+        {
+          "label": {
+            "en": "Heads"
+          },
+          "value": {
+            "en": "Usually 3"
+          },
+          "detail": {
+            "en": "Some versions have more."
+          }
+        },
+        {
+          "label": {
+            "en": "Captured by"
+          },
+          "value": {
+            "en": "Heracles"
+          },
+          "detail": {
+            "en": "Usually as his last labour."
+          }
+        }
+      ],
+      "source": {
+        "label": {
+          "en": "Wikipedia — Cerberus"
+        },
+        "url": "https://en.wikipedia.org/wiki/Cerberus"
+      }
+    },
+    {
+      "slug": "myths-penelope",
+      "status": "pending",
+      "difficulty": "expert",
+      "eyebrow": {
+        "en": "Weaving for time"
+      },
+      "text": {
+        "en": "Who is Odysseus's wife, who waits 20 years for him to return?"
+      },
+      "options": [
+        {
+          "en": "Penelope"
+        },
+        {
+          "en": "Helen"
+        },
+        {
+          "en": "Andromache"
+        },
+        {
+          "en": "Clytemnestra"
+        }
+      ],
+      "correctIndex": 0,
+      "answerTitle": {
+        "en": "Penelope."
+      },
+      "summary": {
+        "en": "Penelope told her suitors she would choose one when she finished weaving a shroud. Each night, she secretly undid that day's work."
+      },
+      "facts": [
+        {
+          "label": {
+            "en": "Home"
+          },
+          "value": {
+            "en": "Ithaca"
+          },
+          "detail": {
+            "en": "The island Odysseus rules."
+          }
+        },
+        {
+          "label": {
+            "en": "Son"
+          },
+          "value": {
+            "en": "Telemachus"
+          },
+          "detail": {
+            "en": "He goes looking for news of his father."
+          }
+        }
+      ],
+      "source": {
+        "label": {
+          "en": "Wikipedia — Penelope"
+        },
+        "url": "https://en.wikipedia.org/wiki/Penelope"
+      }
+    },
+    {
+      "slug": "myths-charon",
+      "status": "pending",
+      "difficulty": "expert",
+      "eyebrow": {
+        "en": "Have a coin ready"
+      },
+      "text": {
+        "en": "Who ferries the dead across the river to the underworld?"
+      },
+      "options": [
+        {
+          "en": "Thanatos"
+        },
+        {
+          "en": "Hypnos"
+        },
+        {
+          "en": "Triton"
+        },
+        {
+          "en": "Charon"
+        }
+      ],
+      "correctIndex": 3,
+      "answerTitle": {
+        "en": "Charon."
+      },
+      "summary": {
+        "en": "Some ancient Greeks placed a coin in a dead person's mouth to pay Charon. Stories name the river as either the Acheron or the Styx."
+      },
+      "facts": [
+        {
+          "label": {
+            "en": "Payment"
+          },
+          "value": {
+            "en": "A coin"
+          },
+          "detail": {
+            "en": "Often an obol, a small coin."
+          }
+        },
+        {
+          "label": {
+            "en": "River"
+          },
+          "value": {
+            "en": "Acheron or Styx"
+          },
+          "detail": {
+            "en": "It depends on the story."
+          }
+        }
+      ],
+      "source": {
+        "label": {
+          "en": "Wikipedia — Charon"
+        },
+        "url": "https://en.wikipedia.org/wiki/Charon"
+      }
+    }
+  ],
+  "badges": [
+    {
+      "slug": "myths-storyteller",
+      "status": "pending",
+      "name": {
+        "en": "Storyteller",
+        "tr": "Hikâye Anlatıcısı"
+      },
+      "description": {
+        "en": "Answered 80% of the Greek Mythology quiz correctly.",
+        "tr": "Soruların %80 kadarını doğru cevapladın."
+      },
+      "icon": "🏺",
+      "unlock": {
+        "type": "correctShare",
+        "min": 0.8
+      }
+    }
+  ],
+  "titles": [
+    {
+      "slug": "myths-oracle",
+      "status": "pending",
+      "name": {
+        "en": "Oracle",
+        "tr": "Kâhin"
+      },
+      "description": {
+        "en": "Every Expert question answered correctly.",
+        "tr": "Tüm Uzman soruları doğru cevapladın."
+      },
+      "icon": "🔮",
+      "unlock": {
+        "type": "allCorrect",
+        "difficulty": "expert"
+      }
+    },
+    {
+      "slug": "myths-hero",
+      "status": "pending",
+      "name": {
+        "en": "Young Hero",
+        "tr": "Genç Kahraman"
+      },
+      "description": {
+        "en": "Half of the quiz answered correctly.",
+        "tr": "Soruların yarısını doğru cevapladın."
+      },
+      "icon": "⚔️",
+      "unlock": {
+        "type": "correctShare",
+        "min": 0.5
+      }
+    }
+  ]
+}
