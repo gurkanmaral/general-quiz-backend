@@ -22,6 +22,23 @@ function toHeaders(source: IncomingHttpHeaders): Headers {
   return headers;
 }
 
+/**
+ * Whether a socket request may connect. Browsers always send the page's Origin, so only the web app
+ * gets in with its cookie. React Native sends the API's own address as Origin, so an Origin equal
+ * to the requested Host is fine too: another site's page can't send that.
+ */
+function originAllowed(origin: string | undefined, host: string | undefined, trusted: readonly string[]): boolean {
+  if (!origin || trusted.includes(origin)) return true;
+  if (!host) return false;
+  try {
+    const from = new URL(origin);
+    // Parsing Host with the Origin's scheme drops default ports on both sides (:443, :80).
+    return from.host === new URL(`${from.protocol}//${host}`).host;
+  } catch {
+    return false;
+  }
+}
+
 /** The player's Better Auth session (cookie, or `auth.token` as a bearer token for native clients). */
 export function socketAuth(app: App) {
   return async (socket: Socket, next: (error?: Error) => void) => {
@@ -47,11 +64,7 @@ export function attachRealtime(httpServer: HttpServer, app: App, options: Realti
   const io = new Server(httpServer, {
     path: SOCKET_PATH,
     serveClient: false,
-    // Browsers always send Origin on socket requests: only the web app may connect with its cookie.
-    allowRequest: (req, callback) => {
-      const origin = req.headers.origin;
-      callback(null, !origin || options.trustedOrigins.includes(origin));
-    },
+    allowRequest: (req, callback) => callback(null, originAllowed(req.headers.origin, req.headers.host, options.trustedOrigins)),
   });
 
   const notifications = io.of(NOTIFICATIONS_NAMESPACE);
