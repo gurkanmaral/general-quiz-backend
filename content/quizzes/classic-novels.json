@@ -1,0 +1,809 @@
+{
+  "slug": "classic-novels",
+  "status": "pending",
+  "kind": "quiz",
+  "category": "Books",
+  "theme": "violet",
+  "title": {
+    "en": "Classic Novels"
+  },
+  "description": {
+    "en": "The stories that shaped literature."
+  },
+  "expertShare": 0.3,
+  "questions": [
+    {
+      "slug": "books-pride-prejudice",
+      "status": "pending",
+      "difficulty": "standard",
+      "eyebrow": {
+        "en": "A truth universally acknowledged"
+      },
+      "text": {
+        "en": "Who wrote Pride and Prejudice?"
+      },
+      "options": [
+        {
+          "en": "Charlotte Brontë"
+        },
+        {
+          "en": "Jane Austen"
+        },
+        {
+          "en": "George Eliot"
+        },
+        {
+          "en": "Mary Shelley"
+        }
+      ],
+      "correctIndex": 1,
+      "answerTitle": {
+        "en": "Jane Austen."
+      },
+      "summary": {
+        "en": "Published in 1813, the story of Elizabeth Bennet and Mr Darcy has sold millions of copies and been adapted again and again."
+      },
+      "facts": [
+        {
+          "label": {
+            "en": "Published"
+          },
+          "value": {
+            "en": "1813"
+          },
+          "detail": {
+            "en": "Anonymously, \"by the author of Sense and Sensibility\"."
+          }
+        },
+        {
+          "label": {
+            "en": "Heroine"
+          },
+          "value": {
+            "en": "Elizabeth Bennet"
+          },
+          "detail": {
+            "en": "The second of five sisters."
+          }
+        }
+      ],
+      "source": {
+        "label": {
+          "en": "Wikipedia — Pride and Prejudice"
+        },
+        "url": "https://en.wikipedia.org/wiki/Pride_and_Prejudice"
+      }
+    },
+    {
+      "slug": "books-1984",
+      "status": "pending",
+      "difficulty": "standard",
+      "eyebrow": {
+        "en": "Big Brother is watching"
+      },
+      "text": {
+        "en": "Who wrote Nineteen Eighty-Four?"
+      },
+      "options": [
+        {
+          "en": "Aldous Huxley"
+        },
+        {
+          "en": "Ray Bradbury"
+        },
+        {
+          "en": "George Orwell"
+        },
+        {
+          "en": "H. G. Wells"
+        }
+      ],
+      "correctIndex": 2,
+      "answerTitle": {
+        "en": "George Orwell."
+      },
+      "summary": {
+        "en": "Published in 1949, the novel gave us \"Big Brother\", \"thoughtcrime\" and \"doublethink\". Orwell was the pen name of Eric Arthur Blair."
+      },
+      "facts": [
+        {
+          "label": {
+            "en": "Published"
+          },
+          "value": {
+            "en": "1949"
+          },
+          "detail": {
+            "en": "A year before Orwell died."
+          }
+        },
+        {
+          "label": {
+            "en": "Real name"
+          },
+          "value": {
+            "en": "Eric Blair"
+          },
+          "detail": {
+            "en": "Orwell was a pen name."
+          }
+        }
+      ],
+      "source": {
+        "label": {
+          "en": "Wikipedia — Nineteen Eighty-Four"
+        },
+        "url": "https://en.wikipedia.org/wiki/Nineteen_Eighty-Four"
+      }
+    },
+    {
+      "slug": "books-frankenstein",
+      "status": "pending",
+      "difficulty": "standard",
+      "eyebrow": {
+        "en": "It's alive"
+      },
+      "text": {
+        "en": "Who wrote Frankenstein?"
+      },
+      "options": [
+        {
+          "en": "Bram Stoker"
+        },
+        {
+          "en": "Mary Shelley"
+        },
+        {
+          "en": "Emily Brontë"
+        },
+        {
+          "en": "Edgar Allan Poe"
+        }
+      ],
+      "correctIndex": 1,
+      "answerTitle": {
+        "en": "Mary Shelley."
+      },
+      "summary": {
+        "en": "Mary Shelley began the story at 18, during a ghost-story contest with Lord Byron near Lake Geneva. It is often called the first science-fiction novel."
+      },
+      "facts": [
+        {
+          "label": {
+            "en": "Published"
+          },
+          "value": {
+            "en": "1818"
+          },
+          "detail": {
+            "en": "Anonymously, in London."
+          }
+        },
+        {
+          "label": {
+            "en": "Age"
+          },
+          "value": {
+            "en": "18"
+          },
+          "detail": {
+            "en": "When she started writing it."
+          }
+        }
+      ],
+      "source": {
+        "label": {
+          "en": "Wikipedia — Frankenstein"
+        },
+        "url": "https://en.wikipedia.org/wiki/Frankenstein"
+      }
+    },
+    {
+      "slug": "books-don-quixote",
+      "status": "pending",
+      "difficulty": "standard",
+      "eyebrow": {
+        "en": "Tilting at windmills"
+      },
+      "text": {
+        "en": "In which language was Don Quixote originally written?"
+      },
+      "options": [
+        {
+          "en": "Italian"
+        },
+        {
+          "en": "Portuguese"
+        },
+        {
+          "en": "Spanish"
+        },
+        {
+          "en": "French"
+        }
+      ],
+      "correctIndex": 2,
+      "answerTitle": {
+        "en": "Spanish."
+      },
+      "summary": {
+        "en": "Miguel de Cervantes published Don Quixote in two parts, in 1605 and 1615. It is often called the first modern novel."
+      },
+      "facts": [
+        {
+          "label": {
+            "en": "Author"
+          },
+          "value": {
+            "en": "Miguel de Cervantes"
+          },
+          "detail": {
+            "en": "Spain's most famous writer."
+          }
+        },
+        {
+          "label": {
+            "en": "Published"
+          },
+          "value": {
+            "en": "1605 & 1615"
+          },
+          "detail": {
+            "en": "In two parts."
+          }
+        }
+      ],
+      "source": {
+        "label": {
+          "en": "Wikipedia — Don Quixote"
+        },
+        "url": "https://en.wikipedia.org/wiki/Don_Quixote"
+      }
+    },
+    {
+      "slug": "books-sherlock-address",
+      "status": "pending",
+      "difficulty": "standard",
+      "eyebrow": {
+        "en": "The detective's door"
+      },
+      "text": {
+        "en": "At what address does Sherlock Holmes live?"
+      },
+      "options": [
+        {
+          "en": "10 Downing Street"
+        },
+        {
+          "en": "221B Baker Street"
+        },
+        {
+          "en": "32 Windsor Gardens"
+        },
+        {
+          "en": "12 Grimmauld Place"
+        }
+      ],
+      "correctIndex": 1,
+      "answerTitle": {
+        "en": "221B Baker Street."
+      },
+      "summary": {
+        "en": "Arthur Conan Doyle put Holmes and Dr Watson at 221B Baker Street in London. When the books were written, the address didn't really exist."
+      },
+      "facts": [
+        {
+          "label": {
+            "en": "City"
+          },
+          "value": {
+            "en": "London"
+          },
+          "detail": {
+            "en": "Marylebone."
+          }
+        },
+        {
+          "label": {
+            "en": "First story"
+          },
+          "value": {
+            "en": "1887"
+          },
+          "detail": {
+            "en": "A Study in Scarlet."
+          }
+        }
+      ],
+      "source": {
+        "label": {
+          "en": "Wikipedia — 221B Baker Street"
+        },
+        "url": "https://en.wikipedia.org/wiki/221B_Baker_Street"
+      }
+    },
+    {
+      "slug": "books-mockingbird",
+      "status": "pending",
+      "difficulty": "standard",
+      "eyebrow": {
+        "en": "Scout and Atticus"
+      },
+      "text": {
+        "en": "Who wrote To Kill a Mockingbird?"
+      },
+      "options": [
+        {
+          "en": "Harper Lee"
+        },
+        {
+          "en": "Truman Capote"
+        },
+        {
+          "en": "John Steinbeck"
+        },
+        {
+          "en": "Toni Morrison"
+        }
+      ],
+      "correctIndex": 0,
+      "answerTitle": {
+        "en": "Harper Lee."
+      },
+      "summary": {
+        "en": "Published in 1960 and set in 1930s Alabama, the novel won the Pulitzer Prize. Truman Capote was Lee's childhood friend and inspired the character Dill."
+      },
+      "facts": [
+        {
+          "label": {
+            "en": "Published"
+          },
+          "value": {
+            "en": "1960"
+          },
+          "detail": {
+            "en": "Lee's first novel."
+          }
+        },
+        {
+          "label": {
+            "en": "Pulitzer"
+          },
+          "value": {
+            "en": "1961"
+          },
+          "detail": {
+            "en": "For fiction."
+          }
+        }
+      ],
+      "source": {
+        "label": {
+          "en": "Wikipedia — To Kill a Mockingbird"
+        },
+        "url": "https://en.wikipedia.org/wiki/To_Kill_a_Mockingbird"
+      }
+    },
+    {
+      "slug": "books-war-and-peace",
+      "status": "pending",
+      "difficulty": "standard",
+      "eyebrow": {
+        "en": "A long read"
+      },
+      "text": {
+        "en": "Who wrote War and Peace?"
+      },
+      "options": [
+        {
+          "en": "Fyodor Dostoevsky"
+        },
+        {
+          "en": "Anton Chekhov"
+        },
+        {
+          "en": "Leo Tolstoy"
+        },
+        {
+          "en": "Alexander Pushkin"
+        }
+      ],
+      "correctIndex": 2,
+      "answerTitle": {
+        "en": "Leo Tolstoy."
+      },
+      "summary": {
+        "en": "Set during Napoleon's invasion of Russia, War and Peace follows five aristocratic families and runs to well over 1,000 pages."
+      },
+      "facts": [
+        {
+          "label": {
+            "en": "Published"
+          },
+          "value": {
+            "en": "1869"
+          },
+          "detail": {
+            "en": "As a complete book."
+          }
+        },
+        {
+          "label": {
+            "en": "Setting"
+          },
+          "value": {
+            "en": "1805–1820"
+          },
+          "detail": {
+            "en": "The Napoleonic era."
+          }
+        }
+      ],
+      "source": {
+        "label": {
+          "en": "Wikipedia — War and Peace"
+        },
+        "url": "https://en.wikipedia.org/wiki/War_and_Peace"
+      }
+    },
+    {
+      "slug": "books-gatsby-narrator",
+      "status": "pending",
+      "difficulty": "standard",
+      "eyebrow": {
+        "en": "Old sport"
+      },
+      "text": {
+        "en": "Who narrates The Great Gatsby?"
+      },
+      "options": [
+        {
+          "en": "Jay Gatsby"
+        },
+        {
+          "en": "Nick Carraway"
+        },
+        {
+          "en": "Tom Buchanan"
+        },
+        {
+          "en": "Daisy Buchanan"
+        }
+      ],
+      "correctIndex": 1,
+      "answerTitle": {
+        "en": "Nick Carraway."
+      },
+      "summary": {
+        "en": "F. Scott Fitzgerald tells the story through Nick, Gatsby's neighbour on Long Island and Daisy's cousin."
+      },
+      "facts": [
+        {
+          "label": {
+            "en": "Published"
+          },
+          "value": {
+            "en": "1925"
+          },
+          "detail": {
+            "en": "The Jazz Age."
+          }
+        },
+        {
+          "label": {
+            "en": "Author"
+          },
+          "value": {
+            "en": "F. Scott Fitzgerald"
+          },
+          "detail": {
+            "en": "American novelist."
+          }
+        }
+      ],
+      "source": {
+        "label": {
+          "en": "Wikipedia — The Great Gatsby"
+        },
+        "url": "https://en.wikipedia.org/wiki/The_Great_Gatsby"
+      }
+    },
+    {
+      "slug": "books-dracula-whitby",
+      "status": "pending",
+      "difficulty": "expert",
+      "eyebrow": {
+        "en": "A ship runs aground"
+      },
+      "text": {
+        "en": "In Dracula, at which English town does the Count first come ashore?"
+      },
+      "options": [
+        {
+          "en": "Dover"
+        },
+        {
+          "en": "Whitby"
+        },
+        {
+          "en": "Brighton"
+        },
+        {
+          "en": "Liverpool"
+        }
+      ],
+      "correctIndex": 1,
+      "answerTitle": {
+        "en": "Whitby."
+      },
+      "summary": {
+        "en": "The ship Demeter runs aground at Whitby in a storm, and a large dog leaps ashore. Bram Stoker stayed in Whitby while working on the novel."
+      },
+      "facts": [
+        {
+          "label": {
+            "en": "Published"
+          },
+          "value": {
+            "en": "1897"
+          },
+          "detail": {
+            "en": "By Bram Stoker."
+          }
+        },
+        {
+          "label": {
+            "en": "Ship"
+          },
+          "value": {
+            "en": "Demeter"
+          },
+          "detail": {
+            "en": "From Varna."
+          }
+        }
+      ],
+      "source": {
+        "label": {
+          "en": "Wikipedia — Dracula"
+        },
+        "url": "https://en.wikipedia.org/wiki/Dracula"
+      }
+    },
+    {
+      "slug": "books-macondo",
+      "status": "pending",
+      "difficulty": "expert",
+      "eyebrow": {
+        "en": "Magical realism"
+      },
+      "text": {
+        "en": "What is the name of the town in One Hundred Years of Solitude?"
+      },
+      "options": [
+        {
+          "en": "Comala"
+        },
+        {
+          "en": "Macondo"
+        },
+        {
+          "en": "Yoknapatawpha"
+        },
+        {
+          "en": "Castle Rock"
+        }
+      ],
+      "correctIndex": 1,
+      "answerTitle": {
+        "en": "Macondo."
+      },
+      "summary": {
+        "en": "Gabriel García Márquez's town follows seven generations of the Buendía family. Comala is from Pedro Páramo, Yoknapatawpha is Faulkner's and Castle Rock is Stephen King's."
+      },
+      "facts": [
+        {
+          "label": {
+            "en": "Published"
+          },
+          "value": {
+            "en": "1967"
+          },
+          "detail": {
+            "en": "In Buenos Aires."
+          }
+        },
+        {
+          "label": {
+            "en": "Nobel"
+          },
+          "value": {
+            "en": "1982"
+          },
+          "detail": {
+            "en": "García Márquez won the Nobel Prize."
+          }
+        }
+      ],
+      "source": {
+        "label": {
+          "en": "Wikipedia — One Hundred Years of Solitude"
+        },
+        "url": "https://en.wikipedia.org/wiki/One_Hundred_Years_of_Solitude"
+      }
+    },
+    {
+      "slug": "books-raskolnikov",
+      "status": "pending",
+      "difficulty": "expert",
+      "eyebrow": {
+        "en": "Guilty conscience"
+      },
+      "text": {
+        "en": "Raskolnikov is the main character of which novel?"
+      },
+      "options": [
+        {
+          "en": "The Idiot"
+        },
+        {
+          "en": "Crime and Punishment"
+        },
+        {
+          "en": "The Brothers Karamazov"
+        },
+        {
+          "en": "Oblomov"
+        }
+      ],
+      "correctIndex": 1,
+      "answerTitle": {
+        "en": "Crime and Punishment."
+      },
+      "summary": {
+        "en": "Dostoevsky's 1866 novel follows a poor former student in St Petersburg who commits a murder and is tormented by guilt."
+      },
+      "facts": [
+        {
+          "label": {
+            "en": "Published"
+          },
+          "value": {
+            "en": "1866"
+          },
+          "detail": {
+            "en": "As a magazine serial."
+          }
+        },
+        {
+          "label": {
+            "en": "City"
+          },
+          "value": {
+            "en": "St Petersburg"
+          },
+          "detail": {
+            "en": "Where the story is set."
+          }
+        }
+      ],
+      "source": {
+        "label": {
+          "en": "Wikipedia — Crime and Punishment"
+        },
+        "url": "https://en.wikipedia.org/wiki/Crime_and_Punishment"
+      }
+    },
+    {
+      "slug": "books-bloomsday",
+      "status": "pending",
+      "difficulty": "expert",
+      "eyebrow": {
+        "en": "One day in Dublin"
+      },
+      "text": {
+        "en": "James Joyce's Ulysses takes place over a single day in 1904. Which date?"
+      },
+      "options": [
+        {
+          "en": "1 May"
+        },
+        {
+          "en": "16 June"
+        },
+        {
+          "en": "31 October"
+        },
+        {
+          "en": "25 December"
+        }
+      ],
+      "correctIndex": 1,
+      "answerTitle": {
+        "en": "16 June 1904."
+      },
+      "summary": {
+        "en": "The date is celebrated every year as Bloomsday, after the hero Leopold Bloom. Fans dress in Edwardian clothes and retrace his walk around Dublin."
+      },
+      "facts": [
+        {
+          "label": {
+            "en": "Published"
+          },
+          "value": {
+            "en": "1922"
+          },
+          "detail": {
+            "en": "In Paris."
+          }
+        },
+        {
+          "label": {
+            "en": "Celebration"
+          },
+          "value": {
+            "en": "Bloomsday"
+          },
+          "detail": {
+            "en": "Every 16 June."
+          }
+        }
+      ],
+      "source": {
+        "label": {
+          "en": "Wikipedia — Bloomsday"
+        },
+        "url": "https://en.wikipedia.org/wiki/Bloomsday"
+      }
+    }
+  ],
+  "badges": [
+    {
+      "slug": "books-bookworm",
+      "status": "pending",
+      "name": {
+        "en": "Bookworm"
+      },
+      "description": {
+        "en": "Answered 80% of the Classic Novels quiz correctly."
+      },
+      "icon": "📚",
+      "unlock": {
+        "type": "correctShare",
+        "min": 0.8
+      }
+    }
+  ],
+  "titles": [
+    {
+      "slug": "books-librarian",
+      "status": "pending",
+      "name": {
+        "en": "Head Librarian"
+      },
+      "description": {
+        "en": "Every Expert question answered correctly."
+      },
+      "icon": "🧐",
+      "unlock": {
+        "type": "allCorrect",
+        "difficulty": "expert"
+      }
+    },
+    {
+      "slug": "books-reader",
+      "status": "pending",
+      "name": {
+        "en": "Avid Reader"
+      },
+      "description": {
+        "en": "Half of the quiz answered correctly."
+      },
+      "icon": "🔖",
+      "unlock": {
+        "type": "correctShare",
+        "min": 0.5
+      }
+    }
+  ]
+}

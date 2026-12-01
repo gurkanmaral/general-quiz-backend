@@ -11,5 +11,76 @@
       "largest-desert"
     ]
   },
-  "entries": []
+  "entries": [
+    {
+      "dailyDate": "2026-11-29",
+      "question": "honey-never-spoils",
+      "status": "pending"
+    },
+    {
+      "dailyDate": "2026-11-30",
+      "question": "eiffel-tower-summer",
+      "status": "pending"
+    },
+    {
+      "dailyDate": "2026-12-01",
+      "question": "great-wall-from-moon",
+      "status": "pending"
+    },
+    {
+      "dailyDate": "2026-12-02",
+      "question": "venus-day-year",
+      "status": "pending"
+    },
+    {
+      "dailyDate": "2026-12-03",
+      "question": "mona-lisa-theft",
+      "status": "pending"
+    },
+    {
+      "dailyDate": "2026-12-04",
+      "question": "banana-berry",
+      "status": "pending"
+    },
+    {
+      "dailyDate": "2026-12-05",
+      "question": "cleopatra-moon-landing",
+      "status": "pending"
+    },
+    {
+      "dailyDate": "2026-12-06",
+      "question": "everest-height",
+      "status": "pending"
+    },
+    {
+      "dailyDate": "2026-12-07",
+      "question": "shortest-war",
+      "status": "pending"
+    },
+    {
+      "dailyDate": "2026-12-08",
+      "question": "koala-fingerprints",
+      "status": "pending"
+    },
+    {
+      "dailyDate": "2026-12-09",
+      "question": "agatha-christie-bestseller",
+      "status": "pending"
+    },
+    {
+      "dailyDate": "2026-12-10",
+      "question": "first-best-picture",
+      "status": "pending"
+    },
+    {
+      "dailyDate": "2026-12-11",
+      "question": "oldest-instrument",
+      "status": "pending"
+    },
+    {
+      "dailyDate": "2026-12-12",
+      "question": "qr-code-origin",
+      "status": "pending"
+    }
+  ]
 }

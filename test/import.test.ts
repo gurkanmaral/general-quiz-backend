@@ -1,4 +1,4 @@
-import { cp, mkdtemp, readFile, rm, writeFile } from 'node:fs/promises';
+import { cp, mkdtemp, readdir, readFile, rm, writeFile } from 'node:fs/promises';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import { asc, eq } from 'drizzle-orm';
@@ -24,7 +24,33 @@ beforeEach(async () => {
   await truncateAll(db);
   dir = await mkdtemp(join(tmpdir(), 'kno-content-'));
   await cp(REPO_CONTENT, dir, { recursive: true });
+  await dropPending(dir);
 });
+
+/**
+ * Starts every test from the published content only, so a content batch awaiting review in the repo
+ * doesn't change the pending lists these tests expect.
+ */
+async function dropPending(root: string) {
+  const isPublished = (item: { status: string }) => item.status === 'published';
+  const quizDir = join(root, 'quizzes');
+  for (const name of await readdir(quizDir)) {
+    const path = join(quizDir, name);
+    const file = JSON.parse(await readFile(path, 'utf8'));
+    if (!isPublished(file)) {
+      await rm(path);
+      continue;
+    }
+    file.questions = file.questions.filter(isPublished);
+    if (file.badges) file.badges = file.badges.filter(isPublished);
+    if (file.titles) file.titles = file.titles.filter(isPublished);
+    await writeFile(path, JSON.stringify(file));
+  }
+  const schedulePath = join(root, 'daily/schedule.json');
+  const schedule = JSON.parse(await readFile(schedulePath, 'utf8'));
+  schedule.entries = schedule.entries.filter(isPublished);
+  await writeFile(schedulePath, JSON.stringify(schedule));
+}
 afterEach(() => rm(dir, { recursive: true, force: true }));
 afterAll(() => database.close());
 

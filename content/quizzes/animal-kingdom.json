@@ -1,0 +1,809 @@
+{
+  "slug": "animal-kingdom",
+  "status": "pending",
+  "kind": "quiz",
+  "category": "Science",
+  "theme": "emerald",
+  "title": {
+    "en": "The Animal Kingdom"
+  },
+  "description": {
+    "en": "Record-breakers and oddballs of the natural world."
+  },
+  "expertShare": 0.3,
+  "questions": [
+    {
+      "slug": "animals-fastest-land",
+      "status": "pending",
+      "difficulty": "standard",
+      "eyebrow": {
+        "en": "Built for speed"
+      },
+      "text": {
+        "en": "What is the fastest land animal?"
+      },
+      "options": [
+        {
+          "en": "Lion"
+        },
+        {
+          "en": "Pronghorn"
+        },
+        {
+          "en": "Cheetah"
+        },
+        {
+          "en": "Greyhound"
+        }
+      ],
+      "correctIndex": 2,
+      "answerTitle": {
+        "en": "The cheetah."
+      },
+      "summary": {
+        "en": "Cheetahs can reach about 100 km/h in short bursts, accelerating faster than most sports cars. They can only keep it up for a few hundred metres."
+      },
+      "facts": [
+        {
+          "label": {
+            "en": "Top speed"
+          },
+          "value": {
+            "en": "≈ 100 km/h"
+          },
+          "detail": {
+            "en": "In short sprints."
+          }
+        },
+        {
+          "label": {
+            "en": "Sprint"
+          },
+          "value": {
+            "en": "A few hundred m"
+          },
+          "detail": {
+            "en": "Then it must rest."
+          }
+        }
+      ],
+      "source": {
+        "label": {
+          "en": "Wikipedia — Cheetah"
+        },
+        "url": "https://en.wikipedia.org/wiki/Cheetah"
+      }
+    },
+    {
+      "slug": "animals-largest-ever",
+      "status": "pending",
+      "difficulty": "standard",
+      "eyebrow": {
+        "en": "Giant of the ocean"
+      },
+      "text": {
+        "en": "What is the largest animal known to have ever lived?"
+      },
+      "options": [
+        {
+          "en": "African elephant"
+        },
+        {
+          "en": "Blue whale"
+        },
+        {
+          "en": "Argentinosaurus"
+        },
+        {
+          "en": "Whale shark"
+        }
+      ],
+      "correctIndex": 1,
+      "answerTitle": {
+        "en": "The blue whale."
+      },
+      "summary": {
+        "en": "Blue whales can grow to about 30 metres long. Their hearts alone are the size of a small car, and their calls can travel hundreds of kilometres underwater."
+      },
+      "facts": [
+        {
+          "label": {
+            "en": "Length"
+          },
+          "value": {
+            "en": "Up to ≈ 30 m"
+          },
+          "detail": {
+            "en": "Longer than a basketball court."
+          }
+        },
+        {
+          "label": {
+            "en": "Food"
+          },
+          "value": {
+            "en": "Krill"
+          },
+          "detail": {
+            "en": "Several tonnes a day."
+          }
+        }
+      ],
+      "source": {
+        "label": {
+          "en": "Wikipedia — Blue whale"
+        },
+        "url": "https://en.wikipedia.org/wiki/Blue_whale"
+      }
+    },
+    {
+      "slug": "animals-octopus-hearts",
+      "status": "pending",
+      "difficulty": "standard",
+      "eyebrow": {
+        "en": "Blue blood"
+      },
+      "text": {
+        "en": "How many hearts does an octopus have?"
+      },
+      "options": [
+        {
+          "en": "1"
+        },
+        {
+          "en": "2"
+        },
+        {
+          "en": "3"
+        },
+        {
+          "en": "4"
+        }
+      ],
+      "correctIndex": 2,
+      "answerTitle": {
+        "en": "Three hearts."
+      },
+      "summary": {
+        "en": "Two hearts pump blood through the gills, and the third pumps it around the body. Their blood is blue because it uses copper, not iron, to carry oxygen."
+      },
+      "facts": [
+        {
+          "label": {
+            "en": "Hearts"
+          },
+          "value": {
+            "en": "3"
+          },
+          "detail": {
+            "en": "Two for the gills, one for the body."
+          }
+        },
+        {
+          "label": {
+            "en": "Blood"
+          },
+          "value": {
+            "en": "Blue"
+          },
+          "detail": {
+            "en": "Copper-based hemocyanin."
+          }
+        }
+      ],
+      "source": {
+        "label": {
+          "en": "Wikipedia — Octopus"
+        },
+        "url": "https://en.wikipedia.org/wiki/Octopus"
+      }
+    },
+    {
+      "slug": "animals-panda-diet",
+      "status": "pending",
+      "difficulty": "standard",
+      "eyebrow": {
+        "en": "Black and white"
+      },
+      "text": {
+        "en": "What makes up almost all of a giant panda's diet?"
+      },
+      "options": [
+        {
+          "en": "Fish"
+        },
+        {
+          "en": "Bamboo"
+        },
+        {
+          "en": "Fruit"
+        },
+        {
+          "en": "Insects"
+        }
+      ],
+      "correctIndex": 1,
+      "answerTitle": {
+        "en": "Bamboo."
+      },
+      "summary": {
+        "en": "Bamboo makes up about 99% of what a giant panda eats. Because it is so low in nutrients, a panda spends up to 14 hours a day eating."
+      },
+      "facts": [
+        {
+          "label": {
+            "en": "Bamboo"
+          },
+          "value": {
+            "en": "≈ 99%"
+          },
+          "detail": {
+            "en": "Of the diet."
+          }
+        },
+        {
+          "label": {
+            "en": "Eating"
+          },
+          "value": {
+            "en": "Up to 14 h"
+          },
+          "detail": {
+            "en": "A day."
+          }
+        }
+      ],
+      "source": {
+        "label": {
+          "en": "Wikipedia — Giant panda"
+        },
+        "url": "https://en.wikipedia.org/wiki/Giant_panda"
+      }
+    },
+    {
+      "slug": "animals-bats-fly",
+      "status": "pending",
+      "difficulty": "standard",
+      "eyebrow": {
+        "en": "Night flyers"
+      },
+      "text": {
+        "en": "Which are the only mammals capable of true, flapping flight?"
+      },
+      "options": [
+        {
+          "en": "Flying squirrels"
+        },
+        {
+          "en": "Bats"
+        },
+        {
+          "en": "Sugar gliders"
+        },
+        {
+          "en": "Colugos"
+        }
+      ],
+      "correctIndex": 1,
+      "answerTitle": {
+        "en": "Bats."
+      },
+      "summary": {
+        "en": "Flying squirrels, sugar gliders and colugos can only glide. Bats flap wings made of skin stretched over long finger bones. There are more than 1,400 species."
+      },
+      "facts": [
+        {
+          "label": {
+            "en": "Species"
+          },
+          "value": {
+            "en": "1,400+"
+          },
+          "detail": {
+            "en": "About a fifth of all mammals."
+          }
+        },
+        {
+          "label": {
+            "en": "Wings"
+          },
+          "value": {
+            "en": "Skin over fingers"
+          },
+          "detail": {
+            "en": "Like a webbed hand."
+          }
+        }
+      ],
+      "source": {
+        "label": {
+          "en": "Wikipedia — Bat"
+        },
+        "url": "https://en.wikipedia.org/wiki/Bat"
+      }
+    },
+    {
+      "slug": "animals-spider-legs",
+      "status": "pending",
+      "difficulty": "standard",
+      "eyebrow": {
+        "en": "Eight of them"
+      },
+      "text": {
+        "en": "How many legs does a spider have?"
+      },
+      "options": [
+        {
+          "en": "6"
+        },
+        {
+          "en": "8"
+        },
+        {
+          "en": "10"
+        },
+        {
+          "en": "12"
+        }
+      ],
+      "correctIndex": 1,
+      "answerTitle": {
+        "en": "Eight legs."
+      },
+      "summary": {
+        "en": "Spiders are arachnids, not insects. Insects have six legs; arachnids, which include scorpions and ticks, have eight."
+      },
+      "facts": [
+        {
+          "label": {
+            "en": "Group"
+          },
+          "value": {
+            "en": "Arachnids"
+          },
+          "detail": {
+            "en": "With scorpions, ticks and mites."
+          }
+        },
+        {
+          "label": {
+            "en": "Insects"
+          },
+          "value": {
+            "en": "6 legs"
+          },
+          "detail": {
+            "en": "The difference."
+          }
+        }
+      ],
+      "source": {
+        "label": {
+          "en": "Wikipedia — Spider"
+        },
+        "url": "https://en.wikipedia.org/wiki/Spider"
+      }
+    },
+    {
+      "slug": "animals-tallest",
+      "status": "pending",
+      "difficulty": "standard",
+      "eyebrow": {
+        "en": "Head and shoulders"
+      },
+      "text": {
+        "en": "What is the tallest living animal?"
+      },
+      "options": [
+        {
+          "en": "African elephant"
+        },
+        {
+          "en": "Giraffe"
+        },
+        {
+          "en": "Ostrich"
+        },
+        {
+          "en": "Moose"
+        }
+      ],
+      "correctIndex": 1,
+      "answerTitle": {
+        "en": "The giraffe."
+      },
+      "summary": {
+        "en": "Giraffes can be over 5 metres tall. Despite their long necks, they have the same number of neck bones as humans: seven."
+      },
+      "facts": [
+        {
+          "label": {
+            "en": "Height"
+          },
+          "value": {
+            "en": "Up to ≈ 5.5 m"
+          },
+          "detail": {
+            "en": "Males are taller."
+          }
+        },
+        {
+          "label": {
+            "en": "Neck bones"
+          },
+          "value": {
+            "en": "7"
+          },
+          "detail": {
+            "en": "The same as yours."
+          }
+        }
+      ],
+      "source": {
+        "label": {
+          "en": "Wikipedia — Giraffe"
+        },
+        "url": "https://en.wikipedia.org/wiki/Giraffe"
+      }
+    },
+    {
+      "slug": "animals-crows-group",
+      "status": "pending",
+      "difficulty": "standard",
+      "eyebrow": {
+        "en": "Collective nouns"
+      },
+      "text": {
+        "en": "What is a group of crows called?"
+      },
+      "options": [
+        {
+          "en": "A parliament"
+        },
+        {
+          "en": "A murder"
+        },
+        {
+          "en": "A pride"
+        },
+        {
+          "en": "A pod"
+        }
+      ],
+      "correctIndex": 1,
+      "answerTitle": {
+        "en": "A murder of crows."
+      },
+      "summary": {
+        "en": "The name dates from the 15th century. A parliament is a group of owls, a pride is lions and a pod is whales or dolphins."
+      },
+      "facts": [
+        {
+          "label": {
+            "en": "Owls"
+          },
+          "value": {
+            "en": "Parliament"
+          },
+          "detail": {
+            "en": "A group of owls."
+          }
+        },
+        {
+          "label": {
+            "en": "Lions"
+          },
+          "value": {
+            "en": "Pride"
+          },
+          "detail": {
+            "en": "A group of lions."
+          }
+        }
+      ],
+      "source": {
+        "label": {
+          "en": "Wikipedia — List of animal names"
+        },
+        "url": "https://en.wikipedia.org/wiki/List_of_animal_names"
+      }
+    },
+    {
+      "slug": "animals-platypus",
+      "status": "pending",
+      "difficulty": "expert",
+      "eyebrow": {
+        "en": "Odd one out"
+      },
+      "text": {
+        "en": "Which of these mammals lays eggs?"
+      },
+      "options": [
+        {
+          "en": "Pangolin"
+        },
+        {
+          "en": "Armadillo"
+        },
+        {
+          "en": "Platypus"
+        },
+        {
+          "en": "Sloth"
+        }
+      ],
+      "correctIndex": 2,
+      "answerTitle": {
+        "en": "The platypus."
+      },
+      "summary": {
+        "en": "The platypus is a monotreme, one of only a few mammals that lay eggs; the echidnas are the others. It also has a duck-like bill and males have venomous spurs."
+      },
+      "facts": [
+        {
+          "label": {
+            "en": "Group"
+          },
+          "value": {
+            "en": "Monotremes"
+          },
+          "detail": {
+            "en": "Egg-laying mammals."
+          }
+        },
+        {
+          "label": {
+            "en": "Home"
+          },
+          "value": {
+            "en": "Eastern Australia"
+          },
+          "detail": {
+            "en": "Rivers and streams."
+          }
+        }
+      ],
+      "source": {
+        "label": {
+          "en": "Wikipedia — Platypus"
+        },
+        "url": "https://en.wikipedia.org/wiki/Platypus"
+      }
+    },
+    {
+      "slug": "animals-tardigrade",
+      "status": "pending",
+      "difficulty": "expert",
+      "eyebrow": {
+        "en": "Tiny survivors"
+      },
+      "text": {
+        "en": "Which microscopic animals are nicknamed \"water bears\"?"
+      },
+      "options": [
+        {
+          "en": "Rotifers"
+        },
+        {
+          "en": "Tardigrades"
+        },
+        {
+          "en": "Copepods"
+        },
+        {
+          "en": "Nematodes"
+        }
+      ],
+      "correctIndex": 1,
+      "answerTitle": {
+        "en": "Tardigrades."
+      },
+      "summary": {
+        "en": "Tardigrades are less than a millimetre long and can survive extreme cold, heat, radiation and drying out. In 2007 some even survived exposure to open space."
+      },
+      "facts": [
+        {
+          "label": {
+            "en": "Size"
+          },
+          "value": {
+            "en": "< 1 mm"
+          },
+          "detail": {
+            "en": "Usually about 0.5 mm."
+          }
+        },
+        {
+          "label": {
+            "en": "Space"
+          },
+          "value": {
+            "en": "2007"
+          },
+          "detail": {
+            "en": "Survived on the FOTON-M3 mission."
+          }
+        }
+      ],
+      "source": {
+        "label": {
+          "en": "Wikipedia — Tardigrade"
+        },
+        "url": "https://en.wikipedia.org/wiki/Tardigrade"
+      }
+    },
+    {
+      "slug": "animals-axolotl",
+      "status": "pending",
+      "difficulty": "expert",
+      "eyebrow": {
+        "en": "The walking fish"
+      },
+      "text": {
+        "en": "In which country does the axolotl live in the wild?"
+      },
+      "options": [
+        {
+          "en": "Brazil"
+        },
+        {
+          "en": "Japan"
+        },
+        {
+          "en": "Mexico"
+        },
+        {
+          "en": "Australia"
+        }
+      ],
+      "correctIndex": 2,
+      "answerTitle": {
+        "en": "Mexico."
+      },
+      "summary": {
+        "en": "The axolotl is a salamander that keeps its juvenile features all its life. Wild axolotls survive only in the canals of Xochimilco near Mexico City and are critically endangered."
+      },
+      "facts": [
+        {
+          "label": {
+            "en": "Home"
+          },
+          "value": {
+            "en": "Xochimilco"
+          },
+          "detail": {
+            "en": "Near Mexico City."
+          }
+        },
+        {
+          "label": {
+            "en": "Superpower"
+          },
+          "value": {
+            "en": "Regeneration"
+          },
+          "detail": {
+            "en": "It can regrow limbs."
+          }
+        }
+      ],
+      "source": {
+        "label": {
+          "en": "Wikipedia — Axolotl"
+        },
+        "url": "https://en.wikipedia.org/wiki/Axolotl"
+      }
+    },
+    {
+      "slug": "animals-greenland-shark",
+      "status": "pending",
+      "difficulty": "expert",
+      "eyebrow": {
+        "en": "Old timer"
+      },
+      "text": {
+        "en": "Scientists estimate the Greenland shark can live for roughly how long?"
+      },
+      "options": [
+        {
+          "en": "About 50 years"
+        },
+        {
+          "en": "About 100 years"
+        },
+        {
+          "en": "About 400 years"
+        },
+        {
+          "en": "About 1,000 years"
+        }
+      ],
+      "correctIndex": 2,
+      "answerTitle": {
+        "en": "Possibly around 400 years."
+      },
+      "summary": {
+        "en": "A 2016 study dated Greenland sharks using their eye lenses. The oldest was estimated at 272 to 512 years, making it the longest-lived vertebrate known."
+      },
+      "facts": [
+        {
+          "label": {
+            "en": "Study"
+          },
+          "value": {
+            "en": "2016"
+          },
+          "detail": {
+            "en": "Dated using eye lenses."
+          }
+        },
+        {
+          "label": {
+            "en": "Growth"
+          },
+          "value": {
+            "en": "≈ 1 cm a year"
+          },
+          "detail": {
+            "en": "Very slow."
+          }
+        }
+      ],
+      "source": {
+        "label": {
+          "en": "Wikipedia — Greenland shark"
+        },
+        "url": "https://en.wikipedia.org/wiki/Greenland_shark"
+      }
+    }
+  ],
+  "badges": [
+    {
+      "slug": "animals-naturalist",
+      "status": "pending",
+      "name": {
+        "en": "Naturalist"
+      },
+      "description": {
+        "en": "Answered 80% of The Animal Kingdom quiz correctly."
+      },
+      "icon": "🌿",
+      "unlock": {
+        "type": "correctShare",
+        "min": 0.8
+      }
+    }
+  ],
+  "titles": [
+    {
+      "slug": "animals-zoologist",
+      "status": "pending",
+      "name": {
+        "en": "Zoologist"
+      },
+      "description": {
+        "en": "Every Expert question answered correctly."
+      },
+      "icon": "🦉",
+      "unlock": {
+        "type": "allCorrect",
+        "difficulty": "expert"
+      }
+    },
+    {
+      "slug": "animals-ranger",
+      "status": "pending",
+      "name": {
+        "en": "Park Ranger"
+      },
+      "description": {
+        "en": "Half of the quiz answered correctly."
+      },
+      "icon": "🐾",
+      "unlock": {
+        "type": "correctShare",
+        "min": 0.5
+      }
+    }
+  ]
+}

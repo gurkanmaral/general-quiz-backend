@@ -579,6 +579,902 @@
         },
         "url": "https://www.britannica.com/place/Antarctica"
       }
+    },
+    {
+      "slug": "honey-never-spoils",
+      "status": "pending",
+      "difficulty": "standard",
+      "eyebrow": {
+        "en": "From the pharaohs' tombs"
+      },
+      "text": {
+        "en": "Which food can stay edible for thousands of years when sealed?"
+      },
+      "options": [
+        {
+          "en": "Bread"
+        },
+        {
+          "en": "Cheese"
+        },
+        {
+          "en": "Honey"
+        },
+        {
+          "en": "Butter"
+        }
+      ],
+      "correctIndex": 2,
+      "answerTitle": {
+        "en": "Honey."
+      },
+      "summary": {
+        "en": "Honey is very low in water and slightly acidic, so bacteria can't grow in it. Archaeologists have found pots of honey thousands of years old in Egyptian tombs, still preserved."
+      },
+      "facts": [
+        {
+          "label": {
+            "en": "Water"
+          },
+          "value": {
+            "en": "≈ 17%"
+          },
+          "detail": {
+            "en": "Too little for microbes."
+          }
+        },
+        {
+          "label": {
+            "en": "Oldest finds"
+          },
+          "value": {
+            "en": "≈ 3,000 years"
+          },
+          "detail": {
+            "en": "In Egyptian tombs."
+          }
+        }
+      ],
+      "source": {
+        "label": {
+          "en": "Smithsonian — Honey's eternal shelf life"
+        },
+        "url": "https://www.smithsonianmag.com/science-nature/the-science-behind-honeys-eternal-shelf-life-1218690/"
+      },
+      "category": "Science",
+      "theme": "amber"
+    },
+    {
+      "slug": "eiffel-tower-summer",
+      "status": "pending",
+      "difficulty": "standard",
+      "eyebrow": {
+        "en": "A taller tower in July"
+      },
+      "text": {
+        "en": "Why is the Eiffel Tower slightly taller in summer?"
+      },
+      "options": [
+        {
+          "en": "It is repainted"
+        },
+        {
+          "en": "Its iron expands in the heat"
+        },
+        {
+          "en": "Its foundations rise"
+        },
+        {
+          "en": "Its antenna is extended"
+        }
+      ],
+      "correctIndex": 1,
+      "answerTitle": {
+        "en": "The iron expands in the heat."
+      },
+      "summary": {
+        "en": "Metal expands as it warms. On hot days the tower's 7,300 tonnes of iron grow enough to add several centimetres to its height, and the top leans slightly away from the sun."
+      },
+      "facts": [
+        {
+          "label": {
+            "en": "Built"
+          },
+          "value": {
+            "en": "1889"
+          },
+          "detail": {
+            "en": "For the World's Fair in Paris."
+          }
+        },
+        {
+          "label": {
+            "en": "Iron"
+          },
+          "value": {
+            "en": "≈ 7,300 t"
+          },
+          "detail": {
+            "en": "In the structure."
+          }
+        }
+      ],
+      "source": {
+        "label": {
+          "en": "Wikipedia — Eiffel Tower"
+        },
+        "url": "https://en.wikipedia.org/wiki/Eiffel_Tower"
+      },
+      "category": "World",
+      "theme": "blue"
+    },
+    {
+      "slug": "great-wall-from-moon",
+      "status": "pending",
+      "difficulty": "standard",
+      "eyebrow": {
+        "en": "A famous myth"
+      },
+      "text": {
+        "en": "Can you see the Great Wall of China from the Moon with the naked eye?"
+      },
+      "options": [
+        {
+          "en": "Yes, clearly"
+        },
+        {
+          "en": "Only at night"
+        },
+        {
+          "en": "No"
+        },
+        {
+          "en": "Only through clouds"
+        }
+      ],
+      "correctIndex": 2,
+      "answerTitle": {
+        "en": "No, you can't."
+      },
+      "summary": {
+        "en": "The wall is long but only a few metres wide, and the Moon is about 384,000 km away. Astronauts say it's hard to spot even from low Earth orbit."
+      },
+      "facts": [
+        {
+          "label": {
+            "en": "Moon"
+          },
+          "value": {
+            "en": "≈ 384,000 km"
+          },
+          "detail": {
+            "en": "Away from Earth."
+          }
+        },
+        {
+          "label": {
+            "en": "Width"
+          },
+          "value": {
+            "en": "A few metres"
+          },
+          "detail": {
+            "en": "Too narrow to see."
+          }
+        }
+      ],
+      "source": {
+        "label": {
+          "en": "Wikipedia — Great Wall of China"
+        },
+        "url": "https://en.wikipedia.org/wiki/Great_Wall_of_China"
+      },
+      "category": "History",
+      "theme": "amber"
+    },
+    {
+      "slug": "venus-day-year",
+      "status": "pending",
+      "difficulty": "standard",
+      "eyebrow": {
+        "en": "A slow spin"
+      },
+      "text": {
+        "en": "On Venus, which lasts longer?"
+      },
+      "options": [
+        {
+          "en": "A year"
+        },
+        {
+          "en": "A day"
+        },
+        {
+          "en": "They are exactly equal"
+        },
+        {
+          "en": "Venus has no days"
+        }
+      ],
+      "correctIndex": 1,
+      "answerTitle": {
+        "en": "A day."
+      },
+      "summary": {
+        "en": "Venus takes 243 Earth days to spin once, but only 225 Earth days to orbit the Sun. It also spins backwards compared with most planets."
+      },
+      "facts": [
+        {
+          "label": {
+            "en": "One spin"
+          },
+          "value": {
+            "en": "243 days"
+          },
+          "detail": {
+            "en": "In Earth days."
+          }
+        },
+        {
+          "label": {
+            "en": "One orbit"
+          },
+          "value": {
+            "en": "225 days"
+          },
+          "detail": {
+            "en": "In Earth days."
+          }
+        }
+      ],
+      "source": {
+        "label": {
+          "en": "NASA Science — Venus"
+        },
+        "url": "https://science.nasa.gov/venus/"
+      },
+      "category": "Science",
+      "theme": "blue"
+    },
+    {
+      "slug": "mona-lisa-theft",
+      "status": "pending",
+      "difficulty": "expert",
+      "eyebrow": {
+        "en": "Missing from the Louvre"
+      },
+      "text": {
+        "en": "In 1911 the Mona Lisa was stolen from the Louvre. Who took it?"
+      },
+      "options": [
+        {
+          "en": "Pablo Picasso"
+        },
+        {
+          "en": "Vincenzo Peruggia"
+        },
+        {
+          "en": "Guillaume Apollinaire"
+        },
+        {
+          "en": "Arsène Lupin"
+        }
+      ],
+      "correctIndex": 1,
+      "answerTitle": {
+        "en": "Vincenzo Peruggia, a Louvre worker."
+      },
+      "summary": {
+        "en": "Peruggia hid in the museum and walked out with the painting under his smock. Poet Guillaume Apollinaire was arrested and Picasso questioned. The painting turned up in Florence in 1913, and the theft made it world-famous."
+      },
+      "facts": [
+        {
+          "label": {
+            "en": "Stolen"
+          },
+          "value": {
+            "en": "August 1911"
+          },
+          "detail": {
+            "en": "From the Louvre, Paris."
+          }
+        },
+        {
+          "label": {
+            "en": "Found"
+          },
+          "value": {
+            "en": "December 1913"
+          },
+          "detail": {
+            "en": "In Florence."
+          }
+        }
+      ],
+      "source": {
+        "label": {
+          "en": "Wikipedia — Mona Lisa"
+        },
+        "url": "https://en.wikipedia.org/wiki/Mona_Lisa"
+      },
+      "category": "History",
+      "theme": "crimson"
+    },
+    {
+      "slug": "banana-berry",
+      "status": "pending",
+      "difficulty": "standard",
+      "eyebrow": {
+        "en": "Botany surprise"
+      },
+      "text": {
+        "en": "Botanically speaking, which of these is a berry?"
+      },
+      "options": [
+        {
+          "en": "Strawberry"
+        },
+        {
+          "en": "Raspberry"
+        },
+        {
+          "en": "Banana"
+        },
+        {
+          "en": "Cherry"
+        }
+      ],
+      "correctIndex": 2,
+      "answerTitle": {
+        "en": "The banana."
+      },
+      "summary": {
+        "en": "To a botanist, a berry is a fleshy fruit from a single flower's ovary, usually with several seeds. Bananas qualify. Strawberries and raspberries don't, and cherries are drupes."
+      },
+      "facts": [
+        {
+          "label": {
+            "en": "Also berries"
+          },
+          "value": {
+            "en": "Grapes, tomatoes"
+          },
+          "detail": {
+            "en": "And even avocados."
+          }
+        },
+        {
+          "label": {
+            "en": "Not berries"
+          },
+          "value": {
+            "en": "Strawberries"
+          },
+          "detail": {
+            "en": "Their seeds are on the outside."
+          }
+        }
+      ],
+      "source": {
+        "label": {
+          "en": "Wikipedia — Berry (botany)"
+        },
+        "url": "https://en.wikipedia.org/wiki/Berry_(botany)"
+      },
+      "category": "Science",
+      "theme": "emerald"
+    },
+    {
+      "slug": "cleopatra-moon-landing",
+      "status": "pending",
+      "difficulty": "expert",
+      "eyebrow": {
+        "en": "Time is strange"
+      },
+      "text": {
+        "en": "Cleopatra lived closer in time to which of these?"
+      },
+      "options": [
+        {
+          "en": "The building of the Great Pyramid"
+        },
+        {
+          "en": "The Moon landing"
+        },
+        {
+          "en": "The invention of writing"
+        },
+        {
+          "en": "The end of the last Ice Age"
+        }
+      ],
+      "correctIndex": 1,
+      "answerTitle": {
+        "en": "The Moon landing."
+      },
+      "summary": {
+        "en": "Cleopatra died in 30 BC. The Great Pyramid was built around 2560 BC, about 2,500 years before her. The Moon landing in 1969 came about 2,000 years after."
+      },
+      "facts": [
+        {
+          "label": {
+            "en": "To the pyramid"
+          },
+          "value": {
+            "en": "≈ 2,530 years"
+          },
+          "detail": {
+            "en": "Before Cleopatra."
+          }
+        },
+        {
+          "label": {
+            "en": "To the Moon"
+          },
+          "value": {
+            "en": "≈ 2,000 years"
+          },
+          "detail": {
+            "en": "After Cleopatra."
+          }
+        }
+      ],
+      "source": {
+        "label": {
+          "en": "Wikipedia — Cleopatra"
+        },
+        "url": "https://en.wikipedia.org/wiki/Cleopatra"
+      },
+      "category": "History",
+      "theme": "amber"
+    },
+    {
+      "slug": "everest-height",
+      "status": "pending",
+      "difficulty": "standard",
+      "eyebrow": {
+        "en": "Top of the world"
+      },
+      "text": {
+        "en": "How tall is Mount Everest, according to the 2020 survey?"
+      },
+      "options": [
+        {
+          "en": "7,821 m"
+        },
+        {
+          "en": "8,611 m"
+        },
+        {
+          "en": "8,849 m"
+        },
+        {
+          "en": "9,120 m"
+        }
+      ],
+      "correctIndex": 2,
+      "answerTitle": {
+        "en": "8,849 metres."
+      },
+      "summary": {
+        "en": "China and Nepal jointly announced a height of 8,848.86 m in 2020. The second-highest mountain, K2, is 8,611 m."
+      },
+      "facts": [
+        {
+          "label": {
+            "en": "Height"
+          },
+          "value": {
+            "en": "8,848.86 m"
+          },
+          "detail": {
+            "en": "Announced in 2020."
+          }
+        },
+        {
+          "label": {
+            "en": "First summit"
+          },
+          "value": {
+            "en": "1953"
+          },
+          "detail": {
+            "en": "Tenzing Norgay and Edmund Hillary."
+          }
+        }
+      ],
+      "source": {
+        "label": {
+          "en": "Wikipedia — Mount Everest"
+        },
+        "url": "https://en.wikipedia.org/wiki/Mount_Everest"
+      },
+      "category": "World",
+      "theme": "blue"
+    },
+    {
+      "slug": "shortest-war",
+      "status": "pending",
+      "difficulty": "expert",
+      "eyebrow": {
+        "en": "Over before lunch"
+      },
+      "text": {
+        "en": "The shortest war in recorded history lasted about how long?"
+      },
+      "options": [
+        {
+          "en": "Under an hour"
+        },
+        {
+          "en": "Six days"
+        },
+        {
+          "en": "Three weeks"
+        },
+        {
+          "en": "One day"
+        }
+      ],
+      "correctIndex": 0,
+      "answerTitle": {
+        "en": "Under an hour."
+      },
+      "summary": {
+        "en": "The Anglo-Zanzibar War on 27 August 1896 lasted between 38 and 45 minutes before the Sultan's forces surrendered to the British."
+      },
+      "facts": [
+        {
+          "label": {
+            "en": "Date"
+          },
+          "value": {
+            "en": "27 August 1896"
+          },
+          "detail": {
+            "en": "Zanzibar."
+          }
+        },
+        {
+          "label": {
+            "en": "Length"
+          },
+          "value": {
+            "en": "38–45 min"
+          },
+          "detail": {
+            "en": "Depending on the source."
+          }
+        }
+      ],
+      "source": {
+        "label": {
+          "en": "Wikipedia — Anglo-Zanzibar War"
+        },
+        "url": "https://en.wikipedia.org/wiki/Anglo-Zanzibar_War"
+      },
+      "category": "History",
+      "theme": "coral"
+    },
+    {
+      "slug": "koala-fingerprints",
+      "status": "pending",
+      "difficulty": "expert",
+      "eyebrow": {
+        "en": "Crime scene confusion"
+      },
+      "text": {
+        "en": "Which animal has fingerprints so similar to ours they're hard to tell apart?"
+      },
+      "options": [
+        {
+          "en": "Dogs"
+        },
+        {
+          "en": "Koalas"
+        },
+        {
+          "en": "Dolphins"
+        },
+        {
+          "en": "Parrots"
+        }
+      ],
+      "correctIndex": 1,
+      "answerTitle": {
+        "en": "Koalas."
+      },
+      "summary": {
+        "en": "Koala fingerprints have loops and whorls very like human ones, even under a microscope. They probably help koalas grip branches and handle eucalyptus leaves."
+      },
+      "facts": [
+        {
+          "label": {
+            "en": "Home"
+          },
+          "value": {
+            "en": "Australia"
+          },
+          "detail": {
+            "en": "Eucalyptus forests."
+          }
+        },
+        {
+          "label": {
+            "en": "Diet"
+          },
+          "value": {
+            "en": "Eucalyptus"
+          },
+          "detail": {
+            "en": "Almost nothing else."
+          }
+        }
+      ],
+      "source": {
+        "label": {
+          "en": "Wikipedia — Koala"
+        },
+        "url": "https://en.wikipedia.org/wiki/Koala"
+      },
+      "category": "Science",
+      "theme": "emerald"
+    },
+    {
+      "slug": "agatha-christie-bestseller",
+      "status": "pending",
+      "difficulty": "standard",
+      "eyebrow": {
+        "en": "Queen of Crime"
+      },
+      "text": {
+        "en": "Which author created the detective Hercule Poirot?"
+      },
+      "options": [
+        {
+          "en": "Arthur Conan Doyle"
+        },
+        {
+          "en": "Agatha Christie"
+        },
+        {
+          "en": "Dorothy L. Sayers"
+        },
+        {
+          "en": "Raymond Chandler"
+        }
+      ],
+      "correctIndex": 1,
+      "answerTitle": {
+        "en": "Agatha Christie."
+      },
+      "summary": {
+        "en": "Christie wrote 66 detective novels and is the best-selling novelist of all time, according to Guinness World Records, with about two billion copies sold."
+      },
+      "facts": [
+        {
+          "label": {
+            "en": "Novels"
+          },
+          "value": {
+            "en": "66"
+          },
+          "detail": {
+            "en": "Detective novels."
+          }
+        },
+        {
+          "label": {
+            "en": "Copies"
+          },
+          "value": {
+            "en": "≈ 2 billion"
+          },
+          "detail": {
+            "en": "Best-selling novelist ever."
+          }
+        }
+      ],
+      "source": {
+        "label": {
+          "en": "Wikipedia — Agatha Christie"
+        },
+        "url": "https://en.wikipedia.org/wiki/Agatha_Christie"
+      },
+      "category": "Books",
+      "theme": "violet"
+    },
+    {
+      "slug": "first-best-picture",
+      "status": "pending",
+      "difficulty": "expert",
+      "eyebrow": {
+        "en": "The very first Oscar"
+      },
+      "text": {
+        "en": "Which film won the first Academy Award for Best Picture?"
+      },
+      "options": [
+        {
+          "en": "Wings"
+        },
+        {
+          "en": "Sunrise"
+        },
+        {
+          "en": "The Jazz Singer"
+        },
+        {
+          "en": "Metropolis"
+        }
+      ],
+      "correctIndex": 0,
+      "answerTitle": {
+        "en": "Wings."
+      },
+      "summary": {
+        "en": "The silent First World War film won at the first Academy Awards in 1929. It was the only silent film to win Best Picture until The Artist in 2012."
+      },
+      "facts": [
+        {
+          "label": {
+            "en": "Ceremony"
+          },
+          "value": {
+            "en": "1929"
+          },
+          "detail": {
+            "en": "For films of 1927–28."
+          }
+        },
+        {
+          "label": {
+            "en": "Silent"
+          },
+          "value": {
+            "en": "Yes"
+          },
+          "detail": {
+            "en": "Like The Artist, 83 years later."
+          }
+        }
+      ],
+      "source": {
+        "label": {
+          "en": "Wikipedia — Wings (1927 film)"
+        },
+        "url": "https://en.wikipedia.org/wiki/Wings_(1927_film)"
+      },
+      "category": "Movies",
+      "theme": "crimson"
+    },
+    {
+      "slug": "oldest-instrument",
+      "status": "pending",
+      "difficulty": "expert",
+      "eyebrow": {
+        "en": "The first music"
+      },
+      "text": {
+        "en": "What are the oldest known musical instruments?"
+      },
+      "options": [
+        {
+          "en": "Drums"
+        },
+        {
+          "en": "Flutes"
+        },
+        {
+          "en": "Lyres"
+        },
+        {
+          "en": "Harps"
+        }
+      ],
+      "correctIndex": 1,
+      "answerTitle": {
+        "en": "Flutes."
+      },
+      "summary": {
+        "en": "Flutes made from bird bone and mammoth ivory, found in caves in southern Germany, are about 40,000 years old."
+      },
+      "facts": [
+        {
+          "label": {
+            "en": "Age"
+          },
+          "value": {
+            "en": "≈ 40,000 years"
+          },
+          "detail": {
+            "en": "Upper Palaeolithic."
+          }
+        },
+        {
+          "label": {
+            "en": "Material"
+          },
+          "value": {
+            "en": "Bone and ivory"
+          },
+          "detail": {
+            "en": "Bird bone and mammoth tusk."
+          }
+        }
+      ],
+      "source": {
+        "label": {
+          "en": "Wikipedia — Paleolithic flutes"
+        },
+        "url": "https://en.wikipedia.org/wiki/Paleolithic_flutes"
+      },
+      "category": "Music",
+      "theme": "coral"
+    },
+    {
+      "slug": "qr-code-origin",
+      "status": "pending",
+      "difficulty": "standard",
+      "eyebrow": {
+        "en": "Scan me"
+      },
+      "text": {
+        "en": "QR codes were first invented to do what?"
+      },
+      "options": [
+        {
+          "en": "Track car parts in factories"
+        },
+        {
+          "en": "Pay in shops"
+        },
+        {
+          "en": "Sell museum tickets"
+        },
+        {
+          "en": "Mark military maps"
+        }
+      ],
+      "correctIndex": 0,
+      "answerTitle": {
+        "en": "Track car parts."
+      },
+      "summary": {
+        "en": "Masahiro Hara at Denso Wave, part of the Toyota group, invented the QR code in 1994 to track parts during car manufacturing. Smartphones later made it everywhere."
+      },
+      "facts": [
+        {
+          "label": {
+            "en": "Invented"
+          },
+          "value": {
+            "en": "1994"
+          },
+          "detail": {
+            "en": "In Japan."
+          }
+        },
+        {
+          "label": {
+            "en": "QR"
+          },
+          "value": {
+            "en": "Quick Response"
+          },
+          "detail": {
+            "en": "What the letters stand for."
+          }
+        }
+      ],
+      "source": {
+        "label": {
+          "en": "Wikipedia — QR code"
+        },
+        "url": "https://en.wikipedia.org/wiki/QR_code"
+      },
+      "category": "Technology",
+      "theme": "violet"
     }
   ]
 }

@@ -1,0 +1,809 @@
+{
+  "slug": "ancient-egypt",
+  "status": "pending",
+  "kind": "quiz",
+  "category": "History",
+  "theme": "amber",
+  "title": {
+    "en": "Ancient Egypt"
+  },
+  "description": {
+    "en": "Pharaohs, pyramids and the gift of the Nile."
+  },
+  "expertShare": 0.3,
+  "questions": [
+    {
+      "slug": "egypt-great-pyramid",
+      "status": "pending",
+      "difficulty": "standard",
+      "eyebrow": {
+        "en": "The last wonder standing"
+      },
+      "text": {
+        "en": "For which pharaoh was the Great Pyramid of Giza built?"
+      },
+      "options": [
+        {
+          "en": "Ramesses II"
+        },
+        {
+          "en": "Tutankhamun"
+        },
+        {
+          "en": "Khufu"
+        },
+        {
+          "en": "Cleopatra"
+        }
+      ],
+      "correctIndex": 2,
+      "answerTitle": {
+        "en": "Khufu."
+      },
+      "summary": {
+        "en": "Built around 2560 BC, the Great Pyramid is the oldest of the Seven Wonders of the Ancient World and the only one still standing."
+      },
+      "facts": [
+        {
+          "label": {
+            "en": "Built"
+          },
+          "value": {
+            "en": "c. 2560 BC"
+          },
+          "detail": {
+            "en": "Over about 20 years."
+          }
+        },
+        {
+          "label": {
+            "en": "Original height"
+          },
+          "value": {
+            "en": "≈ 146 m"
+          },
+          "detail": {
+            "en": "Now about 139 m."
+          }
+        }
+      ],
+      "source": {
+        "label": {
+          "en": "Wikipedia — Great Pyramid of Giza"
+        },
+        "url": "https://en.wikipedia.org/wiki/Great_Pyramid_of_Giza"
+      }
+    },
+    {
+      "slug": "egypt-nile",
+      "status": "pending",
+      "difficulty": "standard",
+      "eyebrow": {
+        "en": "Lifeline"
+      },
+      "text": {
+        "en": "Which river was the lifeline of ancient Egypt?"
+      },
+      "options": [
+        {
+          "en": "The Euphrates"
+        },
+        {
+          "en": "The Nile"
+        },
+        {
+          "en": "The Tigris"
+        },
+        {
+          "en": "The Jordan"
+        }
+      ],
+      "correctIndex": 1,
+      "answerTitle": {
+        "en": "The Nile."
+      },
+      "summary": {
+        "en": "Every summer the Nile flooded and left rich black soil on its banks. Egyptians called their land Kemet, the black land, after it."
+      },
+      "facts": [
+        {
+          "label": {
+            "en": "Flood"
+          },
+          "value": {
+            "en": "Every summer"
+          },
+          "detail": {
+            "en": "Until the Aswan High Dam."
+          }
+        },
+        {
+          "label": {
+            "en": "Kemet"
+          },
+          "value": {
+            "en": "\"Black land\""
+          },
+          "detail": {
+            "en": "Egypt's ancient name."
+          }
+        }
+      ],
+      "source": {
+        "label": {
+          "en": "Wikipedia — Nile"
+        },
+        "url": "https://en.wikipedia.org/wiki/Nile"
+      }
+    },
+    {
+      "slug": "egypt-hieroglyphs",
+      "status": "pending",
+      "difficulty": "standard",
+      "eyebrow": {
+        "en": "Sacred carvings"
+      },
+      "text": {
+        "en": "What is the ancient Egyptian writing system made of pictures called?"
+      },
+      "options": [
+        {
+          "en": "Cuneiform"
+        },
+        {
+          "en": "Runes"
+        },
+        {
+          "en": "Hieroglyphs"
+        },
+        {
+          "en": "Linear B"
+        }
+      ],
+      "correctIndex": 2,
+      "answerTitle": {
+        "en": "Hieroglyphs."
+      },
+      "summary": {
+        "en": "Hieroglyphs combine signs for sounds and signs for ideas. They were used for over 3,000 years. Cuneiform was the wedge-shaped writing of Mesopotamia."
+      },
+      "facts": [
+        {
+          "label": {
+            "en": "Signs"
+          },
+          "value": {
+            "en": "Hundreds"
+          },
+          "detail": {
+            "en": "In common use."
+          }
+        },
+        {
+          "label": {
+            "en": "In use"
+          },
+          "value": {
+            "en": "3,000+ years"
+          },
+          "detail": {
+            "en": "Until the 4th century AD."
+          }
+        }
+      ],
+      "source": {
+        "label": {
+          "en": "Wikipedia — Egyptian hieroglyphs"
+        },
+        "url": "https://en.wikipedia.org/wiki/Egyptian_hieroglyphs"
+      }
+    },
+    {
+      "slug": "egypt-rosetta-stone",
+      "status": "pending",
+      "difficulty": "standard",
+      "eyebrow": {
+        "en": "The key"
+      },
+      "text": {
+        "en": "Which object helped scholars decipher hieroglyphs?"
+      },
+      "options": [
+        {
+          "en": "The Dead Sea Scrolls"
+        },
+        {
+          "en": "The Rosetta Stone"
+        },
+        {
+          "en": "The Book of the Dead"
+        },
+        {
+          "en": "The Narmer Palette"
+        }
+      ],
+      "correctIndex": 1,
+      "answerTitle": {
+        "en": "The Rosetta Stone."
+      },
+      "summary": {
+        "en": "The stone carries the same decree in hieroglyphs, Demotic script and Ancient Greek. Using the Greek, Jean-François Champollion cracked hieroglyphs in 1822."
+      },
+      "facts": [
+        {
+          "label": {
+            "en": "Found"
+          },
+          "value": {
+            "en": "1799"
+          },
+          "detail": {
+            "en": "Near Rashid (Rosetta)."
+          }
+        },
+        {
+          "label": {
+            "en": "Deciphered"
+          },
+          "value": {
+            "en": "1822"
+          },
+          "detail": {
+            "en": "By Champollion."
+          }
+        }
+      ],
+      "source": {
+        "label": {
+          "en": "Wikipedia — Rosetta Stone"
+        },
+        "url": "https://en.wikipedia.org/wiki/Rosetta_Stone"
+      }
+    },
+    {
+      "slug": "egypt-tutankhamun-carter",
+      "status": "pending",
+      "difficulty": "standard",
+      "eyebrow": {
+        "en": "Wonderful things"
+      },
+      "text": {
+        "en": "Who discovered Tutankhamun's tomb in 1922?"
+      },
+      "options": [
+        {
+          "en": "Jean-François Champollion"
+        },
+        {
+          "en": "Howard Carter"
+        },
+        {
+          "en": "Flinders Petrie"
+        },
+        {
+          "en": "Giovanni Belzoni"
+        }
+      ],
+      "correctIndex": 1,
+      "answerTitle": {
+        "en": "Howard Carter."
+      },
+      "summary": {
+        "en": "Asked if he could see anything as he first looked in, Carter is said to have answered \"Yes, wonderful things\". The tomb was almost intact, with over 5,000 objects."
+      },
+      "facts": [
+        {
+          "label": {
+            "en": "Found"
+          },
+          "value": {
+            "en": "November 1922"
+          },
+          "detail": {
+            "en": "In the Valley of the Kings."
+          }
+        },
+        {
+          "label": {
+            "en": "Objects"
+          },
+          "value": {
+            "en": "5,000+"
+          },
+          "detail": {
+            "en": "Including the gold mask."
+          }
+        }
+      ],
+      "source": {
+        "label": {
+          "en": "Wikipedia — Howard Carter"
+        },
+        "url": "https://en.wikipedia.org/wiki/Howard_Carter"
+      }
+    },
+    {
+      "slug": "egypt-sphinx",
+      "status": "pending",
+      "difficulty": "standard",
+      "eyebrow": {
+        "en": "Riddle of the desert"
+      },
+      "text": {
+        "en": "The Great Sphinx of Giza has the body of which animal?"
+      },
+      "options": [
+        {
+          "en": "A bull"
+        },
+        {
+          "en": "A falcon"
+        },
+        {
+          "en": "A lion"
+        },
+        {
+          "en": "A jackal"
+        }
+      ],
+      "correctIndex": 2,
+      "answerTitle": {
+        "en": "A lion."
+      },
+      "summary": {
+        "en": "The Sphinx has a lion's body and a human head, probably that of the pharaoh Khafre. It was carved from a single ridge of limestone."
+      },
+      "facts": [
+        {
+          "label": {
+            "en": "Length"
+          },
+          "value": {
+            "en": "≈ 73 m"
+          },
+          "detail": {
+            "en": "From paw to tail."
+          }
+        },
+        {
+          "label": {
+            "en": "Carved"
+          },
+          "value": {
+            "en": "c. 2500 BC"
+          },
+          "detail": {
+            "en": "Probably under Khafre."
+          }
+        }
+      ],
+      "source": {
+        "label": {
+          "en": "Wikipedia — Great Sphinx of Giza"
+        },
+        "url": "https://en.wikipedia.org/wiki/Great_Sphinx_of_Giza"
+      }
+    },
+    {
+      "slug": "egypt-canopic-jars",
+      "status": "pending",
+      "difficulty": "standard",
+      "eyebrow": {
+        "en": "Mummification"
+      },
+      "text": {
+        "en": "What were canopic jars used to hold?"
+      },
+      "options": [
+        {
+          "en": "Grain"
+        },
+        {
+          "en": "Internal organs"
+        },
+        {
+          "en": "Perfume"
+        },
+        {
+          "en": "Coins"
+        }
+      ],
+      "correctIndex": 1,
+      "answerTitle": {
+        "en": "Internal organs."
+      },
+      "summary": {
+        "en": "During mummification the stomach, intestines, lungs and liver were removed and stored in four canopic jars. The heart was usually left in the body."
+      },
+      "facts": [
+        {
+          "label": {
+            "en": "Jars"
+          },
+          "value": {
+            "en": "4"
+          },
+          "detail": {
+            "en": "One for each organ."
+          }
+        },
+        {
+          "label": {
+            "en": "Heart"
+          },
+          "value": {
+            "en": "Left inside"
+          },
+          "detail": {
+            "en": "Weighed in the afterlife."
+          }
+        }
+      ],
+      "source": {
+        "label": {
+          "en": "Wikipedia — Canopic jar"
+        },
+        "url": "https://en.wikipedia.org/wiki/Canopic_jar"
+      }
+    },
+    {
+      "slug": "egypt-cleopatra-dynasty",
+      "status": "pending",
+      "difficulty": "standard",
+      "eyebrow": {
+        "en": "The last pharaoh"
+      },
+      "text": {
+        "en": "Cleopatra VII was the last active ruler of which dynasty?"
+      },
+      "options": [
+        {
+          "en": "The 18th Dynasty"
+        },
+        {
+          "en": "The Ptolemaic dynasty"
+        },
+        {
+          "en": "The Julio-Claudian dynasty"
+        },
+        {
+          "en": "The Achaemenid dynasty"
+        }
+      ],
+      "correctIndex": 1,
+      "answerTitle": {
+        "en": "The Ptolemaic dynasty."
+      },
+      "summary": {
+        "en": "The Ptolemies were Greek-speaking rulers descended from one of Alexander the Great's generals. Cleopatra was the first of them to learn Egyptian."
+      },
+      "facts": [
+        {
+          "label": {
+            "en": "Died"
+          },
+          "value": {
+            "en": "30 BC"
+          },
+          "detail": {
+            "en": "Egypt became a Roman province."
+          }
+        },
+        {
+          "label": {
+            "en": "Capital"
+          },
+          "value": {
+            "en": "Alexandria"
+          },
+          "detail": {
+            "en": "Founded by Alexander."
+          }
+        }
+      ],
+      "source": {
+        "label": {
+          "en": "Wikipedia — Cleopatra"
+        },
+        "url": "https://en.wikipedia.org/wiki/Cleopatra"
+      }
+    },
+    {
+      "slug": "egypt-anubis",
+      "status": "pending",
+      "difficulty": "expert",
+      "eyebrow": {
+        "en": "Gods"
+      },
+      "text": {
+        "en": "The jackal-headed god Anubis was linked to what?"
+      },
+      "options": [
+        {
+          "en": "The sun"
+        },
+        {
+          "en": "Mummification and the afterlife"
+        },
+        {
+          "en": "Wisdom and writing"
+        },
+        {
+          "en": "The sky"
+        }
+      ],
+      "correctIndex": 1,
+      "answerTitle": {
+        "en": "Mummification and the afterlife."
+      },
+      "summary": {
+        "en": "Anubis guarded tombs and guided the dead. Ra was the sun god, Thoth the god of wisdom and writing, and Nut the goddess of the sky."
+      },
+      "facts": [
+        {
+          "label": {
+            "en": "Head"
+          },
+          "value": {
+            "en": "Jackal"
+          },
+          "detail": {
+            "en": "Jackals roamed near cemeteries."
+          }
+        },
+        {
+          "label": {
+            "en": "Role"
+          },
+          "value": {
+            "en": "Guardian"
+          },
+          "detail": {
+            "en": "Of the dead and of tombs."
+          }
+        }
+      ],
+      "source": {
+        "label": {
+          "en": "Wikipedia — Anubis"
+        },
+        "url": "https://en.wikipedia.org/wiki/Anubis"
+      }
+    },
+    {
+      "slug": "egypt-hatshepsut",
+      "status": "pending",
+      "difficulty": "expert",
+      "eyebrow": {
+        "en": "She was king"
+      },
+      "text": {
+        "en": "Which woman ruled as pharaoh and built the great temple at Deir el-Bahari?"
+      },
+      "options": [
+        {
+          "en": "Nefertiti"
+        },
+        {
+          "en": "Hatshepsut"
+        },
+        {
+          "en": "Nefertari"
+        },
+        {
+          "en": "Ankhesenamun"
+        }
+      ],
+      "correctIndex": 1,
+      "answerTitle": {
+        "en": "Hatshepsut."
+      },
+      "summary": {
+        "en": "Hatshepsut ruled for about 20 years in the 15th century BC and was often shown with the false beard of a king. Later rulers tried to erase her from history."
+      },
+      "facts": [
+        {
+          "label": {
+            "en": "Reign"
+          },
+          "value": {
+            "en": "c. 1479–1458 BC"
+          },
+          "detail": {
+            "en": "18th Dynasty."
+          }
+        },
+        {
+          "label": {
+            "en": "Temple"
+          },
+          "value": {
+            "en": "Deir el-Bahari"
+          },
+          "detail": {
+            "en": "Near Luxor."
+          }
+        }
+      ],
+      "source": {
+        "label": {
+          "en": "Wikipedia — Hatshepsut"
+        },
+        "url": "https://en.wikipedia.org/wiki/Hatshepsut"
+      }
+    },
+    {
+      "slug": "egypt-memphis",
+      "status": "pending",
+      "difficulty": "expert",
+      "eyebrow": {
+        "en": "Old Kingdom"
+      },
+      "text": {
+        "en": "What was the capital of Egypt during the Old Kingdom, the age of the pyramids?"
+      },
+      "options": [
+        {
+          "en": "Thebes"
+        },
+        {
+          "en": "Memphis"
+        },
+        {
+          "en": "Alexandria"
+        },
+        {
+          "en": "Amarna"
+        }
+      ],
+      "correctIndex": 1,
+      "answerTitle": {
+        "en": "Memphis."
+      },
+      "summary": {
+        "en": "Memphis stood near the start of the Nile Delta, close to the pyramids of Giza and Saqqara. Thebes rose later, and Alexandria was founded in 331 BC."
+      },
+      "facts": [
+        {
+          "label": {
+            "en": "Location"
+          },
+          "value": {
+            "en": "Near Cairo"
+          },
+          "detail": {
+            "en": "At the start of the Delta."
+          }
+        },
+        {
+          "label": {
+            "en": "Founded"
+          },
+          "value": {
+            "en": "c. 3100 BC"
+          },
+          "detail": {
+            "en": "By tradition, by King Menes."
+          }
+        }
+      ],
+      "source": {
+        "label": {
+          "en": "Wikipedia — Memphis, Egypt"
+        },
+        "url": "https://en.wikipedia.org/wiki/Memphis,_Egypt"
+      }
+    },
+    {
+      "slug": "egypt-pyramid-record",
+      "status": "pending",
+      "difficulty": "expert",
+      "eyebrow": {
+        "en": "Record holder"
+      },
+      "text": {
+        "en": "For roughly how long was the Great Pyramid the tallest human-made structure on Earth?"
+      },
+      "options": [
+        {
+          "en": "About 500 years"
+        },
+        {
+          "en": "About 1,200 years"
+        },
+        {
+          "en": "About 3,800 years"
+        },
+        {
+          "en": "About 6,000 years"
+        }
+      ],
+      "correctIndex": 2,
+      "answerTitle": {
+        "en": "About 3,800 years."
+      },
+      "summary": {
+        "en": "It held the record until Lincoln Cathedral's central spire was finished in England around 1311."
+      },
+      "facts": [
+        {
+          "label": {
+            "en": "Record ended"
+          },
+          "value": {
+            "en": "c. 1311"
+          },
+          "detail": {
+            "en": "By Lincoln Cathedral."
+          }
+        },
+        {
+          "label": {
+            "en": "Blocks"
+          },
+          "value": {
+            "en": "≈ 2.3 million"
+          },
+          "detail": {
+            "en": "Of stone."
+          }
+        }
+      ],
+      "source": {
+        "label": {
+          "en": "Wikipedia — Great Pyramid of Giza"
+        },
+        "url": "https://en.wikipedia.org/wiki/Great_Pyramid_of_Giza"
+      }
+    }
+  ],
+  "badges": [
+    {
+      "slug": "egypt-scribe",
+      "status": "pending",
+      "name": {
+        "en": "Royal Scribe"
+      },
+      "description": {
+        "en": "Answered 80% of the Ancient Egypt quiz correctly."
+      },
+      "icon": "📜",
+      "unlock": {
+        "type": "correctShare",
+        "min": 0.8
+      }
+    }
+  ],
+  "titles": [
+    {
+      "slug": "egypt-pharaoh",
+      "status": "pending",
+      "name": {
+        "en": "Pharaoh"
+      },
+      "description": {
+        "en": "Every Expert question answered correctly."
+      },
+      "icon": "👑",
+      "unlock": {
+        "type": "allCorrect",
+        "difficulty": "expert"
+      }
+    },
+    {
+      "slug": "egypt-explorer",
+      "status": "pending",
+      "name": {
+        "en": "Explorer"
+      },
+      "description": {
+        "en": "Half of the quiz answered correctly."
+      },
+      "icon": "🏺",
+      "unlock": {
+        "type": "correctShare",
+        "min": 0.5
+      }
+    }
+  ]
+}

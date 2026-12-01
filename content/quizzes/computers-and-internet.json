@@ -1,0 +1,809 @@
+{
+  "slug": "computers-and-internet",
+  "status": "pending",
+  "kind": "quiz",
+  "category": "Technology",
+  "theme": "violet",
+  "title": {
+    "en": "Computers & the Internet"
+  },
+  "description": {
+    "en": "The machines, the people and the network behind them."
+  },
+  "expertShare": 0.3,
+  "questions": [
+    {
+      "slug": "tech-www-inventor",
+      "status": "pending",
+      "difficulty": "standard",
+      "eyebrow": {
+        "en": "www"
+      },
+      "text": {
+        "en": "Who invented the World Wide Web?"
+      },
+      "options": [
+        {
+          "en": "Bill Gates"
+        },
+        {
+          "en": "Tim Berners-Lee"
+        },
+        {
+          "en": "Vint Cerf"
+        },
+        {
+          "en": "Steve Jobs"
+        }
+      ],
+      "correctIndex": 1,
+      "answerTitle": {
+        "en": "Tim Berners-Lee invented the Web."
+      },
+      "summary": {
+        "en": "Working at CERN in 1989, Berners-Lee proposed a system of linked documents. He wrote the first web browser and server, and the first website went live in 1991."
+      },
+      "facts": [
+        {
+          "label": {
+            "en": "Proposed"
+          },
+          "value": {
+            "en": "1989"
+          },
+          "detail": {
+            "en": "At CERN, near Geneva."
+          }
+        },
+        {
+          "label": {
+            "en": "First site"
+          },
+          "value": {
+            "en": "1991"
+          },
+          "detail": {
+            "en": "info.cern.ch"
+          }
+        }
+      ],
+      "source": {
+        "label": {
+          "en": "Wikipedia — Tim Berners-Lee"
+        },
+        "url": "https://en.wikipedia.org/wiki/Tim_Berners-Lee"
+      }
+    },
+    {
+      "slug": "tech-cpu",
+      "status": "pending",
+      "difficulty": "standard",
+      "eyebrow": {
+        "en": "The brain of a computer"
+      },
+      "text": {
+        "en": "What does CPU stand for?"
+      },
+      "options": [
+        {
+          "en": "Central Processing Unit"
+        },
+        {
+          "en": "Computer Personal Unit"
+        },
+        {
+          "en": "Central Program Utility"
+        },
+        {
+          "en": "Core Power Unit"
+        }
+      ],
+      "correctIndex": 0,
+      "answerTitle": {
+        "en": "Central Processing Unit."
+      },
+      "summary": {
+        "en": "The CPU carries out the instructions of a program: arithmetic, logic and moving data around. Modern CPUs have several cores working in parallel."
+      },
+      "facts": [
+        {
+          "label": {
+            "en": "Job"
+          },
+          "value": {
+            "en": "Runs instructions"
+          },
+          "detail": {
+            "en": "Billions per second."
+          }
+        },
+        {
+          "label": {
+            "en": "Cores"
+          },
+          "value": {
+            "en": "Several"
+          },
+          "detail": {
+            "en": "Each can run its own work."
+          }
+        }
+      ],
+      "source": {
+        "label": {
+          "en": "Wikipedia — Central processing unit"
+        },
+        "url": "https://en.wikipedia.org/wiki/Central_processing_unit"
+      }
+    },
+    {
+      "slug": "tech-byte-bits",
+      "status": "pending",
+      "difficulty": "standard",
+      "eyebrow": {
+        "en": "Ones and zeros"
+      },
+      "text": {
+        "en": "How many bits are there in a byte?"
+      },
+      "options": [
+        {
+          "en": "4"
+        },
+        {
+          "en": "8"
+        },
+        {
+          "en": "16"
+        },
+        {
+          "en": "32"
+        }
+      ],
+      "correctIndex": 1,
+      "answerTitle": {
+        "en": "A byte is 8 bits."
+      },
+      "summary": {
+        "en": "A bit is a single 0 or 1. Eight of them make a byte, enough to store 256 different values, such as one letter of text."
+      },
+      "facts": [
+        {
+          "label": {
+            "en": "Values"
+          },
+          "value": {
+            "en": "256"
+          },
+          "detail": {
+            "en": "Combinations of 8 bits."
+          }
+        },
+        {
+          "label": {
+            "en": "Bit"
+          },
+          "value": {
+            "en": "0 or 1"
+          },
+          "detail": {
+            "en": "Short for binary digit."
+          }
+        }
+      ],
+      "source": {
+        "label": {
+          "en": "Wikipedia — Byte"
+        },
+        "url": "https://en.wikipedia.org/wiki/Byte"
+      }
+    },
+    {
+      "slug": "tech-apple-founded",
+      "status": "pending",
+      "difficulty": "standard",
+      "eyebrow": {
+        "en": "In a garage"
+      },
+      "text": {
+        "en": "In which year was Apple founded?"
+      },
+      "options": [
+        {
+          "en": "1971"
+        },
+        {
+          "en": "1976"
+        },
+        {
+          "en": "1984"
+        },
+        {
+          "en": "1990"
+        }
+      ],
+      "correctIndex": 1,
+      "answerTitle": {
+        "en": "Apple was founded in 1976."
+      },
+      "summary": {
+        "en": "Steve Jobs, Steve Wozniak and Ronald Wayne started Apple on 1 April 1976 to sell Wozniak's Apple I computer. The Macintosh arrived in 1984."
+      },
+      "facts": [
+        {
+          "label": {
+            "en": "Founded"
+          },
+          "value": {
+            "en": "1 April 1976"
+          },
+          "detail": {
+            "en": "In California."
+          }
+        },
+        {
+          "label": {
+            "en": "Founders"
+          },
+          "value": {
+            "en": "3"
+          },
+          "detail": {
+            "en": "Jobs, Wozniak and Wayne."
+          }
+        }
+      ],
+      "source": {
+        "label": {
+          "en": "Wikipedia — Apple Inc."
+        },
+        "url": "https://en.wikipedia.org/wiki/Apple_Inc."
+      }
+    },
+    {
+      "slug": "tech-ada-lovelace",
+      "status": "pending",
+      "difficulty": "standard",
+      "eyebrow": {
+        "en": "The first program"
+      },
+      "text": {
+        "en": "Who is often called the first computer programmer?"
+      },
+      "options": [
+        {
+          "en": "Grace Hopper"
+        },
+        {
+          "en": "Alan Turing"
+        },
+        {
+          "en": "Ada Lovelace"
+        },
+        {
+          "en": "Charles Babbage"
+        }
+      ],
+      "correctIndex": 2,
+      "answerTitle": {
+        "en": "Ada Lovelace."
+      },
+      "summary": {
+        "en": "In 1843 Ada Lovelace published notes on Charles Babbage's Analytical Engine, a mechanical computer that was never built. They included a method for calculating numbers, seen as the first computer program."
+      },
+      "facts": [
+        {
+          "label": {
+            "en": "Published"
+          },
+          "value": {
+            "en": "1843"
+          },
+          "detail": {
+            "en": "Her notes on the Analytical Engine."
+          }
+        },
+        {
+          "label": {
+            "en": "Machine"
+          },
+          "value": {
+            "en": "Never built"
+          },
+          "detail": {
+            "en": "Babbage's design was ahead of its time."
+          }
+        }
+      ],
+      "source": {
+        "label": {
+          "en": "Wikipedia — Ada Lovelace"
+        },
+        "url": "https://en.wikipedia.org/wiki/Ada_Lovelace"
+      }
+    },
+    {
+      "slug": "tech-googol",
+      "status": "pending",
+      "difficulty": "standard",
+      "eyebrow": {
+        "en": "What's in a name"
+      },
+      "text": {
+        "en": "Google's name comes from \"googol\". What is a googol?"
+      },
+      "options": [
+        {
+          "en": "1 followed by 10 zeros"
+        },
+        {
+          "en": "1 followed by 100 zeros"
+        },
+        {
+          "en": "1 followed by 1,000 zeros"
+        },
+        {
+          "en": "A million million"
+        }
+      ],
+      "correctIndex": 1,
+      "answerTitle": {
+        "en": "1 followed by 100 zeros."
+      },
+      "summary": {
+        "en": "The term was coined in 1920 by nine-year-old Milton Sirotta, nephew of mathematician Edward Kasner. Google's founders picked it to suggest the huge amount of information they wanted to organise."
+      },
+      "facts": [
+        {
+          "label": {
+            "en": "Written"
+          },
+          "value": {
+            "en": "10¹⁰⁰"
+          },
+          "detail": {
+            "en": "Ten to the power of 100."
+          }
+        },
+        {
+          "label": {
+            "en": "Coined"
+          },
+          "value": {
+            "en": "1920"
+          },
+          "detail": {
+            "en": "By a nine-year-old."
+          }
+        }
+      ],
+      "source": {
+        "label": {
+          "en": "Wikipedia — Googol"
+        },
+        "url": "https://en.wikipedia.org/wiki/Googol"
+      }
+    },
+    {
+      "slug": "tech-qwerty",
+      "status": "pending",
+      "difficulty": "standard",
+      "eyebrow": {
+        "en": "On your keyboard"
+      },
+      "text": {
+        "en": "The QWERTY keyboard layout is named after what?"
+      },
+      "options": [
+        {
+          "en": "Its inventor"
+        },
+        {
+          "en": "The first six letters on the top letter row"
+        },
+        {
+          "en": "A typewriter company"
+        },
+        {
+          "en": "A Greek word for \"writing\""
+        }
+      ],
+      "correctIndex": 1,
+      "answerTitle": {
+        "en": "The first six letters of the top row."
+      },
+      "summary": {
+        "en": "QWERTY was designed for typewriters by Christopher Latham Sholes in the 1870s, and it stuck when computers came along."
+      },
+      "facts": [
+        {
+          "label": {
+            "en": "Designed"
+          },
+          "value": {
+            "en": "1870s"
+          },
+          "detail": {
+            "en": "For the Sholes and Glidden typewriter."
+          }
+        },
+        {
+          "label": {
+            "en": "Inventor"
+          },
+          "value": {
+            "en": "C. L. Sholes"
+          },
+          "detail": {
+            "en": "An American newspaper publisher."
+          }
+        }
+      ],
+      "source": {
+        "label": {
+          "en": "Wikipedia — QWERTY"
+        },
+        "url": "https://en.wikipedia.org/wiki/QWERTY"
+      }
+    },
+    {
+      "slug": "tech-tux",
+      "status": "pending",
+      "difficulty": "standard",
+      "eyebrow": {
+        "en": "Mascots"
+      },
+      "text": {
+        "en": "Tux, the mascot of Linux, is what kind of animal?"
+      },
+      "options": [
+        {
+          "en": "A fox"
+        },
+        {
+          "en": "An owl"
+        },
+        {
+          "en": "A penguin"
+        },
+        {
+          "en": "A seal"
+        }
+      ],
+      "correctIndex": 2,
+      "answerTitle": {
+        "en": "Tux is a penguin."
+      },
+      "summary": {
+        "en": "Linux's creator Linus Torvalds liked penguins, so a penguin became the mascot in 1996. Linux now runs most of the world's servers and every Android phone."
+      },
+      "facts": [
+        {
+          "label": {
+            "en": "Mascot since"
+          },
+          "value": {
+            "en": "1996"
+          },
+          "detail": {
+            "en": "Designed by Larry Ewing."
+          }
+        },
+        {
+          "label": {
+            "en": "Linux created"
+          },
+          "value": {
+            "en": "1991"
+          },
+          "detail": {
+            "en": "By Linus Torvalds."
+          }
+        }
+      ],
+      "source": {
+        "label": {
+          "en": "Wikipedia — Tux"
+        },
+        "url": "https://en.wikipedia.org/wiki/Tux_(mascot)"
+      }
+    },
+    {
+      "slug": "tech-bletchley-park",
+      "status": "pending",
+      "difficulty": "expert",
+      "eyebrow": {
+        "en": "Codebreakers"
+      },
+      "text": {
+        "en": "Where did Alan Turing work as a codebreaker during the Second World War?"
+      },
+      "options": [
+        {
+          "en": "Los Alamos"
+        },
+        {
+          "en": "Bletchley Park"
+        },
+        {
+          "en": "Porton Down"
+        },
+        {
+          "en": "Greenwich"
+        }
+      ],
+      "correctIndex": 1,
+      "answerTitle": {
+        "en": "Bletchley Park."
+      },
+      "summary": {
+        "en": "At Bletchley Park in England, Turing helped design the Bombe, a machine that found the daily settings of the German Enigma cipher."
+      },
+      "facts": [
+        {
+          "label": {
+            "en": "Machine"
+          },
+          "value": {
+            "en": "The Bombe"
+          },
+          "detail": {
+            "en": "Used to break Enigma."
+          }
+        },
+        {
+          "label": {
+            "en": "Location"
+          },
+          "value": {
+            "en": "Buckinghamshire"
+          },
+          "detail": {
+            "en": "England."
+          }
+        }
+      ],
+      "source": {
+        "label": {
+          "en": "Wikipedia — Bletchley Park"
+        },
+        "url": "https://en.wikipedia.org/wiki/Bletchley_Park"
+      }
+    },
+    {
+      "slug": "tech-arpanet-lo",
+      "status": "pending",
+      "difficulty": "expert",
+      "eyebrow": {
+        "en": "\"LO\""
+      },
+      "text": {
+        "en": "In which year was the first message sent over ARPANET, the internet's ancestor?"
+      },
+      "options": [
+        {
+          "en": "1959"
+        },
+        {
+          "en": "1969"
+        },
+        {
+          "en": "1979"
+        },
+        {
+          "en": "1989"
+        }
+      ],
+      "correctIndex": 1,
+      "answerTitle": {
+        "en": "1969."
+      },
+      "summary": {
+        "en": "On 29 October 1969, a computer at UCLA tried to send \"LOGIN\" to one at Stanford Research Institute. The system crashed after two letters, so the first message was \"LO\"."
+      },
+      "facts": [
+        {
+          "label": {
+            "en": "Date"
+          },
+          "value": {
+            "en": "29 Oct 1969"
+          },
+          "detail": {
+            "en": "UCLA to SRI."
+          }
+        },
+        {
+          "label": {
+            "en": "Message"
+          },
+          "value": {
+            "en": "\"LO\""
+          },
+          "detail": {
+            "en": "It crashed after two letters."
+          }
+        }
+      ],
+      "source": {
+        "label": {
+          "en": "Wikipedia — ARPANET"
+        },
+        "url": "https://en.wikipedia.org/wiki/ARPANET"
+      }
+    },
+    {
+      "slug": "tech-python-name",
+      "status": "pending",
+      "difficulty": "expert",
+      "eyebrow": {
+        "en": "Not the snake"
+      },
+      "text": {
+        "en": "The Python programming language is named after what?"
+      },
+      "options": [
+        {
+          "en": "A snake"
+        },
+        {
+          "en": "Monty Python's Flying Circus"
+        },
+        {
+          "en": "A Greek myth"
+        },
+        {
+          "en": "Its inventor's dog"
+        }
+      ],
+      "correctIndex": 1,
+      "answerTitle": {
+        "en": "Monty Python's Flying Circus."
+      },
+      "summary": {
+        "en": "Guido van Rossum named Python after the British comedy group because he wanted a short, slightly mysterious name. The first release came in 1991."
+      },
+      "facts": [
+        {
+          "label": {
+            "en": "Creator"
+          },
+          "value": {
+            "en": "Guido van Rossum"
+          },
+          "detail": {
+            "en": "A Dutch programmer."
+          }
+        },
+        {
+          "label": {
+            "en": "First release"
+          },
+          "value": {
+            "en": "1991"
+          },
+          "detail": {
+            "en": "Python 0.9.0."
+          }
+        }
+      ],
+      "source": {
+        "label": {
+          "en": "Wikipedia — Python"
+        },
+        "url": "https://en.wikipedia.org/wiki/Python_(programming_language)"
+      }
+    },
+    {
+      "slug": "tech-moores-law",
+      "status": "pending",
+      "difficulty": "expert",
+      "eyebrow": {
+        "en": "Smaller and faster"
+      },
+      "text": {
+        "en": "Moore's law says the number of transistors on a chip doubles about every…"
+      },
+      "options": [
+        {
+          "en": "6 months"
+        },
+        {
+          "en": "2 years"
+        },
+        {
+          "en": "5 years"
+        },
+        {
+          "en": "10 years"
+        }
+      ],
+      "correctIndex": 1,
+      "answerTitle": {
+        "en": "About every two years."
+      },
+      "summary": {
+        "en": "Gordon Moore, who later co-founded Intel, made the prediction in 1965 and revised it to every two years in 1975. It held for decades and drove the growth of computing power."
+      },
+      "facts": [
+        {
+          "label": {
+            "en": "First stated"
+          },
+          "value": {
+            "en": "1965"
+          },
+          "detail": {
+            "en": "Revised in 1975."
+          }
+        },
+        {
+          "label": {
+            "en": "Gordon Moore"
+          },
+          "value": {
+            "en": "Intel"
+          },
+          "detail": {
+            "en": "Co-founder."
+          }
+        }
+      ],
+      "source": {
+        "label": {
+          "en": "Wikipedia — Moore's law"
+        },
+        "url": "https://en.wikipedia.org/wiki/Moore%27s_law"
+      }
+    }
+  ],
+  "badges": [
+    {
+      "slug": "tech-power-user",
+      "status": "pending",
+      "name": {
+        "en": "Power User"
+      },
+      "description": {
+        "en": "Answered 80% of the Computers & the Internet quiz correctly."
+      },
+      "icon": "💾",
+      "unlock": {
+        "type": "correctShare",
+        "min": 0.8
+      }
+    }
+  ],
+  "titles": [
+    {
+      "slug": "tech-hacker",
+      "status": "pending",
+      "name": {
+        "en": "Hacker"
+      },
+      "description": {
+        "en": "Every Expert question answered correctly."
+      },
+      "icon": "👩‍💻",
+      "unlock": {
+        "type": "allCorrect",
+        "difficulty": "expert"
+      }
+    },
+    {
+      "slug": "tech-sysadmin",
+      "status": "pending",
+      "name": {
+        "en": "Sysadmin"
+      },
+      "description": {
+        "en": "Half of the quiz answered correctly."
+      },
+      "icon": "🖥️",
+      "unlock": {
+        "type": "correctShare",
+        "min": 0.5
+      }
+    }
+  ]
+}

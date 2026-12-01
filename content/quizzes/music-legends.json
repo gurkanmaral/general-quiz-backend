@@ -1,0 +1,809 @@
+{
+  "slug": "music-legends",
+  "status": "pending",
+  "kind": "quiz",
+  "category": "Music",
+  "theme": "coral",
+  "title": {
+    "en": "Music Legends"
+  },
+  "description": {
+    "en": "Composers, bands and the songs everyone knows."
+  },
+  "expertShare": 0.3,
+  "questions": [
+    {
+      "slug": "music-beatles-city",
+      "status": "pending",
+      "difficulty": "standard",
+      "eyebrow": {
+        "en": "Four lads"
+      },
+      "text": {
+        "en": "In which city were The Beatles formed?"
+      },
+      "options": [
+        {
+          "en": "London"
+        },
+        {
+          "en": "Manchester"
+        },
+        {
+          "en": "Liverpool"
+        },
+        {
+          "en": "Birmingham"
+        }
+      ],
+      "correctIndex": 2,
+      "answerTitle": {
+        "en": "The Beatles came from Liverpool."
+      },
+      "summary": {
+        "en": "John Lennon, Paul McCartney, George Harrison and Ringo Starr played hundreds of early shows at Liverpool's Cavern Club before conquering the world."
+      },
+      "facts": [
+        {
+          "label": {
+            "en": "Formed"
+          },
+          "value": {
+            "en": "1960"
+          },
+          "detail": {
+            "en": "In Liverpool, England."
+          }
+        },
+        {
+          "label": {
+            "en": "Home stage"
+          },
+          "value": {
+            "en": "The Cavern Club"
+          },
+          "detail": {
+            "en": "They played there nearly 300 times."
+          }
+        }
+      ],
+      "source": {
+        "label": {
+          "en": "Wikipedia — The Beatles"
+        },
+        "url": "https://en.wikipedia.org/wiki/The_Beatles"
+      }
+    },
+    {
+      "slug": "music-mozart-birthplace",
+      "status": "pending",
+      "difficulty": "standard",
+      "eyebrow": {
+        "en": "A child prodigy"
+      },
+      "text": {
+        "en": "In which city was Wolfgang Amadeus Mozart born?"
+      },
+      "options": [
+        {
+          "en": "Vienna"
+        },
+        {
+          "en": "Salzburg"
+        },
+        {
+          "en": "Prague"
+        },
+        {
+          "en": "Munich"
+        }
+      ],
+      "correctIndex": 1,
+      "answerTitle": {
+        "en": "Mozart was born in Salzburg."
+      },
+      "summary": {
+        "en": "Born in 1756, Mozart was performing for European royalty by the age of six. He later made his career in Vienna, which is why many people guess it."
+      },
+      "facts": [
+        {
+          "label": {
+            "en": "Born"
+          },
+          "value": {
+            "en": "1756"
+          },
+          "detail": {
+            "en": "27 January, in Salzburg."
+          }
+        },
+        {
+          "label": {
+            "en": "Works"
+          },
+          "value": {
+            "en": "800+"
+          },
+          "detail": {
+            "en": "Symphonies, operas, concertos and more."
+          }
+        }
+      ],
+      "source": {
+        "label": {
+          "en": "Wikipedia — Wolfgang Amadeus Mozart"
+        },
+        "url": "https://en.wikipedia.org/wiki/Wolfgang_Amadeus_Mozart"
+      }
+    },
+    {
+      "slug": "music-king-rock-and-roll",
+      "status": "pending",
+      "difficulty": "standard",
+      "eyebrow": {
+        "en": "The King"
+      },
+      "text": {
+        "en": "Elvis Presley is famously known as the King of what?"
+      },
+      "options": [
+        {
+          "en": "Pop"
+        },
+        {
+          "en": "Soul"
+        },
+        {
+          "en": "Rock and Roll"
+        },
+        {
+          "en": "Swing"
+        }
+      ],
+      "correctIndex": 2,
+      "answerTitle": {
+        "en": "Elvis is the King of Rock and Roll."
+      },
+      "summary": {
+        "en": "Elvis Presley's mix of country, blues and gospel made him one of the most influential singers of the 20th century. The King of Pop is Michael Jackson."
+      },
+      "facts": [
+        {
+          "label": {
+            "en": "Breakthrough"
+          },
+          "value": {
+            "en": "1956"
+          },
+          "detail": {
+            "en": "\"Heartbreak Hotel\" became his first US number one."
+          }
+        },
+        {
+          "label": {
+            "en": "Home"
+          },
+          "value": {
+            "en": "Graceland"
+          },
+          "detail": {
+            "en": "His mansion in Memphis, Tennessee."
+          }
+        }
+      ],
+      "source": {
+        "label": {
+          "en": "Wikipedia — Elvis Presley"
+        },
+        "url": "https://en.wikipedia.org/wiki/Elvis_Presley"
+      }
+    },
+    {
+      "slug": "music-beethoven-deaf",
+      "status": "pending",
+      "difficulty": "standard",
+      "eyebrow": {
+        "en": "Music he couldn't hear"
+      },
+      "text": {
+        "en": "Which composer wrote some of his greatest works after going almost completely deaf?"
+      },
+      "options": [
+        {
+          "en": "Johann Sebastian Bach"
+        },
+        {
+          "en": "Frédéric Chopin"
+        },
+        {
+          "en": "Antonio Vivaldi"
+        },
+        {
+          "en": "Ludwig van Beethoven"
+        }
+      ],
+      "correctIndex": 3,
+      "answerTitle": {
+        "en": "Ludwig van Beethoven."
+      },
+      "summary": {
+        "en": "Beethoven's hearing began to fail in his late twenties. By the premiere of his Ninth Symphony in 1824 he was almost totally deaf and had to be turned around to see the audience applauding."
+      },
+      "facts": [
+        {
+          "label": {
+            "en": "Ninth Symphony"
+          },
+          "value": {
+            "en": "1824"
+          },
+          "detail": {
+            "en": "Premiered in Vienna."
+          }
+        },
+        {
+          "label": {
+            "en": "Symphonies"
+          },
+          "value": {
+            "en": "9"
+          },
+          "detail": {
+            "en": "Completed in his lifetime."
+          }
+        }
+      ],
+      "source": {
+        "label": {
+          "en": "Wikipedia — Ludwig van Beethoven"
+        },
+        "url": "https://en.wikipedia.org/wiki/Ludwig_van_Beethoven"
+      }
+    },
+    {
+      "slug": "music-piano-keys",
+      "status": "pending",
+      "difficulty": "standard",
+      "eyebrow": {
+        "en": "Black and white"
+      },
+      "text": {
+        "en": "How many keys does a standard modern piano have?"
+      },
+      "options": [
+        {
+          "en": "76"
+        },
+        {
+          "en": "88"
+        },
+        {
+          "en": "92"
+        },
+        {
+          "en": "100"
+        }
+      ],
+      "correctIndex": 1,
+      "answerTitle": {
+        "en": "A standard piano has 88 keys."
+      },
+      "summary": {
+        "en": "The 88 keys span just over seven octaves, from a low A to a high C. This range became standard in the late 1880s."
+      },
+      "facts": [
+        {
+          "label": {
+            "en": "White keys"
+          },
+          "value": {
+            "en": "52"
+          },
+          "detail": {
+            "en": "The natural notes."
+          }
+        },
+        {
+          "label": {
+            "en": "Black keys"
+          },
+          "value": {
+            "en": "36"
+          },
+          "detail": {
+            "en": "Sharps and flats."
+          }
+        }
+      ],
+      "source": {
+        "label": {
+          "en": "Wikipedia — Piano"
+        },
+        "url": "https://en.wikipedia.org/wiki/Piano"
+      }
+    },
+    {
+      "slug": "music-bohemian-rhapsody",
+      "status": "pending",
+      "difficulty": "standard",
+      "eyebrow": {
+        "en": "Is this the real life?"
+      },
+      "text": {
+        "en": "Which band released \"Bohemian Rhapsody\"?"
+      },
+      "options": [
+        {
+          "en": "Queen"
+        },
+        {
+          "en": "Led Zeppelin"
+        },
+        {
+          "en": "Pink Floyd"
+        },
+        {
+          "en": "The Rolling Stones"
+        }
+      ],
+      "correctIndex": 0,
+      "answerTitle": {
+        "en": "It's Queen."
+      },
+      "summary": {
+        "en": "Written by Freddie Mercury, the six-minute song has no repeating chorus and mixes ballad, opera and hard rock. Many thought it was too long for radio. It went to number one in the UK for nine weeks."
+      },
+      "facts": [
+        {
+          "label": {
+            "en": "Released"
+          },
+          "value": {
+            "en": "1975"
+          },
+          "detail": {
+            "en": "On the album A Night at the Opera."
+          }
+        },
+        {
+          "label": {
+            "en": "Writer"
+          },
+          "value": {
+            "en": "Freddie Mercury"
+          },
+          "detail": {
+            "en": "Queen's lead singer."
+          }
+        }
+      ],
+      "source": {
+        "label": {
+          "en": "Wikipedia — Bohemian Rhapsody"
+        },
+        "url": "https://en.wikipedia.org/wiki/Bohemian_Rhapsody"
+      }
+    },
+    {
+      "slug": "music-four-seasons",
+      "status": "pending",
+      "difficulty": "standard",
+      "eyebrow": {
+        "en": "Spring, summer, autumn, winter"
+      },
+      "text": {
+        "en": "Who composed The Four Seasons?"
+      },
+      "options": [
+        {
+          "en": "George Frideric Handel"
+        },
+        {
+          "en": "Antonio Vivaldi"
+        },
+        {
+          "en": "Joseph Haydn"
+        },
+        {
+          "en": "Johann Sebastian Bach"
+        }
+      ],
+      "correctIndex": 1,
+      "answerTitle": {
+        "en": "Antonio Vivaldi."
+      },
+      "summary": {
+        "en": "The Four Seasons is a set of four violin concertos, each painting a season in sound: birdsong in spring, a storm in summer, ice in winter."
+      },
+      "facts": [
+        {
+          "label": {
+            "en": "Published"
+          },
+          "value": {
+            "en": "1725"
+          },
+          "detail": {
+            "en": "In Amsterdam."
+          }
+        },
+        {
+          "label": {
+            "en": "City"
+          },
+          "value": {
+            "en": "Venice"
+          },
+          "detail": {
+            "en": "Vivaldi's home, where he was also a priest."
+          }
+        }
+      ],
+      "source": {
+        "label": {
+          "en": "Wikipedia — The Four Seasons"
+        },
+        "url": "https://en.wikipedia.org/wiki/The_Four_Seasons_(Vivaldi)"
+      }
+    },
+    {
+      "slug": "music-double-bass",
+      "status": "pending",
+      "difficulty": "standard",
+      "eyebrow": {
+        "en": "The low end"
+      },
+      "text": {
+        "en": "Which is the largest instrument in the orchestra's string section?"
+      },
+      "options": [
+        {
+          "en": "Cello"
+        },
+        {
+          "en": "Viola"
+        },
+        {
+          "en": "Double bass"
+        },
+        {
+          "en": "Violin"
+        }
+      ],
+      "correctIndex": 2,
+      "answerTitle": {
+        "en": "The double bass."
+      },
+      "summary": {
+        "en": "Standing about 1.8 metres tall, the double bass plays the lowest notes of the string family. Players stand or sit on a high stool to play it."
+      },
+      "facts": [
+        {
+          "label": {
+            "en": "Height"
+          },
+          "value": {
+            "en": "≈ 1.8 m"
+          },
+          "detail": {
+            "en": "Taller than most players."
+          }
+        },
+        {
+          "label": {
+            "en": "Strings"
+          },
+          "value": {
+            "en": "4"
+          },
+          "detail": {
+            "en": "Usually tuned E, A, D, G."
+          }
+        }
+      ],
+      "source": {
+        "label": {
+          "en": "Wikipedia — Double bass"
+        },
+        "url": "https://en.wikipedia.org/wiki/Double_bass"
+      }
+    },
+    {
+      "slug": "music-dylan-nobel",
+      "status": "pending",
+      "difficulty": "expert",
+      "eyebrow": {
+        "en": "A prize for songs"
+      },
+      "text": {
+        "en": "Which songwriter won the 2016 Nobel Prize in Literature?"
+      },
+      "options": [
+        {
+          "en": "Leonard Cohen"
+        },
+        {
+          "en": "Paul Simon"
+        },
+        {
+          "en": "Bob Dylan"
+        },
+        {
+          "en": "Bruce Springsteen"
+        }
+      ],
+      "correctIndex": 2,
+      "answerTitle": {
+        "en": "Bob Dylan."
+      },
+      "summary": {
+        "en": "The Swedish Academy honoured Dylan \"for having created new poetic expressions within the great American song tradition\". He was the first musician to win the literature prize."
+      },
+      "facts": [
+        {
+          "label": {
+            "en": "Year"
+          },
+          "value": {
+            "en": "2016"
+          },
+          "detail": {
+            "en": "Nobel Prize in Literature."
+          }
+        },
+        {
+          "label": {
+            "en": "Famous song"
+          },
+          "value": {
+            "en": "\"Blowin' in the Wind\""
+          },
+          "detail": {
+            "en": "Released in 1963."
+          }
+        }
+      ],
+      "source": {
+        "label": {
+          "en": "Wikipedia — Bob Dylan"
+        },
+        "url": "https://en.wikipedia.org/wiki/Bob_Dylan"
+      }
+    },
+    {
+      "slug": "music-woodstock-year",
+      "status": "pending",
+      "difficulty": "expert",
+      "eyebrow": {
+        "en": "Three days of peace and music"
+      },
+      "text": {
+        "en": "In which year was the Woodstock festival held?"
+      },
+      "options": [
+        {
+          "en": "1967"
+        },
+        {
+          "en": "1969"
+        },
+        {
+          "en": "1971"
+        },
+        {
+          "en": "1973"
+        }
+      ],
+      "correctIndex": 1,
+      "answerTitle": {
+        "en": "Woodstock took place in 1969."
+      },
+      "summary": {
+        "en": "Held on a dairy farm in Bethel, New York, Woodstock drew around 400,000 people. Jimi Hendrix closed the festival on the Monday morning."
+      },
+      "facts": [
+        {
+          "label": {
+            "en": "Dates"
+          },
+          "value": {
+            "en": "15–18 August 1969"
+          },
+          "detail": {
+            "en": "It ran into a fourth day."
+          }
+        },
+        {
+          "label": {
+            "en": "Crowd"
+          },
+          "value": {
+            "en": "≈ 400,000"
+          },
+          "detail": {
+            "en": "Far more than expected."
+          }
+        }
+      ],
+      "source": {
+        "label": {
+          "en": "Wikipedia — Woodstock"
+        },
+        "url": "https://en.wikipedia.org/wiki/Woodstock"
+      }
+    },
+    {
+      "slug": "music-swan-lake",
+      "status": "pending",
+      "difficulty": "expert",
+      "eyebrow": {
+        "en": "On pointe"
+      },
+      "text": {
+        "en": "Which composer wrote the ballet Swan Lake?"
+      },
+      "options": [
+        {
+          "en": "Igor Stravinsky"
+        },
+        {
+          "en": "Sergei Prokofiev"
+        },
+        {
+          "en": "Pyotr Ilyich Tchaikovsky"
+        },
+        {
+          "en": "Sergei Rachmaninoff"
+        }
+      ],
+      "correctIndex": 2,
+      "answerTitle": {
+        "en": "Pyotr Ilyich Tchaikovsky."
+      },
+      "summary": {
+        "en": "Swan Lake was Tchaikovsky's first ballet. Its 1877 premiere at Moscow's Bolshoi Theatre was a flop; the 1895 revival in St Petersburg made it the world's most famous ballet."
+      },
+      "facts": [
+        {
+          "label": {
+            "en": "Premiere"
+          },
+          "value": {
+            "en": "1877"
+          },
+          "detail": {
+            "en": "Bolshoi Theatre, Moscow."
+          }
+        },
+        {
+          "label": {
+            "en": "Other ballets"
+          },
+          "value": {
+            "en": "2"
+          },
+          "detail": {
+            "en": "The Sleeping Beauty and The Nutcracker."
+          }
+        }
+      ],
+      "source": {
+        "label": {
+          "en": "Wikipedia — Swan Lake"
+        },
+        "url": "https://en.wikipedia.org/wiki/Swan_Lake"
+      }
+    },
+    {
+      "slug": "music-abba-eurovision",
+      "status": "pending",
+      "difficulty": "expert",
+      "eyebrow": {
+        "en": "Brighton, 1974"
+      },
+      "text": {
+        "en": "With which song did ABBA win the 1974 Eurovision Song Contest?"
+      },
+      "options": [
+        {
+          "en": "\"Dancing Queen\""
+        },
+        {
+          "en": "\"Waterloo\""
+        },
+        {
+          "en": "\"Mamma Mia\""
+        },
+        {
+          "en": "\"Fernando\""
+        }
+      ],
+      "correctIndex": 1,
+      "answerTitle": {
+        "en": "\"Waterloo\"."
+      },
+      "summary": {
+        "en": "ABBA won for Sweden in Brighton, England, and \"Waterloo\" launched them to worldwide fame. It is often voted the best Eurovision song ever."
+      },
+      "facts": [
+        {
+          "label": {
+            "en": "Country"
+          },
+          "value": {
+            "en": "Sweden"
+          },
+          "detail": {
+            "en": "Its first Eurovision win."
+          }
+        },
+        {
+          "label": {
+            "en": "Host city"
+          },
+          "value": {
+            "en": "Brighton"
+          },
+          "detail": {
+            "en": "United Kingdom."
+          }
+        }
+      ],
+      "source": {
+        "label": {
+          "en": "Wikipedia — Waterloo (ABBA song)"
+        },
+        "url": "https://en.wikipedia.org/wiki/Waterloo_(ABBA_song)"
+      }
+    }
+  ],
+  "badges": [
+    {
+      "slug": "music-buff",
+      "status": "pending",
+      "name": {
+        "en": "Music Buff"
+      },
+      "description": {
+        "en": "Answered 80% of the Music Legends quiz correctly."
+      },
+      "icon": "🎧",
+      "unlock": {
+        "type": "correctShare",
+        "min": 0.8
+      }
+    }
+  ],
+  "titles": [
+    {
+      "slug": "music-maestro",
+      "status": "pending",
+      "name": {
+        "en": "Maestro"
+      },
+      "description": {
+        "en": "Every Expert question answered correctly."
+      },
+      "icon": "🎼",
+      "unlock": {
+        "type": "allCorrect",
+        "difficulty": "expert"
+      }
+    },
+    {
+      "slug": "music-roadie",
+      "status": "pending",
+      "name": {
+        "en": "Roadie"
+      },
+      "description": {
+        "en": "Half of the quiz answered correctly."
+      },
+      "icon": "🎸",
+      "unlock": {
+        "type": "correctShare",
+        "min": 0.5
+      }
+    }
+  ]
+}
