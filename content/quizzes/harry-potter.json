@@ -74,42 +74,53 @@
       "status": "published",
       "difficulty": "standard",
       "eyebrow": {
-        "en": "The Sorting Hat"
+        "en": "The Sorting Hat",
+        "tr": "Seçmen Şapka"
       },
       "text": {
-        "en": "Which Hogwarts house is Harry sorted into?"
+        "en": "Which Hogwarts house is Harry sorted into?",
+        "tr": "Harry, Hogwarts'ta hangi binaya seçilir?"
       },
       "options": [
         {
-          "en": "Slytherin"
+          "en": "Slytherin",
+          "tr": "Slytherin"
         },
         {
-          "en": "Gryffindor"
+          "en": "Gryffindor",
+          "tr": "Gryffindor"
         },
         {
-          "en": "Ravenclaw"
+          "en": "Ravenclaw",
+          "tr": "Ravenclaw"
         },
         {
-          "en": "Hufflepuff"
+          "en": "Hufflepuff",
+          "tr": "Hufflepuff"
         }
       ],
       "correctIndex": 1,
       "answerTitle": {
-        "en": "Harry is sorted into Gryffindor."
+        "en": "Harry is sorted into Gryffindor.",
+        "tr": "Harry, Gryffindor'a seçilir."
       },
       "summary": {
-        "en": "The Sorting Hat considers Slytherin, but Harry asks not to be put there and joins Gryffindor, the house known for courage."
+        "en": "The Sorting Hat considers Slytherin, but Harry asks not to be put there and joins Gryffindor, the house known for courage.",
+        "tr": "Seçmen Şapka Slytherin'i düşünür ama Harry oraya gitmek istemediğini söyler ve cesaretiyle bilinen Gryffindor'a katılır."
       },
       "facts": [
         {
           "label": {
-            "en": "Houses"
+            "en": "Houses",
+            "tr": "Binalar"
           },
           "value": {
-            "en": "4"
+            "en": "4",
+            "tr": "4"
           },
           "detail": {
-            "en": "Gryffindor, Hufflepuff, Ravenclaw and Slytherin."
+            "en": "Gryffindor, Hufflepuff, Ravenclaw and Slytherin.",
+            "tr": "Gryffindor, Hufflepuff, Ravenclaw ve Slytherin."
           }
         }
       ],
@@ -125,42 +136,53 @@
       "status": "published",
       "difficulty": "standard",
       "eyebrow": {
-        "en": "The writer"
+        "en": "The writer",
+        "tr": "Yazar"
       },
       "text": {
-        "en": "Who wrote the Harry Potter books?"
+        "en": "Who wrote the Harry Potter books?",
+        "tr": "Harry Potter kitaplarını kim yazdı?"
       },
       "options": [
         {
-          "en": "J. R. R. Tolkien"
+          "en": "J. R. R. Tolkien",
+          "tr": "J. R. R. Tolkien"
         },
         {
-          "en": "Roald Dahl"
+          "en": "Roald Dahl",
+          "tr": "Roald Dahl"
         },
         {
-          "en": "J. K. Rowling"
+          "en": "J. K. Rowling",
+          "tr": "J. K. Rowling"
         },
         {
-          "en": "Philip Pullman"
+          "en": "Philip Pullman",
+          "tr": "Philip Pullman"
         }
       ],
       "correctIndex": 2,
       "answerTitle": {
-        "en": "J. K. Rowling wrote the series."
+        "en": "J. K. Rowling wrote the series.",
+        "tr": "Seriyi J. K. Rowling yazdı."
       },
       "summary": {
-        "en": "Rowling began planning the story in 1990, on a delayed train from Manchester to London."
+        "en": "Rowling began planning the story in 1990, on a delayed train from Manchester to London.",
+        "tr": "Rowling hikâyeyi 1990'da, Manchester'dan Londra'ya giden rötarlı bir trende planlamaya başladı."
       },
       "facts": [
         {
           "label": {
-            "en": "Main books"
+            "en": "Main books",
+            "tr": "Ana kitaplar"
           },
           "value": {
-            "en": "7"
+            "en": "7",
+            "tr": "7"
           },
           "detail": {
-            "en": "Published from 1997 to 2007."
+            "en": "Published from 1997 to 2007.",
+            "tr": "1997-2007 arasında yayımlandı."
           }
         }
       ],
@@ -176,42 +198,53 @@
       "status": "published",
       "difficulty": "standard",
       "eyebrow": {
-        "en": "On the pitch"
+        "en": "On the pitch",
+        "tr": "Sahada"
       },
       "text": {
-        "en": "Which position does Harry play in Quidditch?"
+        "en": "Which position does Harry play in Quidditch?",
+        "tr": "Harry, Quidditch'te hangi mevkide oynar?"
       },
       "options": [
         {
-          "en": "Keeper"
+          "en": "Keeper",
+          "tr": "Tutucu"
         },
         {
-          "en": "Beater"
+          "en": "Beater",
+          "tr": "Vurucu"
         },
         {
-          "en": "Chaser"
+          "en": "Chaser",
+          "tr": "Avcı"
         },
         {
-          "en": "Seeker"
+          "en": "Seeker",
+          "tr": "Arayıcı"
         }
       ],
       "correctIndex": 3,
       "answerTitle": {
-        "en": "Harry plays Seeker."
+        "en": "Harry plays Seeker.",
+        "tr": "Harry Arayıcı olarak oynar."
       },
       "summary": {
-        "en": "The Seeker's job is to catch the Golden Snitch, which ends the game. Harry becomes the youngest house player in a century."
+        "en": "The Seeker's job is to catch the Golden Snitch, which ends the game. Harry becomes the youngest house player in a century.",
+        "tr": "Arayıcının görevi, oyunu bitiren Altın Snitch'i yakalamaktır. Harry, yüz yılın en genç bina oyuncusu olur."
       },
       "facts": [
         {
           "label": {
-            "en": "Snitch"
+            "en": "Snitch",
+            "tr": "Snitch"
           },
           "value": {
-            "en": "150 points"
+            "en": "150 points",
+            "tr": "150 puan"
           },
           "detail": {
-            "en": "Catching it usually decides the match."
+            "en": "Catching it usually decides the match.",
+            "tr": "Onu yakalamak çoğu zaman maçı belirler."
           }
         }
       ],
@@ -227,42 +260,53 @@
       "status": "published",
       "difficulty": "standard",
       "eyebrow": {
-        "en": "King's Cross"
+        "en": "King's Cross",
+        "tr": "King's Cross"
       },
       "text": {
-        "en": "From which platform does the Hogwarts Express leave London?"
+        "en": "From which platform does the Hogwarts Express leave London?",
+        "tr": "Hogwarts Ekspresi Londra'dan hangi perondan kalkar?"
       },
       "options": [
         {
-          "en": "Platform 7½"
+          "en": "Platform 7½",
+          "tr": "7½ numaralı peron"
         },
         {
-          "en": "Platform 9¾"
+          "en": "Platform 9¾",
+          "tr": "9¾ numaralı peron"
         },
         {
-          "en": "Platform 10"
+          "en": "Platform 10",
+          "tr": "10 numaralı peron"
         },
         {
-          "en": "Platform 11⅓"
+          "en": "Platform 11⅓",
+          "tr": "11⅓ numaralı peron"
         }
       ],
       "correctIndex": 1,
       "answerTitle": {
-        "en": "Platform nine and three-quarters."
+        "en": "Platform nine and three-quarters.",
+        "tr": "Dokuz üç çeyrek numaralı peron."
       },
       "summary": {
-        "en": "Students reach it by walking straight through the barrier between platforms 9 and 10 at King's Cross."
+        "en": "Students reach it by walking straight through the barrier between platforms 9 and 10 at King's Cross.",
+        "tr": "Öğrenciler King's Cross'ta 9 ve 10 numaralı peronların arasındaki duvarın içinden dosdoğru yürüyerek oraya ulaşır."
       },
       "facts": [
         {
           "label": {
-            "en": "Station"
+            "en": "Station",
+            "tr": "İstasyon"
           },
           "value": {
-            "en": "King's Cross"
+            "en": "King's Cross",
+            "tr": "King's Cross"
           },
           "detail": {
-            "en": "A sign for the platform now stands in the real station."
+            "en": "A sign for the platform now stands in the real station.",
+            "tr": "Gerçek istasyonda bugün bu peronun bir tabelası var."
           }
         }
       ],
@@ -278,42 +322,53 @@
       "status": "published",
       "difficulty": "standard",
       "eyebrow": {
-        "en": "Post"
+        "en": "Post",
+        "tr": "Posta"
       },
       "text": {
-        "en": "What is the name of Harry's owl?"
+        "en": "What is the name of Harry's owl?",
+        "tr": "Harry'nin baykuşunun adı nedir?"
       },
       "options": [
         {
-          "en": "Errol"
+          "en": "Errol",
+          "tr": "Errol"
         },
         {
-          "en": "Pigwidgeon"
+          "en": "Pigwidgeon",
+          "tr": "Pigwidgeon"
         },
         {
-          "en": "Hedwig"
+          "en": "Hedwig",
+          "tr": "Hedwig"
         },
         {
-          "en": "Hermes"
+          "en": "Hermes",
+          "tr": "Hermes"
         }
       ],
       "correctIndex": 2,
       "answerTitle": {
-        "en": "Harry's owl is Hedwig."
+        "en": "Harry's owl is Hedwig.",
+        "tr": "Harry'nin baykuşu Hedwig'dir."
       },
       "summary": {
-        "en": "Hagrid buys the snowy owl for Harry as an eleventh-birthday present in Diagon Alley."
+        "en": "Hagrid buys the snowy owl for Harry as an eleventh-birthday present in Diagon Alley.",
+        "tr": "Hagrid bu kar baykuşunu Harry'ye on birinci doğum günü hediyesi olarak Diagon Yolu'nda alır."
       },
       "facts": [
         {
           "label": {
-            "en": "Species"
+            "en": "Species",
+            "tr": "Tür"
           },
           "value": {
-            "en": "Snowy owl"
+            "en": "Snowy owl",
+            "tr": "Kar baykuşu"
           },
           "detail": {
-            "en": "A white Arctic owl."
+            "en": "A white Arctic owl.",
+            "tr": "Beyaz bir Kuzey Kutbu baykuşu."
           }
         }
       ],
@@ -329,42 +384,53 @@
       "status": "published",
       "difficulty": "standard",
       "eyebrow": {
-        "en": "The series"
+        "en": "The series",
+        "tr": "Seri"
       },
       "text": {
-        "en": "How many books are in the main Harry Potter series?"
+        "en": "How many books are in the main Harry Potter series?",
+        "tr": "Ana Harry Potter serisinde kaç kitap var?"
       },
       "options": [
         {
-          "en": "5"
+          "en": "5",
+          "tr": "5"
         },
         {
-          "en": "6"
+          "en": "6",
+          "tr": "6"
         },
         {
-          "en": "7"
+          "en": "7",
+          "tr": "7"
         },
         {
-          "en": "8"
+          "en": "8",
+          "tr": "8"
         }
       ],
       "correctIndex": 2,
       "answerTitle": {
-        "en": "There are seven books."
+        "en": "There are seven books.",
+        "tr": "Yedi kitap var."
       },
       "summary": {
-        "en": "The series runs from Philosopher's Stone (1997) to Deathly Hallows (2007), one book per school year."
+        "en": "The series runs from Philosopher's Stone (1997) to Deathly Hallows (2007), one book per school year.",
+        "tr": "Seri, Felsefe Taşı'ndan (1997) Ölüm Yadigârları'na (2007) uzanır; her okul yılı için bir kitap."
       },
       "facts": [
         {
           "label": {
-            "en": "Last book"
+            "en": "Last book",
+            "tr": "Son kitap"
           },
           "value": {
-            "en": "2007"
+            "en": "2007",
+            "tr": "2007"
           },
           "detail": {
-            "en": "Harry Potter and the Deathly Hallows."
+            "en": "Harry Potter and the Deathly Hallows.",
+            "tr": "Harry Potter ve Ölüm Yadigârları."
           }
         }
       ],
@@ -380,42 +446,53 @@
       "status": "published",
       "difficulty": "standard",
       "eyebrow": {
-        "en": "The Weasleys"
+        "en": "The Weasleys",
+        "tr": "Weasley'ler"
       },
       "text": {
-        "en": "What is the Weasley family's home called?"
+        "en": "What is the Weasley family's home called?",
+        "tr": "Weasley ailesinin evinin adı nedir?"
       },
       "options": [
         {
-          "en": "The Burrow"
+          "en": "The Burrow",
+          "tr": "Kovuk"
         },
         {
-          "en": "Shell Cottage"
+          "en": "Shell Cottage",
+          "tr": "Deniz Kabuğu Kulübesi"
         },
         {
-          "en": "Grimmauld Place"
+          "en": "Grimmauld Place",
+          "tr": "Grimmauld Meydanı"
         },
         {
-          "en": "Spinner's End"
+          "en": "Spinner's End",
+          "tr": "Örümcek Çıkmazı"
         }
       ],
       "correctIndex": 0,
       "answerTitle": {
-        "en": "The Weasleys live at the Burrow."
+        "en": "The Weasleys live at the Burrow.",
+        "tr": "Weasley'ler Kovuk'ta yaşar."
       },
       "summary": {
-        "en": "The crooked, magically held-up house stands near the village of Ottery St Catchpole."
+        "en": "The crooked, magically held-up house stands near the village of Ottery St Catchpole.",
+        "tr": "Büyüyle ayakta duran bu eğri büğrü ev, Ottery St Catchpole köyünün yakınındadır."
       },
       "facts": [
         {
           "label": {
-            "en": "Rooms"
+            "en": "Rooms",
+            "tr": "Odalar"
           },
           "value": {
-            "en": "Many"
+            "en": "Many",
+            "tr": "Çok sayıda"
           },
           "detail": {
-            "en": "Extra floors were added as the family grew."
+            "en": "Extra floors were added as the family grew.",
+            "tr": "Aile büyüdükçe eve yeni katlar eklendi."
           }
         }
       ],
@@ -431,42 +508,53 @@
       "status": "published",
       "difficulty": "standard",
       "eyebrow": {
-        "en": "Spells"
+        "en": "Spells",
+        "tr": "Büyüler"
       },
       "text": {
-        "en": "Which spell knocks the wand out of an opponent's hand?"
+        "en": "Which spell knocks the wand out of an opponent's hand?",
+        "tr": "Hangi büyü rakibin asasını elinden fırlatır?"
       },
       "options": [
         {
-          "en": "Lumos"
+          "en": "Lumos",
+          "tr": "Lumos"
         },
         {
-          "en": "Expelliarmus"
+          "en": "Expelliarmus",
+          "tr": "Expelliarmus"
         },
         {
-          "en": "Wingardium Leviosa"
+          "en": "Wingardium Leviosa",
+          "tr": "Wingardium Leviosa"
         },
         {
-          "en": "Alohomora"
+          "en": "Alohomora",
+          "tr": "Alohomora"
         }
       ],
       "correctIndex": 1,
       "answerTitle": {
-        "en": "Expelliarmus is the Disarming Charm."
+        "en": "Expelliarmus is the Disarming Charm.",
+        "tr": "Expelliarmus, Silahsızlandırma Tılsımı'dır."
       },
       "summary": {
-        "en": "It becomes Harry's signature spell, and he uses it in his final duel with Voldemort."
+        "en": "It becomes Harry's signature spell, and he uses it in his final duel with Voldemort.",
+        "tr": "Harry'nin imza büyüsü olur; Voldemort'la son düellosunda da bunu kullanır."
       },
       "facts": [
         {
           "label": {
-            "en": "Type"
+            "en": "Type",
+            "tr": "Tür"
           },
           "value": {
-            "en": "Charm"
+            "en": "Charm",
+            "tr": "Tılsım"
           },
           "detail": {
-            "en": "Taught in the Duelling Club."
+            "en": "Taught in the Duelling Club.",
+            "tr": "Düello Kulübü'nde öğretilir."
           }
         }
       ],
@@ -482,42 +570,53 @@
       "status": "published",
       "difficulty": "expert",
       "eyebrow": {
-        "en": "Publishing"
+        "en": "Publishing",
+        "tr": "Yayın"
       },
       "text": {
-        "en": "In which year was Harry Potter and the Philosopher's Stone first published in the UK?"
+        "en": "In which year was Harry Potter and the Philosopher's Stone first published in the UK?",
+        "tr": "Harry Potter ve Felsefe Taşı, Birleşik Krallık'ta ilk kez hangi yıl yayımlandı?"
       },
       "options": [
         {
-          "en": "1995"
+          "en": "1995",
+          "tr": "1995"
         },
         {
-          "en": "1997"
+          "en": "1997",
+          "tr": "1997"
         },
         {
-          "en": "1999"
+          "en": "1999",
+          "tr": "1999"
         },
         {
-          "en": "2001"
+          "en": "2001",
+          "tr": "2001"
         }
       ],
       "correctIndex": 1,
       "answerTitle": {
-        "en": "It was published in June 1997."
+        "en": "It was published in June 1997.",
+        "tr": "Haziran 1997'de yayımlandı."
       },
       "summary": {
-        "en": "Bloomsbury published it after several other publishers had turned the book down. The first print run was small."
+        "en": "Bloomsbury published it after several other publishers had turned the book down. The first print run was small.",
+        "tr": "Kitabı, başka birkaç yayınevi geri çevirdikten sonra Bloomsbury yayımladı. İlk baskı küçüktü."
       },
       "facts": [
         {
           "label": {
-            "en": "Publisher"
+            "en": "Publisher",
+            "tr": "Yayınevi"
           },
           "value": {
-            "en": "Bloomsbury"
+            "en": "Bloomsbury",
+            "tr": "Bloomsbury"
           },
           "detail": {
-            "en": "The UK publisher of the series."
+            "en": "The UK publisher of the series.",
+            "tr": "Serinin Birleşik Krallık'taki yayınevi."
           }
         }
       ],
@@ -533,42 +632,53 @@
       "status": "published",
       "difficulty": "expert",
       "eyebrow": {
-        "en": "Wandlore"
+        "en": "Wandlore",
+        "tr": "Asa bilgisi"
       },
       "text": {
-        "en": "What is the core of Harry's wand?"
+        "en": "What is the core of Harry's wand?",
+        "tr": "Harry'nin asasının özü nedir?"
       },
       "options": [
         {
-          "en": "Dragon heartstring"
+          "en": "Dragon heartstring",
+          "tr": "Ejderha yürek teli"
         },
         {
-          "en": "Unicorn hair"
+          "en": "Unicorn hair",
+          "tr": "Tekboynuz kılı"
         },
         {
-          "en": "Phoenix feather"
+          "en": "Phoenix feather",
+          "tr": "Anka kuşu tüyü"
         },
         {
-          "en": "Thestral hair"
+          "en": "Thestral hair",
+          "tr": "Thestral kılı"
         }
       ],
       "correctIndex": 2,
       "answerTitle": {
-        "en": "A phoenix feather."
+        "en": "A phoenix feather.",
+        "tr": "Bir anka kuşu tüyü."
       },
       "summary": {
-        "en": "The feather came from Fawkes, Dumbledore's phoenix, who gave one other feather: to Voldemort's wand."
+        "en": "The feather came from Fawkes, Dumbledore's phoenix, who gave one other feather: to Voldemort's wand.",
+        "tr": "Tüy, Dumbledore'un anka kuşu Fawkes'tan geldi. Fawkes yalnızca bir tüy daha verdi: Voldemort'un asası için."
       },
       "facts": [
         {
           "label": {
-            "en": "Wood"
+            "en": "Wood",
+            "tr": "Ağaç"
           },
           "value": {
-            "en": "Holly"
+            "en": "Holly",
+            "tr": "Çobanpüskülü"
           },
           "detail": {
-            "en": "Eleven inches long."
+            "en": "Eleven inches long.",
+            "tr": "On bir inç uzunluğunda."
           }
         }
       ],
@@ -584,42 +694,53 @@
       "status": "published",
       "difficulty": "expert",
       "eyebrow": {
-        "en": "Names"
+        "en": "Names",
+        "tr": "İsimler"
       },
       "text": {
-        "en": "What is Lord Voldemort's birth name?"
+        "en": "What is Lord Voldemort's birth name?",
+        "tr": "Lord Voldemort'un doğum adı nedir?"
       },
       "options": [
         {
-          "en": "Tom Marvolo Riddle"
+          "en": "Tom Marvolo Riddle",
+          "tr": "Tom Marvolo Riddle"
         },
         {
-          "en": "Marvolo Gaunt"
+          "en": "Marvolo Gaunt",
+          "tr": "Marvolo Gaunt"
         },
         {
-          "en": "Tom Gaunt"
+          "en": "Tom Gaunt",
+          "tr": "Tom Gaunt"
         },
         {
-          "en": "Thomas Slytherin"
+          "en": "Thomas Slytherin",
+          "tr": "Thomas Slytherin"
         }
       ],
       "correctIndex": 0,
       "answerTitle": {
-        "en": "Tom Marvolo Riddle."
+        "en": "Tom Marvolo Riddle.",
+        "tr": "Tom Marvolo Riddle."
       },
       "summary": {
-        "en": "\"I am Lord Voldemort\" is an anagram of his full birth name, revealed in Chamber of Secrets."
+        "en": "\"I am Lord Voldemort\" is an anagram of his full birth name, revealed in Chamber of Secrets.",
+        "tr": "İngilizce \"I am Lord Voldemort\" cümlesi, tam doğum adının anagramıdır; bu Sırlar Odası'nda ortaya çıkar."
       },
       "facts": [
         {
           "label": {
-            "en": "Revealed"
+            "en": "Revealed",
+            "tr": "Ortaya çıkışı"
           },
           "value": {
-            "en": "Book 2"
+            "en": "Book 2",
+            "tr": "2. kitap"
           },
           "detail": {
-            "en": "Chamber of Secrets."
+            "en": "Chamber of Secrets.",
+            "tr": "Sırlar Odası."
           }
         }
       ],
@@ -635,42 +756,53 @@
       "status": "published",
       "difficulty": "expert",
       "eyebrow": {
-        "en": "Expecto Patronum"
+        "en": "Expecto Patronum",
+        "tr": "Expecto Patronum"
       },
       "text": {
-        "en": "What form does Harry's Patronus take?"
+        "en": "What form does Harry's Patronus take?",
+        "tr": "Harry'nin Patronus'u hangi biçimdedir?"
       },
       "options": [
         {
-          "en": "A stag"
+          "en": "A stag",
+          "tr": "Bir erkek geyik"
         },
         {
-          "en": "An otter"
+          "en": "An otter",
+          "tr": "Bir su samuru"
         },
         {
-          "en": "A doe"
+          "en": "A doe",
+          "tr": "Bir dişi geyik"
         },
         {
-          "en": "A phoenix"
+          "en": "A phoenix",
+          "tr": "Bir anka kuşu"
         }
       ],
       "correctIndex": 0,
       "answerTitle": {
-        "en": "A stag."
+        "en": "A stag.",
+        "tr": "Bir erkek geyik."
       },
       "summary": {
-        "en": "It matches the Animagus form of his father, James, whose friends called him Prongs."
+        "en": "It matches the Animagus form of his father, James, whose friends called him Prongs.",
+        "tr": "Arkadaşlarının Çatalak dediği babası James'in Animagus biçimiyle aynıdır."
       },
       "facts": [
         {
           "label": {
-            "en": "Learned"
+            "en": "Learned",
+            "tr": "Öğrenildiği yer"
           },
           "value": {
-            "en": "Book 3"
+            "en": "Book 3",
+            "tr": "3. kitap"
           },
           "detail": {
-            "en": "Taught by Remus Lupin."
+            "en": "Taught by Remus Lupin.",
+            "tr": "Remus Lupin öğretir."
           }
         }
       ],

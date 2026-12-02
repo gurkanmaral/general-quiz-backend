@@ -19,53 +19,67 @@
       "status": "pending",
       "difficulty": "standard",
       "eyebrow": {
-        "en": "The last wonder standing"
+        "en": "The last wonder standing",
+        "tr": "Ayakta kalan son harika"
       },
       "text": {
-        "en": "For which pharaoh was the Great Pyramid of Giza built?"
+        "en": "For which pharaoh was the Great Pyramid of Giza built?",
+        "tr": "Gize'deki Büyük Piramit hangi firavun için yapıldı?"
       },
       "options": [
         {
-          "en": "Ramesses II"
+          "en": "Ramesses II",
+          "tr": "II. Ramses"
         },
         {
-          "en": "Tutankhamun"
+          "en": "Tutankhamun",
+          "tr": "Tutankamon"
         },
         {
-          "en": "Cleopatra"
+          "en": "Cleopatra",
+          "tr": "Kleopatra"
         },
         {
-          "en": "Khufu"
+          "en": "Khufu",
+          "tr": "Keops"
         }
       ],
       "correctIndex": 3,
       "answerTitle": {
-        "en": "Khufu."
+        "en": "Khufu.",
+        "tr": "Keops (Khufu)."
       },
       "summary": {
-        "en": "Built around 2560 BC, the Great Pyramid is the oldest of the Seven Wonders of the Ancient World and the only one still standing."
+        "en": "Built around 2560 BC, the Great Pyramid is the oldest of the Seven Wonders of the Ancient World and the only one still standing.",
+        "tr": "MÖ 2560 civarında yapılan Büyük Piramit, Antik Dünyanın Yedi Harikası'nın en eskisi ve hâlâ ayakta olan tek harikadır."
       },
       "facts": [
         {
           "label": {
-            "en": "Built"
+            "en": "Built",
+            "tr": "Yapım"
           },
           "value": {
-            "en": "c. 2560 BC"
+            "en": "c. 2560 BC",
+            "tr": "MÖ y. 2560"
           },
           "detail": {
-            "en": "Over about 20 years."
+            "en": "Over about 20 years.",
+            "tr": "Yaklaşık 20 yılda."
           }
         },
         {
           "label": {
-            "en": "Original height"
+            "en": "Original height",
+            "tr": "Özgün yükseklik"
           },
           "value": {
-            "en": "≈ 146 m"
+            "en": "≈ 146 m",
+            "tr": "≈ 146 m"
           },
           "detail": {
-            "en": "Now about 139 m."
+            "en": "Now about 139 m.",
+            "tr": "Bugün yaklaşık 139 m."
           }
         }
       ],
@@ -81,53 +95,67 @@
       "status": "pending",
       "difficulty": "standard",
       "eyebrow": {
-        "en": "Lifeline"
+        "en": "Lifeline",
+        "tr": "Can damarı"
       },
       "text": {
-        "en": "Which river was the lifeline of ancient Egypt?"
+        "en": "Which river was the lifeline of ancient Egypt?",
+        "tr": "Antik Mısır'ın can damarı hangi nehirdi?"
       },
       "options": [
         {
-          "en": "The Euphrates"
+          "en": "The Euphrates",
+          "tr": "Fırat"
         },
         {
-          "en": "The Nile"
+          "en": "The Nile",
+          "tr": "Nil"
         },
         {
-          "en": "The Tigris"
+          "en": "The Tigris",
+          "tr": "Dicle"
         },
         {
-          "en": "The Jordan"
+          "en": "The Jordan",
+          "tr": "Şeria"
         }
       ],
       "correctIndex": 1,
       "answerTitle": {
-        "en": "The Nile."
+        "en": "The Nile.",
+        "tr": "Nil."
       },
       "summary": {
-        "en": "Every summer the Nile flooded and left rich black soil on its banks. Egyptians called their land Kemet, the black land, after it."
+        "en": "Every summer the Nile flooded and left rich black soil on its banks. Egyptians called their land Kemet, the black land, after it.",
+        "tr": "Nil her yaz taşar ve kıyılarına verimli, kara bir toprak bırakırdı. Mısırlılar ülkelerine bu yüzden \"kara toprak\" anlamına gelen Kemet derdi."
       },
       "facts": [
         {
           "label": {
-            "en": "Flood"
+            "en": "Flood",
+            "tr": "Taşkın"
           },
           "value": {
-            "en": "Every summer"
+            "en": "Every summer",
+            "tr": "Her yaz"
           },
           "detail": {
-            "en": "Until the Aswan High Dam."
+            "en": "Until the Aswan High Dam.",
+            "tr": "Asvan Yüksek Barajı'na kadar."
           }
         },
         {
           "label": {
-            "en": "Kemet"
+            "en": "Kemet",
+            "tr": "Kemet"
           },
           "value": {
-            "en": "\"Black land\""
+            "en": "\"Black land\"",
+            "tr": "\"Kara toprak\""
           },
           "detail": {
-            "en": "Egypt's ancient name."
+            "en": "Egypt's ancient name.",
+            "tr": "Mısır'ın antik adı."
           }
         }
       ],
@@ -143,53 +171,67 @@
       "status": "pending",
       "difficulty": "standard",
       "eyebrow": {
-        "en": "Sacred carvings"
+        "en": "Sacred carvings",
+        "tr": "Kutsal oymalar"
       },
       "text": {
-        "en": "What is the ancient Egyptian writing system made of pictures called?"
+        "en": "What is the ancient Egyptian writing system made of pictures called?",
+        "tr": "Antik Mısır'ın resimlerden oluşan yazı sisteminin adı nedir?"
       },
       "options": [
         {
-          "en": "Hieroglyphs"
+          "en": "Hieroglyphs",
+          "tr": "Hiyeroglif"
         },
         {
-          "en": "Cuneiform"
+          "en": "Cuneiform",
+          "tr": "Çivi yazısı"
         },
         {
-          "en": "Runes"
+          "en": "Runes",
+          "tr": "Run yazısı"
         },
         {
-          "en": "Linear B"
+          "en": "Linear B",
+          "tr": "Lineer B"
         }
       ],
       "correctIndex": 0,
       "answerTitle": {
-        "en": "Hieroglyphs."
+        "en": "Hieroglyphs.",
+        "tr": "Hiyeroglif."
       },
       "summary": {
-        "en": "Hieroglyphs combine signs for sounds and signs for ideas. They were used for over 3,000 years. Cuneiform was the wedge-shaped writing of Mesopotamia."
+        "en": "Hieroglyphs combine signs for sounds and signs for ideas. They were used for over 3,000 years. Cuneiform was the wedge-shaped writing of Mesopotamia.",
+        "tr": "Hiyeroglifler sesleri ve fikirleri gösteren işaretleri bir arada kullanır. 3.000 yılı aşkın süre kullanıldılar. Çivi yazısı ise Mezopotamya'nın kama biçimli yazısıydı."
       },
       "facts": [
         {
           "label": {
-            "en": "Signs"
+            "en": "Signs",
+            "tr": "İşaretler"
           },
           "value": {
-            "en": "Hundreds"
+            "en": "Hundreds",
+            "tr": "Yüzlerce"
           },
           "detail": {
-            "en": "In common use."
+            "en": "In common use.",
+            "tr": "Yaygın kullanımda."
           }
         },
         {
           "label": {
-            "en": "In use"
+            "en": "In use",
+            "tr": "Kullanım süresi"
           },
           "value": {
-            "en": "3,000+ years"
+            "en": "3,000+ years",
+            "tr": "3.000+ yıl"
           },
           "detail": {
-            "en": "Until the 4th century AD."
+            "en": "Until the 4th century AD.",
+            "tr": "MS 4. yüzyıla kadar."
           }
         }
       ],
@@ -205,53 +247,67 @@
       "status": "pending",
       "difficulty": "standard",
       "eyebrow": {
-        "en": "The key"
+        "en": "The key",
+        "tr": "Anahtar"
       },
       "text": {
-        "en": "Which object helped scholars decipher hieroglyphs?"
+        "en": "Which object helped scholars decipher hieroglyphs?",
+        "tr": "Hangi nesne, bilginlerin hiyeroglifleri çözmesine yardım etti?"
       },
       "options": [
         {
-          "en": "The Rosetta Stone"
+          "en": "The Rosetta Stone",
+          "tr": "Rosetta Taşı"
         },
         {
-          "en": "The Dead Sea Scrolls"
+          "en": "The Dead Sea Scrolls",
+          "tr": "Lut Denizi Parşömenleri"
         },
         {
-          "en": "The Book of the Dead"
+          "en": "The Book of the Dead",
+          "tr": "Ölüler Kitabı"
         },
         {
-          "en": "The Narmer Palette"
+          "en": "The Narmer Palette",
+          "tr": "Narmer Paleti"
         }
       ],
       "correctIndex": 0,
       "answerTitle": {
-        "en": "The Rosetta Stone."
+        "en": "The Rosetta Stone.",
+        "tr": "Rosetta Taşı."
       },
       "summary": {
-        "en": "The stone carries the same decree in hieroglyphs, Demotic script and Ancient Greek. Using the Greek, Jean-François Champollion cracked hieroglyphs in 1822."
+        "en": "The stone carries the same decree in hieroglyphs, Demotic script and Ancient Greek. Using the Greek, Jean-François Champollion cracked hieroglyphs in 1822.",
+        "tr": "Taşın üzerinde aynı ferman hiyeroglif, demotik yazı ve Antik Yunanca ile yazılıdır. Jean-François Champollion, Yunanca metinden yola çıkarak 1822'de hiyeroglifleri çözdü."
       },
       "facts": [
         {
           "label": {
-            "en": "Found"
+            "en": "Found",
+            "tr": "Bulunuş"
           },
           "value": {
-            "en": "1799"
+            "en": "1799",
+            "tr": "1799"
           },
           "detail": {
-            "en": "Near Rashid (Rosetta)."
+            "en": "Near Rashid (Rosetta).",
+            "tr": "Reşid (Rosetta) yakınlarında."
           }
         },
         {
           "label": {
-            "en": "Deciphered"
+            "en": "Deciphered",
+            "tr": "Çözülüş"
           },
           "value": {
-            "en": "1822"
+            "en": "1822",
+            "tr": "1822"
           },
           "detail": {
-            "en": "By Champollion."
+            "en": "By Champollion.",
+            "tr": "Champollion tarafından."
           }
         }
       ],
@@ -267,53 +323,67 @@
       "status": "pending",
       "difficulty": "standard",
       "eyebrow": {
-        "en": "Wonderful things"
+        "en": "Wonderful things",
+        "tr": "Harika şeyler"
       },
       "text": {
-        "en": "Who discovered Tutankhamun's tomb in 1922?"
+        "en": "Who discovered Tutankhamun's tomb in 1922?",
+        "tr": "1922'de Tutankamon'un mezarını kim keşfetti?"
       },
       "options": [
         {
-          "en": "Jean-François Champollion"
+          "en": "Jean-François Champollion",
+          "tr": "Jean-François Champollion"
         },
         {
-          "en": "Flinders Petrie"
+          "en": "Flinders Petrie",
+          "tr": "Flinders Petrie"
         },
         {
-          "en": "Giovanni Belzoni"
+          "en": "Giovanni Belzoni",
+          "tr": "Giovanni Belzoni"
         },
         {
-          "en": "Howard Carter"
+          "en": "Howard Carter",
+          "tr": "Howard Carter"
         }
       ],
       "correctIndex": 3,
       "answerTitle": {
-        "en": "Howard Carter."
+        "en": "Howard Carter.",
+        "tr": "Howard Carter."
       },
       "summary": {
-        "en": "Asked if he could see anything as he first looked in, Carter is said to have answered \"Yes, wonderful things\". The tomb was almost intact, with over 5,000 objects."
+        "en": "Asked if he could see anything as he first looked in, Carter is said to have answered \"Yes, wonderful things\". The tomb was almost intact, with over 5,000 objects.",
+        "tr": "İçeriye ilk baktığında bir şey görüp göremediği sorulunca Carter'ın \"Evet, harika şeyler\" dediği anlatılır. Mezar neredeyse el değmemişti ve içinde 5.000'den fazla eşya vardı."
       },
       "facts": [
         {
           "label": {
-            "en": "Found"
+            "en": "Found",
+            "tr": "Bulunuş"
           },
           "value": {
-            "en": "November 1922"
+            "en": "November 1922",
+            "tr": "Kasım 1922"
           },
           "detail": {
-            "en": "In the Valley of the Kings."
+            "en": "In the Valley of the Kings.",
+            "tr": "Krallar Vadisi'nde."
           }
         },
         {
           "label": {
-            "en": "Objects"
+            "en": "Objects",
+            "tr": "Eşyalar"
           },
           "value": {
-            "en": "5,000+"
+            "en": "5,000+",
+            "tr": "5.000+"
           },
           "detail": {
-            "en": "Including the gold mask."
+            "en": "Including the gold mask.",
+            "tr": "Altın maske dahil."
           }
         }
       ],
@@ -329,53 +399,67 @@
       "status": "pending",
       "difficulty": "standard",
       "eyebrow": {
-        "en": "Riddle of the desert"
+        "en": "Riddle of the desert",
+        "tr": "Çölün bilmecesi"
       },
       "text": {
-        "en": "The Great Sphinx of Giza has the body of which animal?"
+        "en": "The Great Sphinx of Giza has the body of which animal?",
+        "tr": "Gize'deki Büyük Sfenks'in gövdesi hangi hayvanınkidir?"
       },
       "options": [
         {
-          "en": "A bull"
+          "en": "A bull",
+          "tr": "Boğa"
         },
         {
-          "en": "A falcon"
+          "en": "A falcon",
+          "tr": "Şahin"
         },
         {
-          "en": "A lion"
+          "en": "A lion",
+          "tr": "Aslan"
         },
         {
-          "en": "A jackal"
+          "en": "A jackal",
+          "tr": "Çakal"
         }
       ],
       "correctIndex": 2,
       "answerTitle": {
-        "en": "A lion."
+        "en": "A lion.",
+        "tr": "Aslan."
       },
       "summary": {
-        "en": "The Sphinx has a lion's body and a human head, probably that of the pharaoh Khafre. It was carved from a single ridge of limestone."
+        "en": "The Sphinx has a lion's body and a human head, probably that of the pharaoh Khafre. It was carved from a single ridge of limestone.",
+        "tr": "Sfenks'in aslan gövdesi ve insan başı vardır; baş büyük olasılıkla firavun Kefren'e aittir. Tek bir kireçtaşı sırtından oyulmuştur."
       },
       "facts": [
         {
           "label": {
-            "en": "Length"
+            "en": "Length",
+            "tr": "Uzunluk"
           },
           "value": {
-            "en": "≈ 73 m"
+            "en": "≈ 73 m",
+            "tr": "≈ 73 m"
           },
           "detail": {
-            "en": "From paw to tail."
+            "en": "From paw to tail.",
+            "tr": "Pençeden kuyruğa."
           }
         },
         {
           "label": {
-            "en": "Carved"
+            "en": "Carved",
+            "tr": "Oyulma"
           },
           "value": {
-            "en": "c. 2500 BC"
+            "en": "c. 2500 BC",
+            "tr": "MÖ y. 2500"
           },
           "detail": {
-            "en": "Probably under Khafre."
+            "en": "Probably under Khafre.",
+            "tr": "Muhtemelen Kefren döneminde."
           }
         }
       ],
@@ -391,53 +475,67 @@
       "status": "pending",
       "difficulty": "standard",
       "eyebrow": {
-        "en": "Mummification"
+        "en": "Mummification",
+        "tr": "Mumyalama"
       },
       "text": {
-        "en": "What were canopic jars used to hold?"
+        "en": "What were canopic jars used to hold?",
+        "tr": "Kanopik kaplar ne saklamak için kullanılırdı?"
       },
       "options": [
         {
-          "en": "Grain"
+          "en": "Grain",
+          "tr": "Tahıl"
         },
         {
-          "en": "Internal organs"
+          "en": "Internal organs",
+          "tr": "İç organlar"
         },
         {
-          "en": "Perfume"
+          "en": "Perfume",
+          "tr": "Parfüm"
         },
         {
-          "en": "Coins"
+          "en": "Coins",
+          "tr": "Sikke"
         }
       ],
       "correctIndex": 1,
       "answerTitle": {
-        "en": "Internal organs."
+        "en": "Internal organs.",
+        "tr": "İç organlar."
       },
       "summary": {
-        "en": "During mummification the stomach, intestines, lungs and liver were removed and stored in four canopic jars. The heart was usually left in the body."
+        "en": "During mummification the stomach, intestines, lungs and liver were removed and stored in four canopic jars. The heart was usually left in the body.",
+        "tr": "Mumyalama sırasında mide, bağırsaklar, akciğerler ve karaciğer çıkarılıp dört kanopik kapta saklanırdı. Kalp genellikle vücutta bırakılırdı."
       },
       "facts": [
         {
           "label": {
-            "en": "Jars"
+            "en": "Jars",
+            "tr": "Kaplar"
           },
           "value": {
-            "en": "4"
+            "en": "4",
+            "tr": "4"
           },
           "detail": {
-            "en": "One for each organ."
+            "en": "One for each organ.",
+            "tr": "Her organ için bir tane."
           }
         },
         {
           "label": {
-            "en": "Heart"
+            "en": "Heart",
+            "tr": "Kalp"
           },
           "value": {
-            "en": "Left inside"
+            "en": "Left inside",
+            "tr": "İçeride bırakılırdı"
           },
           "detail": {
-            "en": "Weighed in the afterlife."
+            "en": "Weighed in the afterlife.",
+            "tr": "Öbür dünyada tartılırdı."
           }
         }
       ],
@@ -453,53 +551,67 @@
       "status": "pending",
       "difficulty": "standard",
       "eyebrow": {
-        "en": "The last pharaoh"
+        "en": "The last pharaoh",
+        "tr": "Son firavun"
       },
       "text": {
-        "en": "Cleopatra VII was the last active ruler of which dynasty?"
+        "en": "Cleopatra VII was the last active ruler of which dynasty?",
+        "tr": "VII. Kleopatra hangi hanedanın son etkin hükümdarıydı?"
       },
       "options": [
         {
-          "en": "The 18th Dynasty"
+          "en": "The 18th Dynasty",
+          "tr": "18. Hanedan"
         },
         {
-          "en": "The Ptolemaic dynasty"
+          "en": "The Ptolemaic dynasty",
+          "tr": "Ptolemaios Hanedanı"
         },
         {
-          "en": "The Julio-Claudian dynasty"
+          "en": "The Julio-Claudian dynasty",
+          "tr": "Julius-Claudius Hanedanı"
         },
         {
-          "en": "The Achaemenid dynasty"
+          "en": "The Achaemenid dynasty",
+          "tr": "Ahameniş Hanedanı"
         }
       ],
       "correctIndex": 1,
       "answerTitle": {
-        "en": "The Ptolemaic dynasty."
+        "en": "The Ptolemaic dynasty.",
+        "tr": "Ptolemaios Hanedanı."
       },
       "summary": {
-        "en": "The Ptolemies were Greek-speaking rulers descended from one of Alexander the Great's generals. Cleopatra was the first of them to learn Egyptian."
+        "en": "The Ptolemies were Greek-speaking rulers descended from one of Alexander the Great's generals. Cleopatra was the first of them to learn Egyptian.",
+        "tr": "Ptolemaioslar, Büyük İskender'in generallerinden birinin soyundan gelen, Yunanca konuşan hükümdarlardı. Kleopatra, aralarında Mısırca öğrenen ilk kişiydi."
       },
       "facts": [
         {
           "label": {
-            "en": "Died"
+            "en": "Died",
+            "tr": "Ölümü"
           },
           "value": {
-            "en": "30 BC"
+            "en": "30 BC",
+            "tr": "MÖ 30"
           },
           "detail": {
-            "en": "Egypt became a Roman province."
+            "en": "Egypt became a Roman province.",
+            "tr": "Mısır bir Roma eyaleti oldu."
           }
         },
         {
           "label": {
-            "en": "Capital"
+            "en": "Capital",
+            "tr": "Başkent"
           },
           "value": {
-            "en": "Alexandria"
+            "en": "Alexandria",
+            "tr": "İskenderiye"
           },
           "detail": {
-            "en": "Founded by Alexander."
+            "en": "Founded by Alexander.",
+            "tr": "İskender tarafından kuruldu."
           }
         }
       ],
@@ -515,53 +627,67 @@
       "status": "pending",
       "difficulty": "expert",
       "eyebrow": {
-        "en": "Gods"
+        "en": "Gods",
+        "tr": "Tanrılar"
       },
       "text": {
-        "en": "The jackal-headed god Anubis was linked to what?"
+        "en": "The jackal-headed god Anubis was linked to what?",
+        "tr": "Çakal başlı tanrı Anubis neyle ilişkilendirilirdi?"
       },
       "options": [
         {
-          "en": "The sun"
+          "en": "The sun",
+          "tr": "Güneş"
         },
         {
-          "en": "Wisdom and writing"
+          "en": "Wisdom and writing",
+          "tr": "Bilgelik ve yazı"
         },
         {
-          "en": "The sky"
+          "en": "The sky",
+          "tr": "Gökyüzü"
         },
         {
-          "en": "Mummification and the afterlife"
+          "en": "Mummification and the afterlife",
+          "tr": "Mumyalama ve öbür dünya"
         }
       ],
       "correctIndex": 3,
       "answerTitle": {
-        "en": "Mummification and the afterlife."
+        "en": "Mummification and the afterlife.",
+        "tr": "Mumyalama ve öbür dünya."
       },
       "summary": {
-        "en": "Anubis guarded tombs and guided the dead. Ra was the sun god, Thoth the god of wisdom and writing, and Nut the goddess of the sky."
+        "en": "Anubis guarded tombs and guided the dead. Ra was the sun god, Thoth the god of wisdom and writing, and Nut the goddess of the sky.",
+        "tr": "Anubis mezarları korur ve ölülere yol gösterirdi. Ra güneş tanrısı, Thoth bilgelik ve yazı tanrısı, Nut ise gökyüzü tanrıçasıydı."
       },
       "facts": [
         {
           "label": {
-            "en": "Head"
+            "en": "Head",
+            "tr": "Başı"
           },
           "value": {
-            "en": "Jackal"
+            "en": "Jackal",
+            "tr": "Çakal"
           },
           "detail": {
-            "en": "Jackals roamed near cemeteries."
+            "en": "Jackals roamed near cemeteries.",
+            "tr": "Çakallar mezarlıkların çevresinde dolaşırdı."
           }
         },
         {
           "label": {
-            "en": "Role"
+            "en": "Role",
+            "tr": "Görevi"
           },
           "value": {
-            "en": "Guardian"
+            "en": "Guardian",
+            "tr": "Koruyucu"
           },
           "detail": {
-            "en": "Of the dead and of tombs."
+            "en": "Of the dead and of tombs.",
+            "tr": "Ölülerin ve mezarların."
           }
         }
       ],
@@ -577,53 +703,67 @@
       "status": "pending",
       "difficulty": "expert",
       "eyebrow": {
-        "en": "She was king"
+        "en": "She was king",
+        "tr": "O bir kraldı"
       },
       "text": {
-        "en": "Which woman ruled as pharaoh and built the great temple at Deir el-Bahari?"
+        "en": "Which woman ruled as pharaoh and built the great temple at Deir el-Bahari?",
+        "tr": "Hangi kadın firavun olarak hüküm sürdü ve Deir el-Bahri'deki büyük tapınağı yaptırdı?"
       },
       "options": [
         {
-          "en": "Nefertiti"
+          "en": "Nefertiti",
+          "tr": "Nefertiti"
         },
         {
-          "en": "Nefertari"
+          "en": "Nefertari",
+          "tr": "Nefertari"
         },
         {
-          "en": "Hatshepsut"
+          "en": "Hatshepsut",
+          "tr": "Hatşepsut"
         },
         {
-          "en": "Ankhesenamun"
+          "en": "Ankhesenamun",
+          "tr": "Ankhesenamun"
         }
       ],
       "correctIndex": 2,
       "answerTitle": {
-        "en": "Hatshepsut."
+        "en": "Hatshepsut.",
+        "tr": "Hatşepsut."
       },
       "summary": {
-        "en": "Hatshepsut ruled for about 20 years in the 15th century BC and was often shown with the false beard of a king. Later rulers tried to erase her from history."
+        "en": "Hatshepsut ruled for about 20 years in the 15th century BC and was often shown with the false beard of a king. Later rulers tried to erase her from history.",
+        "tr": "Hatşepsut MÖ 15. yüzyılda yaklaşık 20 yıl hüküm sürdü ve sık sık bir kralın takma sakalıyla tasvir edildi. Sonraki hükümdarlar onu tarihten silmeye çalıştı."
       },
       "facts": [
         {
           "label": {
-            "en": "Reign"
+            "en": "Reign",
+            "tr": "Hükümdarlığı"
           },
           "value": {
-            "en": "c. 1479–1458 BC"
+            "en": "c. 1479–1458 BC",
+            "tr": "MÖ y. 1479–1458"
           },
           "detail": {
-            "en": "18th Dynasty."
+            "en": "18th Dynasty.",
+            "tr": "18. Hanedan."
           }
         },
         {
           "label": {
-            "en": "Temple"
+            "en": "Temple",
+            "tr": "Tapınak"
           },
           "value": {
-            "en": "Deir el-Bahari"
+            "en": "Deir el-Bahari",
+            "tr": "Deir el-Bahri"
           },
           "detail": {
-            "en": "Near Luxor."
+            "en": "Near Luxor.",
+            "tr": "Luksor yakınlarında."
           }
         }
       ],
@@ -639,53 +779,67 @@
       "status": "pending",
       "difficulty": "expert",
       "eyebrow": {
-        "en": "Old Kingdom"
+        "en": "Old Kingdom",
+        "tr": "Eski Krallık"
       },
       "text": {
-        "en": "What was the capital of Egypt during the Old Kingdom, the age of the pyramids?"
+        "en": "What was the capital of Egypt during the Old Kingdom, the age of the pyramids?",
+        "tr": "Piramitler çağı olan Eski Krallık döneminde Mısır'ın başkenti neresiydi?"
       },
       "options": [
         {
-          "en": "Memphis"
+          "en": "Memphis",
+          "tr": "Memfis"
         },
         {
-          "en": "Thebes"
+          "en": "Thebes",
+          "tr": "Teb"
         },
         {
-          "en": "Alexandria"
+          "en": "Alexandria",
+          "tr": "İskenderiye"
         },
         {
-          "en": "Amarna"
+          "en": "Amarna",
+          "tr": "Amarna"
         }
       ],
       "correctIndex": 0,
       "answerTitle": {
-        "en": "Memphis."
+        "en": "Memphis.",
+        "tr": "Memfis."
       },
       "summary": {
-        "en": "Memphis stood near the start of the Nile Delta, close to the pyramids of Giza and Saqqara. Thebes rose later, and Alexandria was founded in 331 BC."
+        "en": "Memphis stood near the start of the Nile Delta, close to the pyramids of Giza and Saqqara. Thebes rose later, and Alexandria was founded in 331 BC.",
+        "tr": "Memfis, Nil Deltası'nın başlangıcına yakın, Gize ve Sakkara piramitlerinin yanı başındaydı. Teb daha sonra yükseldi, İskenderiye ise MÖ 331'de kuruldu."
       },
       "facts": [
         {
           "label": {
-            "en": "Location"
+            "en": "Location",
+            "tr": "Konum"
           },
           "value": {
-            "en": "Near Cairo"
+            "en": "Near Cairo",
+            "tr": "Kahire yakınları"
           },
           "detail": {
-            "en": "At the start of the Delta."
+            "en": "At the start of the Delta.",
+            "tr": "Delta'nın başlangıcında."
           }
         },
         {
           "label": {
-            "en": "Founded"
+            "en": "Founded",
+            "tr": "Kuruluş"
           },
           "value": {
-            "en": "c. 3100 BC"
+            "en": "c. 3100 BC",
+            "tr": "MÖ y. 3100"
           },
           "detail": {
-            "en": "By tradition, by King Menes."
+            "en": "By tradition, by King Menes.",
+            "tr": "Geleneğe göre Kral Menes tarafından."
           }
         }
       ],
@@ -701,53 +855,67 @@
       "status": "pending",
       "difficulty": "expert",
       "eyebrow": {
-        "en": "Record holder"
+        "en": "Record holder",
+        "tr": "Rekortmen"
       },
       "text": {
-        "en": "For roughly how long was the Great Pyramid the tallest human-made structure on Earth?"
+        "en": "For roughly how long was the Great Pyramid the tallest human-made structure on Earth?",
+        "tr": "Büyük Piramit yaklaşık ne kadar süre Dünya'nın insan yapımı en yüksek yapısı olarak kaldı?"
       },
       "options": [
         {
-          "en": "About 500 years"
+          "en": "About 500 years",
+          "tr": "Yaklaşık 500 yıl"
         },
         {
-          "en": "About 1,200 years"
+          "en": "About 1,200 years",
+          "tr": "Yaklaşık 1.200 yıl"
         },
         {
-          "en": "About 3,800 years"
+          "en": "About 3,800 years",
+          "tr": "Yaklaşık 3.800 yıl"
         },
         {
-          "en": "About 6,000 years"
+          "en": "About 6,000 years",
+          "tr": "Yaklaşık 6.000 yıl"
         }
       ],
       "correctIndex": 2,
       "answerTitle": {
-        "en": "About 3,800 years."
+        "en": "About 3,800 years.",
+        "tr": "Yaklaşık 3.800 yıl."
       },
       "summary": {
-        "en": "It held the record until Lincoln Cathedral's central spire was finished in England around 1311."
+        "en": "It held the record until Lincoln Cathedral's central spire was finished in England around 1311.",
+        "tr": "Rekoru, İngiltere'deki Lincoln Katedrali'nin orta kulesi 1311 civarında tamamlanana kadar elinde tuttu."
       },
       "facts": [
         {
           "label": {
-            "en": "Record ended"
+            "en": "Record ended",
+            "tr": "Rekorun sonu"
           },
           "value": {
-            "en": "c. 1311"
+            "en": "c. 1311",
+            "tr": "y. 1311"
           },
           "detail": {
-            "en": "By Lincoln Cathedral."
+            "en": "By Lincoln Cathedral.",
+            "tr": "Lincoln Katedrali ile."
           }
         },
         {
           "label": {
-            "en": "Blocks"
+            "en": "Blocks",
+            "tr": "Bloklar"
           },
           "value": {
-            "en": "≈ 2.3 million"
+            "en": "≈ 2.3 million",
+            "tr": "≈ 2,3 milyon"
           },
           "detail": {
-            "en": "Of stone."
+            "en": "Of stone.",
+            "tr": "Taş blok."
           }
         }
       ],

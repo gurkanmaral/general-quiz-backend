@@ -19,53 +19,67 @@
       "status": "pending",
       "difficulty": "standard",
       "eyebrow": {
-        "en": "King of the world"
+        "en": "King of the world",
+        "tr": "Dünyanın kralı"
       },
       "text": {
-        "en": "Who directed the 1997 film Titanic?"
+        "en": "Who directed the 1997 film Titanic?",
+        "tr": "1997 yapımı Titanik filmini kim yönetti?"
       },
       "options": [
         {
-          "en": "Steven Spielberg"
+          "en": "Steven Spielberg",
+          "tr": "Steven Spielberg"
         },
         {
-          "en": "James Cameron"
+          "en": "James Cameron",
+          "tr": "James Cameron"
         },
         {
-          "en": "Ridley Scott"
+          "en": "Ridley Scott",
+          "tr": "Ridley Scott"
         },
         {
-          "en": "Peter Jackson"
+          "en": "Peter Jackson",
+          "tr": "Peter Jackson"
         }
       ],
       "correctIndex": 1,
       "answerTitle": {
-        "en": "James Cameron."
+        "en": "James Cameron.",
+        "tr": "James Cameron."
       },
       "summary": {
-        "en": "Titanic won 11 Academy Awards, including Best Picture and Best Director. Cameron also made dives to the real wreck while preparing the film."
+        "en": "Titanic won 11 Academy Awards, including Best Picture and Best Director. Cameron also made dives to the real wreck while preparing the film.",
+        "tr": "Titanik, En İyi Film ve En İyi Yönetmen dahil 11 Oscar kazandı. Cameron filme hazırlanırken gerçek enkaza dalışlar da yaptı."
       },
       "facts": [
         {
           "label": {
-            "en": "Released"
+            "en": "Released",
+            "tr": "Gösterim"
           },
           "value": {
-            "en": "1997"
+            "en": "1997",
+            "tr": "1997"
           },
           "detail": {
-            "en": "In cinemas."
+            "en": "In cinemas.",
+            "tr": "Sinemalarda."
           }
         },
         {
           "label": {
-            "en": "Oscars"
+            "en": "Oscars",
+            "tr": "Oscarlar"
           },
           "value": {
-            "en": "11"
+            "en": "11",
+            "tr": "11"
           },
           "detail": {
-            "en": "From 14 nominations."
+            "en": "From 14 nominations.",
+            "tr": "14 adaylıktan."
           }
         }
       ],
@@ -81,53 +95,67 @@
       "status": "pending",
       "difficulty": "standard",
       "eyebrow": {
-        "en": "Out of the water"
+        "en": "Out of the water",
+        "tr": "Sudan çıkan"
       },
       "text": {
-        "en": "Who directed Jaws?"
+        "en": "Who directed Jaws?",
+        "tr": "Jaws'u kim yönetti?"
       },
       "options": [
         {
-          "en": "George Lucas"
+          "en": "George Lucas",
+          "tr": "George Lucas"
         },
         {
-          "en": "Francis Ford Coppola"
+          "en": "Francis Ford Coppola",
+          "tr": "Francis Ford Coppola"
         },
         {
-          "en": "Martin Scorsese"
+          "en": "Martin Scorsese",
+          "tr": "Martin Scorsese"
         },
         {
-          "en": "Steven Spielberg"
+          "en": "Steven Spielberg",
+          "tr": "Steven Spielberg"
         }
       ],
       "correctIndex": 3,
       "answerTitle": {
-        "en": "Steven Spielberg."
+        "en": "Steven Spielberg.",
+        "tr": "Steven Spielberg."
       },
       "summary": {
-        "en": "The mechanical sharks kept breaking down, so Spielberg often hinted at the shark instead of showing it. That made the film even more tense."
+        "en": "The mechanical sharks kept breaking down, so Spielberg often hinted at the shark instead of showing it. That made the film even more tense.",
+        "tr": "Mekanik köpekbalıkları sürekli bozuluyordu; bu yüzden Spielberg köpekbalığını göstermek yerine çoğu zaman sezdirdi. Bu da filmi daha da gerilimli yaptı."
       },
       "facts": [
         {
           "label": {
-            "en": "Released"
+            "en": "Released",
+            "tr": "Gösterim"
           },
           "value": {
-            "en": "1975"
+            "en": "1975",
+            "tr": "1975"
           },
           "detail": {
-            "en": "A huge summer hit."
+            "en": "A huge summer hit.",
+            "tr": "Yazın dev bir hit oldu."
           }
         },
         {
           "label": {
-            "en": "Music"
+            "en": "Music",
+            "tr": "Müzik"
           },
           "value": {
-            "en": "John Williams"
+            "en": "John Williams",
+            "tr": "John Williams"
           },
           "detail": {
-            "en": "It won him an Oscar."
+            "en": "It won him an Oscar.",
+            "tr": "Ona bir Oscar kazandırdı."
           }
         }
       ],
@@ -143,53 +171,67 @@
       "status": "pending",
       "difficulty": "standard",
       "eyebrow": {
-        "en": "No place like home"
+        "en": "No place like home",
+        "tr": "Ev gibisi yok"
       },
       "text": {
-        "en": "What colour are Dorothy's slippers in the 1939 film The Wizard of Oz?"
+        "en": "What colour are Dorothy's slippers in the 1939 film The Wizard of Oz?",
+        "tr": "1939 yapımı Oz Büyücüsü filminde Dorothy'nin pabuçları ne renktir?"
       },
       "options": [
         {
-          "en": "Silver"
+          "en": "Silver",
+          "tr": "Gümüş"
         },
         {
-          "en": "Emerald green"
+          "en": "Emerald green",
+          "tr": "Zümrüt yeşili"
         },
         {
-          "en": "Ruby red"
+          "en": "Ruby red",
+          "tr": "Yakut kırmızısı"
         },
         {
-          "en": "Gold"
+          "en": "Gold",
+          "tr": "Altın"
         }
       ],
       "correctIndex": 2,
       "answerTitle": {
-        "en": "Ruby red."
+        "en": "Ruby red.",
+        "tr": "Yakut kırmızısı."
       },
       "summary": {
-        "en": "In L. Frank Baum's book the shoes are silver. The film made them ruby red to stand out in Technicolor."
+        "en": "In L. Frank Baum's book the shoes are silver. The film made them ruby red to stand out in Technicolor.",
+        "tr": "L. Frank Baum'un kitabında ayakkabılar gümüştür. Film, Technicolor'da göze çarpsın diye onları yakut kırmızısı yaptı."
       },
       "facts": [
         {
           "label": {
-            "en": "In the book"
+            "en": "In the book",
+            "tr": "Kitapta"
           },
           "value": {
-            "en": "Silver"
+            "en": "Silver",
+            "tr": "Gümüş"
           },
           "detail": {
-            "en": "Published in 1900."
+            "en": "Published in 1900.",
+            "tr": "1900'de yayımlandı."
           }
         },
         {
           "label": {
-            "en": "Dorothy"
+            "en": "Dorothy",
+            "tr": "Dorothy"
           },
           "value": {
-            "en": "Judy Garland"
+            "en": "Judy Garland",
+            "tr": "Judy Garland"
           },
           "detail": {
-            "en": "She sang \"Over the Rainbow\"."
+            "en": "She sang \"Over the Rainbow\".",
+            "tr": "\"Over the Rainbow\"u o söyledi."
           }
         }
       ],
@@ -205,53 +247,67 @@
       "status": "pending",
       "difficulty": "standard",
       "eyebrow": {
-        "en": "A famous twist"
+        "en": "A famous twist",
+        "tr": "Ünlü bir sürpriz"
       },
       "text": {
-        "en": "In Star Wars, who is Luke Skywalker's father?"
+        "en": "In Star Wars, who is Luke Skywalker's father?",
+        "tr": "Yıldız Savaşları'nda Luke Skywalker'ın babası kimdir?"
       },
       "options": [
         {
-          "en": "Darth Vader"
+          "en": "Darth Vader",
+          "tr": "Darth Vader"
         },
         {
-          "en": "Obi-Wan Kenobi"
+          "en": "Obi-Wan Kenobi",
+          "tr": "Obi-Wan Kenobi"
         },
         {
-          "en": "Han Solo"
+          "en": "Han Solo",
+          "tr": "Han Solo"
         },
         {
-          "en": "Emperor Palpatine"
+          "en": "Emperor Palpatine",
+          "tr": "İmparator Palpatine"
         }
       ],
       "correctIndex": 0,
       "answerTitle": {
-        "en": "Darth Vader."
+        "en": "Darth Vader.",
+        "tr": "Darth Vader."
       },
       "summary": {
-        "en": "The twist comes in The Empire Strikes Back. Darth Vader was once the Jedi Anakin Skywalker."
+        "en": "The twist comes in The Empire Strikes Back. Darth Vader was once the Jedi Anakin Skywalker.",
+        "tr": "Sürpriz, İmparatorluğun Saldırısı'nda ortaya çıkar. Darth Vader bir zamanlar Jedi Anakin Skywalker'dı."
       },
       "facts": [
         {
           "label": {
-            "en": "Revealed"
+            "en": "Revealed",
+            "tr": "Açıklanışı"
           },
           "value": {
-            "en": "1980"
+            "en": "1980",
+            "tr": "1980"
           },
           "detail": {
-            "en": "In The Empire Strikes Back."
+            "en": "In The Empire Strikes Back.",
+            "tr": "İmparatorluğun Saldırısı'nda."
           }
         },
         {
           "label": {
-            "en": "Former name"
+            "en": "Former name",
+            "tr": "Eski adı"
           },
           "value": {
-            "en": "Anakin Skywalker"
+            "en": "Anakin Skywalker",
+            "tr": "Anakin Skywalker"
           },
           "detail": {
-            "en": "Before he became Vader."
+            "en": "Before he became Vader.",
+            "tr": "Vader olmadan önce."
           }
         }
       ],
@@ -267,53 +323,67 @@
       "status": "pending",
       "difficulty": "standard",
       "eyebrow": {
-        "en": "To infinity and beyond"
+        "en": "To infinity and beyond",
+        "tr": "Sonsuzluğa ve ötesine"
       },
       "text": {
-        "en": "Which was the first feature film made entirely with computer animation?"
+        "en": "Which was the first feature film made entirely with computer animation?",
+        "tr": "Tamamen bilgisayar animasyonuyla yapılan ilk uzun metrajlı film hangisidir?"
       },
       "options": [
         {
-          "en": "Toy Story"
+          "en": "Toy Story",
+          "tr": "Oyuncak Hikâyesi"
         },
         {
-          "en": "Shrek"
+          "en": "Shrek",
+          "tr": "Shrek"
         },
         {
-          "en": "A Bug's Life"
+          "en": "A Bug's Life",
+          "tr": "Bir Böceğin Hayatı"
         },
         {
-          "en": "Antz"
+          "en": "Antz",
+          "tr": "Karıncalar"
         }
       ],
       "correctIndex": 0,
       "answerTitle": {
-        "en": "Toy Story."
+        "en": "Toy Story.",
+        "tr": "Oyuncak Hikâyesi."
       },
       "summary": {
-        "en": "Pixar's first feature follows Woody and Buzz Lightyear. Its success helped change how animated films were made."
+        "en": "Pixar's first feature follows Woody and Buzz Lightyear. Its success helped change how animated films were made.",
+        "tr": "Pixar'ın ilk uzun metrajlı filmi Woody ile Buzz Lightyear'ı izler. Başarısı animasyon filmlerinin yapılış biçimini değiştirmeye yardım etti."
       },
       "facts": [
         {
           "label": {
-            "en": "Released"
+            "en": "Released",
+            "tr": "Gösterim"
           },
           "value": {
-            "en": "1995"
+            "en": "1995",
+            "tr": "1995"
           },
           "detail": {
-            "en": "Pixar's first feature."
+            "en": "Pixar's first feature.",
+            "tr": "Pixar'ın ilk uzun metrajı."
           }
         },
         {
           "label": {
-            "en": "Director"
+            "en": "Director",
+            "tr": "Yönetmen"
           },
           "value": {
-            "en": "John Lasseter"
+            "en": "John Lasseter",
+            "tr": "John Lasseter"
           },
           "detail": {
-            "en": "His first feature film."
+            "en": "His first feature film.",
+            "tr": "İlk uzun metrajlı filmi."
           }
         }
       ],
@@ -329,53 +399,67 @@
       "status": "pending",
       "difficulty": "standard",
       "eyebrow": {
-        "en": "The Bates Motel"
+        "en": "The Bates Motel",
+        "tr": "Bates Motel"
       },
       "text": {
-        "en": "Who directed Psycho?"
+        "en": "Who directed Psycho?",
+        "tr": "Sapık (Psycho) filmini kim yönetti?"
       },
       "options": [
         {
-          "en": "Stanley Kubrick"
+          "en": "Stanley Kubrick",
+          "tr": "Stanley Kubrick"
         },
         {
-          "en": "Alfred Hitchcock"
+          "en": "Alfred Hitchcock",
+          "tr": "Alfred Hitchcock"
         },
         {
-          "en": "Orson Welles"
+          "en": "Orson Welles",
+          "tr": "Orson Welles"
         },
         {
-          "en": "Billy Wilder"
+          "en": "Billy Wilder",
+          "tr": "Billy Wilder"
         }
       ],
       "correctIndex": 1,
       "answerTitle": {
-        "en": "Alfred Hitchcock."
+        "en": "Alfred Hitchcock.",
+        "tr": "Alfred Hitchcock."
       },
       "summary": {
-        "en": "The shower scene in Psycho is one of the most studied scenes in film. Bernard Herrmann wrote its screeching violin music."
+        "en": "The shower scene in Psycho is one of the most studied scenes in film. Bernard Herrmann wrote its screeching violin music.",
+        "tr": "Sapık'taki duş sahnesi, sinemada üzerine en çok çalışılan sahnelerden biridir. Tiz keman müziğini Bernard Herrmann yazdı."
       },
       "facts": [
         {
           "label": {
-            "en": "Released"
+            "en": "Released",
+            "tr": "Gösterim"
           },
           "value": {
-            "en": "1960"
+            "en": "1960",
+            "tr": "1960"
           },
           "detail": {
-            "en": "In black and white."
+            "en": "In black and white.",
+            "tr": "Siyah beyaz."
           }
         },
         {
           "label": {
-            "en": "Music"
+            "en": "Music",
+            "tr": "Müzik"
           },
           "value": {
-            "en": "Bernard Herrmann"
+            "en": "Bernard Herrmann",
+            "tr": "Bernard Herrmann"
           },
           "detail": {
-            "en": "Written for strings alone."
+            "en": "Written for strings alone.",
+            "tr": "Yalnızca yaylı çalgılar için yazıldı."
           }
         }
       ],
@@ -391,53 +475,67 @@
       "status": "pending",
       "difficulty": "standard",
       "eyebrow": {
-        "en": "The circle of life"
+        "en": "The circle of life",
+        "tr": "Yaşam döngüsü"
       },
       "text": {
-        "en": "In The Lion King, what is the name of Simba's father?"
+        "en": "In The Lion King, what is the name of Simba's father?",
+        "tr": "Aslan Kral'da Simba'nın babasının adı nedir?"
       },
       "options": [
         {
-          "en": "Scar"
+          "en": "Scar",
+          "tr": "Scar"
         },
         {
-          "en": "Rafiki"
+          "en": "Rafiki",
+          "tr": "Rafiki"
         },
         {
-          "en": "Zazu"
+          "en": "Zazu",
+          "tr": "Zazu"
         },
         {
-          "en": "Mufasa"
+          "en": "Mufasa",
+          "tr": "Mufasa"
         }
       ],
       "correctIndex": 3,
       "answerTitle": {
-        "en": "Mufasa."
+        "en": "Mufasa.",
+        "tr": "Mufasa."
       },
       "summary": {
-        "en": "Mufasa rules the Pride Lands until his brother Scar betrays him. James Earl Jones, the voice of Darth Vader, voiced Mufasa."
+        "en": "Mufasa rules the Pride Lands until his brother Scar betrays him. James Earl Jones, the voice of Darth Vader, voiced Mufasa.",
+        "tr": "Mufasa, kardeşi Scar ona ihanet edene kadar krallığı yönetir. Mufasa'yı, Darth Vader'ın sesi de olan James Earl Jones seslendirdi."
       },
       "facts": [
         {
           "label": {
-            "en": "Released"
+            "en": "Released",
+            "tr": "Gösterim"
           },
           "value": {
-            "en": "1994"
+            "en": "1994",
+            "tr": "1994"
           },
           "detail": {
-            "en": "By Disney."
+            "en": "By Disney.",
+            "tr": "Disney yapımı."
           }
         },
         {
           "label": {
-            "en": "Voice"
+            "en": "Voice",
+            "tr": "Ses"
           },
           "value": {
-            "en": "James Earl Jones"
+            "en": "James Earl Jones",
+            "tr": "James Earl Jones"
           },
           "detail": {
-            "en": "Also the voice of Darth Vader."
+            "en": "Also the voice of Darth Vader.",
+            "tr": "Darth Vader'ın da sesi."
           }
         }
       ],
@@ -453,53 +551,67 @@
       "status": "pending",
       "difficulty": "standard",
       "eyebrow": {
-        "en": "A box of chocolates"
+        "en": "A box of chocolates",
+        "tr": "Bir kutu çikolata"
       },
       "text": {
-        "en": "Who played the title role in Forrest Gump?"
+        "en": "Who played the title role in Forrest Gump?",
+        "tr": "Forrest Gump'ta başrolü kim oynadı?"
       },
       "options": [
         {
-          "en": "Robin Williams"
+          "en": "Robin Williams",
+          "tr": "Robin Williams"
         },
         {
-          "en": "Kevin Costner"
+          "en": "Kevin Costner",
+          "tr": "Kevin Costner"
         },
         {
-          "en": "Tom Hanks"
+          "en": "Tom Hanks",
+          "tr": "Tom Hanks"
         },
         {
-          "en": "Bill Murray"
+          "en": "Bill Murray",
+          "tr": "Bill Murray"
         }
       ],
       "correctIndex": 2,
       "answerTitle": {
-        "en": "Tom Hanks."
+        "en": "Tom Hanks.",
+        "tr": "Tom Hanks."
       },
       "summary": {
-        "en": "Hanks won the Best Actor Oscar for the role. He had also won it the year before, for Philadelphia."
+        "en": "Hanks won the Best Actor Oscar for the role. He had also won it the year before, for Philadelphia.",
+        "tr": "Hanks bu rolle En İyi Erkek Oyuncu Oscar'ını kazandı. Bir önceki yıl da Philadelphia ile kazanmıştı."
       },
       "facts": [
         {
           "label": {
-            "en": "Released"
+            "en": "Released",
+            "tr": "Gösterim"
           },
           "value": {
-            "en": "1994"
+            "en": "1994",
+            "tr": "1994"
           },
           "detail": {
-            "en": "Directed by Robert Zemeckis."
+            "en": "Directed by Robert Zemeckis.",
+            "tr": "Yönetmen Robert Zemeckis."
           }
         },
         {
           "label": {
-            "en": "Best Actor"
+            "en": "Best Actor",
+            "tr": "En İyi Erkek Oyuncu"
           },
           "value": {
-            "en": "Two in a row"
+            "en": "Two in a row",
+            "tr": "Üst üste iki kez"
           },
           "detail": {
-            "en": "After Philadelphia."
+            "en": "After Philadelphia.",
+            "tr": "Philadelphia'nın ardından."
           }
         }
       ],
@@ -515,53 +627,67 @@
       "status": "pending",
       "difficulty": "expert",
       "eyebrow": {
-        "en": "Oscar history"
+        "en": "Oscar history",
+        "tr": "Oscar tarihi"
       },
       "text": {
-        "en": "Which was the first film not in English to win the Academy Award for Best Picture?"
+        "en": "Which was the first film not in English to win the Academy Award for Best Picture?",
+        "tr": "En İyi Film Oscar'ını kazanan, İngilizce olmayan ilk film hangisidir?"
       },
       "options": [
         {
-          "en": "Roma"
+          "en": "Roma",
+          "tr": "Roma"
         },
         {
-          "en": "Parasite"
+          "en": "Parasite",
+          "tr": "Parazit"
         },
         {
-          "en": "Amour"
+          "en": "Amour",
+          "tr": "Aşk"
         },
         {
-          "en": "Crouching Tiger, Hidden Dragon"
+          "en": "Crouching Tiger, Hidden Dragon",
+          "tr": "Kaplan ve Ejderha"
         }
       ],
       "correctIndex": 1,
       "answerTitle": {
-        "en": "Parasite."
+        "en": "Parasite.",
+        "tr": "Parazit."
       },
       "summary": {
-        "en": "Bong Joon Ho's South Korean film won four Oscars in 2020, including Best Picture. The other three films here were nominated for Best Picture but didn't win it."
+        "en": "Bong Joon Ho's South Korean film won four Oscars in 2020, including Best Picture. The other three films here were nominated for Best Picture but didn't win it.",
+        "tr": "Bong Joon Ho'nun Güney Kore filmi 2020'de En İyi Film dahil dört Oscar kazandı. Buradaki diğer üç film En İyi Film'e aday oldu ama kazanamadı."
       },
       "facts": [
         {
           "label": {
-            "en": "Director"
+            "en": "Director",
+            "tr": "Yönetmen"
           },
           "value": {
-            "en": "Bong Joon Ho"
+            "en": "Bong Joon Ho",
+            "tr": "Bong Joon Ho"
           },
           "detail": {
-            "en": "From South Korea."
+            "en": "From South Korea.",
+            "tr": "Güney Koreli."
           }
         },
         {
           "label": {
-            "en": "Oscars"
+            "en": "Oscars",
+            "tr": "Oscarlar"
           },
           "value": {
-            "en": "4"
+            "en": "4",
+            "tr": "4"
           },
           "detail": {
-            "en": "At the 2020 ceremony."
+            "en": "At the 2020 ceremony.",
+            "tr": "2020 töreninde."
           }
         }
       ],
@@ -577,53 +703,67 @@
       "status": "pending",
       "difficulty": "expert",
       "eyebrow": {
-        "en": "Play it, Sam"
+        "en": "Play it, Sam",
+        "tr": "Çal onu, Sam"
       },
       "text": {
-        "en": "Which song does Sam play at the piano in Casablanca?"
+        "en": "Which song does Sam play at the piano in Casablanca?",
+        "tr": "Kazablanka'da Sam piyanoda hangi şarkıyı çalar?"
       },
       "options": [
         {
-          "en": "\"Over the Rainbow\""
+          "en": "\"Over the Rainbow\"",
+          "tr": "\"Over the Rainbow\""
         },
         {
-          "en": "\"Moon River\""
+          "en": "\"Moon River\"",
+          "tr": "\"Moon River\""
         },
         {
-          "en": "\"As Time Goes By\""
+          "en": "\"As Time Goes By\"",
+          "tr": "\"As Time Goes By\""
         },
         {
-          "en": "\"Cheek to Cheek\""
+          "en": "\"Cheek to Cheek\"",
+          "tr": "\"Cheek to Cheek\""
         }
       ],
       "correctIndex": 2,
       "answerTitle": {
-        "en": "\"As Time Goes By\"."
+        "en": "\"As Time Goes By\".",
+        "tr": "\"As Time Goes By\"."
       },
       "summary": {
-        "en": "Herman Hupfeld wrote the song in 1931, years before the film. Nobody in the film actually says \"Play it again, Sam\"."
+        "en": "Herman Hupfeld wrote the song in 1931, years before the film. Nobody in the film actually says \"Play it again, Sam\".",
+        "tr": "Herman Hupfeld şarkıyı filmden yıllar önce, 1931'de yazdı. Filmde aslında kimse \"Bir daha çal, Sam\" demez."
       },
       "facts": [
         {
           "label": {
-            "en": "Song written"
+            "en": "Song written",
+            "tr": "Şarkının yazılışı"
           },
           "value": {
-            "en": "1931"
+            "en": "1931",
+            "tr": "1931"
           },
           "detail": {
-            "en": "By Herman Hupfeld."
+            "en": "By Herman Hupfeld.",
+            "tr": "Herman Hupfeld tarafından."
           }
         },
         {
           "label": {
-            "en": "Sam"
+            "en": "Sam",
+            "tr": "Sam"
           },
           "value": {
-            "en": "Dooley Wilson"
+            "en": "Dooley Wilson",
+            "tr": "Dooley Wilson"
           },
           "detail": {
-            "en": "He sang the song in the film."
+            "en": "He sang the song in the film.",
+            "tr": "Şarkıyı filmde o söyledi."
           }
         }
       ],
@@ -639,53 +779,67 @@
       "status": "pending",
       "difficulty": "expert",
       "eyebrow": {
-        "en": "The bathhouse"
+        "en": "The bathhouse",
+        "tr": "Hamam"
       },
       "text": {
-        "en": "Who directed Spirited Away?"
+        "en": "Who directed Spirited Away?",
+        "tr": "Ruhların Kaçışı'nı kim yönetti?"
       },
       "options": [
         {
-          "en": "Hayao Miyazaki"
+          "en": "Hayao Miyazaki",
+          "tr": "Hayao Miyazaki"
         },
         {
-          "en": "Isao Takahata"
+          "en": "Isao Takahata",
+          "tr": "Isao Takahata"
         },
         {
-          "en": "Satoshi Kon"
+          "en": "Satoshi Kon",
+          "tr": "Satoshi Kon"
         },
         {
-          "en": "Mamoru Hosoda"
+          "en": "Mamoru Hosoda",
+          "tr": "Mamoru Hosoda"
         }
       ],
       "correctIndex": 0,
       "answerTitle": {
-        "en": "Hayao Miyazaki."
+        "en": "Hayao Miyazaki.",
+        "tr": "Hayao Miyazaki."
       },
       "summary": {
-        "en": "The Studio Ghibli film follows Chihiro, a girl trapped in a world of spirits. It won the Academy Award for Best Animated Feature."
+        "en": "The Studio Ghibli film follows Chihiro, a girl trapped in a world of spirits. It won the Academy Award for Best Animated Feature.",
+        "tr": "Studio Ghibli filmi, ruhlar dünyasında mahsur kalan Chihiro adlı bir kızı izler. En İyi Animasyon Filmi Oscar'ını kazandı."
       },
       "facts": [
         {
           "label": {
-            "en": "Released"
+            "en": "Released",
+            "tr": "Gösterim"
           },
           "value": {
-            "en": "2001"
+            "en": "2001",
+            "tr": "2001"
           },
           "detail": {
-            "en": "In Japan."
+            "en": "In Japan.",
+            "tr": "Japonya'da."
           }
         },
         {
           "label": {
-            "en": "Studio"
+            "en": "Studio",
+            "tr": "Stüdyo"
           },
           "value": {
-            "en": "Studio Ghibli"
+            "en": "Studio Ghibli",
+            "tr": "Studio Ghibli"
           },
           "detail": {
-            "en": "Co-founded by Miyazaki."
+            "en": "Co-founded by Miyazaki.",
+            "tr": "Miyazaki'nin kurucuları arasında olduğu stüdyo."
           }
         }
       ],
@@ -701,53 +855,67 @@
       "status": "pending",
       "difficulty": "expert",
       "eyebrow": {
-        "en": "From page to screen"
+        "en": "From page to screen",
+        "tr": "Sayfadan perdeye"
       },
       "text": {
-        "en": "Who wrote the novel The Godfather, which the film is based on?"
+        "en": "Who wrote the novel The Godfather, which the film is based on?",
+        "tr": "Filme kaynaklık eden Baba (The Godfather) romanını kim yazdı?"
       },
       "options": [
         {
-          "en": "Elmore Leonard"
+          "en": "Elmore Leonard",
+          "tr": "Elmore Leonard"
         },
         {
-          "en": "Peter Benchley"
+          "en": "Peter Benchley",
+          "tr": "Peter Benchley"
         },
         {
-          "en": "Raymond Chandler"
+          "en": "Raymond Chandler",
+          "tr": "Raymond Chandler"
         },
         {
-          "en": "Mario Puzo"
+          "en": "Mario Puzo",
+          "tr": "Mario Puzo"
         }
       ],
       "correctIndex": 3,
       "answerTitle": {
-        "en": "Mario Puzo."
+        "en": "Mario Puzo.",
+        "tr": "Mario Puzo."
       },
       "summary": {
-        "en": "Puzo's novel was a bestseller. He and director Francis Ford Coppola wrote the screenplay together and won an Oscar for it."
+        "en": "Puzo's novel was a bestseller. He and director Francis Ford Coppola wrote the screenplay together and won an Oscar for it.",
+        "tr": "Puzo'nun romanı çok satanlar listesine girdi. Senaryoyu yönetmen Francis Ford Coppola ile birlikte yazdı ve bununla Oscar kazandılar."
       },
       "facts": [
         {
           "label": {
-            "en": "Novel"
+            "en": "Novel",
+            "tr": "Roman"
           },
           "value": {
-            "en": "1969"
+            "en": "1969",
+            "tr": "1969"
           },
           "detail": {
-            "en": "Three years before the film."
+            "en": "Three years before the film.",
+            "tr": "Filmden üç yıl önce."
           }
         },
         {
           "label": {
-            "en": "Film"
+            "en": "Film",
+            "tr": "Film"
           },
           "value": {
-            "en": "1972"
+            "en": "1972",
+            "tr": "1972"
           },
           "detail": {
-            "en": "Directed by Coppola."
+            "en": "Directed by Coppola.",
+            "tr": "Coppola yönetti."
           }
         }
       ],

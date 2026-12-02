@@ -74,42 +74,53 @@
       "status": "published",
       "difficulty": "standard",
       "eyebrow": {
-        "en": "Organs"
+        "en": "Organs",
+        "tr": "Organlar"
       },
       "text": {
-        "en": "What is the largest organ of the human body?"
+        "en": "What is the largest organ of the human body?",
+        "tr": "İnsan vücudunun en büyük organı hangisidir?"
       },
       "options": [
         {
-          "en": "Liver"
+          "en": "Liver",
+          "tr": "Karaciğer"
         },
         {
-          "en": "Skin"
+          "en": "Skin",
+          "tr": "Deri"
         },
         {
-          "en": "Brain"
+          "en": "Brain",
+          "tr": "Beyin"
         },
         {
-          "en": "Lungs"
+          "en": "Lungs",
+          "tr": "Akciğerler"
         }
       ],
       "correctIndex": 1,
       "answerTitle": {
-        "en": "The skin."
+        "en": "The skin.",
+        "tr": "Deri."
       },
       "summary": {
-        "en": "It covers about two square metres in an adult and protects the body from water loss, germs and sunlight."
+        "en": "It covers about two square metres in an adult and protects the body from water loss, germs and sunlight.",
+        "tr": "Bir yetişkinde yaklaşık iki metrekarelik alanı kaplar ve vücudu su kaybına, mikroplara ve güneş ışığına karşı korur."
       },
       "facts": [
         {
           "label": {
-            "en": "Layers"
+            "en": "Layers",
+            "tr": "Katmanlar"
           },
           "value": {
-            "en": "3"
+            "en": "3",
+            "tr": "3"
           },
           "detail": {
-            "en": "Epidermis, dermis and hypodermis."
+            "en": "Epidermis, dermis and hypodermis.",
+            "tr": "Epidermis, dermis ve hipodermis."
           }
         }
       ],
@@ -125,42 +136,53 @@
       "status": "published",
       "difficulty": "standard",
       "eyebrow": {
-        "en": "The heart"
+        "en": "The heart",
+        "tr": "Kalp"
       },
       "text": {
-        "en": "How many chambers does the human heart have?"
+        "en": "How many chambers does the human heart have?",
+        "tr": "İnsan kalbinin kaç odacığı vardır?"
       },
       "options": [
         {
-          "en": "2"
+          "en": "2",
+          "tr": "2"
         },
         {
-          "en": "3"
+          "en": "3",
+          "tr": "3"
         },
         {
-          "en": "4"
+          "en": "4",
+          "tr": "4"
         },
         {
-          "en": "6"
+          "en": "6",
+          "tr": "6"
         }
       ],
       "correctIndex": 2,
       "answerTitle": {
-        "en": "Four."
+        "en": "Four.",
+        "tr": "Dört."
       },
       "summary": {
-        "en": "Two atria receive blood and two ventricles pump it out, to the lungs and to the rest of the body."
+        "en": "Two atria receive blood and two ventricles pump it out, to the lungs and to the rest of the body.",
+        "tr": "İki kulakçık kanı alır, iki karıncık da kanı akciğerlere ve vücudun geri kalanına pompalar."
       },
       "facts": [
         {
           "label": {
-            "en": "Beats"
+            "en": "Beats",
+            "tr": "Atış"
           },
           "value": {
-            "en": "~100,000 a day"
+            "en": "~100,000 a day",
+            "tr": "Günde ~100.000"
           },
           "detail": {
-            "en": "At a resting rate of about 70 per minute."
+            "en": "At a resting rate of about 70 per minute.",
+            "tr": "Dakikada yaklaşık 70'lik dinlenme hızıyla."
           }
         }
       ],
@@ -176,42 +198,53 @@
       "status": "published",
       "difficulty": "standard",
       "eyebrow": {
-        "en": "Blood"
+        "en": "Blood",
+        "tr": "Kan"
       },
       "text": {
-        "en": "Which blood cells carry oxygen around the body?"
+        "en": "Which blood cells carry oxygen around the body?",
+        "tr": "Vücutta oksijeni hangi kan hücreleri taşır?"
       },
       "options": [
         {
-          "en": "White blood cells"
+          "en": "White blood cells",
+          "tr": "Akyuvarlar"
         },
         {
-          "en": "Platelets"
+          "en": "Platelets",
+          "tr": "Kan pulcukları"
         },
         {
-          "en": "Red blood cells"
+          "en": "Red blood cells",
+          "tr": "Alyuvarlar"
         },
         {
-          "en": "Plasma cells"
+          "en": "Plasma cells",
+          "tr": "Plazma hücreleri"
         }
       ],
       "correctIndex": 2,
       "answerTitle": {
-        "en": "Red blood cells."
+        "en": "Red blood cells.",
+        "tr": "Alyuvarlar."
       },
       "summary": {
-        "en": "They are packed with haemoglobin, a protein that binds oxygen in the lungs and releases it in the tissues."
+        "en": "They are packed with haemoglobin, a protein that binds oxygen in the lungs and releases it in the tissues.",
+        "tr": "Alyuvarlar, oksijeni akciğerlerde bağlayıp dokularda bırakan bir protein olan hemoglobinle doludur."
       },
       "facts": [
         {
           "label": {
-            "en": "Colour"
+            "en": "Colour",
+            "tr": "Renk"
           },
           "value": {
-            "en": "Haemoglobin"
+            "en": "Haemoglobin",
+            "tr": "Hemoglobin"
           },
           "detail": {
-            "en": "Its iron makes blood red."
+            "en": "Its iron makes blood red.",
+            "tr": "İçindeki demir kanı kırmızı yapar."
           }
         }
       ],
@@ -227,42 +260,53 @@
       "status": "published",
       "difficulty": "standard",
       "eyebrow": {
-        "en": "Skeleton"
+        "en": "Skeleton",
+        "tr": "İskelet"
       },
       "text": {
-        "en": "How many bones does a typical adult human have?"
+        "en": "How many bones does a typical adult human have?",
+        "tr": "Tipik bir yetişkin insanda kaç kemik vardır?"
       },
       "options": [
         {
-          "en": "106"
+          "en": "106",
+          "tr": "106"
         },
         {
-          "en": "206"
+          "en": "206",
+          "tr": "206"
         },
         {
-          "en": "306"
+          "en": "306",
+          "tr": "306"
         },
         {
-          "en": "406"
+          "en": "406",
+          "tr": "406"
         }
       ],
       "correctIndex": 1,
       "answerTitle": {
-        "en": "206."
+        "en": "206.",
+        "tr": "206."
       },
       "summary": {
-        "en": "Babies are born with around 270 bones; many fuse together as they grow."
+        "en": "Babies are born with around 270 bones; many fuse together as they grow.",
+        "tr": "Bebekler yaklaşık 270 kemikle doğar; bunların çoğu büyüdükçe birbiriyle kaynaşır."
       },
       "facts": [
         {
           "label": {
-            "en": "At birth"
+            "en": "At birth",
+            "tr": "Doğumda"
           },
           "value": {
-            "en": "~270"
+            "en": "~270",
+            "tr": "~270"
           },
           "detail": {
-            "en": "Some fuse during growth."
+            "en": "Some fuse during growth.",
+            "tr": "Bazıları büyürken kaynaşır."
           }
         }
       ],
@@ -278,42 +322,53 @@
       "status": "published",
       "difficulty": "standard",
       "eyebrow": {
-        "en": "Hormones"
+        "en": "Hormones",
+        "tr": "Hormonlar"
       },
       "text": {
-        "en": "Which organ produces insulin?"
+        "en": "Which organ produces insulin?",
+        "tr": "İnsülini hangi organ üretir?"
       },
       "options": [
         {
-          "en": "Liver"
+          "en": "Liver",
+          "tr": "Karaciğer"
         },
         {
-          "en": "Kidney"
+          "en": "Kidney",
+          "tr": "Böbrek"
         },
         {
-          "en": "Pancreas"
+          "en": "Pancreas",
+          "tr": "Pankreas"
         },
         {
-          "en": "Stomach"
+          "en": "Stomach",
+          "tr": "Mide"
         }
       ],
       "correctIndex": 2,
       "answerTitle": {
-        "en": "The pancreas."
+        "en": "The pancreas.",
+        "tr": "Pankreas."
       },
       "summary": {
-        "en": "Beta cells in the pancreas release insulin, which lets cells take up sugar from the blood."
+        "en": "Beta cells in the pancreas release insulin, which lets cells take up sugar from the blood.",
+        "tr": "Pankreastaki beta hücreleri, hücrelerin kandaki şekeri almasını sağlayan insülini salgılar."
       },
       "facts": [
         {
           "label": {
-            "en": "Cells"
+            "en": "Cells",
+            "tr": "Hücreler"
           },
           "value": {
-            "en": "Beta cells"
+            "en": "Beta cells",
+            "tr": "Beta hücreleri"
           },
           "detail": {
-            "en": "In the islets of Langerhans."
+            "en": "In the islets of Langerhans.",
+            "tr": "Langerhans adacıklarında."
           }
         }
       ],
@@ -329,42 +384,53 @@
       "status": "published",
       "difficulty": "standard",
       "eyebrow": {
-        "en": "Tiny parts"
+        "en": "Tiny parts",
+        "tr": "Minik parçalar"
       },
       "text": {
-        "en": "Where is the smallest bone in the human body?"
+        "en": "Where is the smallest bone in the human body?",
+        "tr": "İnsan vücudunun en küçük kemiği nerededir?"
       },
       "options": [
         {
-          "en": "In the finger"
+          "en": "In the finger",
+          "tr": "Parmakta"
         },
         {
-          "en": "In the ear"
+          "en": "In the ear",
+          "tr": "Kulakta"
         },
         {
-          "en": "In the nose"
+          "en": "In the nose",
+          "tr": "Burunda"
         },
         {
-          "en": "In the toe"
+          "en": "In the toe",
+          "tr": "Ayak parmağında"
         }
       ],
       "correctIndex": 1,
       "answerTitle": {
-        "en": "In the middle ear."
+        "en": "In the middle ear.",
+        "tr": "Orta kulakta."
       },
       "summary": {
-        "en": "The stapes, or stirrup, is about 3 mm long and passes sound vibrations to the inner ear."
+        "en": "The stapes, or stirrup, is about 3 mm long and passes sound vibrations to the inner ear.",
+        "tr": "Üzengi kemiği yaklaşık 3 mm uzunluğundadır ve ses titreşimlerini iç kulağa iletir."
       },
       "facts": [
         {
           "label": {
-            "en": "Name"
+            "en": "Name",
+            "tr": "Adı"
           },
           "value": {
-            "en": "Stapes"
+            "en": "Stapes",
+            "tr": "Üzengi"
           },
           "detail": {
-            "en": "Shaped like a stirrup."
+            "en": "Shaped like a stirrup.",
+            "tr": "Bir üzengi biçimindedir."
           }
         }
       ],
@@ -380,42 +446,53 @@
       "status": "published",
       "difficulty": "standard",
       "eyebrow": {
-        "en": "Breathing"
+        "en": "Breathing",
+        "tr": "Solunum"
       },
       "text": {
-        "en": "In which organ are the alveoli found?"
+        "en": "In which organ are the alveoli found?",
+        "tr": "Alveoller hangi organda bulunur?"
       },
       "options": [
         {
-          "en": "Heart"
+          "en": "Heart",
+          "tr": "Kalp"
         },
         {
-          "en": "Lungs"
+          "en": "Lungs",
+          "tr": "Akciğerler"
         },
         {
-          "en": "Kidneys"
+          "en": "Kidneys",
+          "tr": "Böbrekler"
         },
         {
-          "en": "Intestines"
+          "en": "Intestines",
+          "tr": "Bağırsaklar"
         }
       ],
       "correctIndex": 1,
       "answerTitle": {
-        "en": "The lungs."
+        "en": "The lungs.",
+        "tr": "Akciğerler."
       },
       "summary": {
-        "en": "Alveoli are tiny air sacs where oxygen passes into the blood and carbon dioxide passes out."
+        "en": "Alveoli are tiny air sacs where oxygen passes into the blood and carbon dioxide passes out.",
+        "tr": "Alveoller, oksijenin kana geçtiği ve karbondioksitin kandan çıktığı minicik hava keseleridir."
       },
       "facts": [
         {
           "label": {
-            "en": "Number"
+            "en": "Number",
+            "tr": "Sayı"
           },
           "value": {
-            "en": "Hundreds of millions"
+            "en": "Hundreds of millions",
+            "tr": "Yüz milyonlarca"
           },
           "detail": {
-            "en": "In a pair of adult lungs."
+            "en": "In a pair of adult lungs.",
+            "tr": "Bir çift yetişkin akciğerinde."
           }
         }
       ],
@@ -431,42 +508,53 @@
       "status": "published",
       "difficulty": "standard",
       "eyebrow": {
-        "en": "Skeleton"
+        "en": "Skeleton",
+        "tr": "İskelet"
       },
       "text": {
-        "en": "What is the longest bone in the human body?"
+        "en": "What is the longest bone in the human body?",
+        "tr": "İnsan vücudunun en uzun kemiği hangisidir?"
       },
       "options": [
         {
-          "en": "Humerus"
+          "en": "Humerus",
+          "tr": "Pazı kemiği"
         },
         {
-          "en": "Tibia"
+          "en": "Tibia",
+          "tr": "Kaval kemiği"
         },
         {
-          "en": "Femur"
+          "en": "Femur",
+          "tr": "Uyluk kemiği"
         },
         {
-          "en": "Spine"
+          "en": "Spine",
+          "tr": "Omurga"
         }
       ],
       "correctIndex": 2,
       "answerTitle": {
-        "en": "The femur."
+        "en": "The femur.",
+        "tr": "Uyluk kemiği (femur)."
       },
       "summary": {
-        "en": "The thigh bone is also the strongest bone in the body, about a quarter of a person's height."
+        "en": "The thigh bone is also the strongest bone in the body, about a quarter of a person's height.",
+        "tr": "Uyluk kemiği aynı zamanda vücudun en güçlü kemiğidir; boyu, bir insanın boyunun yaklaşık dörtte biri kadardır."
       },
       "facts": [
         {
           "label": {
-            "en": "Location"
+            "en": "Location",
+            "tr": "Yeri"
           },
           "value": {
-            "en": "Thigh"
+            "en": "Thigh",
+            "tr": "Uyluk"
           },
           "detail": {
-            "en": "From hip to knee."
+            "en": "From hip to knee.",
+            "tr": "Kalçadan dize."
           }
         }
       ],
@@ -482,42 +570,53 @@
       "status": "published",
       "difficulty": "expert",
       "eyebrow": {
-        "en": "The brain"
+        "en": "The brain",
+        "tr": "Beyin"
       },
       "text": {
-        "en": "Which part of the brain mainly coordinates balance and fine movement?"
+        "en": "Which part of the brain mainly coordinates balance and fine movement?",
+        "tr": "Beynin hangi bölümü esas olarak dengeyi ve ince hareketleri düzenler?"
       },
       "options": [
         {
-          "en": "Cerebrum"
+          "en": "Cerebrum",
+          "tr": "Büyük beyin"
         },
         {
-          "en": "Cerebellum"
+          "en": "Cerebellum",
+          "tr": "Beyincik"
         },
         {
-          "en": "Hypothalamus"
+          "en": "Hypothalamus",
+          "tr": "Hipotalamus"
         },
         {
-          "en": "Medulla"
+          "en": "Medulla",
+          "tr": "Omurilik soğanı"
         }
       ],
       "correctIndex": 1,
       "answerTitle": {
-        "en": "The cerebellum."
+        "en": "The cerebellum.",
+        "tr": "Beyincik."
       },
       "summary": {
-        "en": "Sitting at the back of the brain, it fine-tunes movement and posture and helps with learning motor skills."
+        "en": "Sitting at the back of the brain, it fine-tunes movement and posture and helps with learning motor skills.",
+        "tr": "Beynin arka kısmında bulunan beyincik, hareketi ve duruşu ince ayarlar, motor becerilerin öğrenilmesine yardım eder."
       },
       "facts": [
         {
           "label": {
-            "en": "Meaning"
+            "en": "Meaning",
+            "tr": "Anlamı"
           },
           "value": {
-            "en": "\"Little brain\""
+            "en": "\"Little brain\"",
+            "tr": "\"Küçük beyin\""
           },
           "detail": {
-            "en": "In Latin."
+            "en": "In Latin.",
+            "tr": "Latincede."
           }
         }
       ],
@@ -533,42 +632,53 @@
       "status": "published",
       "difficulty": "expert",
       "eyebrow": {
-        "en": "Blood"
+        "en": "Blood",
+        "tr": "Kan"
       },
       "text": {
-        "en": "About how long does a human red blood cell live?"
+        "en": "About how long does a human red blood cell live?",
+        "tr": "Bir insan alyuvarı yaklaşık ne kadar yaşar?"
       },
       "options": [
         {
-          "en": "12 days"
+          "en": "12 days",
+          "tr": "12 gün"
         },
         {
-          "en": "40 days"
+          "en": "40 days",
+          "tr": "40 gün"
         },
         {
-          "en": "120 days"
+          "en": "120 days",
+          "tr": "120 gün"
         },
         {
-          "en": "2 years"
+          "en": "2 years",
+          "tr": "2 yıl"
         }
       ],
       "correctIndex": 2,
       "answerTitle": {
-        "en": "About 120 days."
+        "en": "About 120 days.",
+        "tr": "Yaklaşık 120 gün."
       },
       "summary": {
-        "en": "Worn-out red cells are removed mainly by the spleen and liver, and the bone marrow makes millions of new ones every second."
+        "en": "Worn-out red cells are removed mainly by the spleen and liver, and the bone marrow makes millions of new ones every second.",
+        "tr": "Yıpranmış alyuvarlar çoğunlukla dalak ve karaciğer tarafından temizlenir; kemik iliği ise her saniye milyonlarca yenisini üretir."
       },
       "facts": [
         {
           "label": {
-            "en": "Made in"
+            "en": "Made in",
+            "tr": "Üretildiği yer"
           },
           "value": {
-            "en": "Bone marrow"
+            "en": "Bone marrow",
+            "tr": "Kemik iliği"
           },
           "detail": {
-            "en": "Red marrow inside bones."
+            "en": "Red marrow inside bones.",
+            "tr": "Kemiklerin içindeki kırmızı ilik."
           }
         }
       ],
@@ -584,42 +694,53 @@
       "status": "published",
       "difficulty": "expert",
       "eyebrow": {
-        "en": "Sunlight"
+        "en": "Sunlight",
+        "tr": "Güneş ışığı"
       },
       "text": {
-        "en": "Which vitamin does the skin make when exposed to sunlight?"
+        "en": "Which vitamin does the skin make when exposed to sunlight?",
+        "tr": "Deri, güneş ışığı aldığında hangi vitamini üretir?"
       },
       "options": [
         {
-          "en": "Vitamin A"
+          "en": "Vitamin A",
+          "tr": "A vitamini"
         },
         {
-          "en": "Vitamin C"
+          "en": "Vitamin C",
+          "tr": "C vitamini"
         },
         {
-          "en": "Vitamin D"
+          "en": "Vitamin D",
+          "tr": "D vitamini"
         },
         {
-          "en": "Vitamin K"
+          "en": "Vitamin K",
+          "tr": "K vitamini"
         }
       ],
       "correctIndex": 2,
       "answerTitle": {
-        "en": "Vitamin D."
+        "en": "Vitamin D.",
+        "tr": "D vitamini."
       },
       "summary": {
-        "en": "Ultraviolet B light starts its production in the skin. It helps the body absorb calcium for healthy bones."
+        "en": "Ultraviolet B light starts its production in the skin. It helps the body absorb calcium for healthy bones.",
+        "tr": "Üretimini deride ultraviyole B ışığı başlatır. Sağlıklı kemikler için vücudun kalsiyumu emmesine yardım eder."
       },
       "facts": [
         {
           "label": {
-            "en": "Needed for"
+            "en": "Needed for",
+            "tr": "Gerekli olduğu iş"
           },
           "value": {
-            "en": "Calcium"
+            "en": "Calcium",
+            "tr": "Kalsiyum"
           },
           "detail": {
-            "en": "Absorbing it from food."
+            "en": "Absorbing it from food.",
+            "tr": "Besinlerden emilmesi."
           }
         }
       ],
@@ -635,42 +756,53 @@
       "status": "published",
       "difficulty": "expert",
       "eyebrow": {
-        "en": "The heart"
+        "en": "The heart",
+        "tr": "Kalp"
       },
       "text": {
-        "en": "What is the heart's natural pacemaker called?"
+        "en": "What is the heart's natural pacemaker called?",
+        "tr": "Kalbin doğal kalp pilinin adı nedir?"
       },
       "options": [
         {
-          "en": "Sinoatrial node"
+          "en": "Sinoatrial node",
+          "tr": "Sinoatriyal düğüm"
         },
         {
-          "en": "Aortic valve"
+          "en": "Aortic valve",
+          "tr": "Aort kapakçığı"
         },
         {
-          "en": "Bundle of His"
+          "en": "Bundle of His",
+          "tr": "His demeti"
         },
         {
-          "en": "Pericardium"
+          "en": "Pericardium",
+          "tr": "Perikard"
         }
       ],
       "correctIndex": 0,
       "answerTitle": {
-        "en": "The sinoatrial node."
+        "en": "The sinoatrial node.",
+        "tr": "Sinoatriyal düğüm."
       },
       "summary": {
-        "en": "This small cluster of cells in the right atrium sends the electrical signal that starts each heartbeat."
+        "en": "This small cluster of cells in the right atrium sends the electrical signal that starts each heartbeat.",
+        "tr": "Sağ kulakçıktaki bu küçük hücre kümesi, her kalp atışını başlatan elektrik sinyalini gönderir."
       },
       "facts": [
         {
           "label": {
-            "en": "Location"
+            "en": "Location",
+            "tr": "Yeri"
           },
           "value": {
-            "en": "Right atrium"
+            "en": "Right atrium",
+            "tr": "Sağ kulakçık"
           },
           "detail": {
-            "en": "Near the top of the heart."
+            "en": "Near the top of the heart.",
+            "tr": "Kalbin üst kısmına yakın."
           }
         }
       ],
@@ -686,53 +818,67 @@
       "status": "pending",
       "difficulty": "standard",
       "eyebrow": {
-        "en": "A tough outer layer"
+        "en": "A tough outer layer",
+        "tr": "Sert bir dış katman"
       },
       "text": {
-        "en": "What is the hardest substance in the human body?"
+        "en": "What is the hardest substance in the human body?",
+        "tr": "İnsan vücudundaki en sert madde hangisidir?"
       },
       "options": [
         {
-          "en": "Tooth enamel"
+          "en": "Tooth enamel",
+          "tr": "Diş minesi"
         },
         {
-          "en": "Bone"
+          "en": "Bone",
+          "tr": "Kemik"
         },
         {
-          "en": "Cartilage"
+          "en": "Cartilage",
+          "tr": "Kıkırdak"
         },
         {
-          "en": "Fingernail"
+          "en": "Fingernail",
+          "tr": "Tırnak"
         }
       ],
       "correctIndex": 0,
       "answerTitle": {
-        "en": "Tooth enamel."
+        "en": "Tooth enamel.",
+        "tr": "Diş minesi."
       },
       "summary": {
-        "en": "Enamel covers the visible part of your teeth and is mostly made of minerals. The body can't grow it back once it's lost."
+        "en": "Enamel covers the visible part of your teeth and is mostly made of minerals. The body can't grow it back once it's lost.",
+        "tr": "Mine, dişlerin görünen kısmını kaplar ve çoğunlukla minerallerden oluşur. Kaybedildiğinde vücut onu yeniden üretemez."
       },
       "facts": [
         {
           "label": {
-            "en": "Minerals"
+            "en": "Minerals",
+            "tr": "Mineraller"
           },
           "value": {
-            "en": "≈ 96%"
+            "en": "≈ 96%",
+            "tr": "≈ %96"
           },
           "detail": {
-            "en": "By weight."
+            "en": "By weight.",
+            "tr": "Ağırlıkça."
           }
         },
         {
           "label": {
-            "en": "Grows back?"
+            "en": "Grows back?",
+            "tr": "Yeniden oluşur mu?"
           },
           "value": {
-            "en": "No"
+            "en": "No",
+            "tr": "Hayır"
           },
           "detail": {
-            "en": "The cells that make it are gone."
+            "en": "The cells that make it are gone.",
+            "tr": "Onu yapan hücreler artık yoktur."
           }
         }
       ],
@@ -748,53 +894,67 @@
       "status": "pending",
       "difficulty": "standard",
       "eyebrow": {
-        "en": "Bend it"
+        "en": "Bend it",
+        "tr": "Bük onu"
       },
       "text": {
-        "en": "What is the medical name for the kneecap?"
+        "en": "What is the medical name for the kneecap?",
+        "tr": "Diz kapağının tıptaki adı nedir?"
       },
       "options": [
         {
-          "en": "Scapula"
+          "en": "Scapula",
+          "tr": "Skapula"
         },
         {
-          "en": "Sternum"
+          "en": "Sternum",
+          "tr": "Sternum"
         },
         {
-          "en": "Clavicle"
+          "en": "Clavicle",
+          "tr": "Klavikula"
         },
         {
-          "en": "Patella"
+          "en": "Patella",
+          "tr": "Patella"
         }
       ],
       "correctIndex": 3,
       "answerTitle": {
-        "en": "The patella."
+        "en": "The patella.",
+        "tr": "Patella."
       },
       "summary": {
-        "en": "The patella protects the front of the knee and helps straighten the leg. The scapula is the shoulder blade, the sternum is the breastbone and the clavicle is the collarbone."
+        "en": "The patella protects the front of the knee and helps straighten the leg. The scapula is the shoulder blade, the sternum is the breastbone and the clavicle is the collarbone.",
+        "tr": "Patella dizin önünü korur ve bacağın düzleşmesine yardım eder. Skapula kürek kemiği, sternum göğüs kemiği, klavikula ise köprücük kemiğidir."
       },
       "facts": [
         {
           "label": {
-            "en": "Type"
+            "en": "Type",
+            "tr": "Tür"
           },
           "value": {
-            "en": "Sesamoid bone"
+            "en": "Sesamoid bone",
+            "tr": "Sesamoid kemik"
           },
           "detail": {
-            "en": "A bone set inside a tendon."
+            "en": "A bone set inside a tendon.",
+            "tr": "Bir tendonun içine yerleşmiş kemik."
           }
         },
         {
           "label": {
-            "en": "Size"
+            "en": "Size",
+            "tr": "Boyut"
           },
           "value": {
-            "en": "Largest of its kind"
+            "en": "Largest of its kind",
+            "tr": "Türünün en büyüğü"
           },
           "detail": {
-            "en": "In the human body."
+            "en": "In the human body.",
+            "tr": "İnsan vücudunda."
           }
         }
       ],
@@ -810,53 +970,67 @@
       "status": "pending",
       "difficulty": "expert",
       "eyebrow": {
-        "en": "Ready for emergencies"
+        "en": "Ready for emergencies",
+        "tr": "Acil durumlara hazır"
       },
       "text": {
-        "en": "Which blood type is known as the universal donor for red blood cells?"
+        "en": "Which blood type is known as the universal donor for red blood cells?",
+        "tr": "Hangi kan grubu alyuvarlar için genel verici olarak bilinir?"
       },
       "options": [
         {
-          "en": "O positive"
+          "en": "O positive",
+          "tr": "0 Rh pozitif"
         },
         {
-          "en": "O negative"
+          "en": "O negative",
+          "tr": "0 Rh negatif"
         },
         {
-          "en": "AB negative"
+          "en": "AB negative",
+          "tr": "AB Rh negatif"
         },
         {
-          "en": "AB positive"
+          "en": "AB positive",
+          "tr": "AB Rh pozitif"
         }
       ],
       "correctIndex": 1,
       "answerTitle": {
-        "en": "O negative."
+        "en": "O negative.",
+        "tr": "0 Rh negatif."
       },
       "summary": {
-        "en": "O-negative red cells don't have A, B or RhD antigens, so hospitals often use them in emergencies when a patient's blood type isn't known."
+        "en": "O-negative red cells don't have A, B or RhD antigens, so hospitals often use them in emergencies when a patient's blood type isn't known.",
+        "tr": "0 Rh negatif alyuvarlarda A, B ya da RhD antijeni yoktur; bu yüzden hastaneler hastanın kan grubu bilinmeyen acil durumlarda sık sık bunları kullanır."
       },
       "facts": [
         {
           "label": {
-            "en": "No"
+            "en": "No",
+            "tr": "İçermediği"
           },
           "value": {
-            "en": "A, B or RhD"
+            "en": "A, B or RhD",
+            "tr": "A, B ya da RhD"
           },
           "detail": {
-            "en": "The main antigens checked."
+            "en": "The main antigens checked.",
+            "tr": "Kontrol edilen başlıca antijenler."
           }
         },
         {
           "label": {
-            "en": "Can receive any type"
+            "en": "Can receive any type",
+            "tr": "Her grubu alabilen"
           },
           "value": {
-            "en": "AB positive"
+            "en": "AB positive",
+            "tr": "AB Rh pozitif"
           },
           "detail": {
-            "en": "For red blood cells."
+            "en": "For red blood cells.",
+            "tr": "Alyuvarlar için."
           }
         }
       ],
@@ -872,53 +1046,67 @@
       "status": "pending",
       "difficulty": "expert",
       "eyebrow": {
-        "en": "Packed with DNA"
+        "en": "Packed with DNA",
+        "tr": "DNA ile dolu"
       },
       "text": {
-        "en": "How many chromosomes do most human body cells have?"
+        "en": "How many chromosomes do most human body cells have?",
+        "tr": "İnsan vücut hücrelerinin çoğunda kaç kromozom bulunur?"
       },
       "options": [
         {
-          "en": "23"
+          "en": "23",
+          "tr": "23"
         },
         {
-          "en": "44"
+          "en": "44",
+          "tr": "44"
         },
         {
-          "en": "46"
+          "en": "46",
+          "tr": "46"
         },
         {
-          "en": "48"
+          "en": "48",
+          "tr": "48"
         }
       ],
       "correctIndex": 2,
       "answerTitle": {
-        "en": "46."
+        "en": "46.",
+        "tr": "46."
       },
       "summary": {
-        "en": "They come in 23 pairs, with one of each pair from each biological parent. Egg and sperm cells usually have 23 each."
+        "en": "They come in 23 pairs, with one of each pair from each biological parent. Egg and sperm cells usually have 23 each.",
+        "tr": "Kromozomlar 23 çift hâlindedir; her çiftin bir üyesi biyolojik ebeveynlerin birinden gelir. Yumurta ve sperm hücrelerinde genellikle 23'er tane bulunur."
       },
       "facts": [
         {
           "label": {
-            "en": "Pairs"
+            "en": "Pairs",
+            "tr": "Çiftler"
           },
           "value": {
-            "en": "23"
+            "en": "23",
+            "tr": "23"
           },
           "detail": {
-            "en": "One of each from each parent."
+            "en": "One of each from each parent.",
+            "tr": "Her ebeveynden birer tane."
           }
         },
         {
           "label": {
-            "en": "Egg or sperm"
+            "en": "Egg or sperm",
+            "tr": "Yumurta ya da sperm"
           },
           "value": {
-            "en": "23"
+            "en": "23",
+            "tr": "23"
           },
           "detail": {
-            "en": "Half the usual number."
+            "en": "Half the usual number.",
+            "tr": "Normal sayının yarısı."
           }
         }
       ],

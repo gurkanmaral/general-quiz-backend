@@ -19,53 +19,67 @@
       "status": "published",
       "difficulty": "standard",
       "eyebrow": {
-        "en": "Behind the camera"
+        "en": "Behind the camera",
+        "tr": "Kamera arkası"
       },
       "text": {
-        "en": "Who directed The Lord of the Rings film trilogy?"
+        "en": "Who directed The Lord of the Rings film trilogy?",
+        "tr": "Yüzüklerin Efendisi film üçlemesini kim yönetti?"
       },
       "options": [
         {
-          "en": "Guillermo del Toro"
+          "en": "Guillermo del Toro",
+          "tr": "Guillermo del Toro"
         },
         {
-          "en": "Peter Jackson"
+          "en": "Peter Jackson",
+          "tr": "Peter Jackson"
         },
         {
-          "en": "Steven Spielberg"
+          "en": "Steven Spielberg",
+          "tr": "Steven Spielberg"
         },
         {
-          "en": "James Cameron"
+          "en": "James Cameron",
+          "tr": "James Cameron"
         }
       ],
       "correctIndex": 1,
       "answerTitle": {
-        "en": "Peter Jackson directed all three films."
+        "en": "Peter Jackson directed all three films.",
+        "tr": "Üç filmi de Peter Jackson yönetti."
       },
       "summary": {
-        "en": "The New Zealand director shot the three films back to back and released them a year apart, from 2001 to 2003. He later returned to Middle-earth with The Hobbit trilogy."
+        "en": "The New Zealand director shot the three films back to back and released them a year apart, from 2001 to 2003. He later returned to Middle-earth with The Hobbit trilogy.",
+        "tr": "Yeni Zelandalı yönetmen üç filmi art arda çekti ve 2001-2003 arasında birer yıl arayla gösterime soktu. Daha sonra Hobbit üçlemesiyle Orta Dünya'ya geri döndü."
       },
       "facts": [
         {
           "label": {
-            "en": "Released"
+            "en": "Released",
+            "tr": "Gösterim"
           },
           "value": {
-            "en": "2001–2003"
+            "en": "2001–2003",
+            "tr": "2001–2003"
           },
           "detail": {
-            "en": "One film each December."
+            "en": "One film each December.",
+            "tr": "Her aralık ayında bir film."
           }
         },
         {
           "label": {
-            "en": "Shot"
+            "en": "Shot",
+            "tr": "Çekim"
           },
           "value": {
-            "en": "Back to back"
+            "en": "Back to back",
+            "tr": "Art arda"
           },
           "detail": {
-            "en": "All three films were filmed in one long production."
+            "en": "All three films were filmed in one long production.",
+            "tr": "Üç filmin hepsi tek bir uzun prodüksiyonda çekildi."
           }
         }
       ],
@@ -81,53 +95,67 @@
       "status": "published",
       "difficulty": "standard",
       "eyebrow": {
-        "en": "Middle-earth on Earth"
+        "en": "Middle-earth on Earth",
+        "tr": "Dünyadaki Orta Dünya"
       },
       "text": {
-        "en": "In which country were the films mainly shot?"
+        "en": "In which country were the films mainly shot?",
+        "tr": "Filmler ağırlıklı olarak hangi ülkede çekildi?"
       },
       "options": [
         {
-          "en": "Ireland"
+          "en": "Ireland",
+          "tr": "İrlanda"
         },
         {
-          "en": "Scotland"
+          "en": "Scotland",
+          "tr": "İskoçya"
         },
         {
-          "en": "New Zealand"
+          "en": "New Zealand",
+          "tr": "Yeni Zelanda"
         },
         {
-          "en": "Canada"
+          "en": "Canada",
+          "tr": "Kanada"
         }
       ],
       "correctIndex": 2,
       "answerTitle": {
-        "en": "Middle-earth was filmed in New Zealand."
+        "en": "Middle-earth was filmed in New Zealand.",
+        "tr": "Orta Dünya, Yeni Zelanda'da çekildi."
       },
       "summary": {
-        "en": "Peter Jackson's home country supplied mountains, plains and rolling farmland for every corner of Middle-earth. The Hobbiton set near Matamata is still a tourist attraction."
+        "en": "Peter Jackson's home country supplied mountains, plains and rolling farmland for every corner of Middle-earth. The Hobbiton set near Matamata is still a tourist attraction.",
+        "tr": "Peter Jackson'ın ülkesi, Orta Dünya'nın her köşesi için dağlar, ovalar ve inişli çıkışlı tarlalar sundu. Matamata yakınlarındaki Hobbitköy seti bugün hâlâ turistlerin uğrak yeri."
       },
       "facts": [
         {
           "label": {
-            "en": "Hobbiton"
+            "en": "Hobbiton",
+            "tr": "Hobbitköy"
           },
           "value": {
-            "en": "Matamata"
+            "en": "Matamata",
+            "tr": "Matamata"
           },
           "detail": {
-            "en": "The Shire set on a farm on the North Island."
+            "en": "The Shire set on a farm on the North Island.",
+            "tr": "Kuzey Adası'ndaki bir çiftlikte kurulan Shire seti."
           }
         },
         {
           "label": {
-            "en": "Director's home"
+            "en": "Director's home",
+            "tr": "Yönetmenin memleketi"
           },
           "value": {
-            "en": "New Zealand"
+            "en": "New Zealand",
+            "tr": "Yeni Zelanda"
           },
           "detail": {
-            "en": "Jackson is from Pukerua Bay, near Wellington."
+            "en": "Jackson is from Pukerua Bay, near Wellington.",
+            "tr": "Jackson, Wellington yakınlarındaki Pukerua Bay'dendir."
           }
         }
       ],
@@ -143,53 +171,67 @@
       "status": "published",
       "difficulty": "standard",
       "eyebrow": {
-        "en": "Oscar night"
+        "en": "Oscar night",
+        "tr": "Oscar gecesi"
       },
       "text": {
-        "en": "Which film of the trilogy won the Academy Award for Best Picture?"
+        "en": "Which film of the trilogy won the Academy Award for Best Picture?",
+        "tr": "Üçlemenin hangi filmi En İyi Film Oscar'ını kazandı?"
       },
       "options": [
         {
-          "en": "The Fellowship of the Ring"
+          "en": "The Fellowship of the Ring",
+          "tr": "Yüzük Kardeşliği"
         },
         {
-          "en": "The Two Towers"
+          "en": "The Two Towers",
+          "tr": "İki Kule"
         },
         {
-          "en": "The Return of the King"
+          "en": "The Return of the King",
+          "tr": "Kralın Dönüşü"
         },
         {
-          "en": "None of them"
+          "en": "None of them",
+          "tr": "Hiçbiri"
         }
       ],
       "correctIndex": 2,
       "answerTitle": {
-        "en": "The Return of the King won Best Picture."
+        "en": "The Return of the King won Best Picture.",
+        "tr": "En İyi Film ödülünü Kralın Dönüşü kazandı."
       },
       "summary": {
-        "en": "The final film won every one of the 11 Academy Awards it was nominated for, including Best Picture and Best Director, at the 2004 ceremony."
+        "en": "The final film won every one of the 11 Academy Awards it was nominated for, including Best Picture and Best Director, at the 2004 ceremony.",
+        "tr": "Son film, 2004 törenindeki 11 Oscar adaylığının hepsini kazandı; En İyi Film ve En İyi Yönetmen de buna dahil."
       },
       "facts": [
         {
           "label": {
-            "en": "Oscars"
+            "en": "Oscars",
+            "tr": "Oscarlar"
           },
           "value": {
-            "en": "11 of 11"
+            "en": "11 of 11",
+            "tr": "11'de 11"
           },
           "detail": {
-            "en": "It won every category it was nominated in."
+            "en": "It won every category it was nominated in.",
+            "tr": "Aday olduğu her dalda kazandı."
           }
         },
         {
           "label": {
-            "en": "Ceremony"
+            "en": "Ceremony",
+            "tr": "Tören"
           },
           "value": {
-            "en": "2004"
+            "en": "2004",
+            "tr": "2004"
           },
           "detail": {
-            "en": "The 76th Academy Awards."
+            "en": "The 76th Academy Awards.",
+            "tr": "76. Akademi Ödülleri."
           }
         }
       ],
@@ -205,53 +247,67 @@
       "status": "published",
       "difficulty": "standard",
       "eyebrow": {
-        "en": "You shall not pass"
+        "en": "You shall not pass",
+        "tr": "Geçemezsin"
       },
       "text": {
-        "en": "Which actor played Gandalf?"
+        "en": "Which actor played Gandalf?",
+        "tr": "Gandalf'ı hangi oyuncu canlandırdı?"
       },
       "options": [
         {
-          "en": "Ian McKellen"
+          "en": "Ian McKellen",
+          "tr": "Ian McKellen"
         },
         {
-          "en": "Christopher Lee"
+          "en": "Christopher Lee",
+          "tr": "Christopher Lee"
         },
         {
-          "en": "Patrick Stewart"
+          "en": "Patrick Stewart",
+          "tr": "Patrick Stewart"
         },
         {
-          "en": "Michael Gambon"
+          "en": "Michael Gambon",
+          "tr": "Michael Gambon"
         }
       ],
       "correctIndex": 0,
       "answerTitle": {
-        "en": "Sir Ian McKellen played Gandalf."
+        "en": "Sir Ian McKellen played Gandalf.",
+        "tr": "Gandalf'ı Sir Ian McKellen canlandırdı."
       },
       "summary": {
-        "en": "McKellen played Gandalf the Grey and Gandalf the White and was nominated for an Academy Award for The Fellowship of the Ring."
+        "en": "McKellen played Gandalf the Grey and Gandalf the White and was nominated for an Academy Award for The Fellowship of the Ring.",
+        "tr": "McKellen hem Gri Gandalf'ı hem Ak Gandalf'ı oynadı ve Yüzük Kardeşliği ile Oscar'a aday gösterildi."
       },
       "facts": [
         {
           "label": {
-            "en": "Oscar nomination"
+            "en": "Oscar nomination",
+            "tr": "Oscar adaylığı"
           },
           "value": {
-            "en": "Best Supporting Actor"
+            "en": "Best Supporting Actor",
+            "tr": "En İyi Yardımcı Erkek Oyuncu"
           },
           "detail": {
-            "en": "For The Fellowship of the Ring."
+            "en": "For The Fellowship of the Ring.",
+            "tr": "Yüzük Kardeşliği ile."
           }
         },
         {
           "label": {
-            "en": "Returned"
+            "en": "Returned",
+            "tr": "Geri dönüş"
           },
           "value": {
-            "en": "The Hobbit"
+            "en": "The Hobbit",
+            "tr": "Hobbit"
           },
           "detail": {
-            "en": "He played Gandalf again in the prequel trilogy."
+            "en": "He played Gandalf again in the prequel trilogy.",
+            "tr": "Öncül üçlemede Gandalf'ı yeniden oynadı."
           }
         }
       ],
@@ -267,53 +323,67 @@
       "status": "published",
       "difficulty": "standard",
       "eyebrow": {
-        "en": "The Ring-bearer"
+        "en": "The Ring-bearer",
+        "tr": "Yüzük Taşıyıcısı"
       },
       "text": {
-        "en": "Which actor played Frodo Baggins?"
+        "en": "Which actor played Frodo Baggins?",
+        "tr": "Frodo Baggins'i hangi oyuncu canlandırdı?"
       },
       "options": [
         {
-          "en": "Sean Astin"
+          "en": "Sean Astin",
+          "tr": "Sean Astin"
         },
         {
-          "en": "Elijah Wood"
+          "en": "Elijah Wood",
+          "tr": "Elijah Wood"
         },
         {
-          "en": "Dominic Monaghan"
+          "en": "Dominic Monaghan",
+          "tr": "Dominic Monaghan"
         },
         {
-          "en": "Billy Boyd"
+          "en": "Billy Boyd",
+          "tr": "Billy Boyd"
         }
       ],
       "correctIndex": 1,
       "answerTitle": {
-        "en": "Elijah Wood played Frodo."
+        "en": "Elijah Wood played Frodo.",
+        "tr": "Frodo'yu Elijah Wood canlandırdı."
       },
       "summary": {
-        "en": "Wood was cast after sending in a self-made audition tape in costume. Sean Astin played Sam, Dominic Monaghan played Merry and Billy Boyd played Pippin."
+        "en": "Wood was cast after sending in a self-made audition tape in costume. Sean Astin played Sam, Dominic Monaghan played Merry and Billy Boyd played Pippin.",
+        "tr": "Wood, kostüm giyip kendi çektiği bir seçme kaydını gönderdikten sonra rolü aldı. Sam'i Sean Astin, Merry'yi Dominic Monaghan, Pippin'i Billy Boyd oynadı."
       },
       "facts": [
         {
           "label": {
-            "en": "Audition"
+            "en": "Audition",
+            "tr": "Seçme"
           },
           "value": {
-            "en": "Self-made tape"
+            "en": "Self-made tape",
+            "tr": "Kendi çektiği kayıt"
           },
           "detail": {
-            "en": "Filmed in a hobbit costume."
+            "en": "Filmed in a hobbit costume.",
+            "tr": "Hobbit kostümüyle çekildi."
           }
         },
         {
           "label": {
-            "en": "The four hobbits"
+            "en": "The four hobbits",
+            "tr": "Dört hobbit"
           },
           "value": {
-            "en": "Wood, Astin, Monaghan, Boyd"
+            "en": "Wood, Astin, Monaghan, Boyd",
+            "tr": "Wood, Astin, Monaghan, Boyd"
           },
           "detail": {
-            "en": "Frodo, Sam, Merry and Pippin."
+            "en": "Frodo, Sam, Merry and Pippin.",
+            "tr": "Frodo, Sam, Merry ve Pippin."
           }
         }
       ],
@@ -329,53 +399,67 @@
       "status": "published",
       "difficulty": "standard",
       "eyebrow": {
-        "en": "A loyal friend"
+        "en": "A loyal friend",
+        "tr": "Sadık bir dost"
       },
       "text": {
-        "en": "What is the name of Frodo's loyal gardener and companion?"
+        "en": "What is the name of Frodo's loyal gardener and companion?",
+        "tr": "Frodo'nun sadık bahçıvanı ve yol arkadaşının adı nedir?"
       },
       "options": [
         {
-          "en": "Meriadoc Brandybuck"
+          "en": "Meriadoc Brandybuck",
+          "tr": "Meriadoc Brandybuck"
         },
         {
-          "en": "Peregrin Took"
+          "en": "Peregrin Took",
+          "tr": "Peregrin Took"
         },
         {
-          "en": "Samwise Gamgee"
+          "en": "Samwise Gamgee",
+          "tr": "Samwise Gamgee"
         },
         {
-          "en": "Bilbo Baggins"
+          "en": "Bilbo Baggins",
+          "tr": "Bilbo Baggins"
         }
       ],
       "correctIndex": 2,
       "answerTitle": {
-        "en": "Samwise Gamgee goes with Frodo all the way to Mount Doom."
+        "en": "Samwise Gamgee goes with Frodo all the way to Mount Doom.",
+        "tr": "Samwise Gamgee, Frodo'yla Hüküm Dağı'na kadar gider."
       },
       "summary": {
-        "en": "Sam is Frodo's gardener in the Shire. He follows him to Mordor and even carries him up the slopes of Mount Doom."
+        "en": "Sam is Frodo's gardener in the Shire. He follows him to Mordor and even carries him up the slopes of Mount Doom.",
+        "tr": "Sam, Shire'da Frodo'nun bahçıvanıdır. Onu Mordor'a kadar izler, hatta Hüküm Dağı'nın yamaçlarında sırtında taşır."
       },
       "facts": [
         {
           "label": {
-            "en": "Job"
+            "en": "Job",
+            "tr": "İşi"
           },
           "value": {
-            "en": "Gardener"
+            "en": "Gardener",
+            "tr": "Bahçıvan"
           },
           "detail": {
-            "en": "He tends Bag End's garden."
+            "en": "He tends Bag End's garden.",
+            "tr": "Çıkın Çıkmazı'nın bahçesine bakar."
           }
         },
         {
           "label": {
-            "en": "Played by"
+            "en": "Played by",
+            "tr": "Canlandıran"
           },
           "value": {
-            "en": "Sean Astin"
+            "en": "Sean Astin",
+            "tr": "Sean Astin"
           },
           "detail": {
-            "en": "In all three films."
+            "en": "In all three films.",
+            "tr": "Üç filmde de."
           }
         }
       ],
@@ -391,53 +475,67 @@
       "status": "published",
       "difficulty": "standard",
       "eyebrow": {
-        "en": "The only way"
+        "en": "The only way",
+        "tr": "Tek yol"
       },
       "text": {
-        "en": "Where must the One Ring be destroyed?"
+        "en": "Where must the One Ring be destroyed?",
+        "tr": "Tek Yüzük nerede yok edilmelidir?"
       },
       "options": [
         {
-          "en": "In the fires of Mount Doom"
+          "en": "In the fires of Mount Doom",
+          "tr": "Hüküm Dağı'nın ateşlerinde"
         },
         {
-          "en": "At the bottom of the sea"
+          "en": "At the bottom of the sea",
+          "tr": "Denizin dibinde"
         },
         {
-          "en": "In Rivendell"
+          "en": "In Rivendell",
+          "tr": "Ayrıkvadi'de"
         },
         {
-          "en": "In Isengard"
+          "en": "In Isengard",
+          "tr": "Isengard'da"
         }
       ],
       "correctIndex": 0,
       "answerTitle": {
-        "en": "Only the fires of Mount Doom can destroy the Ring."
+        "en": "Only the fires of Mount Doom can destroy the Ring.",
+        "tr": "Yüzüğü yalnızca Hüküm Dağı'nın ateşleri yok edebilir."
       },
       "summary": {
-        "en": "The Ring was forged by Sauron in the fires of Mount Doom (Orodruin) in Mordor, and only there can it be unmade."
+        "en": "The Ring was forged by Sauron in the fires of Mount Doom (Orodruin) in Mordor, and only there can it be unmade.",
+        "tr": "Yüzük, Sauron tarafından Mordor'daki Hüküm Dağı'nın (Orodruin) ateşlerinde dövüldü ve yalnızca orada yok edilebilir."
       },
       "facts": [
         {
           "label": {
-            "en": "Elvish name"
+            "en": "Elvish name",
+            "tr": "Elfçe adı"
           },
           "value": {
-            "en": "Orodruin"
+            "en": "Orodruin",
+            "tr": "Orodruin"
           },
           "detail": {
-            "en": "Mount Doom's name in Sindarin."
+            "en": "Mount Doom's name in Sindarin.",
+            "tr": "Hüküm Dağı'nın Sindarin dilindeki adı."
           }
         },
         {
           "label": {
-            "en": "Location"
+            "en": "Location",
+            "tr": "Konum"
           },
           "value": {
-            "en": "Mordor"
+            "en": "Mordor",
+            "tr": "Mordor"
           },
           "detail": {
-            "en": "Sauron's land in the east."
+            "en": "Sauron's land in the east.",
+            "tr": "Sauron'un doğudaki ülkesi."
           }
         }
       ],
@@ -453,53 +551,67 @@
       "status": "published",
       "difficulty": "standard",
       "eyebrow": {
-        "en": "The Bridge of Khazad-dûm"
+        "en": "The Bridge of Khazad-dûm",
+        "tr": "Khazad-dûm Köprüsü"
       },
       "text": {
-        "en": "What creature does Gandalf face on the bridge in Moria?"
+        "en": "What creature does Gandalf face on the bridge in Moria?",
+        "tr": "Gandalf, Moria'daki köprüde hangi yaratıkla yüzleşir?"
       },
       "options": [
         {
-          "en": "A dragon"
+          "en": "A dragon",
+          "tr": "Bir ejderha"
         },
         {
-          "en": "A Balrog"
+          "en": "A Balrog",
+          "tr": "Bir Balrog"
         },
         {
-          "en": "A cave troll"
+          "en": "A cave troll",
+          "tr": "Bir mağara trolü"
         },
         {
-          "en": "A Nazgûl"
+          "en": "A Nazgûl",
+          "tr": "Bir Nazgûl"
         }
       ],
       "correctIndex": 1,
       "answerTitle": {
-        "en": "Gandalf faces a Balrog."
+        "en": "Gandalf faces a Balrog.",
+        "tr": "Gandalf bir Balrog'la yüzleşir."
       },
       "summary": {
-        "en": "The Balrog, a demon of fire and shadow, attacks the Fellowship in the Mines of Moria. Gandalf holds the bridge and falls with it into the abyss."
+        "en": "The Balrog, a demon of fire and shadow, attacks the Fellowship in the Mines of Moria. Gandalf holds the bridge and falls with it into the abyss.",
+        "tr": "Ateş ve gölgeden bir iblis olan Balrog, Moria Madenleri'nde Kardeşlik'e saldırır. Gandalf köprüyü tutar ve onunla birlikte uçuruma düşer."
       },
       "facts": [
         {
           "label": {
-            "en": "Line"
+            "en": "Line",
+            "tr": "Replik"
           },
           "value": {
-            "en": "\"You shall not pass!\""
+            "en": "\"You shall not pass!\"",
+            "tr": "\"Geçemezsin!\""
           },
           "detail": {
-            "en": "Gandalf's challenge to the Balrog."
+            "en": "Gandalf's challenge to the Balrog.",
+            "tr": "Gandalf'ın Balrog'a meydan okuması."
           }
         },
         {
           "label": {
-            "en": "Where"
+            "en": "Where",
+            "tr": "Yer"
           },
           "value": {
-            "en": "Moria"
+            "en": "Moria",
+            "tr": "Moria"
           },
           "detail": {
-            "en": "The ancient Dwarf city of Khazad-dûm."
+            "en": "The ancient Dwarf city of Khazad-dûm.",
+            "tr": "Cücelerin kadim şehri Khazad-dûm."
           }
         }
       ],
@@ -515,53 +627,67 @@
       "status": "published",
       "difficulty": "standard",
       "eyebrow": {
-        "en": "Music of Middle-earth"
+        "en": "Music of Middle-earth",
+        "tr": "Orta Dünya'nın müziği"
       },
       "text": {
-        "en": "Who composed the music for the trilogy?"
+        "en": "Who composed the music for the trilogy?",
+        "tr": "Üçlemenin müziklerini kim besteledi?"
       },
       "options": [
         {
-          "en": "John Williams"
+          "en": "John Williams",
+          "tr": "John Williams"
         },
         {
-          "en": "Hans Zimmer"
+          "en": "Hans Zimmer",
+          "tr": "Hans Zimmer"
         },
         {
-          "en": "Howard Shore"
+          "en": "Howard Shore",
+          "tr": "Howard Shore"
         },
         {
-          "en": "Danny Elfman"
+          "en": "Danny Elfman",
+          "tr": "Danny Elfman"
         }
       ],
       "correctIndex": 2,
       "answerTitle": {
-        "en": "Howard Shore wrote the score."
+        "en": "Howard Shore wrote the score.",
+        "tr": "Müzikleri Howard Shore yazdı."
       },
       "summary": {
-        "en": "Shore's score won Academy Awards for The Fellowship of the Ring and The Return of the King, and Into the West won Best Original Song."
+        "en": "Shore's score won Academy Awards for The Fellowship of the Ring and The Return of the King, and Into the West won Best Original Song.",
+        "tr": "Shore'un müzikleri Yüzük Kardeşliği ve Kralın Dönüşü ile Oscar kazandı; Into the West de En İyi Özgün Şarkı ödülünü aldı."
       },
       "facts": [
         {
           "label": {
-            "en": "Oscars"
+            "en": "Oscars",
+            "tr": "Oscarlar"
           },
           "value": {
-            "en": "3"
+            "en": "3",
+            "tr": "3"
           },
           "detail": {
-            "en": "Two for the score, one for the song Into the West."
+            "en": "Two for the score, one for the song Into the West.",
+            "tr": "İkisi film müziği, biri Into the West şarkısı için."
           }
         },
         {
           "label": {
-            "en": "Nationality"
+            "en": "Nationality",
+            "tr": "Uyruğu"
           },
           "value": {
-            "en": "Canadian"
+            "en": "Canadian",
+            "tr": "Kanadalı"
           },
           "detail": {
-            "en": "Shore was born in Toronto."
+            "en": "Shore was born in Toronto.",
+            "tr": "Shore, Toronto'da doğdu."
           }
         }
       ],
@@ -577,53 +703,67 @@
       "status": "published",
       "difficulty": "standard",
       "eyebrow": {
-        "en": "The Company of the Ring"
+        "en": "The Company of the Ring",
+        "tr": "Yüzük Kardeşliği"
       },
       "text": {
-        "en": "How many members make up the Fellowship of the Ring?"
+        "en": "How many members make up the Fellowship of the Ring?",
+        "tr": "Yüzük Kardeşliği kaç üyeden oluşur?"
       },
       "options": [
         {
-          "en": "Seven"
+          "en": "Seven",
+          "tr": "Yedi"
         },
         {
-          "en": "Eight"
+          "en": "Eight",
+          "tr": "Sekiz"
         },
         {
-          "en": "Nine"
+          "en": "Nine",
+          "tr": "Dokuz"
         },
         {
-          "en": "Twelve"
+          "en": "Twelve",
+          "tr": "On iki"
         }
       ],
       "correctIndex": 2,
       "answerTitle": {
-        "en": "There are nine members."
+        "en": "There are nine members.",
+        "tr": "Dokuz üyesi var."
       },
       "summary": {
-        "en": "Four hobbits, Gandalf, Aragorn, Boromir, Legolas and Gimli: nine walkers set against the Nine Riders of Sauron."
+        "en": "Four hobbits, Gandalf, Aragorn, Boromir, Legolas and Gimli: nine walkers set against the Nine Riders of Sauron.",
+        "tr": "Dört hobbit, Gandalf, Aragorn, Boromir, Legolas ve Gimli: Sauron'un Dokuz Süvarisi'ne karşı dokuz yolcu."
       },
       "facts": [
         {
           "label": {
-            "en": "Hobbits"
+            "en": "Hobbits",
+            "tr": "Hobbitler"
           },
           "value": {
-            "en": "4"
+            "en": "4",
+            "tr": "4"
           },
           "detail": {
-            "en": "Frodo, Sam, Merry and Pippin."
+            "en": "Frodo, Sam, Merry and Pippin.",
+            "tr": "Frodo, Sam, Merry ve Pippin."
           }
         },
         {
           "label": {
-            "en": "Formed at"
+            "en": "Formed at",
+            "tr": "Kurulduğu yer"
           },
           "value": {
-            "en": "Rivendell"
+            "en": "Rivendell",
+            "tr": "Ayrıkvadi"
           },
           "detail": {
-            "en": "At the Council of Elrond."
+            "en": "At the Council of Elrond.",
+            "tr": "Elrond Divanı'nda."
           }
         }
       ],
@@ -639,53 +779,67 @@
       "status": "published",
       "difficulty": "standard",
       "eyebrow": {
-        "en": "My precious"
+        "en": "My precious",
+        "tr": "Kıymetlimiz"
       },
       "text": {
-        "en": "Which actor performed Gollum through motion capture?"
+        "en": "Which actor performed Gollum through motion capture?",
+        "tr": "Gollum'u hareket yakalama tekniğiyle hangi oyuncu canlandırdı?"
       },
       "options": [
         {
-          "en": "Andy Serkis"
+          "en": "Andy Serkis",
+          "tr": "Andy Serkis"
         },
         {
-          "en": "Hugo Weaving"
+          "en": "Hugo Weaving",
+          "tr": "Hugo Weaving"
         },
         {
-          "en": "Bernard Hill"
+          "en": "Bernard Hill",
+          "tr": "Bernard Hill"
         },
         {
-          "en": "Karl Urban"
+          "en": "Karl Urban",
+          "tr": "Karl Urban"
         }
       ],
       "correctIndex": 0,
       "answerTitle": {
-        "en": "Andy Serkis played Gollum."
+        "en": "Andy Serkis played Gollum.",
+        "tr": "Gollum'u Andy Serkis canlandırdı."
       },
       "summary": {
-        "en": "Serkis's motion-capture performance, animated by Weta Digital, changed how digital characters are made. He played Gollum in The Hobbit as well."
+        "en": "Serkis's motion-capture performance, animated by Weta Digital, changed how digital characters are made. He played Gollum in The Hobbit as well.",
+        "tr": "Serkis'in Weta Digital'in canlandırdığı hareket yakalama performansı, dijital karakterlerin yapılış biçimini değiştirdi. Gollum'u Hobbit'te de oynadı."
       },
       "facts": [
         {
           "label": {
-            "en": "Technique"
+            "en": "Technique",
+            "tr": "Teknik"
           },
           "value": {
-            "en": "Motion capture"
+            "en": "Motion capture",
+            "tr": "Hareket yakalama"
           },
           "detail": {
-            "en": "Serkis acted on set and his moves drove the digital Gollum."
+            "en": "Serkis acted on set and his moves drove the digital Gollum.",
+            "tr": "Serkis sette oynadı, hareketleri dijital Gollum'u yönetti."
           }
         },
         {
           "label": {
-            "en": "Studio"
+            "en": "Studio",
+            "tr": "Stüdyo"
           },
           "value": {
-            "en": "Weta Digital"
+            "en": "Weta Digital",
+            "tr": "Weta Digital"
           },
           "detail": {
-            "en": "The New Zealand effects company."
+            "en": "The New Zealand effects company.",
+            "tr": "Yeni Zelandalı efekt şirketi."
           }
         }
       ],
@@ -701,53 +855,67 @@
       "status": "published",
       "difficulty": "standard",
       "eyebrow": {
-        "en": "Home sweet hole"
+        "en": "Home sweet hole",
+        "tr": "Yuva, tatlı yuva"
       },
       "text": {
-        "en": "What is the name of the hobbits' homeland?"
+        "en": "What is the name of the hobbits' homeland?",
+        "tr": "Hobbitlerin yurdunun adı nedir?"
       },
       "options": [
         {
-          "en": "The Shire"
+          "en": "The Shire",
+          "tr": "Shire"
         },
         {
-          "en": "Gondor"
+          "en": "Gondor",
+          "tr": "Gondor"
         },
         {
-          "en": "Rohan"
+          "en": "Rohan",
+          "tr": "Rohan"
         },
         {
-          "en": "Lothlórien"
+          "en": "Lothlórien",
+          "tr": "Lothlórien"
         }
       ],
       "correctIndex": 0,
       "answerTitle": {
-        "en": "The hobbits live in the Shire."
+        "en": "The hobbits live in the Shire.",
+        "tr": "Hobbitler Shire'da yaşar."
       },
       "summary": {
-        "en": "The Shire is a green, quiet farming land in the north-west of Middle-earth. Frodo and Bilbo live at Bag End in Hobbiton."
+        "en": "The Shire is a green, quiet farming land in the north-west of Middle-earth. Frodo and Bilbo live at Bag End in Hobbiton.",
+        "tr": "Shire, Orta Dünya'nın kuzeybatısında yeşil ve sakin bir tarım ülkesidir. Frodo ve Bilbo, Hobbitköy'deki Çıkın Çıkmazı'nda yaşar."
       },
       "facts": [
         {
           "label": {
-            "en": "Home of Frodo"
+            "en": "Home of Frodo",
+            "tr": "Frodo'nun evi"
           },
           "value": {
-            "en": "Bag End"
+            "en": "Bag End",
+            "tr": "Çıkın Çıkmazı"
           },
           "detail": {
-            "en": "A hobbit-hole in Hobbiton."
+            "en": "A hobbit-hole in Hobbiton.",
+            "tr": "Hobbitköy'de bir hobbit deliği."
           }
         },
         {
           "label": {
-            "en": "Film set"
+            "en": "Film set",
+            "tr": "Film seti"
           },
           "value": {
-            "en": "Matamata"
+            "en": "Matamata",
+            "tr": "Matamata"
           },
           "detail": {
-            "en": "Built on a New Zealand farm."
+            "en": "Built on a New Zealand farm.",
+            "tr": "Yeni Zelanda'da bir çiftliğe kuruldu."
           }
         }
       ],
@@ -763,53 +931,67 @@
       "status": "published",
       "difficulty": "standard",
       "eyebrow": {
-        "en": "Where it began"
+        "en": "Where it began",
+        "tr": "Her şeyin başladığı yer"
       },
       "text": {
-        "en": "Who wrote the novel The Lord of the Rings?"
+        "en": "Who wrote the novel The Lord of the Rings?",
+        "tr": "Yüzüklerin Efendisi romanını kim yazdı?"
       },
       "options": [
         {
-          "en": "C. S. Lewis"
+          "en": "C. S. Lewis",
+          "tr": "C. S. Lewis"
         },
         {
-          "en": "J. R. R. Tolkien"
+          "en": "J. R. R. Tolkien",
+          "tr": "J. R. R. Tolkien"
         },
         {
-          "en": "George R. R. Martin"
+          "en": "George R. R. Martin",
+          "tr": "George R. R. Martin"
         },
         {
-          "en": "Terry Pratchett"
+          "en": "Terry Pratchett",
+          "tr": "Terry Pratchett"
         }
       ],
       "correctIndex": 1,
       "answerTitle": {
-        "en": "J. R. R. Tolkien wrote it."
+        "en": "J. R. R. Tolkien wrote it.",
+        "tr": "Romanı J. R. R. Tolkien yazdı."
       },
       "summary": {
-        "en": "Tolkien, an Oxford professor of English language, published The Lord of the Rings in three volumes in 1954 and 1955 as a sequel to The Hobbit."
+        "en": "Tolkien, an Oxford professor of English language, published The Lord of the Rings in three volumes in 1954 and 1955 as a sequel to The Hobbit.",
+        "tr": "Oxford'da İngiliz dili profesörü olan Tolkien, Yüzüklerin Efendisi'ni Hobbit'in devamı olarak 1954 ve 1955'te üç cilt hâlinde yayımladı."
       },
       "facts": [
         {
           "label": {
-            "en": "Published"
+            "en": "Published",
+            "tr": "Yayın"
           },
           "value": {
-            "en": "1954–1955"
+            "en": "1954–1955",
+            "tr": "1954–1955"
           },
           "detail": {
-            "en": "In three volumes."
+            "en": "In three volumes.",
+            "tr": "Üç cilt hâlinde."
           }
         },
         {
           "label": {
-            "en": "Day job"
+            "en": "Day job",
+            "tr": "Asıl işi"
           },
           "value": {
-            "en": "Oxford professor"
+            "en": "Oxford professor",
+            "tr": "Oxford'da profesör"
           },
           "detail": {
-            "en": "He studied old languages."
+            "en": "He studied old languages.",
+            "tr": "Eski dilleri inceledi."
           }
         }
       ],
@@ -825,53 +1007,67 @@
       "status": "published",
       "difficulty": "standard",
       "eyebrow": {
-        "en": "Before the Ring"
+        "en": "Before the Ring",
+        "tr": "Yüzükten önce"
       },
       "text": {
-        "en": "What was Gollum's name before the Ring changed him?"
+        "en": "What was Gollum's name before the Ring changed him?",
+        "tr": "Gollum'un, Yüzük onu değiştirmeden önceki adı neydi?"
       },
       "options": [
         {
-          "en": "Déagol"
+          "en": "Déagol",
+          "tr": "Déagol"
         },
         {
-          "en": "Sméagol"
+          "en": "Sméagol",
+          "tr": "Sméagol"
         },
         {
-          "en": "Grishnákh"
+          "en": "Grishnákh",
+          "tr": "Grishnákh"
         },
         {
-          "en": "Gríma"
+          "en": "Gríma",
+          "tr": "Gríma"
         }
       ],
       "correctIndex": 1,
       "answerTitle": {
-        "en": "He was called Sméagol."
+        "en": "He was called Sméagol.",
+        "tr": "Adı Sméagol'dü."
       },
       "summary": {
-        "en": "Sméagol took the Ring from his friend Déagol, who had found it in a river. Over centuries the Ring twisted him into Gollum."
+        "en": "Sméagol took the Ring from his friend Déagol, who had found it in a river. Over centuries the Ring twisted him into Gollum.",
+        "tr": "Sméagol, Yüzüğü onu bir nehirde bulan arkadaşı Déagol'den aldı. Yüzük yüzyıllar boyunca onu Gollum'a dönüştürdü."
       },
       "facts": [
         {
           "label": {
-            "en": "Found by"
+            "en": "Found by",
+            "tr": "Bulan"
           },
           "value": {
-            "en": "Déagol"
+            "en": "Déagol",
+            "tr": "Déagol"
           },
           "detail": {
-            "en": "Sméagol's friend found the Ring while fishing."
+            "en": "Sméagol's friend found the Ring while fishing.",
+            "tr": "Sméagol'ün arkadaşı Yüzüğü balık tutarken buldu."
           }
         },
         {
           "label": {
-            "en": "Name origin"
+            "en": "Name origin",
+            "tr": "Adın kökeni"
           },
           "value": {
-            "en": "Gollum"
+            "en": "Gollum",
+            "tr": "Gollum"
           },
           "detail": {
-            "en": "From the gulping noise he makes."
+            "en": "From the gulping noise he makes.",
+            "tr": "Çıkardığı yutkunma sesinden gelir."
           }
         }
       ],
@@ -887,53 +1083,67 @@
       "status": "published",
       "difficulty": "expert",
       "eyebrow": {
-        "en": "Fire-writing"
+        "en": "Fire-writing",
+        "tr": "Ateş yazısı"
       },
       "text": {
-        "en": "The One Ring's inscription is in Elvish letters, but in which language?"
+        "en": "The One Ring's inscription is in Elvish letters, but in which language?",
+        "tr": "Tek Yüzük'ün yazısı Elf harfleriyle yazılmıştır, peki hangi dilde?"
       },
       "options": [
         {
-          "en": "Sindarin"
+          "en": "Sindarin",
+          "tr": "Sindarin"
         },
         {
-          "en": "Quenya"
+          "en": "Quenya",
+          "tr": "Quenya"
         },
         {
-          "en": "The Black Speech of Mordor"
+          "en": "The Black Speech of Mordor",
+          "tr": "Mordor'un Kara Dili"
         },
         {
-          "en": "Westron"
+          "en": "Westron",
+          "tr": "Ortak Dil"
         }
       ],
       "correctIndex": 2,
       "answerTitle": {
-        "en": "The words are in the Black Speech of Mordor."
+        "en": "The words are in the Black Speech of Mordor.",
+        "tr": "Sözcükler Mordor'un Kara Dili'ndedir."
       },
       "summary": {
-        "en": "The inscription uses Elvish Tengwar letters, but the language is Sauron's Black Speech: \"One Ring to rule them all, One Ring to find them…\". It appears when the Ring is heated."
+        "en": "The inscription uses Elvish Tengwar letters, but the language is Sauron's Black Speech: \"One Ring to rule them all, One Ring to find them…\". It appears when the Ring is heated.",
+        "tr": "Yazıda Elflerin Tengwar harfleri kullanılır ama dil Sauron'un Kara Dili'dir: \"Hepsine hükmedecek Tek Yüzük, hepsini o bulacak…\". Yüzük ısıtılınca görünür."
       },
       "facts": [
         {
           "label": {
-            "en": "Letters"
+            "en": "Letters",
+            "tr": "Harfler"
           },
           "value": {
-            "en": "Tengwar"
+            "en": "Tengwar",
+            "tr": "Tengwar"
           },
           "detail": {
-            "en": "Tolkien's Elvish script."
+            "en": "Tolkien's Elvish script.",
+            "tr": "Tolkien'in Elf alfabesi."
           }
         },
         {
           "label": {
-            "en": "Shows when"
+            "en": "Shows when",
+            "tr": "Görünmesi için"
           },
           "value": {
-            "en": "Heated"
+            "en": "Heated",
+            "tr": "Isıtılmalı"
           },
           "detail": {
-            "en": "Gandalf throws the Ring into Frodo's fire."
+            "en": "Gandalf throws the Ring into Frodo's fire.",
+            "tr": "Gandalf, Yüzüğü Frodo'nun şöminesine atar."
           }
         }
       ],
@@ -949,53 +1159,67 @@
       "status": "published",
       "difficulty": "expert",
       "eyebrow": {
-        "en": "Lord of all horses"
+        "en": "Lord of all horses",
+        "tr": "Atların efendisi"
       },
       "text": {
-        "en": "What is the name of Gandalf's horse?"
+        "en": "What is the name of Gandalf's horse?",
+        "tr": "Gandalf'ın atının adı nedir?"
       },
       "options": [
         {
-          "en": "Brego"
+          "en": "Brego",
+          "tr": "Brego"
         },
         {
-          "en": "Bill"
+          "en": "Bill",
+          "tr": "Bill"
         },
         {
-          "en": "Shadowfax"
+          "en": "Shadowfax",
+          "tr": "Gölgeyele"
         },
         {
-          "en": "Hasufel"
+          "en": "Hasufel",
+          "tr": "Hasufel"
         }
       ],
       "correctIndex": 2,
       "answerTitle": {
-        "en": "Gandalf rides Shadowfax."
+        "en": "Gandalf rides Shadowfax.",
+        "tr": "Gandalf, Gölgeyele'ye biner."
       },
       "summary": {
-        "en": "Shadowfax is the chief of the Mearas, the horses of Rohan. Brego is Aragorn's horse in the films and Bill is the pony from Bree."
+        "en": "Shadowfax is the chief of the Mearas, the horses of Rohan. Brego is Aragorn's horse in the films and Bill is the pony from Bree.",
+        "tr": "Gölgeyele, Rohan atları Mearas'ın başıdır. Brego filmlerde Aragorn'un atı, Bill ise Bree'den gelen midillidir."
       },
       "facts": [
         {
           "label": {
-            "en": "Breed"
+            "en": "Breed",
+            "tr": "Soyu"
           },
           "value": {
-            "en": "Mearas"
+            "en": "Mearas",
+            "tr": "Mearas"
           },
           "detail": {
-            "en": "The noble horses of Rohan."
+            "en": "The noble horses of Rohan.",
+            "tr": "Rohan'ın soylu atları."
           }
         },
         {
           "label": {
-            "en": "Aragorn's horse"
+            "en": "Aragorn's horse",
+            "tr": "Aragorn'un atı"
           },
           "value": {
-            "en": "Brego"
+            "en": "Brego",
+            "tr": "Brego"
           },
           "detail": {
-            "en": "In the films."
+            "en": "In the films.",
+            "tr": "Filmlerde."
           }
         }
       ],
@@ -1011,53 +1235,67 @@
       "status": "published",
       "difficulty": "expert",
       "eyebrow": {
-        "en": "A golden haul"
+        "en": "A golden haul",
+        "tr": "Altın hasat"
       },
       "text": {
-        "en": "How many Academy Awards did the three films win in total?"
+        "en": "How many Academy Awards did the three films win in total?",
+        "tr": "Üç film toplam kaç Oscar kazandı?"
       },
       "options": [
         {
-          "en": "11"
+          "en": "11",
+          "tr": "11"
         },
         {
-          "en": "13"
+          "en": "13",
+          "tr": "13"
         },
         {
-          "en": "15"
+          "en": "15",
+          "tr": "15"
         },
         {
-          "en": "17"
+          "en": "17",
+          "tr": "17"
         }
       ],
       "correctIndex": 3,
       "answerTitle": {
-        "en": "The trilogy won 17 Academy Awards."
+        "en": "The trilogy won 17 Academy Awards.",
+        "tr": "Üçleme 17 Oscar kazandı."
       },
       "summary": {
-        "en": "The Fellowship of the Ring won 4, The Two Towers 2 and The Return of the King 11, from 30 nominations in total."
+        "en": "The Fellowship of the Ring won 4, The Two Towers 2 and The Return of the King 11, from 30 nominations in total.",
+        "tr": "Toplam 30 adaylıktan Yüzük Kardeşliği 4, İki Kule 2, Kralın Dönüşü 11 ödül kazandı."
       },
       "facts": [
         {
           "label": {
-            "en": "Fellowship"
+            "en": "Fellowship",
+            "tr": "Yüzük Kardeşliği"
           },
           "value": {
-            "en": "4"
+            "en": "4",
+            "tr": "4"
           },
           "detail": {
-            "en": "Including Best Visual Effects."
+            "en": "Including Best Visual Effects.",
+            "tr": "En İyi Görsel Efekt dahil."
           }
         },
         {
           "label": {
-            "en": "Two Towers"
+            "en": "Two Towers",
+            "tr": "İki Kule"
           },
           "value": {
-            "en": "2"
+            "en": "2",
+            "tr": "2"
           },
           "detail": {
-            "en": "Visual Effects and Sound Editing."
+            "en": "Visual Effects and Sound Editing.",
+            "tr": "Görsel Efekt ve Ses Kurgusu."
           }
         }
       ],
@@ -1073,53 +1311,67 @@
       "status": "published",
       "difficulty": "expert",
       "eyebrow": {
-        "en": "A real meeting"
+        "en": "A real meeting",
+        "tr": "Gerçek bir karşılaşma"
       },
       "text": {
-        "en": "Which member of the cast had met J. R. R. Tolkien in person?"
+        "en": "Which member of the cast had met J. R. R. Tolkien in person?",
+        "tr": "Oyunculardan hangisi J. R. R. Tolkien'le yüz yüze tanışmıştı?"
       },
       "options": [
         {
-          "en": "Ian Holm"
+          "en": "Ian Holm",
+          "tr": "Ian Holm"
         },
         {
-          "en": "Christopher Lee"
+          "en": "Christopher Lee",
+          "tr": "Christopher Lee"
         },
         {
-          "en": "Ian McKellen"
+          "en": "Ian McKellen",
+          "tr": "Ian McKellen"
         },
         {
-          "en": "John Rhys-Davies"
+          "en": "John Rhys-Davies",
+          "tr": "John Rhys-Davies"
         }
       ],
       "correctIndex": 1,
       "answerTitle": {
-        "en": "Christopher Lee had met Tolkien."
+        "en": "Christopher Lee had met Tolkien.",
+        "tr": "Christopher Lee, Tolkien'le tanışmıştı."
       },
       "summary": {
-        "en": "Lee, who played Saruman, was the only cast member to have met Tolkien. He reread The Lord of the Rings every year."
+        "en": "Lee, who played Saruman, was the only cast member to have met Tolkien. He reread The Lord of the Rings every year.",
+        "tr": "Saruman'ı oynayan Lee, Tolkien'le tanışmış tek oyuncuydu. Yüzüklerin Efendisi'ni her yıl yeniden okurdu."
       },
       "facts": [
         {
           "label": {
-            "en": "Role"
+            "en": "Role",
+            "tr": "Rolü"
           },
           "value": {
-            "en": "Saruman"
+            "en": "Saruman",
+            "tr": "Saruman"
           },
           "detail": {
-            "en": "The White Wizard who turns to Sauron."
+            "en": "The White Wizard who turns to Sauron.",
+            "tr": "Sauron'un safına geçen Ak Büyücü."
           }
         },
         {
           "label": {
-            "en": "Habit"
+            "en": "Habit",
+            "tr": "Alışkanlığı"
           },
           "value": {
-            "en": "Yearly reread"
+            "en": "Yearly reread",
+            "tr": "Her yıl yeniden okumak"
           },
           "detail": {
-            "en": "Lee read the book once a year."
+            "en": "Lee read the book once a year.",
+            "tr": "Lee kitabı yılda bir kez okurdu."
           }
         }
       ],
@@ -1135,53 +1387,67 @@
       "status": "published",
       "difficulty": "expert",
       "eyebrow": {
-        "en": "Recast"
+        "en": "Recast",
+        "tr": "Değişen oyuncu"
       },
       "text": {
-        "en": "Which actor was first cast as Aragorn before Viggo Mortensen?"
+        "en": "Which actor was first cast as Aragorn before Viggo Mortensen?",
+        "tr": "Viggo Mortensen'den önce Aragorn rolüne ilk hangi oyuncu seçilmişti?"
       },
       "options": [
         {
-          "en": "Stuart Townsend"
+          "en": "Stuart Townsend",
+          "tr": "Stuart Townsend"
         },
         {
-          "en": "Russell Crowe"
+          "en": "Russell Crowe",
+          "tr": "Russell Crowe"
         },
         {
-          "en": "Orlando Bloom"
+          "en": "Orlando Bloom",
+          "tr": "Orlando Bloom"
         },
         {
-          "en": "Karl Urban"
+          "en": "Karl Urban",
+          "tr": "Karl Urban"
         }
       ],
       "correctIndex": 0,
       "answerTitle": {
-        "en": "Stuart Townsend was the first Aragorn."
+        "en": "Stuart Townsend was the first Aragorn.",
+        "tr": "İlk Aragorn Stuart Townsend'di."
       },
       "summary": {
-        "en": "Townsend was replaced shortly after filming began when the filmmakers decided Aragorn should be older. Viggo Mortensen took over the role."
+        "en": "Townsend was replaced shortly after filming began when the filmmakers decided Aragorn should be older. Viggo Mortensen took over the role.",
+        "tr": "Yapımcılar Aragorn'un daha yaşlı olması gerektiğine karar verince Townsend çekimler başladıktan kısa süre sonra değiştirildi. Rolü Viggo Mortensen devraldı."
       },
       "facts": [
         {
           "label": {
-            "en": "Replaced by"
+            "en": "Replaced by",
+            "tr": "Yerine gelen"
           },
           "value": {
-            "en": "Viggo Mortensen"
+            "en": "Viggo Mortensen",
+            "tr": "Viggo Mortensen"
           },
           "detail": {
-            "en": "Who played Aragorn in all three films."
+            "en": "Who played Aragorn in all three films.",
+            "tr": "Aragorn'u üç filmde de oynadı."
           }
         },
         {
           "label": {
-            "en": "Why"
+            "en": "Why",
+            "tr": "Neden"
           },
           "value": {
-            "en": "Age"
+            "en": "Age",
+            "tr": "Yaş"
           },
           "detail": {
-            "en": "The role needed an older actor."
+            "en": "The role needed an older actor.",
+            "tr": "Rol için daha yaşlı bir oyuncu gerekiyordu."
           }
         }
       ],
@@ -1197,53 +1463,67 @@
       "status": "published",
       "difficulty": "expert",
       "eyebrow": {
-        "en": "Rings of Power"
+        "en": "Rings of Power",
+        "tr": "Güç Yüzükleri"
       },
       "text": {
-        "en": "How many Rings of Power were given to the race of Men?"
+        "en": "How many Rings of Power were given to the race of Men?",
+        "tr": "İnsan ırkına kaç Güç Yüzüğü verildi?"
       },
       "options": [
         {
-          "en": "Three"
+          "en": "Three",
+          "tr": "Üç"
         },
         {
-          "en": "Seven"
+          "en": "Seven",
+          "tr": "Yedi"
         },
         {
-          "en": "Nine"
+          "en": "Nine",
+          "tr": "Dokuz"
         },
         {
-          "en": "Twelve"
+          "en": "Twelve",
+          "tr": "On iki"
         }
       ],
       "correctIndex": 2,
       "answerTitle": {
-        "en": "Men received nine rings."
+        "en": "Men received nine rings.",
+        "tr": "İnsanlar dokuz yüzük aldı."
       },
       "summary": {
-        "en": "Three rings went to the Elves, seven to the Dwarves and nine to Men. The nine kings who wore them became the Nazgûl, the Ringwraiths."
+        "en": "Three rings went to the Elves, seven to the Dwarves and nine to Men. The nine kings who wore them became the Nazgûl, the Ringwraiths.",
+        "tr": "Üç yüzük Elflere, yedisi Cücelere, dokuzu İnsanlara gitti. Onları takan dokuz kral, Yüzük Tayfları denen Nazgûl'lere dönüştü."
       },
       "facts": [
         {
           "label": {
-            "en": "Elves"
+            "en": "Elves",
+            "tr": "Elfler"
           },
           "value": {
-            "en": "3"
+            "en": "3",
+            "tr": "3"
           },
           "detail": {
-            "en": "The Three were never touched by Sauron."
+            "en": "The Three were never touched by Sauron.",
+            "tr": "Üçlere Sauron hiç dokunmadı."
           }
         },
         {
           "label": {
-            "en": "Dwarves"
+            "en": "Dwarves",
+            "tr": "Cüceler"
           },
           "value": {
-            "en": "7"
+            "en": "7",
+            "tr": "7"
           },
           "detail": {
-            "en": "Most were lost or taken by dragons."
+            "en": "Most were lost or taken by dragons.",
+            "tr": "Çoğu kayboldu ya da ejderhalarca alındı."
           }
         }
       ],

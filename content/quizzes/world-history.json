@@ -19,53 +19,67 @@
       "status": "pending",
       "difficulty": "standard",
       "eyebrow": {
-        "en": "A city reunited"
+        "en": "A city reunited",
+        "tr": "Yeniden birleşen bir şehir"
       },
       "text": {
-        "en": "In which year did the Berlin Wall fall?"
+        "en": "In which year did the Berlin Wall fall?",
+        "tr": "Berlin Duvarı hangi yıl yıkıldı?"
       },
       "options": [
         {
-          "en": "1985"
+          "en": "1985",
+          "tr": "1985"
         },
         {
-          "en": "1987"
+          "en": "1987",
+          "tr": "1987"
         },
         {
-          "en": "1989"
+          "en": "1989",
+          "tr": "1989"
         },
         {
-          "en": "1991"
+          "en": "1991",
+          "tr": "1991"
         }
       ],
       "correctIndex": 2,
       "answerTitle": {
-        "en": "1989."
+        "en": "1989.",
+        "tr": "1989."
       },
       "summary": {
-        "en": "The border opened on the night of 9 November 1989. Germany was reunited less than a year later."
+        "en": "The border opened on the night of 9 November 1989. Germany was reunited less than a year later.",
+        "tr": "Sınır 9 Kasım 1989 gecesi açıldı. Almanya bir yıldan kısa süre sonra yeniden birleşti."
       },
       "facts": [
         {
           "label": {
-            "en": "Built"
+            "en": "Built",
+            "tr": "Yapım"
           },
           "value": {
-            "en": "1961"
+            "en": "1961",
+            "tr": "1961"
           },
           "detail": {
-            "en": "It divided Berlin for 28 years."
+            "en": "It divided Berlin for 28 years.",
+            "tr": "Berlin'i 28 yıl böldü."
           }
         },
         {
           "label": {
-            "en": "Reunited"
+            "en": "Reunited",
+            "tr": "Yeniden birleşme"
           },
           "value": {
-            "en": "3 October 1990"
+            "en": "3 October 1990",
+            "tr": "3 Ekim 1990"
           },
           "detail": {
-            "en": "Now a German public holiday."
+            "en": "Now a German public holiday.",
+            "tr": "Bugün Almanya'da resmî tatil."
           }
         }
       ],
@@ -81,53 +95,67 @@
       "status": "pending",
       "difficulty": "standard",
       "eyebrow": {
-        "en": "A first and final voyage"
+        "en": "A first and final voyage",
+        "tr": "İlk ve son yolculuk"
       },
       "text": {
-        "en": "In which year did the Titanic sink?"
+        "en": "In which year did the Titanic sink?",
+        "tr": "Titanik hangi yıl battı?"
       },
       "options": [
         {
-          "en": "1905"
+          "en": "1905",
+          "tr": "1905"
         },
         {
-          "en": "1908"
+          "en": "1908",
+          "tr": "1908"
         },
         {
-          "en": "1910"
+          "en": "1910",
+          "tr": "1910"
         },
         {
-          "en": "1912"
+          "en": "1912",
+          "tr": "1912"
         }
       ],
       "correctIndex": 3,
       "answerTitle": {
-        "en": "1912."
+        "en": "1912.",
+        "tr": "1912."
       },
       "summary": {
-        "en": "The ship hit an iceberg on its first voyage, from Southampton to New York. More than 1,500 people died."
+        "en": "The ship hit an iceberg on its first voyage, from Southampton to New York. More than 1,500 people died.",
+        "tr": "Gemi, Southampton'dan New York'a ilk yolculuğunda bir buzdağına çarptı. 1.500'den fazla kişi öldü."
       },
       "facts": [
         {
           "label": {
-            "en": "Sank"
+            "en": "Sank",
+            "tr": "Batış"
           },
           "value": {
-            "en": "15 April 1912"
+            "en": "15 April 1912",
+            "tr": "15 Nisan 1912"
           },
           "detail": {
-            "en": "In the North Atlantic."
+            "en": "In the North Atlantic.",
+            "tr": "Kuzey Atlantik'te."
           }
         },
         {
           "label": {
-            "en": "Wreck found"
+            "en": "Wreck found",
+            "tr": "Enkazın bulunuşu"
           },
           "value": {
-            "en": "1985"
+            "en": "1985",
+            "tr": "1985"
           },
           "detail": {
-            "en": "About 3,800 metres down."
+            "en": "About 3,800 metres down.",
+            "tr": "Yaklaşık 3.800 metre derinlikte."
           }
         }
       ],
@@ -143,53 +171,67 @@
       "status": "pending",
       "difficulty": "standard",
       "eyebrow": {
-        "en": "14 July 1789"
+        "en": "14 July 1789",
+        "tr": "14 Temmuz 1789"
       },
       "text": {
-        "en": "Which Paris fortress was stormed at the start of the French Revolution?"
+        "en": "Which Paris fortress was stormed at the start of the French Revolution?",
+        "tr": "Fransız Devrimi'nin başında hangi Paris kalesi basıldı?"
       },
       "options": [
         {
-          "en": "The Bastille"
+          "en": "The Bastille",
+          "tr": "Bastille"
         },
         {
-          "en": "The Louvre"
+          "en": "The Louvre",
+          "tr": "Louvre"
         },
         {
-          "en": "The Conciergerie"
+          "en": "The Conciergerie",
+          "tr": "Conciergerie"
         },
         {
-          "en": "The Temple"
+          "en": "The Temple",
+          "tr": "Temple"
         }
       ],
       "correctIndex": 0,
       "answerTitle": {
-        "en": "The Bastille."
+        "en": "The Bastille.",
+        "tr": "Bastille."
       },
       "summary": {
-        "en": "The fortress was used as a prison and stood for royal power. Only seven prisoners were inside when it was stormed."
+        "en": "The fortress was used as a prison and stood for royal power. Only seven prisoners were inside when it was stormed.",
+        "tr": "Hapishane olarak kullanılan kale, kraliyet gücünün simgesiydi. Basıldığında içinde yalnızca yedi mahkûm vardı."
       },
       "facts": [
         {
           "label": {
-            "en": "Date"
+            "en": "Date",
+            "tr": "Tarih"
           },
           "value": {
-            "en": "14 July 1789"
+            "en": "14 July 1789",
+            "tr": "14 Temmuz 1789"
           },
           "detail": {
-            "en": "France now celebrates on 14 July."
+            "en": "France now celebrates on 14 July.",
+            "tr": "Fransa bugün 14 Temmuz'u kutluyor."
           }
         },
         {
           "label": {
-            "en": "Prisoners"
+            "en": "Prisoners",
+            "tr": "Mahkûmlar"
           },
           "value": {
-            "en": "7"
+            "en": "7",
+            "tr": "7"
           },
           "detail": {
-            "en": "When it was stormed."
+            "en": "When it was stormed.",
+            "tr": "Basıldığı sırada."
           }
         }
       ],
@@ -205,53 +247,67 @@
       "status": "pending",
       "difficulty": "standard",
       "eyebrow": {
-        "en": "A new country"
+        "en": "A new country",
+        "tr": "Yeni bir ülke"
       },
       "text": {
-        "en": "Who was the first president of the United States?"
+        "en": "Who was the first president of the United States?",
+        "tr": "Amerika Birleşik Devletleri'nin ilk başkanı kimdi?"
       },
       "options": [
         {
-          "en": "Thomas Jefferson"
+          "en": "Thomas Jefferson",
+          "tr": "Thomas Jefferson"
         },
         {
-          "en": "George Washington"
+          "en": "George Washington",
+          "tr": "George Washington"
         },
         {
-          "en": "John Adams"
+          "en": "John Adams",
+          "tr": "John Adams"
         },
         {
-          "en": "Benjamin Franklin"
+          "en": "Benjamin Franklin",
+          "tr": "Benjamin Franklin"
         }
       ],
       "correctIndex": 1,
       "answerTitle": {
-        "en": "George Washington."
+        "en": "George Washington.",
+        "tr": "George Washington."
       },
       "summary": {
-        "en": "Washington led the Continental Army before becoming president. He stepped down after two terms."
+        "en": "Washington led the Continental Army before becoming president. He stepped down after two terms.",
+        "tr": "Washington başkan olmadan önce Kıta Ordusu'nu yönetti. İki dönemin ardından görevi bıraktı."
       },
       "facts": [
         {
           "label": {
-            "en": "President"
+            "en": "President",
+            "tr": "Başkanlığı"
           },
           "value": {
-            "en": "1789–1797"
+            "en": "1789–1797",
+            "tr": "1789–1797"
           },
           "detail": {
-            "en": "Two terms."
+            "en": "Two terms.",
+            "tr": "İki dönem."
           }
         },
         {
           "label": {
-            "en": "Next"
+            "en": "Next",
+            "tr": "Sonraki"
           },
           "value": {
-            "en": "John Adams"
+            "en": "John Adams",
+            "tr": "John Adams"
           },
           "detail": {
-            "en": "The second president."
+            "en": "The second president.",
+            "tr": "İkinci başkan."
           }
         }
       ],
@@ -267,53 +323,67 @@
       "status": "pending",
       "difficulty": "standard",
       "eyebrow": {
-        "en": "A long walk"
+        "en": "A long walk",
+        "tr": "Uzun bir yürüyüş"
       },
       "text": {
-        "en": "Nelson Mandela became president of which country in 1994?"
+        "en": "Nelson Mandela became president of which country in 1994?",
+        "tr": "Nelson Mandela 1994'te hangi ülkenin devlet başkanı oldu?"
       },
       "options": [
         {
-          "en": "Kenya"
+          "en": "Kenya",
+          "tr": "Kenya"
         },
         {
-          "en": "Zimbabwe"
+          "en": "Zimbabwe",
+          "tr": "Zimbabve"
         },
         {
-          "en": "Ghana"
+          "en": "Ghana",
+          "tr": "Gana"
         },
         {
-          "en": "South Africa"
+          "en": "South Africa",
+          "tr": "Güney Afrika"
         }
       ],
       "correctIndex": 3,
       "answerTitle": {
-        "en": "South Africa."
+        "en": "South Africa.",
+        "tr": "Güney Afrika."
       },
       "summary": {
-        "en": "Mandela spent 27 years in prison for opposing apartheid. He was elected in the first South African election in which people of all races could vote."
+        "en": "Mandela spent 27 years in prison for opposing apartheid. He was elected in the first South African election in which people of all races could vote.",
+        "tr": "Mandela apartheid'e karşı çıktığı için 27 yıl hapis yattı. Her ırktan insanın oy kullanabildiği ilk Güney Afrika seçimlerinde seçildi."
       },
       "facts": [
         {
           "label": {
-            "en": "In prison"
+            "en": "In prison",
+            "tr": "Hapiste"
           },
           "value": {
-            "en": "27 years"
+            "en": "27 years",
+            "tr": "27 yıl"
           },
           "detail": {
-            "en": "He was freed in 1990."
+            "en": "He was freed in 1990.",
+            "tr": "1990'da serbest bırakıldı."
           }
         },
         {
           "label": {
-            "en": "Nobel Peace Prize"
+            "en": "Nobel Peace Prize",
+            "tr": "Nobel Barış Ödülü"
           },
           "value": {
-            "en": "1993"
+            "en": "1993",
+            "tr": "1993"
           },
           "detail": {
-            "en": "Shared with F. W. de Klerk."
+            "en": "Shared with F. W. de Klerk.",
+            "tr": "F. W. de Klerk ile paylaştı."
           }
         }
       ],
@@ -329,53 +399,67 @@
       "status": "pending",
       "difficulty": "standard",
       "eyebrow": {
-        "en": "High in the Andes"
+        "en": "High in the Andes",
+        "tr": "And Dağları'nın yükseklerinde"
       },
       "text": {
-        "en": "Which people built Machu Picchu?"
+        "en": "Which people built Machu Picchu?",
+        "tr": "Machu Picchu'yu hangi halk inşa etti?"
       },
       "options": [
         {
-          "en": "The Aztecs"
+          "en": "The Aztecs",
+          "tr": "Aztekler"
         },
         {
-          "en": "The Inca"
+          "en": "The Inca",
+          "tr": "İnkalar"
         },
         {
-          "en": "The Maya"
+          "en": "The Maya",
+          "tr": "Mayalar"
         },
         {
-          "en": "The Olmecs"
+          "en": "The Olmecs",
+          "tr": "Olmekler"
         }
       ],
       "correctIndex": 1,
       "answerTitle": {
-        "en": "The Inca."
+        "en": "The Inca.",
+        "tr": "İnkalar."
       },
       "summary": {
-        "en": "Machu Picchu was built in the 15th century, high in the mountains of Peru. Many of its stones fit together tightly without mortar."
+        "en": "Machu Picchu was built in the 15th century, high in the mountains of Peru. Many of its stones fit together tightly without mortar.",
+        "tr": "Machu Picchu 15. yüzyılda, Peru'nun dağlarında yükseklerde inşa edildi. Taşlarının çoğu harç kullanılmadan sımsıkı birbirine oturur."
       },
       "facts": [
         {
           "label": {
-            "en": "Country"
+            "en": "Country",
+            "tr": "Ülke"
           },
           "value": {
-            "en": "Peru"
+            "en": "Peru",
+            "tr": "Peru"
           },
           "detail": {
-            "en": "In the Andes."
+            "en": "In the Andes.",
+            "tr": "And Dağları'nda."
           }
         },
         {
           "label": {
-            "en": "Height"
+            "en": "Height",
+            "tr": "Yükseklik"
           },
           "value": {
-            "en": "≈ 2,430 m"
+            "en": "≈ 2,430 m",
+            "tr": "≈ 2.430 m"
           },
           "detail": {
-            "en": "Above sea level."
+            "en": "Above sea level.",
+            "tr": "Deniz seviyesinden."
           }
         }
       ],
@@ -391,53 +475,67 @@
       "status": "pending",
       "difficulty": "standard",
       "eyebrow": {
-        "en": "The end of an empire"
+        "en": "The end of an empire",
+        "tr": "Bir imparatorluğun sonu"
       },
       "text": {
-        "en": "Which Ottoman sultan captured Constantinople in 1453?"
+        "en": "Which Ottoman sultan captured Constantinople in 1453?",
+        "tr": "1453'te Konstantinopolis'i hangi Osmanlı padişahı fethetti?"
       },
       "options": [
         {
-          "en": "Mehmed II"
+          "en": "Mehmed II",
+          "tr": "II. Mehmed"
         },
         {
-          "en": "Suleiman the Magnificent"
+          "en": "Suleiman the Magnificent",
+          "tr": "Kanuni Sultan Süleyman"
         },
         {
-          "en": "Selim I"
+          "en": "Selim I",
+          "tr": "I. Selim"
         },
         {
-          "en": "Osman I"
+          "en": "Osman I",
+          "tr": "I. Osman"
         }
       ],
       "correctIndex": 0,
       "answerTitle": {
-        "en": "Mehmed II."
+        "en": "Mehmed II.",
+        "tr": "II. Mehmed."
       },
       "summary": {
-        "en": "The 21-year-old sultan took the city after a siege of 53 days, ending the Byzantine Empire. He became known as Mehmed the Conqueror."
+        "en": "The 21-year-old sultan took the city after a siege of 53 days, ending the Byzantine Empire. He became known as Mehmed the Conqueror.",
+        "tr": "21 yaşındaki padişah şehri 53 günlük bir kuşatmanın ardından aldı ve Bizans İmparatorluğu'na son verdi. Fatih Sultan Mehmed olarak tanındı."
       },
       "facts": [
         {
           "label": {
-            "en": "Captured"
+            "en": "Captured",
+            "tr": "Fetih"
           },
           "value": {
-            "en": "29 May 1453"
+            "en": "29 May 1453",
+            "tr": "29 Mayıs 1453"
           },
           "detail": {
-            "en": "After a 53-day siege."
+            "en": "After a 53-day siege.",
+            "tr": "53 günlük kuşatmanın ardından."
           }
         },
         {
           "label": {
-            "en": "Today"
+            "en": "Today",
+            "tr": "Bugün"
           },
           "value": {
-            "en": "Istanbul"
+            "en": "Istanbul",
+            "tr": "İstanbul"
           },
           "detail": {
-            "en": "The largest city in Türkiye."
+            "en": "The largest city in Türkiye.",
+            "tr": "Türkiye'nin en büyük şehri."
           }
         }
       ],
@@ -453,53 +551,67 @@
       "status": "pending",
       "difficulty": "standard",
       "eyebrow": {
-        "en": "The road to war"
+        "en": "The road to war",
+        "tr": "Savaşa giden yol"
       },
       "text": {
-        "en": "In which city was Archduke Franz Ferdinand assassinated in 1914?"
+        "en": "In which city was Archduke Franz Ferdinand assassinated in 1914?",
+        "tr": "Arşidük Franz Ferdinand 1914'te hangi şehirde suikaste kurban gitti?"
       },
       "options": [
         {
-          "en": "Vienna"
+          "en": "Vienna",
+          "tr": "Viyana"
         },
         {
-          "en": "Belgrade"
+          "en": "Belgrade",
+          "tr": "Belgrad"
         },
         {
-          "en": "Budapest"
+          "en": "Budapest",
+          "tr": "Budapeşte"
         },
         {
-          "en": "Sarajevo"
+          "en": "Sarajevo",
+          "tr": "Saraybosna"
         }
       ],
       "correctIndex": 3,
       "answerTitle": {
-        "en": "Sarajevo."
+        "en": "Sarajevo.",
+        "tr": "Saraybosna."
       },
       "summary": {
-        "en": "Gavrilo Princip shot the heir to the Austro-Hungarian throne and his wife, Sophie. The killings set off a crisis that led to the First World War."
+        "en": "Gavrilo Princip shot the heir to the Austro-Hungarian throne and his wife, Sophie. The killings set off a crisis that led to the First World War.",
+        "tr": "Gavrilo Princip, Avusturya-Macaristan tahtının varisini ve eşi Sophie'yi vurdu. Bu cinayetler Birinci Dünya Savaşı'na giden bir krizi tetikledi."
       },
       "facts": [
         {
           "label": {
-            "en": "Date"
+            "en": "Date",
+            "tr": "Tarih"
           },
           "value": {
-            "en": "28 June 1914"
+            "en": "28 June 1914",
+            "tr": "28 Haziran 1914"
           },
           "detail": {
-            "en": "War began a month later."
+            "en": "War began a month later.",
+            "tr": "Savaş bir ay sonra başladı."
           }
         },
         {
           "label": {
-            "en": "Shot by"
+            "en": "Shot by",
+            "tr": "Vuran"
           },
           "value": {
-            "en": "Gavrilo Princip"
+            "en": "Gavrilo Princip",
+            "tr": "Gavrilo Princip"
           },
           "detail": {
-            "en": "He was 19."
+            "en": "He was 19.",
+            "tr": "19 yaşındaydı."
           }
         }
       ],
@@ -515,53 +627,67 @@
       "status": "pending",
       "difficulty": "expert",
       "eyebrow": {
-        "en": "Limits on a king"
+        "en": "Limits on a king",
+        "tr": "Bir krala sınırlar"
       },
       "text": {
-        "en": "Which English king agreed to Magna Carta in 1215?"
+        "en": "Which English king agreed to Magna Carta in 1215?",
+        "tr": "1215'te Magna Carta'yı hangi İngiliz kralı kabul etti?"
       },
       "options": [
         {
-          "en": "Richard I"
+          "en": "Richard I",
+          "tr": "I. Richard"
         },
         {
-          "en": "Henry III"
+          "en": "Henry III",
+          "tr": "III. Henry"
         },
         {
-          "en": "King John"
+          "en": "King John",
+          "tr": "Kral John"
         },
         {
-          "en": "Edward I"
+          "en": "Edward I",
+          "tr": "I. Edward"
         }
       ],
       "correctIndex": 2,
       "answerTitle": {
-        "en": "King John."
+        "en": "King John.",
+        "tr": "Kral John."
       },
       "summary": {
-        "en": "Rebel barons made John agree to it at Runnymede, near the River Thames. It established that even the king had to follow the law."
+        "en": "Rebel barons made John agree to it at Runnymede, near the River Thames. It established that even the king had to follow the law.",
+        "tr": "İsyancı baronlar, Thames Nehri yakınlarındaki Runnymede'de John'a onu kabul ettirdi. Belge, kralın bile yasaya uymak zorunda olduğunu ortaya koydu."
       },
       "facts": [
         {
           "label": {
-            "en": "Date"
+            "en": "Date",
+            "tr": "Tarih"
           },
           "value": {
-            "en": "15 June 1215"
+            "en": "15 June 1215",
+            "tr": "15 Haziran 1215"
           },
           "detail": {
-            "en": "At Runnymede."
+            "en": "At Runnymede.",
+            "tr": "Runnymede'de."
           }
         },
         {
           "label": {
-            "en": "Name"
+            "en": "Name",
+            "tr": "Adı"
           },
           "value": {
-            "en": "\"Great Charter\""
+            "en": "\"Great Charter\"",
+            "tr": "\"Büyük Ferman\""
           },
           "detail": {
-            "en": "In Latin."
+            "en": "In Latin.",
+            "tr": "Latincede."
           }
         }
       ],
@@ -577,53 +703,67 @@
       "status": "pending",
       "difficulty": "expert",
       "eyebrow": {
-        "en": "A first for the vote"
+        "en": "A first for the vote",
+        "tr": "Oy hakkında bir ilk"
       },
       "text": {
-        "en": "In 1893, which self-governing country became the first to let women vote in national elections?"
+        "en": "In 1893, which self-governing country became the first to let women vote in national elections?",
+        "tr": "1893'te ulusal seçimlerde kadınlara oy hakkı tanıyan ilk özerk ülke hangisi oldu?"
       },
       "options": [
         {
-          "en": "New Zealand"
+          "en": "New Zealand",
+          "tr": "Yeni Zelanda"
         },
         {
-          "en": "The United Kingdom"
+          "en": "The United Kingdom",
+          "tr": "Birleşik Krallık"
         },
         {
-          "en": "The United States"
+          "en": "The United States",
+          "tr": "Amerika Birleşik Devletleri"
         },
         {
-          "en": "Switzerland"
+          "en": "Switzerland",
+          "tr": "İsviçre"
         }
       ],
       "correctIndex": 0,
       "answerTitle": {
-        "en": "New Zealand."
+        "en": "New Zealand.",
+        "tr": "Yeni Zelanda."
       },
       "summary": {
-        "en": "Kate Sheppard led a campaign that gathered tens of thousands of signatures. She now appears on New Zealand's 10-dollar note."
+        "en": "Kate Sheppard led a campaign that gathered tens of thousands of signatures. She now appears on New Zealand's 10-dollar note.",
+        "tr": "Kate Sheppard, on binlerce imza toplayan bir kampanyaya önderlik etti. Bugün Yeni Zelanda'nın 10 dolarlık banknotunda onun resmi var."
       },
       "facts": [
         {
           "label": {
-            "en": "Law passed"
+            "en": "Law passed",
+            "tr": "Yasanın kabulü"
           },
           "value": {
-            "en": "19 September 1893"
+            "en": "19 September 1893",
+            "tr": "19 Eylül 1893"
           },
           "detail": {
-            "en": "Women voted that November."
+            "en": "Women voted that November.",
+            "tr": "Kadınlar o kasım oy kullandı."
           }
         },
         {
           "label": {
-            "en": "Campaign leader"
+            "en": "Campaign leader",
+            "tr": "Kampanya önderi"
           },
           "value": {
-            "en": "Kate Sheppard"
+            "en": "Kate Sheppard",
+            "tr": "Kate Sheppard"
           },
           "detail": {
-            "en": "She's on the $10 note."
+            "en": "She's on the $10 note.",
+            "tr": "10 dolarlık banknotta."
           }
         }
       ],
@@ -639,53 +779,67 @@
       "status": "pending",
       "difficulty": "expert",
       "eyebrow": {
-        "en": "A deadly pandemic"
+        "en": "A deadly pandemic",
+        "tr": "Ölümcül bir salgın"
       },
       "text": {
-        "en": "In which century did the Black Death first sweep across Europe?"
+        "en": "In which century did the Black Death first sweep across Europe?",
+        "tr": "Kara Ölüm Avrupa'yı ilk kez hangi yüzyılda kasıp kavurdu?"
       },
       "options": [
         {
-          "en": "12th century"
+          "en": "12th century",
+          "tr": "12. yüzyıl"
         },
         {
-          "en": "13th century"
+          "en": "13th century",
+          "tr": "13. yüzyıl"
         },
         {
-          "en": "14th century"
+          "en": "14th century",
+          "tr": "14. yüzyıl"
         },
         {
-          "en": "15th century"
+          "en": "15th century",
+          "tr": "15. yüzyıl"
         }
       ],
       "correctIndex": 2,
       "answerTitle": {
-        "en": "The 14th century."
+        "en": "The 14th century.",
+        "tr": "14. yüzyıl."
       },
       "summary": {
-        "en": "The plague spread across Europe between 1346 and 1353, killing tens of millions of people. It was caused by the bacterium Yersinia pestis."
+        "en": "The plague spread across Europe between 1346 and 1353, killing tens of millions of people. It was caused by the bacterium Yersinia pestis.",
+        "tr": "Veba 1346-1353 arasında Avrupa'ya yayıldı ve on milyonlarca insanı öldürdü. Hastalığa Yersinia pestis bakterisi neden oluyordu."
       },
       "facts": [
         {
           "label": {
-            "en": "In Europe"
+            "en": "In Europe",
+            "tr": "Avrupa'da"
           },
           "value": {
-            "en": "1346–1353"
+            "en": "1346–1353",
+            "tr": "1346–1353"
           },
           "detail": {
-            "en": "Later outbreaks followed."
+            "en": "Later outbreaks followed.",
+            "tr": "Sonra başka salgınlar izledi."
           }
         },
         {
           "label": {
-            "en": "Cause"
+            "en": "Cause",
+            "tr": "Neden"
           },
           "value": {
-            "en": "Yersinia pestis"
+            "en": "Yersinia pestis",
+            "tr": "Yersinia pestis"
           },
           "detail": {
-            "en": "The plague bacterium."
+            "en": "The plague bacterium.",
+            "tr": "Veba bakterisi."
           }
         }
       ],
@@ -701,53 +855,67 @@
       "status": "pending",
       "difficulty": "expert",
       "eyebrow": {
-        "en": "The Hall of Mirrors"
+        "en": "The Hall of Mirrors",
+        "tr": "Aynalı Salon"
       },
       "text": {
-        "en": "Which 1919 treaty formally ended the war between Germany and most of the Allied powers?"
+        "en": "Which 1919 treaty formally ended the war between Germany and most of the Allied powers?",
+        "tr": "1919'daki hangi antlaşma Almanya ile İtilaf devletlerinin çoğu arasındaki savaşı resmen bitirdi?"
       },
       "options": [
         {
-          "en": "The Treaty of Utrecht"
+          "en": "The Treaty of Utrecht",
+          "tr": "Utrecht Antlaşması"
         },
         {
-          "en": "The Treaty of Versailles"
+          "en": "The Treaty of Versailles",
+          "tr": "Versay Antlaşması"
         },
         {
-          "en": "The Treaty of Tordesillas"
+          "en": "The Treaty of Tordesillas",
+          "tr": "Tordesillas Antlaşması"
         },
         {
-          "en": "The Treaty of Trianon"
+          "en": "The Treaty of Trianon",
+          "tr": "Trianon Antlaşması"
         }
       ],
       "correctIndex": 1,
       "answerTitle": {
-        "en": "The Treaty of Versailles."
+        "en": "The Treaty of Versailles.",
+        "tr": "Versay Antlaşması."
       },
       "summary": {
-        "en": "It was signed exactly five years after Franz Ferdinand was assassinated. The Treaty of Trianon, signed in 1920, was with Hungary."
+        "en": "It was signed exactly five years after Franz Ferdinand was assassinated. The Treaty of Trianon, signed in 1920, was with Hungary.",
+        "tr": "Antlaşma, Franz Ferdinand suikastından tam beş yıl sonra imzalandı. 1920'de imzalanan Trianon Antlaşması ise Macaristan'la yapıldı."
       },
       "facts": [
         {
           "label": {
-            "en": "Signed"
+            "en": "Signed",
+            "tr": "İmza"
           },
           "value": {
-            "en": "28 June 1919"
+            "en": "28 June 1919",
+            "tr": "28 Haziran 1919"
           },
           "detail": {
-            "en": "In the Palace of Versailles."
+            "en": "In the Palace of Versailles.",
+            "tr": "Versay Sarayı'nda."
           }
         },
         {
           "label": {
-            "en": "In force"
+            "en": "In force",
+            "tr": "Yürürlük"
           },
           "value": {
-            "en": "January 1920"
+            "en": "January 1920",
+            "tr": "Ocak 1920"
           },
           "detail": {
-            "en": "About six months later."
+            "en": "About six months later.",
+            "tr": "Yaklaşık altı ay sonra."
           }
         }
       ],

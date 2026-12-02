@@ -19,53 +19,67 @@
       "status": "pending",
       "difficulty": "standard",
       "eyebrow": {
-        "en": "Four lads"
+        "en": "Four lads",
+        "tr": "Dört delikanlı"
       },
       "text": {
-        "en": "In which city were The Beatles formed?"
+        "en": "In which city were The Beatles formed?",
+        "tr": "The Beatles hangi şehirde kuruldu?"
       },
       "options": [
         {
-          "en": "London"
+          "en": "London",
+          "tr": "Londra"
         },
         {
-          "en": "Manchester"
+          "en": "Manchester",
+          "tr": "Manchester"
         },
         {
-          "en": "Birmingham"
+          "en": "Birmingham",
+          "tr": "Birmingham"
         },
         {
-          "en": "Liverpool"
+          "en": "Liverpool",
+          "tr": "Liverpool"
         }
       ],
       "correctIndex": 3,
       "answerTitle": {
-        "en": "The Beatles came from Liverpool."
+        "en": "The Beatles came from Liverpool.",
+        "tr": "The Beatles Liverpool'dandı."
       },
       "summary": {
-        "en": "John Lennon, Paul McCartney, George Harrison and Ringo Starr played hundreds of early shows at Liverpool's Cavern Club before conquering the world."
+        "en": "John Lennon, Paul McCartney, George Harrison and Ringo Starr played hundreds of early shows at Liverpool's Cavern Club before conquering the world.",
+        "tr": "John Lennon, Paul McCartney, George Harrison ve Ringo Starr, dünyayı fethetmeden önce Liverpool'daki Cavern Club'da yüzlerce erken konser verdi."
       },
       "facts": [
         {
           "label": {
-            "en": "Formed"
+            "en": "Formed",
+            "tr": "Kuruluş"
           },
           "value": {
-            "en": "1960"
+            "en": "1960",
+            "tr": "1960"
           },
           "detail": {
-            "en": "In Liverpool, England."
+            "en": "In Liverpool, England.",
+            "tr": "İngiltere'nin Liverpool kentinde."
           }
         },
         {
           "label": {
-            "en": "Home stage"
+            "en": "Home stage",
+            "tr": "Ev sahnesi"
           },
           "value": {
-            "en": "The Cavern Club"
+            "en": "The Cavern Club",
+            "tr": "Cavern Club"
           },
           "detail": {
-            "en": "They played there nearly 300 times."
+            "en": "They played there nearly 300 times.",
+            "tr": "Orada yaklaşık 300 kez çaldılar."
           }
         }
       ],
@@ -81,53 +95,67 @@
       "status": "pending",
       "difficulty": "standard",
       "eyebrow": {
-        "en": "A child prodigy"
+        "en": "A child prodigy",
+        "tr": "Harika çocuk"
       },
       "text": {
-        "en": "In which city was Wolfgang Amadeus Mozart born?"
+        "en": "In which city was Wolfgang Amadeus Mozart born?",
+        "tr": "Wolfgang Amadeus Mozart hangi şehirde doğdu?"
       },
       "options": [
         {
-          "en": "Vienna"
+          "en": "Vienna",
+          "tr": "Viyana"
         },
         {
-          "en": "Prague"
+          "en": "Prague",
+          "tr": "Prag"
         },
         {
-          "en": "Salzburg"
+          "en": "Salzburg",
+          "tr": "Salzburg"
         },
         {
-          "en": "Munich"
+          "en": "Munich",
+          "tr": "Münih"
         }
       ],
       "correctIndex": 2,
       "answerTitle": {
-        "en": "Mozart was born in Salzburg."
+        "en": "Mozart was born in Salzburg.",
+        "tr": "Mozart Salzburg'da doğdu."
       },
       "summary": {
-        "en": "Born in 1756, Mozart was performing for European royalty by the age of six. He later made his career in Vienna, which is why many people guess it."
+        "en": "Born in 1756, Mozart was performing for European royalty by the age of six. He later made his career in Vienna, which is why many people guess it.",
+        "tr": "1756'da doğan Mozart, altı yaşına geldiğinde Avrupa saraylarında çalıyordu. Kariyerini daha sonra Viyana'da sürdürdü; bu yüzden pek çok kişi Viyana diye tahmin eder."
       },
       "facts": [
         {
           "label": {
-            "en": "Born"
+            "en": "Born",
+            "tr": "Doğum"
           },
           "value": {
-            "en": "1756"
+            "en": "1756",
+            "tr": "1756"
           },
           "detail": {
-            "en": "27 January, in Salzburg."
+            "en": "27 January, in Salzburg.",
+            "tr": "27 Ocak'ta, Salzburg'da."
           }
         },
         {
           "label": {
-            "en": "Works"
+            "en": "Works",
+            "tr": "Eserler"
           },
           "value": {
-            "en": "800+"
+            "en": "800+",
+            "tr": "800+"
           },
           "detail": {
-            "en": "Symphonies, operas, concertos and more."
+            "en": "Symphonies, operas, concertos and more.",
+            "tr": "Senfoniler, operalar, konçertolar ve daha fazlası."
           }
         }
       ],
@@ -143,53 +171,67 @@
       "status": "pending",
       "difficulty": "standard",
       "eyebrow": {
-        "en": "The King"
+        "en": "The King",
+        "tr": "Kral"
       },
       "text": {
-        "en": "Elvis Presley is famously known as the King of what?"
+        "en": "Elvis Presley is famously known as the King of what?",
+        "tr": "Elvis Presley neyin Kralı olarak ünlüdür?"
       },
       "options": [
         {
-          "en": "Rock and Roll"
+          "en": "Rock and Roll",
+          "tr": "Rock and Roll"
         },
         {
-          "en": "Pop"
+          "en": "Pop",
+          "tr": "Pop"
         },
         {
-          "en": "Soul"
+          "en": "Soul",
+          "tr": "Soul"
         },
         {
-          "en": "Swing"
+          "en": "Swing",
+          "tr": "Swing"
         }
       ],
       "correctIndex": 0,
       "answerTitle": {
-        "en": "Elvis is the King of Rock and Roll."
+        "en": "Elvis is the King of Rock and Roll.",
+        "tr": "Elvis, Rock and Roll'un Kralı'dır."
       },
       "summary": {
-        "en": "Elvis Presley's mix of country, blues and gospel made him one of the most influential singers of the 20th century. The King of Pop is Michael Jackson."
+        "en": "Elvis Presley's mix of country, blues and gospel made him one of the most influential singers of the 20th century. The King of Pop is Michael Jackson.",
+        "tr": "Elvis Presley'nin country, blues ve gospeli harmanlaması onu 20. yüzyılın en etkili şarkıcılarından biri yaptı. Pop'un Kralı ise Michael Jackson'dır."
       },
       "facts": [
         {
           "label": {
-            "en": "Breakthrough"
+            "en": "Breakthrough",
+            "tr": "Çıkış"
           },
           "value": {
-            "en": "1956"
+            "en": "1956",
+            "tr": "1956"
           },
           "detail": {
-            "en": "\"Heartbreak Hotel\" became his first US number one."
+            "en": "\"Heartbreak Hotel\" became his first US number one.",
+            "tr": "\"Heartbreak Hotel\" ABD'deki ilk 1 numarası oldu."
           }
         },
         {
           "label": {
-            "en": "Home"
+            "en": "Home",
+            "tr": "Evi"
           },
           "value": {
-            "en": "Graceland"
+            "en": "Graceland",
+            "tr": "Graceland"
           },
           "detail": {
-            "en": "His mansion in Memphis, Tennessee."
+            "en": "His mansion in Memphis, Tennessee.",
+            "tr": "Memphis, Tennessee'deki malikânesi."
           }
         }
       ],
@@ -205,53 +247,67 @@
       "status": "pending",
       "difficulty": "standard",
       "eyebrow": {
-        "en": "Music he couldn't hear"
+        "en": "Music he couldn't hear",
+        "tr": "Duyamadığı müzik"
       },
       "text": {
-        "en": "Which composer wrote some of his greatest works after going almost completely deaf?"
+        "en": "Which composer wrote some of his greatest works after going almost completely deaf?",
+        "tr": "Hangi besteci en büyük eserlerinden bazılarını neredeyse tamamen sağır olduktan sonra yazdı?"
       },
       "options": [
         {
-          "en": "Johann Sebastian Bach"
+          "en": "Johann Sebastian Bach",
+          "tr": "Johann Sebastian Bach"
         },
         {
-          "en": "Frédéric Chopin"
+          "en": "Frédéric Chopin",
+          "tr": "Frédéric Chopin"
         },
         {
-          "en": "Ludwig van Beethoven"
+          "en": "Ludwig van Beethoven",
+          "tr": "Ludwig van Beethoven"
         },
         {
-          "en": "Antonio Vivaldi"
+          "en": "Antonio Vivaldi",
+          "tr": "Antonio Vivaldi"
         }
       ],
       "correctIndex": 2,
       "answerTitle": {
-        "en": "Ludwig van Beethoven."
+        "en": "Ludwig van Beethoven.",
+        "tr": "Ludwig van Beethoven."
       },
       "summary": {
-        "en": "Beethoven's hearing began to fail in his late twenties. By the premiere of his Ninth Symphony in 1824 he was almost totally deaf and had to be turned around to see the audience applauding."
+        "en": "Beethoven's hearing began to fail in his late twenties. By the premiere of his Ninth Symphony in 1824 he was almost totally deaf and had to be turned around to see the audience applauding.",
+        "tr": "Beethoven'ın işitmesi yirmili yaşlarının sonunda zayıflamaya başladı. 1824'te Dokuzuncu Senfonisi'nin prömiyerinde neredeyse tamamen sağırdı; seyircinin alkışını görebilmesi için onu arkaya döndürmeleri gerekti."
       },
       "facts": [
         {
           "label": {
-            "en": "Ninth Symphony"
+            "en": "Ninth Symphony",
+            "tr": "Dokuzuncu Senfoni"
           },
           "value": {
-            "en": "1824"
+            "en": "1824",
+            "tr": "1824"
           },
           "detail": {
-            "en": "Premiered in Vienna."
+            "en": "Premiered in Vienna.",
+            "tr": "Viyana'da prömiyer yaptı."
           }
         },
         {
           "label": {
-            "en": "Symphonies"
+            "en": "Symphonies",
+            "tr": "Senfoniler"
           },
           "value": {
-            "en": "9"
+            "en": "9",
+            "tr": "9"
           },
           "detail": {
-            "en": "Completed in his lifetime."
+            "en": "Completed in his lifetime.",
+            "tr": "Hayattayken tamamladığı."
           }
         }
       ],
@@ -267,53 +323,67 @@
       "status": "pending",
       "difficulty": "standard",
       "eyebrow": {
-        "en": "Black and white"
+        "en": "Black and white",
+        "tr": "Siyah ve beyaz"
       },
       "text": {
-        "en": "How many keys does a standard modern piano have?"
+        "en": "How many keys does a standard modern piano have?",
+        "tr": "Standart modern bir piyanonun kaç tuşu vardır?"
       },
       "options": [
         {
-          "en": "76"
+          "en": "76",
+          "tr": "76"
         },
         {
-          "en": "88"
+          "en": "88",
+          "tr": "88"
         },
         {
-          "en": "92"
+          "en": "92",
+          "tr": "92"
         },
         {
-          "en": "100"
+          "en": "100",
+          "tr": "100"
         }
       ],
       "correctIndex": 1,
       "answerTitle": {
-        "en": "A standard piano has 88 keys."
+        "en": "A standard piano has 88 keys.",
+        "tr": "Standart bir piyanonun 88 tuşu vardır."
       },
       "summary": {
-        "en": "The 88 keys span just over seven octaves, from a low A to a high C. This range became standard in the late 1880s."
+        "en": "The 88 keys span just over seven octaves, from a low A to a high C. This range became standard in the late 1880s.",
+        "tr": "88 tuş, pesten bir La'dan tizdeki bir Do'ya, yedi oktavın biraz üzerine yayılır. Bu aralık 1880'lerin sonunda standart hâline geldi."
       },
       "facts": [
         {
           "label": {
-            "en": "White keys"
+            "en": "White keys",
+            "tr": "Beyaz tuşlar"
           },
           "value": {
-            "en": "52"
+            "en": "52",
+            "tr": "52"
           },
           "detail": {
-            "en": "The natural notes."
+            "en": "The natural notes.",
+            "tr": "Doğal notalar."
           }
         },
         {
           "label": {
-            "en": "Black keys"
+            "en": "Black keys",
+            "tr": "Siyah tuşlar"
           },
           "value": {
-            "en": "36"
+            "en": "36",
+            "tr": "36"
           },
           "detail": {
-            "en": "Sharps and flats."
+            "en": "Sharps and flats.",
+            "tr": "Diyezler ve bemoller."
           }
         }
       ],
@@ -329,53 +399,67 @@
       "status": "pending",
       "difficulty": "standard",
       "eyebrow": {
-        "en": "Is this the real life?"
+        "en": "Is this the real life?",
+        "tr": "Bu gerçek hayat mı?"
       },
       "text": {
-        "en": "Which band released \"Bohemian Rhapsody\"?"
+        "en": "Which band released \"Bohemian Rhapsody\"?",
+        "tr": "\"Bohemian Rhapsody\"yi hangi grup yayımladı?"
       },
       "options": [
         {
-          "en": "Queen"
+          "en": "Queen",
+          "tr": "Queen"
         },
         {
-          "en": "Led Zeppelin"
+          "en": "Led Zeppelin",
+          "tr": "Led Zeppelin"
         },
         {
-          "en": "Pink Floyd"
+          "en": "Pink Floyd",
+          "tr": "Pink Floyd"
         },
         {
-          "en": "The Rolling Stones"
+          "en": "The Rolling Stones",
+          "tr": "The Rolling Stones"
         }
       ],
       "correctIndex": 0,
       "answerTitle": {
-        "en": "It's Queen."
+        "en": "It's Queen.",
+        "tr": "Queen."
       },
       "summary": {
-        "en": "Written by Freddie Mercury, the six-minute song has no repeating chorus and mixes ballad, opera and hard rock. Many thought it was too long for radio. It went to number one in the UK for nine weeks."
+        "en": "Written by Freddie Mercury, the six-minute song has no repeating chorus and mixes ballad, opera and hard rock. Many thought it was too long for radio. It went to number one in the UK for nine weeks.",
+        "tr": "Freddie Mercury'nin yazdığı altı dakikalık şarkının tekrar eden bir nakaratı yoktur; balad, opera ve hard rock'ı harmanlar. Pek çok kişi radyo için fazla uzun olduğunu düşündü. Birleşik Krallık'ta dokuz hafta 1 numarada kaldı."
       },
       "facts": [
         {
           "label": {
-            "en": "Released"
+            "en": "Released",
+            "tr": "Yayın"
           },
           "value": {
-            "en": "1975"
+            "en": "1975",
+            "tr": "1975"
           },
           "detail": {
-            "en": "On the album A Night at the Opera."
+            "en": "On the album A Night at the Opera.",
+            "tr": "A Night at the Opera albümünde."
           }
         },
         {
           "label": {
-            "en": "Writer"
+            "en": "Writer",
+            "tr": "Yazan"
           },
           "value": {
-            "en": "Freddie Mercury"
+            "en": "Freddie Mercury",
+            "tr": "Freddie Mercury"
           },
           "detail": {
-            "en": "Queen's lead singer."
+            "en": "Queen's lead singer.",
+            "tr": "Queen'in solisti."
           }
         }
       ],
@@ -391,53 +475,67 @@
       "status": "pending",
       "difficulty": "standard",
       "eyebrow": {
-        "en": "Spring, summer, autumn, winter"
+        "en": "Spring, summer, autumn, winter",
+        "tr": "İlkbahar, yaz, sonbahar, kış"
       },
       "text": {
-        "en": "Who composed The Four Seasons?"
+        "en": "Who composed The Four Seasons?",
+        "tr": "Dört Mevsim'i kim besteledi?"
       },
       "options": [
         {
-          "en": "George Frideric Handel"
+          "en": "George Frideric Handel",
+          "tr": "Georg Friedrich Händel"
         },
         {
-          "en": "Joseph Haydn"
+          "en": "Joseph Haydn",
+          "tr": "Joseph Haydn"
         },
         {
-          "en": "Johann Sebastian Bach"
+          "en": "Johann Sebastian Bach",
+          "tr": "Johann Sebastian Bach"
         },
         {
-          "en": "Antonio Vivaldi"
+          "en": "Antonio Vivaldi",
+          "tr": "Antonio Vivaldi"
         }
       ],
       "correctIndex": 3,
       "answerTitle": {
-        "en": "Antonio Vivaldi."
+        "en": "Antonio Vivaldi.",
+        "tr": "Antonio Vivaldi."
       },
       "summary": {
-        "en": "The Four Seasons is a set of four violin concertos, each painting a season in sound: birdsong in spring, a storm in summer, ice in winter."
+        "en": "The Four Seasons is a set of four violin concertos, each painting a season in sound: birdsong in spring, a storm in summer, ice in winter.",
+        "tr": "Dört Mevsim, her biri bir mevsimi sesle resmeden dört keman konçertosundan oluşur: ilkbaharda kuş sesleri, yazın fırtına, kışın buz."
       },
       "facts": [
         {
           "label": {
-            "en": "Published"
+            "en": "Published",
+            "tr": "Yayın"
           },
           "value": {
-            "en": "1725"
+            "en": "1725",
+            "tr": "1725"
           },
           "detail": {
-            "en": "In Amsterdam."
+            "en": "In Amsterdam.",
+            "tr": "Amsterdam'da."
           }
         },
         {
           "label": {
-            "en": "City"
+            "en": "City",
+            "tr": "Şehir"
           },
           "value": {
-            "en": "Venice"
+            "en": "Venice",
+            "tr": "Venedik"
           },
           "detail": {
-            "en": "Vivaldi's home, where he was also a priest."
+            "en": "Vivaldi's home, where he was also a priest.",
+            "tr": "Vivaldi'nin rahip olarak da görev yaptığı memleketi."
           }
         }
       ],
@@ -453,53 +551,67 @@
       "status": "pending",
       "difficulty": "standard",
       "eyebrow": {
-        "en": "The low end"
+        "en": "The low end",
+        "tr": "Pes taraf"
       },
       "text": {
-        "en": "Which is the largest instrument in the orchestra's string section?"
+        "en": "Which is the largest instrument in the orchestra's string section?",
+        "tr": "Orkestranın yaylı çalgılar bölümündeki en büyük çalgı hangisidir?"
       },
       "options": [
         {
-          "en": "Double bass"
+          "en": "Double bass",
+          "tr": "Kontrbas"
         },
         {
-          "en": "Cello"
+          "en": "Cello",
+          "tr": "Viyolonsel"
         },
         {
-          "en": "Viola"
+          "en": "Viola",
+          "tr": "Viyola"
         },
         {
-          "en": "Violin"
+          "en": "Violin",
+          "tr": "Keman"
         }
       ],
       "correctIndex": 0,
       "answerTitle": {
-        "en": "The double bass."
+        "en": "The double bass.",
+        "tr": "Kontrbas."
       },
       "summary": {
-        "en": "Standing about 1.8 metres tall, the double bass plays the lowest notes of the string family. Players stand or sit on a high stool to play it."
+        "en": "Standing about 1.8 metres tall, the double bass plays the lowest notes of the string family. Players stand or sit on a high stool to play it.",
+        "tr": "Yaklaşık 1,8 metre boyundaki kontrbas, yaylılar ailesinin en pes notalarını çalar. Çalanlar onu ayakta ya da yüksek bir taburede oturarak çalar."
       },
       "facts": [
         {
           "label": {
-            "en": "Height"
+            "en": "Height",
+            "tr": "Boy"
           },
           "value": {
-            "en": "≈ 1.8 m"
+            "en": "≈ 1.8 m",
+            "tr": "≈ 1,8 m"
           },
           "detail": {
-            "en": "Taller than most players."
+            "en": "Taller than most players.",
+            "tr": "Çoğu çalandan uzun."
           }
         },
         {
           "label": {
-            "en": "Strings"
+            "en": "Strings",
+            "tr": "Teller"
           },
           "value": {
-            "en": "4"
+            "en": "4",
+            "tr": "4"
           },
           "detail": {
-            "en": "Usually tuned E, A, D, G."
+            "en": "Usually tuned E, A, D, G.",
+            "tr": "Genellikle Mi, La, Re, Sol akortlu."
           }
         }
       ],
@@ -515,53 +627,67 @@
       "status": "pending",
       "difficulty": "expert",
       "eyebrow": {
-        "en": "A prize for songs"
+        "en": "A prize for songs",
+        "tr": "Şarkılar için bir ödül"
       },
       "text": {
-        "en": "Which songwriter won the 2016 Nobel Prize in Literature?"
+        "en": "Which songwriter won the 2016 Nobel Prize in Literature?",
+        "tr": "2016 Nobel Edebiyat Ödülü'nü hangi şarkı yazarı kazandı?"
       },
       "options": [
         {
-          "en": "Leonard Cohen"
+          "en": "Leonard Cohen",
+          "tr": "Leonard Cohen"
         },
         {
-          "en": "Paul Simon"
+          "en": "Paul Simon",
+          "tr": "Paul Simon"
         },
         {
-          "en": "Bob Dylan"
+          "en": "Bob Dylan",
+          "tr": "Bob Dylan"
         },
         {
-          "en": "Bruce Springsteen"
+          "en": "Bruce Springsteen",
+          "tr": "Bruce Springsteen"
         }
       ],
       "correctIndex": 2,
       "answerTitle": {
-        "en": "Bob Dylan."
+        "en": "Bob Dylan.",
+        "tr": "Bob Dylan."
       },
       "summary": {
-        "en": "The Swedish Academy honoured Dylan \"for having created new poetic expressions within the great American song tradition\". He is best known for his songs rather than his books, so the choice surprised many people."
+        "en": "The Swedish Academy honoured Dylan \"for having created new poetic expressions within the great American song tradition\". He is best known for his songs rather than his books, so the choice surprised many people.",
+        "tr": "İsveç Akademisi Dylan'ı \"büyük Amerikan şarkı geleneği içinde yeni şiirsel anlatımlar yarattığı için\" onurlandırdı. Kitaplarından çok şarkılarıyla tanındığı için bu seçim pek çok kişiyi şaşırttı."
       },
       "facts": [
         {
           "label": {
-            "en": "Year"
+            "en": "Year",
+            "tr": "Yıl"
           },
           "value": {
-            "en": "2016"
+            "en": "2016",
+            "tr": "2016"
           },
           "detail": {
-            "en": "Nobel Prize in Literature."
+            "en": "Nobel Prize in Literature.",
+            "tr": "Nobel Edebiyat Ödülü."
           }
         },
         {
           "label": {
-            "en": "Famous song"
+            "en": "Famous song",
+            "tr": "Ünlü şarkı"
           },
           "value": {
-            "en": "\"Blowin' in the Wind\""
+            "en": "\"Blowin' in the Wind\"",
+            "tr": "\"Blowin' in the Wind\""
           },
           "detail": {
-            "en": "Released in 1963."
+            "en": "Released in 1963.",
+            "tr": "1963'te yayımlandı."
           }
         }
       ],
@@ -577,53 +703,67 @@
       "status": "pending",
       "difficulty": "expert",
       "eyebrow": {
-        "en": "Three days of peace and music"
+        "en": "Three days of peace and music",
+        "tr": "Üç gün barış ve müzik"
       },
       "text": {
-        "en": "In which year was the Woodstock festival held?"
+        "en": "In which year was the Woodstock festival held?",
+        "tr": "Woodstock festivali hangi yıl düzenlendi?"
       },
       "options": [
         {
-          "en": "1967"
+          "en": "1967",
+          "tr": "1967"
         },
         {
-          "en": "1969"
+          "en": "1969",
+          "tr": "1969"
         },
         {
-          "en": "1971"
+          "en": "1971",
+          "tr": "1971"
         },
         {
-          "en": "1973"
+          "en": "1973",
+          "tr": "1973"
         }
       ],
       "correctIndex": 1,
       "answerTitle": {
-        "en": "Woodstock took place in 1969."
+        "en": "Woodstock took place in 1969.",
+        "tr": "Woodstock 1969'da gerçekleşti."
       },
       "summary": {
-        "en": "Held on a dairy farm in Bethel, New York, Woodstock drew around 400,000 people. Jimi Hendrix closed the festival on the Monday morning."
+        "en": "Held on a dairy farm in Bethel, New York, Woodstock drew around 400,000 people. Jimi Hendrix closed the festival on the Monday morning.",
+        "tr": "New York'un Bethel kasabasında bir süt çiftliğinde düzenlenen Woodstock yaklaşık 400.000 kişiyi çekti. Festivali pazartesi sabahı Jimi Hendrix kapattı."
       },
       "facts": [
         {
           "label": {
-            "en": "Dates"
+            "en": "Dates",
+            "tr": "Tarihler"
           },
           "value": {
-            "en": "15–18 August 1969"
+            "en": "15–18 August 1969",
+            "tr": "15–18 Ağustos 1969"
           },
           "detail": {
-            "en": "It ran into a fourth day."
+            "en": "It ran into a fourth day.",
+            "tr": "Dördüncü güne sarktı."
           }
         },
         {
           "label": {
-            "en": "Crowd"
+            "en": "Crowd",
+            "tr": "Kalabalık"
           },
           "value": {
-            "en": "≈ 400,000"
+            "en": "≈ 400,000",
+            "tr": "≈ 400.000"
           },
           "detail": {
-            "en": "Far more than expected."
+            "en": "Far more than expected.",
+            "tr": "Beklenenden çok daha fazla."
           }
         }
       ],
@@ -639,53 +779,67 @@
       "status": "pending",
       "difficulty": "expert",
       "eyebrow": {
-        "en": "On pointe"
+        "en": "On pointe",
+        "tr": "Parmak ucunda"
       },
       "text": {
-        "en": "Which composer wrote the ballet Swan Lake?"
+        "en": "Which composer wrote the ballet Swan Lake?",
+        "tr": "Kuğu Gölü balesini hangi besteci yazdı?"
       },
       "options": [
         {
-          "en": "Igor Stravinsky"
+          "en": "Igor Stravinsky",
+          "tr": "İgor Stravinski"
         },
         {
-          "en": "Sergei Prokofiev"
+          "en": "Sergei Prokofiev",
+          "tr": "Sergey Prokofyev"
         },
         {
-          "en": "Sergei Rachmaninoff"
+          "en": "Sergei Rachmaninoff",
+          "tr": "Sergey Rahmaninov"
         },
         {
-          "en": "Pyotr Ilyich Tchaikovsky"
+          "en": "Pyotr Ilyich Tchaikovsky",
+          "tr": "Pyotr İlyiç Çaykovski"
         }
       ],
       "correctIndex": 3,
       "answerTitle": {
-        "en": "Pyotr Ilyich Tchaikovsky."
+        "en": "Pyotr Ilyich Tchaikovsky.",
+        "tr": "Pyotr İlyiç Çaykovski."
       },
       "summary": {
-        "en": "Swan Lake was Tchaikovsky's first ballet. Its 1877 premiere at Moscow's Bolshoi Theatre was a flop; the 1895 revival in St Petersburg made it the world's most famous ballet."
+        "en": "Swan Lake was Tchaikovsky's first ballet. Its 1877 premiere at Moscow's Bolshoi Theatre was a flop; the 1895 revival in St Petersburg made it the world's most famous ballet.",
+        "tr": "Kuğu Gölü, Çaykovski'nin ilk balesiydi. 1877'de Moskova'daki Bolşoy Tiyatrosu'ndaki prömiyeri başarısız oldu; 1895'te St. Petersburg'daki yeniden sahnelenişi onu dünyanın en ünlü balesi yaptı."
       },
       "facts": [
         {
           "label": {
-            "en": "Premiere"
+            "en": "Premiere",
+            "tr": "Prömiyer"
           },
           "value": {
-            "en": "1877"
+            "en": "1877",
+            "tr": "1877"
           },
           "detail": {
-            "en": "Bolshoi Theatre, Moscow."
+            "en": "Bolshoi Theatre, Moscow.",
+            "tr": "Bolşoy Tiyatrosu, Moskova."
           }
         },
         {
           "label": {
-            "en": "Other ballets"
+            "en": "Other ballets",
+            "tr": "Diğer baleleri"
           },
           "value": {
-            "en": "2"
+            "en": "2",
+            "tr": "2"
           },
           "detail": {
-            "en": "The Sleeping Beauty and The Nutcracker."
+            "en": "The Sleeping Beauty and The Nutcracker.",
+            "tr": "Uyuyan Güzel ve Fındıkkıran."
           }
         }
       ],
@@ -701,53 +855,67 @@
       "status": "pending",
       "difficulty": "expert",
       "eyebrow": {
-        "en": "Brighton, 1974"
+        "en": "Brighton, 1974",
+        "tr": "Brighton, 1974"
       },
       "text": {
-        "en": "With which song did ABBA win the 1974 Eurovision Song Contest?"
+        "en": "With which song did ABBA win the 1974 Eurovision Song Contest?",
+        "tr": "ABBA 1974 Eurovision Şarkı Yarışması'nı hangi şarkıyla kazandı?"
       },
       "options": [
         {
-          "en": "\"Dancing Queen\""
+          "en": "\"Dancing Queen\"",
+          "tr": "\"Dancing Queen\""
         },
         {
-          "en": "\"Waterloo\""
+          "en": "\"Waterloo\"",
+          "tr": "\"Waterloo\""
         },
         {
-          "en": "\"Mamma Mia\""
+          "en": "\"Mamma Mia\"",
+          "tr": "\"Mamma Mia\""
         },
         {
-          "en": "\"Fernando\""
+          "en": "\"Fernando\"",
+          "tr": "\"Fernando\""
         }
       ],
       "correctIndex": 1,
       "answerTitle": {
-        "en": "\"Waterloo\"."
+        "en": "\"Waterloo\".",
+        "tr": "\"Waterloo\"."
       },
       "summary": {
-        "en": "ABBA won for Sweden in Brighton, England, and \"Waterloo\" launched them to worldwide fame. It is often voted the best Eurovision song ever."
+        "en": "ABBA won for Sweden in Brighton, England, and \"Waterloo\" launched them to worldwide fame. It is often voted the best Eurovision song ever.",
+        "tr": "ABBA, İngiltere'nin Brighton kentinde İsveç adına kazandı ve \"Waterloo\" onları dünya çapında üne kavuşturdu. Sık sık tüm zamanların en iyi Eurovision şarkısı seçilir."
       },
       "facts": [
         {
           "label": {
-            "en": "Country"
+            "en": "Country",
+            "tr": "Ülke"
           },
           "value": {
-            "en": "Sweden"
+            "en": "Sweden",
+            "tr": "İsveç"
           },
           "detail": {
-            "en": "Its first Eurovision win."
+            "en": "Its first Eurovision win.",
+            "tr": "İsveç'in ilk Eurovision zaferi."
           }
         },
         {
           "label": {
-            "en": "Host city"
+            "en": "Host city",
+            "tr": "Ev sahibi şehir"
           },
           "value": {
-            "en": "Brighton"
+            "en": "Brighton",
+            "tr": "Brighton"
           },
           "detail": {
-            "en": "United Kingdom."
+            "en": "United Kingdom.",
+            "tr": "Birleşik Krallık."
           }
         }
       ],

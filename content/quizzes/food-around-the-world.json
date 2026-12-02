@@ -19,53 +19,67 @@
       "status": "pending",
       "difficulty": "standard",
       "eyebrow": {
-        "en": "More than fish"
+        "en": "More than fish",
+        "tr": "Balıktan fazlası"
       },
       "text": {
-        "en": "What gives sushi rice its tangy taste?"
+        "en": "What gives sushi rice its tangy taste?",
+        "tr": "Suşi pirincine o hafif ekşi tadı ne verir?"
       },
       "options": [
         {
-          "en": "Soy sauce"
+          "en": "Soy sauce",
+          "tr": "Soya sosu"
         },
         {
-          "en": "Sesame oil"
+          "en": "Sesame oil",
+          "tr": "Susam yağı"
         },
         {
-          "en": "Vinegar"
+          "en": "Vinegar",
+          "tr": "Sirke"
         },
         {
-          "en": "Lemon juice"
+          "en": "Lemon juice",
+          "tr": "Limon suyu"
         }
       ],
       "correctIndex": 2,
       "answerTitle": {
-        "en": "Vinegar."
+        "en": "Vinegar.",
+        "tr": "Sirke."
       },
       "summary": {
-        "en": "Sushi rice is usually seasoned with rice vinegar, sugar and salt. Sushi doesn't have to include raw fish."
+        "en": "Sushi rice is usually seasoned with rice vinegar, sugar and salt. Sushi doesn't have to include raw fish.",
+        "tr": "Suşi pirinci genellikle pirinç sirkesi, şeker ve tuzla tatlandırılır. Suşide çiğ balık olması şart değildir."
       },
       "facts": [
         {
           "label": {
-            "en": "Seasoning"
+            "en": "Seasoning",
+            "tr": "Tatlandırıcı"
           },
           "value": {
-            "en": "Rice vinegar"
+            "en": "Rice vinegar",
+            "tr": "Pirinç sirkesi"
           },
           "detail": {
-            "en": "Usually with sugar and salt."
+            "en": "Usually with sugar and salt.",
+            "tr": "Genellikle şeker ve tuzla."
           }
         },
         {
           "label": {
-            "en": "Without rice"
+            "en": "Without rice",
+            "tr": "Pirinçsiz hâli"
           },
           "value": {
-            "en": "Sashimi"
+            "en": "Sashimi",
+            "tr": "Saşimi"
           },
           "detail": {
-            "en": "Sliced raw fish or meat."
+            "en": "Sliced raw fish or meat.",
+            "tr": "Dilimlenmiş çiğ balık ya da et."
           }
         }
       ],
@@ -81,53 +95,67 @@
       "status": "pending",
       "difficulty": "standard",
       "eyebrow": {
-        "en": "A dip to share"
+        "en": "A dip to share",
+        "tr": "Paylaşmalık bir meze"
       },
       "text": {
-        "en": "What is the main ingredient in traditional hummus?"
+        "en": "What is the main ingredient in traditional hummus?",
+        "tr": "Geleneksel humusun ana malzemesi nedir?"
       },
       "options": [
         {
-          "en": "Lentils"
+          "en": "Lentils",
+          "tr": "Mercimek"
         },
         {
-          "en": "Chickpeas"
+          "en": "Chickpeas",
+          "tr": "Nohut"
         },
         {
-          "en": "White beans"
+          "en": "White beans",
+          "tr": "Kuru fasulye"
         },
         {
-          "en": "Aubergine"
+          "en": "Aubergine",
+          "tr": "Patlıcan"
         }
       ],
       "correctIndex": 1,
       "answerTitle": {
-        "en": "Chickpeas."
+        "en": "Chickpeas.",
+        "tr": "Nohut."
       },
       "summary": {
-        "en": "Hummus mixes chickpeas with tahini, lemon juice and garlic. \"Hummus\" is also the Arabic word for chickpeas."
+        "en": "Hummus mixes chickpeas with tahini, lemon juice and garlic. \"Hummus\" is also the Arabic word for chickpeas.",
+        "tr": "Humus; nohutu tahin, limon suyu ve sarımsakla karıştırır. \"Humus\" aynı zamanda Arapçada nohut demektir."
       },
       "facts": [
         {
           "label": {
-            "en": "Name"
+            "en": "Name",
+            "tr": "Adı"
           },
           "value": {
-            "en": "\"Chickpeas\""
+            "en": "\"Chickpeas\"",
+            "tr": "\"Nohut\""
           },
           "detail": {
-            "en": "In Arabic."
+            "en": "In Arabic.",
+            "tr": "Arapçada."
           }
         },
         {
           "label": {
-            "en": "Tahini"
+            "en": "Tahini",
+            "tr": "Tahin"
           },
           "value": {
-            "en": "Sesame paste"
+            "en": "Sesame paste",
+            "tr": "Susam ezmesi"
           },
           "detail": {
-            "en": "It makes hummus creamy."
+            "en": "It makes hummus creamy.",
+            "tr": "Humusu kremamsı yapar."
           }
         }
       ],
@@ -143,53 +171,67 @@
       "status": "pending",
       "difficulty": "standard",
       "eyebrow": {
-        "en": "Green and creamy"
+        "en": "Green and creamy",
+        "tr": "Yeşil ve kremamsı"
       },
       "text": {
-        "en": "What is the main ingredient in guacamole?"
+        "en": "What is the main ingredient in guacamole?",
+        "tr": "Guakamolenin ana malzemesi nedir?"
       },
       "options": [
         {
-          "en": "Avocado"
+          "en": "Avocado",
+          "tr": "Avokado"
         },
         {
-          "en": "Green pepper"
+          "en": "Green pepper",
+          "tr": "Yeşil biber"
         },
         {
-          "en": "Peas"
+          "en": "Peas",
+          "tr": "Bezelye"
         },
         {
-          "en": "Courgette"
+          "en": "Courgette",
+          "tr": "Kabak"
         }
       ],
       "correctIndex": 0,
       "answerTitle": {
-        "en": "Avocado."
+        "en": "Avocado.",
+        "tr": "Avokado."
       },
       "summary": {
-        "en": "Guacamole comes from Mexico. Its name comes from a Nahuatl word that means \"avocado sauce\"."
+        "en": "Guacamole comes from Mexico. Its name comes from a Nahuatl word that means \"avocado sauce\".",
+        "tr": "Guakamole Meksika'dan gelir. Adı, \"avokado sosu\" anlamına gelen Nahuatlca bir sözcükten türemiştir."
       },
       "facts": [
         {
           "label": {
-            "en": "From"
+            "en": "From",
+            "tr": "Kökeni"
           },
           "value": {
-            "en": "Mexico"
+            "en": "Mexico",
+            "tr": "Meksika"
           },
           "detail": {
-            "en": "It was made before the Spanish arrived."
+            "en": "It was made before the Spanish arrived.",
+            "tr": "İspanyollar gelmeden önce de yapılıyordu."
           }
         },
         {
           "label": {
-            "en": "Language"
+            "en": "Language",
+            "tr": "Dil"
           },
           "value": {
-            "en": "Nahuatl"
+            "en": "Nahuatl",
+            "tr": "Nahuatlca"
           },
           "detail": {
-            "en": "Spoken by the Aztecs."
+            "en": "Spoken by the Aztecs.",
+            "tr": "Aztekler konuşurdu."
           }
         }
       ],
@@ -205,53 +247,67 @@
       "status": "pending",
       "difficulty": "standard",
       "eyebrow": {
-        "en": "One big pan"
+        "en": "One big pan",
+        "tr": "Tek büyük tava"
       },
       "text": {
-        "en": "Which Spanish region does paella come from?"
+        "en": "Which Spanish region does paella come from?",
+        "tr": "Paella İspanya'nın hangi bölgesinden gelir?"
       },
       "options": [
         {
-          "en": "Galicia"
+          "en": "Galicia",
+          "tr": "Galiçya"
         },
         {
-          "en": "Andalusia"
+          "en": "Andalusia",
+          "tr": "Endülüs"
         },
         {
-          "en": "The Basque Country"
+          "en": "The Basque Country",
+          "tr": "Bask Bölgesi"
         },
         {
-          "en": "Valencia"
+          "en": "Valencia",
+          "tr": "Valensiya"
         }
       ],
       "correctIndex": 3,
       "answerTitle": {
-        "en": "Valencia."
+        "en": "Valencia.",
+        "tr": "Valensiya."
       },
       "summary": {
-        "en": "The dish takes its name from the pan it's cooked in. Traditional Valencian paella often includes chicken, rabbit and beans."
+        "en": "The dish takes its name from the pan it's cooked in. Traditional Valencian paella often includes chicken, rabbit and beans.",
+        "tr": "Yemek adını piştiği tavadan alır. Geleneksel Valensiya paellasında çoğu zaman tavuk, tavşan ve fasulye bulunur."
       },
       "facts": [
         {
           "label": {
-            "en": "Name"
+            "en": "Name",
+            "tr": "Adı"
           },
           "value": {
-            "en": "\"Frying pan\""
+            "en": "\"Frying pan\"",
+            "tr": "\"Tava\""
           },
           "detail": {
-            "en": "In Valencian."
+            "en": "In Valencian.",
+            "tr": "Valensiyacada."
           }
         },
         {
           "label": {
-            "en": "Main ingredient"
+            "en": "Main ingredient",
+            "tr": "Ana malzeme"
           },
           "value": {
-            "en": "Rice"
+            "en": "Rice",
+            "tr": "Pirinç"
           },
           "detail": {
-            "en": "Cooked in a wide, shallow pan."
+            "en": "Cooked in a wide, shallow pan.",
+            "tr": "Geniş ve sığ bir tavada pişirilir."
           }
         }
       ],
@@ -267,53 +323,67 @@
       "status": "pending",
       "difficulty": "standard",
       "eyebrow": {
-        "en": "Red gold"
+        "en": "Red gold",
+        "tr": "Kırmızı altın"
       },
       "text": {
-        "en": "Which spice comes from part of a crocus flower and is among the world's most expensive by weight?"
+        "en": "Which spice comes from part of a crocus flower and is among the world's most expensive by weight?",
+        "tr": "Hangi baharat bir çiğdem çiçeğinin bir parçasından elde edilir ve ağırlığına göre dünyanın en pahalılarından biridir?"
       },
       "options": [
         {
-          "en": "Vanilla"
+          "en": "Vanilla",
+          "tr": "Vanilya"
         },
         {
-          "en": "Cardamom"
+          "en": "Cardamom",
+          "tr": "Kakule"
         },
         {
-          "en": "Saffron"
+          "en": "Saffron",
+          "tr": "Safran"
         },
         {
-          "en": "Cinnamon"
+          "en": "Cinnamon",
+          "tr": "Tarçın"
         }
       ],
       "correctIndex": 2,
       "answerTitle": {
-        "en": "Saffron."
+        "en": "Saffron.",
+        "tr": "Safran."
       },
       "summary": {
-        "en": "Each flower has just three tiny red threads, called stigmas. They're usually picked by hand."
+        "en": "Each flower has just three tiny red threads, called stigmas. They're usually picked by hand.",
+        "tr": "Her çiçekte, tepecik denen yalnızca üç minik kırmızı tel bulunur. Bunlar genellikle elle toplanır."
       },
       "facts": [
         {
           "label": {
-            "en": "Flower"
+            "en": "Flower",
+            "tr": "Çiçek"
           },
           "value": {
-            "en": "Crocus sativus"
+            "en": "Crocus sativus",
+            "tr": "Crocus sativus"
           },
           "detail": {
-            "en": "The saffron crocus."
+            "en": "The saffron crocus.",
+            "tr": "Safran çiğdemi."
           }
         },
         {
           "label": {
-            "en": "Threads"
+            "en": "Threads",
+            "tr": "Teller"
           },
           "value": {
-            "en": "3 per flower"
+            "en": "3 per flower",
+            "tr": "Çiçek başına 3"
           },
           "detail": {
-            "en": "Usually picked by hand."
+            "en": "Usually picked by hand.",
+            "tr": "Genellikle elle toplanır."
           }
         }
       ],
@@ -329,53 +399,67 @@
       "status": "pending",
       "difficulty": "standard",
       "eyebrow": {
-        "en": "From bean to block"
+        "en": "From bean to block",
+        "tr": "Fasulyeden bloğa"
       },
       "text": {
-        "en": "What is tofu usually made from?"
+        "en": "What is tofu usually made from?",
+        "tr": "Tofu genellikle neyden yapılır?"
       },
       "options": [
         {
-          "en": "Rice"
+          "en": "Rice",
+          "tr": "Pirinç"
         },
         {
-          "en": "Soybeans"
+          "en": "Soybeans",
+          "tr": "Soya fasulyesi"
         },
         {
-          "en": "Coconut"
+          "en": "Coconut",
+          "tr": "Hindistan cevizi"
         },
         {
-          "en": "Chickpeas"
+          "en": "Chickpeas",
+          "tr": "Nohut"
         }
       ],
       "correctIndex": 1,
       "answerTitle": {
-        "en": "Soybeans."
+        "en": "Soybeans.",
+        "tr": "Soya fasulyesi."
       },
       "summary": {
-        "en": "Tofu is made by thickening soy milk into curds and pressing them into blocks. It ranges from silken to extra firm."
+        "en": "Tofu is made by thickening soy milk into curds and pressing them into blocks. It ranges from silken to extra firm.",
+        "tr": "Tofu, soya sütü pıhtılaştırılıp bloklar hâlinde preslenerek yapılır. İpeksi yumuşaklıktan çok serte kadar çeşitleri vardır."
       },
       "facts": [
         {
           "label": {
-            "en": "Starts as"
+            "en": "Starts as",
+            "tr": "Başlangıcı"
           },
           "value": {
-            "en": "Soy milk"
+            "en": "Soy milk",
+            "tr": "Soya sütü"
           },
           "detail": {
-            "en": "Which thickens into curds."
+            "en": "Which thickens into curds.",
+            "tr": "Pıhtılaşarak kesilir."
           }
         },
         {
           "label": {
-            "en": "From"
+            "en": "From",
+            "tr": "Kökeni"
           },
           "value": {
-            "en": "China"
+            "en": "China",
+            "tr": "Çin"
           },
           "detail": {
-            "en": "Later popular across East Asia."
+            "en": "Later popular across East Asia.",
+            "tr": "Sonra tüm Doğu Asya'da yaygınlaştı."
           }
         }
       ],
@@ -391,53 +475,67 @@
       "status": "pending",
       "difficulty": "standard",
       "eyebrow": {
-        "en": "Red, white and green"
+        "en": "Red, white and green",
+        "tr": "Kırmızı, beyaz ve yeşil"
       },
       "text": {
-        "en": "Which city is known as the home of pizza Margherita?"
+        "en": "Which city is known as the home of pizza Margherita?",
+        "tr": "Margherita pizzanın memleketi olarak hangi şehir bilinir?"
       },
       "options": [
         {
-          "en": "Naples"
+          "en": "Naples",
+          "tr": "Napoli"
         },
         {
-          "en": "Rome"
+          "en": "Rome",
+          "tr": "Roma"
         },
         {
-          "en": "Milan"
+          "en": "Milan",
+          "tr": "Milano"
         },
         {
-          "en": "Florence"
+          "en": "Florence",
+          "tr": "Floransa"
         }
       ],
       "correctIndex": 0,
       "answerTitle": {
-        "en": "Naples."
+        "en": "Naples.",
+        "tr": "Napoli."
       },
       "summary": {
-        "en": "Its tomato, mozzarella and basil match the colours of the Italian flag. A popular story says it was named after Queen Margherita in 1889, but historians doubt it."
+        "en": "Its tomato, mozzarella and basil match the colours of the Italian flag. A popular story says it was named after Queen Margherita in 1889, but historians doubt it.",
+        "tr": "Domates, mozzarella ve fesleğeni İtalyan bayrağının renklerine uyar. Yaygın bir hikâyeye göre 1889'da Kraliçe Margherita'nın adı verildi ama tarihçiler bundan şüpheli."
       },
       "facts": [
         {
           "label": {
-            "en": "Toppings"
+            "en": "Toppings",
+            "tr": "Malzemeler"
           },
           "value": {
-            "en": "Tomato, mozzarella, basil"
+            "en": "Tomato, mozzarella, basil",
+            "tr": "Domates, mozzarella, fesleğen"
           },
           "detail": {
-            "en": "Red, white and green."
+            "en": "Red, white and green.",
+            "tr": "Kırmızı, beyaz ve yeşil."
           }
         },
         {
           "label": {
-            "en": "The legend"
+            "en": "The legend",
+            "tr": "Efsane"
           },
           "value": {
-            "en": "1889"
+            "en": "1889",
+            "tr": "1889"
           },
           "detail": {
-            "en": "Named after Queen Margherita."
+            "en": "Named after Queen Margherita.",
+            "tr": "Kraliçe Margherita'nın adı verildi."
           }
         }
       ],
@@ -453,53 +551,67 @@
       "status": "pending",
       "difficulty": "standard",
       "eyebrow": {
-        "en": "It grows on trees"
+        "en": "It grows on trees",
+        "tr": "Ağaçta yetişir"
       },
       "text": {
-        "en": "Chocolate is made from the seeds of which tree?"
+        "en": "Chocolate is made from the seeds of which tree?",
+        "tr": "Çikolata hangi ağacın tohumlarından yapılır?"
       },
       "options": [
         {
-          "en": "Carob"
+          "en": "Carob",
+          "tr": "Keçiboynuzu"
         },
         {
-          "en": "Coffee"
+          "en": "Coffee",
+          "tr": "Kahve"
         },
         {
-          "en": "Kola"
+          "en": "Kola",
+          "tr": "Kola"
         },
         {
-          "en": "Cacao"
+          "en": "Cacao",
+          "tr": "Kakao"
         }
       ],
       "correctIndex": 3,
       "answerTitle": {
-        "en": "Cacao."
+        "en": "Cacao.",
+        "tr": "Kakao."
       },
       "summary": {
-        "en": "Cacao seeds grow inside large pods. They're fermented, dried and roasted before they become chocolate."
+        "en": "Cacao seeds grow inside large pods. They're fermented, dried and roasted before they become chocolate.",
+        "tr": "Kakao tohumları büyük kabukların içinde yetişir. Çikolataya dönüşmeden önce fermente edilir, kurutulur ve kavrulur."
       },
       "facts": [
         {
           "label": {
-            "en": "Tree"
+            "en": "Tree",
+            "tr": "Ağaç"
           },
           "value": {
-            "en": "Theobroma cacao"
+            "en": "Theobroma cacao",
+            "tr": "Theobroma cacao"
           },
           "detail": {
-            "en": "Theobroma means \"food of the gods\"."
+            "en": "Theobroma means \"food of the gods\".",
+            "tr": "Theobroma \"tanrıların yiyeceği\" demektir."
           }
         },
         {
           "label": {
-            "en": "Grows in"
+            "en": "Grows in",
+            "tr": "Yetiştiği yer"
           },
           "value": {
-            "en": "Pods"
+            "en": "Pods",
+            "tr": "Kabuklar"
           },
           "detail": {
-            "en": "They grow straight from the trunk."
+            "en": "They grow straight from the trunk.",
+            "tr": "Doğrudan gövdeden çıkarlar."
           }
         }
       ],
@@ -515,53 +627,67 @@
       "status": "pending",
       "difficulty": "expert",
       "eyebrow": {
-        "en": "Made together"
+        "en": "Made together",
+        "tr": "Birlikte yapılır"
       },
       "text": {
-        "en": "In Korea, kimjang is the tradition of making and sharing large amounts of what?"
+        "en": "In Korea, kimjang is the tradition of making and sharing large amounts of what?",
+        "tr": "Kore'de kimjang, büyük miktarda neyin yapılıp paylaşılması geleneğidir?"
       },
       "options": [
         {
-          "en": "Soy sauce"
+          "en": "Soy sauce",
+          "tr": "Soya sosu"
         },
         {
-          "en": "Kimchi"
+          "en": "Kimchi",
+          "tr": "Kimçi"
         },
         {
-          "en": "Rice cakes"
+          "en": "Rice cakes",
+          "tr": "Pirinç keki"
         },
         {
-          "en": "Rice wine"
+          "en": "Rice wine",
+          "tr": "Pirinç şarabı"
         }
       ],
       "correctIndex": 1,
       "answerTitle": {
-        "en": "Kimchi."
+        "en": "Kimchi.",
+        "tr": "Kimçi."
       },
       "summary": {
-        "en": "Families and neighbours traditionally make kimchi together in late autumn, so there's enough for winter."
+        "en": "Families and neighbours traditionally make kimchi together in late autumn, so there's enough for winter.",
+        "tr": "Aileler ve komşular geleneksel olarak sonbaharın sonunda, kışa yetecek kadar kimçiyi birlikte yapar."
       },
       "facts": [
         {
           "label": {
-            "en": "Season"
+            "en": "Season",
+            "tr": "Mevsim"
           },
           "value": {
-            "en": "Late autumn"
+            "en": "Late autumn",
+            "tr": "Sonbahar sonu"
           },
           "detail": {
-            "en": "Ready for winter."
+            "en": "Ready for winter.",
+            "tr": "Kışa hazırlık."
           }
         },
         {
           "label": {
-            "en": "UNESCO"
+            "en": "UNESCO",
+            "tr": "UNESCO"
           },
           "value": {
-            "en": "2013"
+            "en": "2013",
+            "tr": "2013"
           },
           "detail": {
-            "en": "When South Korea's tradition was listed."
+            "en": "When South Korea's tradition was listed.",
+            "tr": "Güney Kore'nin geleneği listeye girdi."
           }
         }
       ],
@@ -577,53 +703,67 @@
       "status": "pending",
       "difficulty": "expert",
       "eyebrow": {
-        "en": "Bread for a plate"
+        "en": "Bread for a plate",
+        "tr": "Tabak niyetine ekmek"
       },
       "text": {
-        "en": "Which tiny grain is traditionally used to make Ethiopian injera?"
+        "en": "Which tiny grain is traditionally used to make Ethiopian injera?",
+        "tr": "Etiyopya'nın injerası geleneksel olarak hangi minik tahıldan yapılır?"
       },
       "options": [
         {
-          "en": "Quinoa"
+          "en": "Quinoa",
+          "tr": "Kinoa"
         },
         {
-          "en": "Buckwheat"
+          "en": "Buckwheat",
+          "tr": "Karabuğday"
         },
         {
-          "en": "Teff"
+          "en": "Teff",
+          "tr": "Teff"
         },
         {
-          "en": "Rye"
+          "en": "Rye",
+          "tr": "Çavdar"
         }
       ],
       "correctIndex": 2,
       "answerTitle": {
-        "en": "Teff."
+        "en": "Teff.",
+        "tr": "Teff."
       },
       "summary": {
-        "en": "Injera is a soft, slightly sour flatbread. Stews are served on top, and people tear off pieces to scoop up the food."
+        "en": "Injera is a soft, slightly sour flatbread. Stews are served on top, and people tear off pieces to scoop up the food.",
+        "tr": "İnjera yumuşak, hafif ekşi bir yassı ekmektir. Yahniler üzerine konur ve insanlar parçalar koparıp yemeği onunla alır."
       },
       "facts": [
         {
           "label": {
-            "en": "Texture"
+            "en": "Texture",
+            "tr": "Doku"
           },
           "value": {
-            "en": "Spongy"
+            "en": "Spongy",
+            "tr": "Süngerimsi"
           },
           "detail": {
-            "en": "With lots of tiny holes."
+            "en": "With lots of tiny holes.",
+            "tr": "Çok sayıda minik delikli."
           }
         },
         {
           "label": {
-            "en": "Taste"
+            "en": "Taste",
+            "tr": "Tat"
           },
           "value": {
-            "en": "Slightly sour"
+            "en": "Slightly sour",
+            "tr": "Hafif ekşi"
           },
           "detail": {
-            "en": "Because the batter ferments."
+            "en": "Because the batter ferments.",
+            "tr": "Hamuru fermente olduğu için."
           }
         }
       ],
@@ -639,53 +779,67 @@
       "status": "pending",
       "difficulty": "expert",
       "eyebrow": {
-        "en": "Cheese from the caves"
+        "en": "Cheese from the caves",
+        "tr": "Mağaralardan peynir"
       },
       "text": {
-        "en": "Roquefort cheese is made with milk from which animal?"
+        "en": "Roquefort cheese is made with milk from which animal?",
+        "tr": "Rokfor peyniri hangi hayvanın sütüyle yapılır?"
       },
       "options": [
         {
-          "en": "Cow"
+          "en": "Cow",
+          "tr": "İnek"
         },
         {
-          "en": "Goat"
+          "en": "Goat",
+          "tr": "Keçi"
         },
         {
-          "en": "Buffalo"
+          "en": "Buffalo",
+          "tr": "Manda"
         },
         {
-          "en": "Sheep"
+          "en": "Sheep",
+          "tr": "Koyun"
         }
       ],
       "correctIndex": 3,
       "answerTitle": {
-        "en": "Sheep."
+        "en": "Sheep.",
+        "tr": "Koyun."
       },
       "summary": {
-        "en": "This French blue cheese must be aged in the caves of Roquefort-sur-Soulzon. The mould Penicillium roqueforti makes its blue veins."
+        "en": "This French blue cheese must be aged in the caves of Roquefort-sur-Soulzon. The mould Penicillium roqueforti makes its blue veins.",
+        "tr": "Bu Fransız küflü peyniri Roquefort-sur-Soulzon mağaralarında olgunlaştırılmak zorundadır. Mavi damarlarını Penicillium roqueforti küfü oluşturur."
       },
       "facts": [
         {
           "label": {
-            "en": "From"
+            "en": "From",
+            "tr": "Kökeni"
           },
           "value": {
-            "en": "Southern France"
+            "en": "Southern France",
+            "tr": "Güney Fransa"
           },
           "detail": {
-            "en": "Aged in natural caves."
+            "en": "Aged in natural caves.",
+            "tr": "Doğal mağaralarda olgunlaşır."
           }
         },
         {
           "label": {
-            "en": "Blue veins"
+            "en": "Blue veins",
+            "tr": "Mavi damarlar"
           },
           "value": {
-            "en": "Mould"
+            "en": "Mould",
+            "tr": "Küf"
           },
           "detail": {
-            "en": "Penicillium roqueforti."
+            "en": "Penicillium roqueforti.",
+            "tr": "Penicillium roqueforti."
           }
         }
       ],
@@ -701,53 +855,67 @@
       "status": "pending",
       "difficulty": "expert",
       "eyebrow": {
-        "en": "A flower's flavour"
+        "en": "A flower's flavour",
+        "tr": "Bir çiçeğin tadı"
       },
       "text": {
-        "en": "Natural vanilla comes from what kind of plant?"
+        "en": "Natural vanilla comes from what kind of plant?",
+        "tr": "Doğal vanilya ne tür bir bitkiden gelir?"
       },
       "options": [
         {
-          "en": "An orchid"
+          "en": "An orchid",
+          "tr": "Bir orkide"
         },
         {
-          "en": "A lily"
+          "en": "A lily",
+          "tr": "Bir zambak"
         },
         {
-          "en": "A palm"
+          "en": "A palm",
+          "tr": "Bir palmiye"
         },
         {
-          "en": "A cactus"
+          "en": "A cactus",
+          "tr": "Bir kaktüs"
         }
       ],
       "correctIndex": 0,
       "answerTitle": {
-        "en": "An orchid."
+        "en": "An orchid.",
+        "tr": "Bir orkide."
       },
       "summary": {
-        "en": "Vanilla \"beans\" are the seed pods of a climbing orchid. Most farmed vanilla flowers are pollinated by hand."
+        "en": "Vanilla \"beans\" are the seed pods of a climbing orchid. Most farmed vanilla flowers are pollinated by hand.",
+        "tr": "Vanilya \"çubukları\", sarılıcı bir orkidenin tohum kabuklarıdır. Tarımı yapılan vanilya çiçeklerinin çoğu elle tozlaştırılır."
       },
       "facts": [
         {
           "label": {
-            "en": "Edmond Albius"
+            "en": "Edmond Albius",
+            "tr": "Edmond Albius"
           },
           "value": {
-            "en": "1841"
+            "en": "1841",
+            "tr": "1841"
           },
           "detail": {
-            "en": "At 12, while enslaved, he found a quick way to pollinate vanilla by hand."
+            "en": "At 12, while enslaved, he found a quick way to pollinate vanilla by hand.",
+            "tr": "12 yaşında, köleyken vanilyayı elle tozlaştırmanın hızlı bir yolunu buldu."
           }
         },
         {
           "label": {
-            "en": "First grown in"
+            "en": "First grown in",
+            "tr": "İlk yetiştiği yer"
           },
           "value": {
-            "en": "Mexico and nearby"
+            "en": "Mexico and nearby",
+            "tr": "Meksika ve çevresi"
           },
           "detail": {
-            "en": "Long before it reached Europe."
+            "en": "Long before it reached Europe.",
+            "tr": "Avrupa'ya ulaşmadan çok önce."
           }
         }
       ],

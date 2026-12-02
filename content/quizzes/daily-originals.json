@@ -13,64 +13,81 @@
       "category": "Science",
       "theme": "cyan",
       "eyebrow": {
-        "en": "Above us every day"
+        "en": "Above us every day",
+        "tr": "Her gün tepemizde"
       },
       "text": {
-        "en": "Which gas makes up most of Earth's atmosphere?"
+        "en": "Which gas makes up most of Earth's atmosphere?",
+        "tr": "Dünya atmosferinin büyük kısmını hangi gaz oluşturur?"
       },
       "options": [
         {
-          "en": "Oxygen"
+          "en": "Oxygen",
+          "tr": "Oksijen"
         },
         {
-          "en": "Carbon dioxide"
+          "en": "Carbon dioxide",
+          "tr": "Karbondioksit"
         },
         {
-          "en": "Nitrogen"
+          "en": "Nitrogen",
+          "tr": "Azot"
         },
         {
-          "en": "Hydrogen"
+          "en": "Hydrogen",
+          "tr": "Hidrojen"
         }
       ],
       "correctIndex": 2,
       "answerTitle": {
-        "en": "Nitrogen makes up about 78%."
+        "en": "Nitrogen makes up about 78%.",
+        "tr": "Azot yaklaşık %78'ini oluşturur."
       },
       "summary": {
-        "en": "Oxygen accounts for roughly 21%, while argon, carbon dioxide and other gases make up the remaining sliver. Nitrogen is essential to life, but most organisms cannot use it directly from the air."
+        "en": "Oxygen accounts for roughly 21%, while argon, carbon dioxide and other gases make up the remaining sliver. Nitrogen is essential to life, but most organisms cannot use it directly from the air.",
+        "tr": "Oksijen yaklaşık %21'ini oluşturur; geri kalan küçük payı argon, karbondioksit ve diğer gazlar paylaşır. Azot yaşam için gereklidir ama çoğu canlı onu doğrudan havadan kullanamaz."
       },
       "facts": [
         {
           "label": {
-            "en": "Nitrogen"
+            "en": "Nitrogen",
+            "tr": "Azot"
           },
           "value": {
-            "en": "78%"
+            "en": "78%",
+            "tr": "%78"
           },
           "detail": {
-            "en": "The clear majority of the atmosphere."
+            "en": "The clear majority of the atmosphere.",
+            "tr": "Atmosferin açık ara çoğunluğu."
           }
         },
         {
           "label": {
-            "en": "Oxygen"
+            "en": "Oxygen",
+            "tr": "Oksijen"
           },
           "value": {
-            "en": "21%"
+            "en": "21%",
+            "tr": "%21"
           },
           "detail": {
-            "en": "Produced largely through photosynthesis."
+            "en": "Produced largely through photosynthesis.",
+            "tr": "Büyük ölçüde fotosentezle üretilir."
           }
         },
         {
           "label": {
-            "en": "The rest"
+            "en": "The rest",
+            "tr": "Geri kalanı"
           },
           "value": {
-            "en": "~1%"
+            "en": "~1%",
+            "tr": "~%1"
           },
           "detail": {
-            "en": "Argon, carbon dioxide and trace gases."
+            "en": "Argon, carbon dioxide and trace gases.",
+            "tr": "Argon, karbondioksit ve eser gazlar."
           }
         }
       ],
@@ -95,64 +112,81 @@
       "category": "Books",
       "theme": "crimson",
       "eyebrow": {
-        "en": "An iconic opening line"
+        "en": "An iconic opening line",
+        "tr": "Unutulmaz bir ilk cümle"
       },
       "text": {
-        "en": "Which novel begins with the words “Call me Ishmael”?"
+        "en": "Which novel begins with the words “Call me Ishmael”?",
+        "tr": "Hangi roman \"Bana İsmail deyin\" sözleriyle başlar?"
       },
       "options": [
         {
-          "en": "Moby-Dick"
+          "en": "Moby-Dick",
+          "tr": "Moby Dick"
         },
         {
-          "en": "The Old Man and the Sea"
+          "en": "The Old Man and the Sea",
+          "tr": "Yaşlı Adam ve Deniz"
         },
         {
-          "en": "Treasure Island"
+          "en": "Treasure Island",
+          "tr": "Define Adası"
         },
         {
-          "en": "The Odyssey"
+          "en": "The Odyssey",
+          "tr": "Odysseia"
         }
       ],
       "correctIndex": 0,
       "answerTitle": {
-        "en": "It is Moby-Dick."
+        "en": "It is Moby-Dick.",
+        "tr": "Moby Dick."
       },
       "summary": {
-        "en": "Herman Melville's 1851 novel follows Ishmael aboard the Pequod, commanded by Captain Ahab. Its famous opening is only three words long, yet immediately gives its narrator a distinctive voice."
+        "en": "Herman Melville's 1851 novel follows Ishmael aboard the Pequod, commanded by Captain Ahab. Its famous opening is only three words long, yet immediately gives its narrator a distinctive voice.",
+        "tr": "Herman Melville'in 1851 tarihli romanı, Kaptan Ahab'ın komutasındaki Pequod gemisinde İsmail'i izler. Ünlü açılışı yalnızca üç sözcüktür ama anlatıcıya hemen kendine özgü bir ses kazandırır."
       },
       "facts": [
         {
           "label": {
-            "en": "Published"
+            "en": "Published",
+            "tr": "Yayın"
           },
           "value": {
-            "en": "1851"
+            "en": "1851",
+            "tr": "1851"
           },
           "detail": {
-            "en": "First in London, then in New York."
+            "en": "First in London, then in New York.",
+            "tr": "Önce Londra'da, sonra New York'ta."
           }
         },
         {
           "label": {
-            "en": "The ship"
+            "en": "The ship",
+            "tr": "Gemi"
           },
           "value": {
-            "en": "Pequod"
+            "en": "Pequod",
+            "tr": "Pequod"
           },
           "detail": {
-            "en": "Ahab's whaling vessel."
+            "en": "Ahab's whaling vessel.",
+            "tr": "Ahab'ın balina avı gemisi."
           }
         },
         {
           "label": {
-            "en": "The whale"
+            "en": "The whale",
+            "tr": "Balina"
           },
           "value": {
-            "en": "Moby Dick"
+            "en": "Moby Dick",
+            "tr": "Moby Dick"
           },
           "detail": {
-            "en": "The focus of Ahab's obsession."
+            "en": "The focus of Ahab's obsession.",
+            "tr": "Ahab'ın saplantısının odağı."
           }
         }
       ],
@@ -177,64 +211,81 @@
       "category": "History",
       "theme": "amber",
       "eyebrow": {
-        "en": "The games return"
+        "en": "The games return",
+        "tr": "Oyunlar geri dönüyor"
       },
       "text": {
-        "en": "Which city hosted the first modern Olympic Games in 1896?"
+        "en": "Which city hosted the first modern Olympic Games in 1896?",
+        "tr": "1896'daki ilk modern Olimpiyat Oyunları'na hangi şehir ev sahipliği yaptı?"
       },
       "options": [
         {
-          "en": "Paris"
+          "en": "Paris",
+          "tr": "Paris"
         },
         {
-          "en": "Rome"
+          "en": "Rome",
+          "tr": "Roma"
         },
         {
-          "en": "London"
+          "en": "London",
+          "tr": "Londra"
         },
         {
-          "en": "Athens"
+          "en": "Athens",
+          "tr": "Atina"
         }
       ],
       "correctIndex": 3,
       "answerTitle": {
-        "en": "The modern Games began in Athens."
+        "en": "The modern Games began in Athens.",
+        "tr": "Modern Oyunlar Atina'da başladı."
       },
       "summary": {
-        "en": "Athens hosted athletes from 14 countries in April 1896. The Panathenaic Stadium, rebuilt almost entirely in marble, became the visual centrepiece of the revived international competition."
+        "en": "Athens hosted athletes from 14 countries in April 1896. The Panathenaic Stadium, rebuilt almost entirely in marble, became the visual centrepiece of the revived international competition.",
+        "tr": "Atina, Nisan 1896'da 14 ülkeden sporcuları ağırladı. Neredeyse tamamen mermerle yeniden inşa edilen Panatinaiko Stadyumu, yeniden canlanan bu uluslararası yarışmanın simgesi oldu."
       },
       "facts": [
         {
           "label": {
-            "en": "Host city"
+            "en": "Host city",
+            "tr": "Ev sahibi"
           },
           "value": {
-            "en": "Athens"
+            "en": "Athens",
+            "tr": "Atina"
           },
           "detail": {
-            "en": "A symbolic connection to the ancient Games."
+            "en": "A symbolic connection to the ancient Games.",
+            "tr": "Antik Oyunlarla simgesel bir bağ."
           }
         },
         {
           "label": {
-            "en": "Countries"
+            "en": "Countries",
+            "tr": "Ülkeler"
           },
           "value": {
-            "en": "14"
+            "en": "14",
+            "tr": "14"
           },
           "detail": {
-            "en": "Represented by roughly 240 athletes."
+            "en": "Represented by roughly 240 athletes.",
+            "tr": "Yaklaşık 240 sporcuyla temsil edildi."
           }
         },
         {
           "label": {
-            "en": "Events"
+            "en": "Events",
+            "tr": "Yarışmalar"
           },
           "value": {
-            "en": "43"
+            "en": "43",
+            "tr": "43"
           },
           "detail": {
-            "en": "Across nine different sports."
+            "en": "Across nine different sports.",
+            "tr": "Dokuz farklı spor dalında."
           }
         }
       ],
@@ -259,64 +310,81 @@
       "category": "Movies",
       "theme": "violet",
       "eyebrow": {
-        "en": "A journey through Middle-earth"
+        "en": "A journey through Middle-earth",
+        "tr": "Orta Dünya'da bir yolculuk"
       },
       "text": {
-        "en": "How many Academy Awards did The Lord of the Rings film trilogy win in total?"
+        "en": "How many Academy Awards did The Lord of the Rings film trilogy win in total?",
+        "tr": "Yüzüklerin Efendisi film üçlemesi toplam kaç Oscar kazandı?"
       },
       "options": [
         {
-          "en": "11"
+          "en": "11",
+          "tr": "11"
         },
         {
-          "en": "17"
+          "en": "17",
+          "tr": "17"
         },
         {
-          "en": "22"
+          "en": "22",
+          "tr": "22"
         },
         {
-          "en": "30"
+          "en": "30",
+          "tr": "30"
         }
       ],
       "correctIndex": 1,
       "answerTitle": {
-        "en": "The trilogy won 17 Academy Awards."
+        "en": "The trilogy won 17 Academy Awards.",
+        "tr": "Üçleme 17 Oscar kazandı."
       },
       "summary": {
-        "en": "The Fellowship of the Ring won four Oscars, The Two Towers won two, and The Return of the King completed a historic clean sweep with eleven. Together, the films received 30 nominations and won 17 times."
+        "en": "The Fellowship of the Ring won four Oscars, The Two Towers won two, and The Return of the King completed a historic clean sweep with eleven. Together, the films received 30 nominations and won 17 times.",
+        "tr": "Yüzük Kardeşliği dört, İki Kule iki Oscar kazandı; Kralın Dönüşü ise on bir ödülle tarihî bir zafer elde etti. Filmler toplam 30 adaylık aldı ve 17 kez kazandı."
       },
       "facts": [
         {
           "label": {
-            "en": "Fellowship"
+            "en": "Fellowship",
+            "tr": "Yüzük Kardeşliği"
           },
           "value": {
-            "en": "4 wins"
+            "en": "4 wins",
+            "tr": "4 ödül"
           },
           "detail": {
-            "en": "From 13 nominations."
+            "en": "From 13 nominations.",
+            "tr": "13 adaylıktan."
           }
         },
         {
           "label": {
-            "en": "Two Towers"
+            "en": "Two Towers",
+            "tr": "İki Kule"
           },
           "value": {
-            "en": "2 wins"
+            "en": "2 wins",
+            "tr": "2 ödül"
           },
           "detail": {
-            "en": "From six nominations."
+            "en": "From six nominations.",
+            "tr": "Altı adaylıktan."
           }
         },
         {
           "label": {
-            "en": "Return of the King"
+            "en": "Return of the King",
+            "tr": "Kralın Dönüşü"
           },
           "value": {
-            "en": "11 / 11"
+            "en": "11 / 11",
+            "tr": "11 / 11"
           },
           "detail": {
-            "en": "It won every category in which it was nominated."
+            "en": "It won every category in which it was nominated.",
+            "tr": "Aday olduğu her dalda kazandı."
           }
         }
       ],
@@ -341,64 +409,81 @@
       "category": "Music",
       "theme": "coral",
       "eyebrow": {
-        "en": "A record-breaking album"
+        "en": "A record-breaking album",
+        "tr": "Rekor kıran bir albüm"
       },
       "text": {
-        "en": "Who released the album Thriller in 1982?"
+        "en": "Who released the album Thriller in 1982?",
+        "tr": "1982'de Thriller albümünü kim yayımladı?"
       },
       "options": [
         {
-          "en": "Prince"
+          "en": "Prince",
+          "tr": "Prince"
         },
         {
-          "en": "Michael Jackson"
+          "en": "Michael Jackson",
+          "tr": "Michael Jackson"
         },
         {
-          "en": "Stevie Wonder"
+          "en": "Stevie Wonder",
+          "tr": "Stevie Wonder"
         },
         {
-          "en": "David Bowie"
+          "en": "David Bowie",
+          "tr": "David Bowie"
         }
       ],
       "correctIndex": 1,
       "answerTitle": {
-        "en": "Thriller is Michael Jackson’s landmark album."
+        "en": "Thriller is Michael Jackson’s landmark album.",
+        "tr": "Thriller, Michael Jackson'ın dönüm noktası olan albümüdür."
       },
       "summary": {
-        "en": "Produced by Quincy Jones, Thriller blended pop, rock, funk and R&B. Its cinematic music videos helped transform the medium and made the album a defining global pop-culture event."
+        "en": "Produced by Quincy Jones, Thriller blended pop, rock, funk and R&B. Its cinematic music videos helped transform the medium and made the album a defining global pop-culture event.",
+        "tr": "Quincy Jones'un yapımcılığını üstlendiği Thriller; pop, rock, funk ve R&B'yi harmanladı. Sinematik klipleri bu türü dönüştürdü ve albümü küresel bir popüler kültür olayına çevirdi."
       },
       "facts": [
         {
           "label": {
-            "en": "Released"
+            "en": "Released",
+            "tr": "Yayın"
           },
           "value": {
-            "en": "1982"
+            "en": "1982",
+            "tr": "1982"
           },
           "detail": {
-            "en": "On November 30."
+            "en": "On November 30.",
+            "tr": "30 Kasım'da."
           }
         },
         {
           "label": {
-            "en": "Producer"
+            "en": "Producer",
+            "tr": "Yapımcı"
           },
           "value": {
-            "en": "Quincy Jones"
+            "en": "Quincy Jones",
+            "tr": "Quincy Jones"
           },
           "detail": {
-            "en": "His second album with Jackson."
+            "en": "His second album with Jackson.",
+            "tr": "Jackson'la ikinci albümü."
           }
         },
         {
           "label": {
-            "en": "Grammy wins"
+            "en": "Grammy wins",
+            "tr": "Grammy ödülleri"
           },
           "value": {
-            "en": "8"
+            "en": "8",
+            "tr": "8"
           },
           "detail": {
-            "en": "At the 1984 ceremony."
+            "en": "At the 1984 ceremony.",
+            "tr": "1984 töreninde."
           }
         }
       ],
@@ -423,64 +508,81 @@
       "category": "Technology",
       "theme": "blue",
       "eyebrow": {
-        "en": "The language of the web"
+        "en": "The language of the web",
+        "tr": "Web'in dili"
       },
       "text": {
-        "en": "What does HTTP stand for?"
+        "en": "What does HTTP stand for?",
+        "tr": "HTTP neyin kısaltmasıdır?"
       },
       "options": [
         {
-          "en": "HyperText Transfer Protocol"
+          "en": "HyperText Transfer Protocol",
+          "tr": "HyperText Transfer Protocol"
         },
         {
-          "en": "High Transmission Text Process"
+          "en": "High Transmission Text Process",
+          "tr": "High Transmission Text Process"
         },
         {
-          "en": "Hyperlink Transport Technology Program"
+          "en": "Hyperlink Transport Technology Program",
+          "tr": "Hyperlink Transport Technology Program"
         },
         {
-          "en": "Hosted Text Transfer Platform"
+          "en": "Hosted Text Transfer Platform",
+          "tr": "Hosted Text Transfer Platform"
         }
       ],
       "correctIndex": 0,
       "answerTitle": {
-        "en": "HTTP is the HyperText Transfer Protocol."
+        "en": "HTTP is the HyperText Transfer Protocol.",
+        "tr": "HTTP, HyperText Transfer Protocol'dür (Hiper Metin Aktarım Protokolü)."
       },
       "summary": {
-        "en": "It defines how clients and servers exchange resources on the web. HTTPS adds encryption and identity verification through TLS, helping protect information while it travels across a network."
+        "en": "It defines how clients and servers exchange resources on the web. HTTPS adds encryption and identity verification through TLS, helping protect information while it travels across a network.",
+        "tr": "İstemcilerle sunucuların web'de kaynakları nasıl paylaştığını tanımlar. HTTPS, TLS ile şifreleme ve kimlik doğrulama ekleyerek bilgilerin ağda yol alırken korunmasına yardım eder."
       },
       "facts": [
         {
           "label": {
-            "en": "Inventor"
+            "en": "Inventor",
+            "tr": "Mucidi"
           },
           "value": {
-            "en": "Tim Berners-Lee"
+            "en": "Tim Berners-Lee",
+            "tr": "Tim Berners-Lee"
           },
           "detail": {
-            "en": "HTTP began alongside the World Wide Web."
+            "en": "HTTP began alongside the World Wide Web.",
+            "tr": "HTTP, World Wide Web'le birlikte doğdu."
           }
         },
         {
           "label": {
-            "en": "Secure form"
+            "en": "Secure form",
+            "tr": "Güvenli biçimi"
           },
           "value": {
-            "en": "HTTPS"
+            "en": "HTTPS",
+            "tr": "HTTPS"
           },
           "detail": {
-            "en": "HTTP protected by TLS encryption."
+            "en": "HTTP protected by TLS encryption.",
+            "tr": "TLS şifrelemesiyle korunan HTTP."
           }
         },
         {
           "label": {
-            "en": "Common success"
+            "en": "Common success",
+            "tr": "Yaygın başarı kodu"
           },
           "value": {
-            "en": "200"
+            "en": "200",
+            "tr": "200"
           },
           "detail": {
-            "en": "The familiar “OK” response status."
+            "en": "The familiar “OK” response status.",
+            "tr": "Tanıdık \"OK\" yanıt durumu."
           }
         }
       ],
@@ -505,64 +607,81 @@
       "category": "World",
       "theme": "emerald",
       "eyebrow": {
-        "en": "Not all deserts are hot"
+        "en": "Not all deserts are hot",
+        "tr": "Her çöl sıcak değildir"
       },
       "text": {
-        "en": "What is the largest desert on Earth?"
+        "en": "What is the largest desert on Earth?",
+        "tr": "Dünyanın en büyük çölü hangisidir?"
       },
       "options": [
         {
-          "en": "Sahara"
+          "en": "Sahara",
+          "tr": "Sahra"
         },
         {
-          "en": "Arabian Desert"
+          "en": "Arabian Desert",
+          "tr": "Arap Çölü"
         },
         {
-          "en": "Gobi"
+          "en": "Gobi",
+          "tr": "Gobi"
         },
         {
-          "en": "Antarctica"
+          "en": "Antarctica",
+          "tr": "Antarktika"
         }
       ],
       "correctIndex": 3,
       "answerTitle": {
-        "en": "Antarctica is Earth’s largest desert."
+        "en": "Antarctica is Earth’s largest desert.",
+        "tr": "Dünyanın en büyük çölü Antarktika'dır."
       },
       "summary": {
-        "en": "A desert is defined by its extremely low precipitation, not by temperature. Antarctica receives very little rain or snow and covers a larger area than any hot desert."
+        "en": "A desert is defined by its extremely low precipitation, not by temperature. Antarctica receives very little rain or snow and covers a larger area than any hot desert.",
+        "tr": "Çöl, sıcaklığa göre değil son derece az yağış almasına göre tanımlanır. Antarktika çok az yağmur ya da kar alır ve tüm sıcak çöllerden daha geniş bir alanı kaplar."
       },
       "facts": [
         {
           "label": {
-            "en": "Area"
+            "en": "Area",
+            "tr": "Yüzölçümü"
           },
           "value": {
-            "en": "14m km²"
+            "en": "14m km²",
+            "tr": "14 milyon km²"
           },
           "detail": {
-            "en": "Almost twice the size of Australia."
+            "en": "Almost twice the size of Australia.",
+            "tr": "Avustralya'nın neredeyse iki katı."
           }
         },
         {
           "label": {
-            "en": "Ice coverage"
+            "en": "Ice coverage",
+            "tr": "Buz örtüsü"
           },
           "value": {
-            "en": "~98%"
+            "en": "~98%",
+            "tr": "~%98"
           },
           "detail": {
-            "en": "Most of the continent is covered by ice."
+            "en": "Most of the continent is covered by ice.",
+            "tr": "Kıtanın büyük kısmı buzla kaplı."
           }
         },
         {
           "label": {
-            "en": "Largest hot desert"
+            "en": "Largest hot desert",
+            "tr": "En büyük sıcak çöl"
           },
           "value": {
-            "en": "Sahara"
+            "en": "Sahara",
+            "tr": "Sahra"
           },
           "detail": {
-            "en": "The distinction belongs to northern Africa."
+            "en": "The distinction belongs to northern Africa.",
+            "tr": "Bu unvan Kuzey Afrika'ya ait."
           }
         }
       ],
@@ -585,53 +704,67 @@
       "status": "pending",
       "difficulty": "standard",
       "eyebrow": {
-        "en": "From the pharaohs' tombs"
+        "en": "From the pharaohs' tombs",
+        "tr": "Firavunların mezarlarından"
       },
       "text": {
-        "en": "Which food can stay edible for thousands of years when sealed?"
+        "en": "Which food can stay edible for thousands of years when sealed?",
+        "tr": "Hangi yiyecek kapalı kaldığında binlerce yıl yenebilir kalabilir?"
       },
       "options": [
         {
-          "en": "Bread"
+          "en": "Bread",
+          "tr": "Ekmek"
         },
         {
-          "en": "Honey"
+          "en": "Honey",
+          "tr": "Bal"
         },
         {
-          "en": "Cheese"
+          "en": "Cheese",
+          "tr": "Peynir"
         },
         {
-          "en": "Butter"
+          "en": "Butter",
+          "tr": "Tereyağı"
         }
       ],
       "correctIndex": 1,
       "answerTitle": {
-        "en": "Honey."
+        "en": "Honey.",
+        "tr": "Bal."
       },
       "summary": {
-        "en": "Honey is very low in water and slightly acidic, so bacteria can't grow in it. Archaeologists have found pots of honey thousands of years old in Egyptian tombs, still preserved."
+        "en": "Honey is very low in water and slightly acidic, so bacteria can't grow in it. Archaeologists have found pots of honey thousands of years old in Egyptian tombs, still preserved.",
+        "tr": "Balın su oranı çok düşüktür ve hafif asidiktir; bu yüzden bakteriler içinde üreyemez. Arkeologlar Mısır mezarlarında binlerce yıllık, hâlâ bozulmamış bal kapları buldu."
       },
       "facts": [
         {
           "label": {
-            "en": "Water"
+            "en": "Water",
+            "tr": "Su"
           },
           "value": {
-            "en": "≈ 17%"
+            "en": "≈ 17%",
+            "tr": "≈ %17"
           },
           "detail": {
-            "en": "Too little for microbes."
+            "en": "Too little for microbes.",
+            "tr": "Mikroplar için çok az."
           }
         },
         {
           "label": {
-            "en": "Oldest finds"
+            "en": "Oldest finds",
+            "tr": "En eski buluntular"
           },
           "value": {
-            "en": "≈ 3,000 years"
+            "en": "≈ 3,000 years",
+            "tr": "≈ 3.000 yıl"
           },
           "detail": {
-            "en": "In Egyptian tombs."
+            "en": "In Egyptian tombs.",
+            "tr": "Mısır mezarlarında."
           }
         }
       ],
@@ -649,53 +782,67 @@
       "status": "pending",
       "difficulty": "standard",
       "eyebrow": {
-        "en": "A taller tower in July"
+        "en": "A taller tower in July",
+        "tr": "Temmuzda daha uzun bir kule"
       },
       "text": {
-        "en": "Why is the Eiffel Tower slightly taller in summer?"
+        "en": "Why is the Eiffel Tower slightly taller in summer?",
+        "tr": "Eyfel Kulesi yazın neden biraz daha uzundur?"
       },
       "options": [
         {
-          "en": "It is repainted"
+          "en": "It is repainted",
+          "tr": "Yeniden boyanır"
         },
         {
-          "en": "Its foundations rise"
+          "en": "Its foundations rise",
+          "tr": "Temelleri yükselir"
         },
         {
-          "en": "Its antenna is extended"
+          "en": "Its antenna is extended",
+          "tr": "Anteni uzatılır"
         },
         {
-          "en": "Its iron expands in the heat"
+          "en": "Its iron expands in the heat",
+          "tr": "Demiri sıcakta genleşir"
         }
       ],
       "correctIndex": 3,
       "answerTitle": {
-        "en": "The iron expands in the heat."
+        "en": "The iron expands in the heat.",
+        "tr": "Demiri sıcakta genleşir."
       },
       "summary": {
-        "en": "Metal expands as it warms. On hot days the tower's 7,300 tonnes of iron grow enough to add several centimetres to its height, and the top leans slightly away from the sun."
+        "en": "Metal expands as it warms. On hot days the tower's 7,300 tonnes of iron grow enough to add several centimetres to its height, and the top leans slightly away from the sun.",
+        "tr": "Metal ısındıkça genleşir. Sıcak günlerde kulenin 7.300 tonluk demiri boyuna birkaç santimetre ekleyecek kadar uzar ve tepesi güneşten hafifçe uzağa eğilir."
       },
       "facts": [
         {
           "label": {
-            "en": "Built"
+            "en": "Built",
+            "tr": "Yapım"
           },
           "value": {
-            "en": "1889"
+            "en": "1889",
+            "tr": "1889"
           },
           "detail": {
-            "en": "For the World's Fair in Paris."
+            "en": "For the World's Fair in Paris.",
+            "tr": "Paris'teki Dünya Fuarı için."
           }
         },
         {
           "label": {
-            "en": "Iron"
+            "en": "Iron",
+            "tr": "Demir"
           },
           "value": {
-            "en": "≈ 7,300 t"
+            "en": "≈ 7,300 t",
+            "tr": "≈ 7.300 t"
           },
           "detail": {
-            "en": "In the structure."
+            "en": "In the structure.",
+            "tr": "Yapının içinde."
           }
         }
       ],
@@ -713,53 +860,67 @@
       "status": "pending",
       "difficulty": "standard",
       "eyebrow": {
-        "en": "A famous myth"
+        "en": "A famous myth",
+        "tr": "Ünlü bir efsane"
       },
       "text": {
-        "en": "Can you see the Great Wall of China from the Moon with the naked eye?"
+        "en": "Can you see the Great Wall of China from the Moon with the naked eye?",
+        "tr": "Çin Seddi Ay'dan çıplak gözle görülebilir mi?"
       },
       "options": [
         {
-          "en": "No"
+          "en": "No",
+          "tr": "Hayır"
         },
         {
-          "en": "Yes, clearly"
+          "en": "Yes, clearly",
+          "tr": "Evet, açıkça"
         },
         {
-          "en": "Only at night"
+          "en": "Only at night",
+          "tr": "Yalnızca geceleri"
         },
         {
-          "en": "Only through clouds"
+          "en": "Only through clouds",
+          "tr": "Yalnızca bulutların arasından"
         }
       ],
       "correctIndex": 0,
       "answerTitle": {
-        "en": "No, you can't."
+        "en": "No, you can't.",
+        "tr": "Hayır, görülemez."
       },
       "summary": {
-        "en": "The wall is long but only a few metres wide, and the Moon is about 384,000 km away. Astronauts say it's hard to spot even from low Earth orbit."
+        "en": "The wall is long but only a few metres wide, and the Moon is about 384,000 km away. Astronauts say it's hard to spot even from low Earth orbit.",
+        "tr": "Sed uzundur ama yalnızca birkaç metre genişliğindedir; Ay ise yaklaşık 384.000 km uzaktadır. Astronotlar onu alçak Dünya yörüngesinden bile seçmenin zor olduğunu söylüyor."
       },
       "facts": [
         {
           "label": {
-            "en": "Moon"
+            "en": "Moon",
+            "tr": "Ay"
           },
           "value": {
-            "en": "≈ 384,000 km"
+            "en": "≈ 384,000 km",
+            "tr": "≈ 384.000 km"
           },
           "detail": {
-            "en": "Away from Earth."
+            "en": "Away from Earth.",
+            "tr": "Dünya'dan uzaklığı."
           }
         },
         {
           "label": {
-            "en": "Width"
+            "en": "Width",
+            "tr": "Genişlik"
           },
           "value": {
-            "en": "A few metres"
+            "en": "A few metres",
+            "tr": "Birkaç metre"
           },
           "detail": {
-            "en": "Too narrow to see."
+            "en": "Too narrow to see.",
+            "tr": "Görülemeyecek kadar dar."
           }
         }
       ],
@@ -777,53 +938,67 @@
       "status": "pending",
       "difficulty": "standard",
       "eyebrow": {
-        "en": "A slow spin"
+        "en": "A slow spin",
+        "tr": "Yavaş bir dönüş"
       },
       "text": {
-        "en": "On Venus, which lasts longer?"
+        "en": "On Venus, which lasts longer?",
+        "tr": "Venüs'te hangisi daha uzun sürer?"
       },
       "options": [
         {
-          "en": "A year"
+          "en": "A year",
+          "tr": "Bir yıl"
         },
         {
-          "en": "A day"
+          "en": "A day",
+          "tr": "Bir gün"
         },
         {
-          "en": "They are exactly equal"
+          "en": "They are exactly equal",
+          "tr": "Tamamen eşitler"
         },
         {
-          "en": "Venus has no days"
+          "en": "Venus has no days",
+          "tr": "Venüs'te gün yoktur"
         }
       ],
       "correctIndex": 1,
       "answerTitle": {
-        "en": "A day."
+        "en": "A day.",
+        "tr": "Bir gün."
       },
       "summary": {
-        "en": "Venus takes 243 Earth days to spin once, but only 225 Earth days to orbit the Sun. It also spins backwards compared with most planets."
+        "en": "Venus takes 243 Earth days to spin once, but only 225 Earth days to orbit the Sun. It also spins backwards compared with most planets.",
+        "tr": "Venüs kendi çevresinde bir kez dönmek için 243 Dünya günü harcar, ama Güneş'in çevresini yalnızca 225 Dünya gününde dolaşır. Üstelik çoğu gezegene göre ters yönde döner."
       },
       "facts": [
         {
           "label": {
-            "en": "One spin"
+            "en": "One spin",
+            "tr": "Bir dönüş"
           },
           "value": {
-            "en": "243 days"
+            "en": "243 days",
+            "tr": "243 gün"
           },
           "detail": {
-            "en": "In Earth days."
+            "en": "In Earth days.",
+            "tr": "Dünya günüyle."
           }
         },
         {
           "label": {
-            "en": "One orbit"
+            "en": "One orbit",
+            "tr": "Bir yörünge turu"
           },
           "value": {
-            "en": "225 days"
+            "en": "225 days",
+            "tr": "225 gün"
           },
           "detail": {
-            "en": "In Earth days."
+            "en": "In Earth days.",
+            "tr": "Dünya günüyle."
           }
         }
       ],
@@ -841,53 +1016,67 @@
       "status": "pending",
       "difficulty": "expert",
       "eyebrow": {
-        "en": "Missing from the Louvre"
+        "en": "Missing from the Louvre",
+        "tr": "Louvre'dan kayıp"
       },
       "text": {
-        "en": "In 1911 the Mona Lisa was stolen from the Louvre. Who took it?"
+        "en": "In 1911 the Mona Lisa was stolen from the Louvre. Who took it?",
+        "tr": "1911'de Mona Lisa Louvre'dan çalındı. Onu kim aldı?"
       },
       "options": [
         {
-          "en": "Vincenzo Peruggia"
+          "en": "Vincenzo Peruggia",
+          "tr": "Vincenzo Peruggia"
         },
         {
-          "en": "Pablo Picasso"
+          "en": "Pablo Picasso",
+          "tr": "Pablo Picasso"
         },
         {
-          "en": "Guillaume Apollinaire"
+          "en": "Guillaume Apollinaire",
+          "tr": "Guillaume Apollinaire"
         },
         {
-          "en": "Arsène Lupin"
+          "en": "Arsène Lupin",
+          "tr": "Arsène Lupin"
         }
       ],
       "correctIndex": 0,
       "answerTitle": {
-        "en": "Vincenzo Peruggia, a Louvre worker."
+        "en": "Vincenzo Peruggia, a Louvre worker.",
+        "tr": "Louvre çalışanı Vincenzo Peruggia."
       },
       "summary": {
-        "en": "Peruggia hid in the museum and walked out with the painting under his smock. Poet Guillaume Apollinaire was arrested and Picasso questioned. The painting turned up in Florence in 1913, and the theft made it world-famous."
+        "en": "Peruggia hid in the museum and walked out with the painting under his smock. Poet Guillaume Apollinaire was arrested and Picasso questioned. The painting turned up in Florence in 1913, and the theft made it world-famous.",
+        "tr": "Peruggia müzede saklandı ve tabloyu önlüğünün altına gizleyip çıktı. Şair Guillaume Apollinaire tutuklandı, Picasso sorgulandı. Tablo 1913'te Floransa'da ortaya çıktı ve bu hırsızlık onu dünyaca ünlü yaptı."
       },
       "facts": [
         {
           "label": {
-            "en": "Stolen"
+            "en": "Stolen",
+            "tr": "Çalınma"
           },
           "value": {
-            "en": "August 1911"
+            "en": "August 1911",
+            "tr": "Ağustos 1911"
           },
           "detail": {
-            "en": "From the Louvre, Paris."
+            "en": "From the Louvre, Paris.",
+            "tr": "Paris'teki Louvre'dan."
           }
         },
         {
           "label": {
-            "en": "Found"
+            "en": "Found",
+            "tr": "Bulunma"
           },
           "value": {
-            "en": "December 1913"
+            "en": "December 1913",
+            "tr": "Aralık 1913"
           },
           "detail": {
-            "en": "In Florence."
+            "en": "In Florence.",
+            "tr": "Floransa'da."
           }
         }
       ],
@@ -905,53 +1094,67 @@
       "status": "pending",
       "difficulty": "standard",
       "eyebrow": {
-        "en": "Botany surprise"
+        "en": "Botany surprise",
+        "tr": "Botanik sürprizi"
       },
       "text": {
-        "en": "Botanically speaking, which of these is a berry?"
+        "en": "Botanically speaking, which of these is a berry?",
+        "tr": "Botanik açıdan bunlardan hangisi bir üzümsü meyvedir (bacca)?"
       },
       "options": [
         {
-          "en": "Strawberry"
+          "en": "Strawberry",
+          "tr": "Çilek"
         },
         {
-          "en": "Raspberry"
+          "en": "Raspberry",
+          "tr": "Ahududu"
         },
         {
-          "en": "Banana"
+          "en": "Banana",
+          "tr": "Muz"
         },
         {
-          "en": "Cherry"
+          "en": "Cherry",
+          "tr": "Kiraz"
         }
       ],
       "correctIndex": 2,
       "answerTitle": {
-        "en": "The banana."
+        "en": "The banana.",
+        "tr": "Muz."
       },
       "summary": {
-        "en": "To a botanist, a berry is a fleshy fruit from a single flower's ovary, usually with several seeds. Bananas qualify. Strawberries and raspberries don't, and cherries are drupes."
+        "en": "To a botanist, a berry is a fleshy fruit from a single flower's ovary, usually with several seeds. Bananas qualify. Strawberries and raspberries don't, and cherries are drupes.",
+        "tr": "Bir botanikçi için üzümsü meyve, tek bir çiçeğin yumurtalığından gelişen, genellikle birkaç tohumlu etli bir meyvedir. Muz bu tanıma uyar. Çilek ve ahududu uymaz, kiraz ise sert çekirdekli bir meyvedir."
       },
       "facts": [
         {
           "label": {
-            "en": "Also berries"
+            "en": "Also berries",
+            "tr": "Bunlar da üzümsü"
           },
           "value": {
-            "en": "Grapes, tomatoes"
+            "en": "Grapes, tomatoes",
+            "tr": "Üzüm, domates"
           },
           "detail": {
-            "en": "And even avocados."
+            "en": "And even avocados.",
+            "tr": "Hatta avokado."
           }
         },
         {
           "label": {
-            "en": "Not berries"
+            "en": "Not berries",
+            "tr": "Üzümsü değil"
           },
           "value": {
-            "en": "Strawberries"
+            "en": "Strawberries",
+            "tr": "Çilek"
           },
           "detail": {
-            "en": "Their seeds are on the outside."
+            "en": "Their seeds are on the outside.",
+            "tr": "Tohumları dışındadır."
           }
         }
       ],
@@ -969,53 +1172,67 @@
       "status": "pending",
       "difficulty": "expert",
       "eyebrow": {
-        "en": "Time is strange"
+        "en": "Time is strange",
+        "tr": "Zaman tuhaftır"
       },
       "text": {
-        "en": "Cleopatra lived closer in time to which of these?"
+        "en": "Cleopatra lived closer in time to which of these?",
+        "tr": "Kleopatra zaman olarak bunlardan hangisine daha yakın yaşadı?"
       },
       "options": [
         {
-          "en": "The building of the Great Pyramid"
+          "en": "The building of the Great Pyramid",
+          "tr": "Büyük Piramit'in yapımı"
         },
         {
-          "en": "The invention of writing"
+          "en": "The invention of writing",
+          "tr": "Yazının icadı"
         },
         {
-          "en": "The end of the last Ice Age"
+          "en": "The end of the last Ice Age",
+          "tr": "Son Buzul Çağı'nın sonu"
         },
         {
-          "en": "The Moon landing"
+          "en": "The Moon landing",
+          "tr": "Ay'a iniş"
         }
       ],
       "correctIndex": 3,
       "answerTitle": {
-        "en": "The Moon landing."
+        "en": "The Moon landing.",
+        "tr": "Ay'a iniş."
       },
       "summary": {
-        "en": "Cleopatra died in 30 BC. The Great Pyramid was built around 2560 BC, about 2,500 years before her. The Moon landing in 1969 came about 2,000 years after."
+        "en": "Cleopatra died in 30 BC. The Great Pyramid was built around 2560 BC, about 2,500 years before her. The Moon landing in 1969 came about 2,000 years after.",
+        "tr": "Kleopatra MÖ 30'da öldü. Büyük Piramit MÖ 2560 civarında, yani ondan yaklaşık 2.500 yıl önce yapıldı. 1969'daki Ay'a iniş ise ondan yaklaşık 2.000 yıl sonra gerçekleşti."
       },
       "facts": [
         {
           "label": {
-            "en": "To the pyramid"
+            "en": "To the pyramid",
+            "tr": "Piramide"
           },
           "value": {
-            "en": "≈ 2,530 years"
+            "en": "≈ 2,530 years",
+            "tr": "≈ 2.530 yıl"
           },
           "detail": {
-            "en": "Before Cleopatra."
+            "en": "Before Cleopatra.",
+            "tr": "Kleopatra'dan önce."
           }
         },
         {
           "label": {
-            "en": "To the Moon"
+            "en": "To the Moon",
+            "tr": "Ay'a"
           },
           "value": {
-            "en": "≈ 2,000 years"
+            "en": "≈ 2,000 years",
+            "tr": "≈ 2.000 yıl"
           },
           "detail": {
-            "en": "After Cleopatra."
+            "en": "After Cleopatra.",
+            "tr": "Kleopatra'dan sonra."
           }
         }
       ],
@@ -1033,53 +1250,67 @@
       "status": "pending",
       "difficulty": "standard",
       "eyebrow": {
-        "en": "Top of the world"
+        "en": "Top of the world",
+        "tr": "Dünyanın zirvesi"
       },
       "text": {
-        "en": "How tall is Mount Everest, according to the 2020 survey?"
+        "en": "How tall is Mount Everest, according to the 2020 survey?",
+        "tr": "2020 ölçümüne göre Everest Dağı'nın yüksekliği nedir?"
       },
       "options": [
         {
-          "en": "7,821 m"
+          "en": "7,821 m",
+          "tr": "7.821 m"
         },
         {
-          "en": "8,611 m"
+          "en": "8,611 m",
+          "tr": "8.611 m"
         },
         {
-          "en": "8,849 m"
+          "en": "8,849 m",
+          "tr": "8.849 m"
         },
         {
-          "en": "9,120 m"
+          "en": "9,120 m",
+          "tr": "9.120 m"
         }
       ],
       "correctIndex": 2,
       "answerTitle": {
-        "en": "8,849 metres."
+        "en": "8,849 metres.",
+        "tr": "8.849 metre."
       },
       "summary": {
-        "en": "China and Nepal jointly announced a height of 8,848.86 m in 2020. The second-highest mountain, K2, is 8,611 m."
+        "en": "China and Nepal jointly announced a height of 8,848.86 m in 2020. The second-highest mountain, K2, is 8,611 m.",
+        "tr": "Çin ve Nepal 2020'de ortaklaşa 8.848,86 m'lik bir yükseklik açıkladı. İkinci en yüksek dağ K2 ise 8.611 m'dir."
       },
       "facts": [
         {
           "label": {
-            "en": "Height"
+            "en": "Height",
+            "tr": "Yükseklik"
           },
           "value": {
-            "en": "8,848.86 m"
+            "en": "8,848.86 m",
+            "tr": "8.848,86 m"
           },
           "detail": {
-            "en": "Announced in 2020."
+            "en": "Announced in 2020.",
+            "tr": "2020'de açıklandı."
           }
         },
         {
           "label": {
-            "en": "First summit"
+            "en": "First summit",
+            "tr": "İlk zirve"
           },
           "value": {
-            "en": "1953"
+            "en": "1953",
+            "tr": "1953"
           },
           "detail": {
-            "en": "Tenzing Norgay and Edmund Hillary."
+            "en": "Tenzing Norgay and Edmund Hillary.",
+            "tr": "Tenzing Norgay ve Edmund Hillary."
           }
         }
       ],
@@ -1097,53 +1328,67 @@
       "status": "pending",
       "difficulty": "expert",
       "eyebrow": {
-        "en": "Over before lunch"
+        "en": "Over before lunch",
+        "tr": "Öğle yemeğinden önce bitti"
       },
       "text": {
-        "en": "The shortest war in recorded history lasted about how long?"
+        "en": "The shortest war in recorded history lasted about how long?",
+        "tr": "Kayıtlı tarihin en kısa savaşı yaklaşık ne kadar sürdü?"
       },
       "options": [
         {
-          "en": "Six days"
+          "en": "Six days",
+          "tr": "Altı gün"
         },
         {
-          "en": "Under an hour"
+          "en": "Under an hour",
+          "tr": "Bir saatten az"
         },
         {
-          "en": "Three weeks"
+          "en": "Three weeks",
+          "tr": "Üç hafta"
         },
         {
-          "en": "One day"
+          "en": "One day",
+          "tr": "Bir gün"
         }
       ],
       "correctIndex": 1,
       "answerTitle": {
-        "en": "Under an hour."
+        "en": "Under an hour.",
+        "tr": "Bir saatten az."
       },
       "summary": {
-        "en": "The Anglo-Zanzibar War on 27 August 1896 lasted between 38 and 45 minutes before the Sultan's forces surrendered to the British."
+        "en": "The Anglo-Zanzibar War on 27 August 1896 lasted between 38 and 45 minutes before the Sultan's forces surrendered to the British.",
+        "tr": "27 Ağustos 1896'daki İngiliz-Zanzibar Savaşı, Sultan'ın kuvvetleri İngilizlere teslim olana kadar 38 ile 45 dakika arasında sürdü."
       },
       "facts": [
         {
           "label": {
-            "en": "Date"
+            "en": "Date",
+            "tr": "Tarih"
           },
           "value": {
-            "en": "27 August 1896"
+            "en": "27 August 1896",
+            "tr": "27 Ağustos 1896"
           },
           "detail": {
-            "en": "Zanzibar."
+            "en": "Zanzibar.",
+            "tr": "Zanzibar."
           }
         },
         {
           "label": {
-            "en": "Length"
+            "en": "Length",
+            "tr": "Süre"
           },
           "value": {
-            "en": "38–45 min"
+            "en": "38–45 min",
+            "tr": "38–45 dk"
           },
           "detail": {
-            "en": "Depending on the source."
+            "en": "Depending on the source.",
+            "tr": "Kaynağa göre değişir."
           }
         }
       ],
@@ -1161,53 +1406,67 @@
       "status": "pending",
       "difficulty": "expert",
       "eyebrow": {
-        "en": "Crime scene confusion"
+        "en": "Crime scene confusion",
+        "tr": "Olay yerinde kafa karışıklığı"
       },
       "text": {
-        "en": "Which animal has fingerprints so similar to ours they're hard to tell apart?"
+        "en": "Which animal has fingerprints so similar to ours they're hard to tell apart?",
+        "tr": "Hangi hayvanın parmak izleri bizimkine o kadar benzer ki ayırt etmek zordur?"
       },
       "options": [
         {
-          "en": "Koalas"
+          "en": "Koalas",
+          "tr": "Koalalar"
         },
         {
-          "en": "Dogs"
+          "en": "Dogs",
+          "tr": "Köpekler"
         },
         {
-          "en": "Dolphins"
+          "en": "Dolphins",
+          "tr": "Yunuslar"
         },
         {
-          "en": "Parrots"
+          "en": "Parrots",
+          "tr": "Papağanlar"
         }
       ],
       "correctIndex": 0,
       "answerTitle": {
-        "en": "Koalas."
+        "en": "Koalas.",
+        "tr": "Koalalar."
       },
       "summary": {
-        "en": "Koala fingerprints have loops and whorls very like human ones, even under a microscope. They probably help koalas grip branches and handle eucalyptus leaves."
+        "en": "Koala fingerprints have loops and whorls very like human ones, even under a microscope. They probably help koalas grip branches and handle eucalyptus leaves.",
+        "tr": "Koala parmak izlerinde, mikroskop altında bile insanınkine çok benzeyen ilmekler ve girdaplar vardır. Muhtemelen dallara tutunmalarına ve okaliptüs yapraklarını tutmalarına yardım ederler."
       },
       "facts": [
         {
           "label": {
-            "en": "Home"
+            "en": "Home",
+            "tr": "Yurdu"
           },
           "value": {
-            "en": "Australia"
+            "en": "Australia",
+            "tr": "Avustralya"
           },
           "detail": {
-            "en": "Eucalyptus forests."
+            "en": "Eucalyptus forests.",
+            "tr": "Okaliptüs ormanları."
           }
         },
         {
           "label": {
-            "en": "Diet"
+            "en": "Diet",
+            "tr": "Beslenme"
           },
           "value": {
-            "en": "Eucalyptus"
+            "en": "Eucalyptus",
+            "tr": "Okaliptüs"
           },
           "detail": {
-            "en": "Almost nothing else."
+            "en": "Almost nothing else.",
+            "tr": "Neredeyse başka hiçbir şey."
           }
         }
       ],
@@ -1225,53 +1484,67 @@
       "status": "pending",
       "difficulty": "standard",
       "eyebrow": {
-        "en": "Queen of Crime"
+        "en": "Queen of Crime",
+        "tr": "Polisiyenin Kraliçesi"
       },
       "text": {
-        "en": "Which author created the detective Hercule Poirot?"
+        "en": "Which author created the detective Hercule Poirot?",
+        "tr": "Dedektif Hercule Poirot'yu hangi yazar yarattı?"
       },
       "options": [
         {
-          "en": "Arthur Conan Doyle"
+          "en": "Arthur Conan Doyle",
+          "tr": "Arthur Conan Doyle"
         },
         {
-          "en": "Dorothy L. Sayers"
+          "en": "Dorothy L. Sayers",
+          "tr": "Dorothy L. Sayers"
         },
         {
-          "en": "Raymond Chandler"
+          "en": "Raymond Chandler",
+          "tr": "Raymond Chandler"
         },
         {
-          "en": "Agatha Christie"
+          "en": "Agatha Christie",
+          "tr": "Agatha Christie"
         }
       ],
       "correctIndex": 3,
       "answerTitle": {
-        "en": "Agatha Christie."
+        "en": "Agatha Christie.",
+        "tr": "Agatha Christie."
       },
       "summary": {
-        "en": "Christie wrote 66 detective novels and is the best-selling novelist of all time, according to Guinness World Records, with about two billion copies sold."
+        "en": "Christie wrote 66 detective novels and is the best-selling novelist of all time, according to Guinness World Records, with about two billion copies sold.",
+        "tr": "Christie 66 polisiye roman yazdı ve Guinness Dünya Rekorları'na göre yaklaşık iki milyar satışla tüm zamanların en çok satan romancısıdır."
       },
       "facts": [
         {
           "label": {
-            "en": "Novels"
+            "en": "Novels",
+            "tr": "Romanlar"
           },
           "value": {
-            "en": "66"
+            "en": "66",
+            "tr": "66"
           },
           "detail": {
-            "en": "Detective novels."
+            "en": "Detective novels.",
+            "tr": "Polisiye romanlar."
           }
         },
         {
           "label": {
-            "en": "Copies"
+            "en": "Copies",
+            "tr": "Satış"
           },
           "value": {
-            "en": "≈ 2 billion"
+            "en": "≈ 2 billion",
+            "tr": "≈ 2 milyar"
           },
           "detail": {
-            "en": "Best-selling novelist ever."
+            "en": "Best-selling novelist ever.",
+            "tr": "Tüm zamanların en çok satan romancısı."
           }
         }
       ],
@@ -1289,53 +1562,67 @@
       "status": "pending",
       "difficulty": "expert",
       "eyebrow": {
-        "en": "The very first Oscar"
+        "en": "The very first Oscar",
+        "tr": "İlk Oscar"
       },
       "text": {
-        "en": "Which film won the first Academy Award for Best Picture?"
+        "en": "Which film won the first Academy Award for Best Picture?",
+        "tr": "İlk En İyi Film Oscar'ını hangi film kazandı?"
       },
       "options": [
         {
-          "en": "Sunrise"
+          "en": "Sunrise",
+          "tr": "Sunrise"
         },
         {
-          "en": "The Jazz Singer"
+          "en": "The Jazz Singer",
+          "tr": "The Jazz Singer"
         },
         {
-          "en": "Wings"
+          "en": "Wings",
+          "tr": "Wings"
         },
         {
-          "en": "Metropolis"
+          "en": "Metropolis",
+          "tr": "Metropolis"
         }
       ],
       "correctIndex": 2,
       "answerTitle": {
-        "en": "Wings."
+        "en": "Wings.",
+        "tr": "Wings (Kanatlar)."
       },
       "summary": {
-        "en": "The silent First World War film won at the first Academy Awards in 1929. It was the only silent film to win Best Picture until The Artist in 2012."
+        "en": "The silent First World War film won at the first Academy Awards in 1929. It was the only silent film to win Best Picture until The Artist in 2012.",
+        "tr": "Birinci Dünya Savaşı'nı anlatan bu sessiz film, 1929'daki ilk Akademi Ödülleri'nde kazandı. 2012'de The Artist'e kadar En İyi Film ödülünü kazanan tek sessiz filmdi."
       },
       "facts": [
         {
           "label": {
-            "en": "Ceremony"
+            "en": "Ceremony",
+            "tr": "Tören"
           },
           "value": {
-            "en": "1929"
+            "en": "1929",
+            "tr": "1929"
           },
           "detail": {
-            "en": "For films of 1927–28."
+            "en": "For films of 1927–28.",
+            "tr": "1927-28 filmleri için."
           }
         },
         {
           "label": {
-            "en": "Silent"
+            "en": "Silent",
+            "tr": "Sessiz mi?"
           },
           "value": {
-            "en": "Yes"
+            "en": "Yes",
+            "tr": "Evet"
           },
           "detail": {
-            "en": "Like The Artist, 83 years later."
+            "en": "Like The Artist, 83 years later.",
+            "tr": "83 yıl sonraki The Artist gibi."
           }
         }
       ],
@@ -1353,53 +1640,67 @@
       "status": "pending",
       "difficulty": "expert",
       "eyebrow": {
-        "en": "The first music"
+        "en": "The first music",
+        "tr": "İlk müzik"
       },
       "text": {
-        "en": "What are the oldest known musical instruments?"
+        "en": "What are the oldest known musical instruments?",
+        "tr": "Bilinen en eski müzik aletleri hangileridir?"
       },
       "options": [
         {
-          "en": "Flutes"
+          "en": "Flutes",
+          "tr": "Flütler"
         },
         {
-          "en": "Drums"
+          "en": "Drums",
+          "tr": "Davullar"
         },
         {
-          "en": "Lyres"
+          "en": "Lyres",
+          "tr": "Lirler"
         },
         {
-          "en": "Harps"
+          "en": "Harps",
+          "tr": "Arplar"
         }
       ],
       "correctIndex": 0,
       "answerTitle": {
-        "en": "Flutes."
+        "en": "Flutes.",
+        "tr": "Flütler."
       },
       "summary": {
-        "en": "Flutes made from bird bone and mammoth ivory, found in caves in southern Germany, are about 40,000 years old."
+        "en": "Flutes made from bird bone and mammoth ivory, found in caves in southern Germany, are about 40,000 years old.",
+        "tr": "Güney Almanya'daki mağaralarda bulunan, kuş kemiği ve mamut fildişinden yapılmış flütler yaklaşık 40.000 yıllıktır."
       },
       "facts": [
         {
           "label": {
-            "en": "Age"
+            "en": "Age",
+            "tr": "Yaş"
           },
           "value": {
-            "en": "≈ 40,000 years"
+            "en": "≈ 40,000 years",
+            "tr": "≈ 40.000 yıl"
           },
           "detail": {
-            "en": "Upper Palaeolithic."
+            "en": "Upper Palaeolithic.",
+            "tr": "Üst Paleolitik."
           }
         },
         {
           "label": {
-            "en": "Material"
+            "en": "Material",
+            "tr": "Malzeme"
           },
           "value": {
-            "en": "Bone and ivory"
+            "en": "Bone and ivory",
+            "tr": "Kemik ve fildişi"
           },
           "detail": {
-            "en": "Bird bone and mammoth tusk."
+            "en": "Bird bone and mammoth tusk.",
+            "tr": "Kuş kemiği ve mamut dişi."
           }
         }
       ],
@@ -1417,53 +1718,67 @@
       "status": "pending",
       "difficulty": "standard",
       "eyebrow": {
-        "en": "Scan me"
+        "en": "Scan me",
+        "tr": "Tara beni"
       },
       "text": {
-        "en": "QR codes were first invented to do what?"
+        "en": "QR codes were first invented to do what?",
+        "tr": "QR kodlar ilk olarak ne yapmak için icat edildi?"
       },
       "options": [
         {
-          "en": "Pay in shops"
+          "en": "Pay in shops",
+          "tr": "Mağazada ödeme yapmak"
         },
         {
-          "en": "Track car parts in factories"
+          "en": "Track car parts in factories",
+          "tr": "Fabrikalarda otomobil parçalarını izlemek"
         },
         {
-          "en": "Sell museum tickets"
+          "en": "Sell museum tickets",
+          "tr": "Müze bileti satmak"
         },
         {
-          "en": "Mark military maps"
+          "en": "Mark military maps",
+          "tr": "Askerî haritaları işaretlemek"
         }
       ],
       "correctIndex": 1,
       "answerTitle": {
-        "en": "Track car parts."
+        "en": "Track car parts.",
+        "tr": "Otomobil parçalarını izlemek."
       },
       "summary": {
-        "en": "Masahiro Hara at Denso Wave, part of the Toyota group, invented the QR code in 1994 to track parts during car manufacturing. Smartphones later made it everywhere."
+        "en": "Masahiro Hara at Denso Wave, part of the Toyota group, invented the QR code in 1994 to track parts during car manufacturing. Smartphones later made it everywhere.",
+        "tr": "Toyota grubuna bağlı Denso Wave'den Masahiro Hara, QR kodu 1994'te otomobil üretiminde parçaları izlemek için icat etti. Akıllı telefonlar sonradan onu her yere taşıdı."
       },
       "facts": [
         {
           "label": {
-            "en": "Invented"
+            "en": "Invented",
+            "tr": "İcat"
           },
           "value": {
-            "en": "1994"
+            "en": "1994",
+            "tr": "1994"
           },
           "detail": {
-            "en": "In Japan."
+            "en": "In Japan.",
+            "tr": "Japonya'da."
           }
         },
         {
           "label": {
-            "en": "QR"
+            "en": "QR",
+            "tr": "QR"
           },
           "value": {
-            "en": "Quick Response"
+            "en": "Quick Response",
+            "tr": "Quick Response"
           },
           "detail": {
-            "en": "What the letters stand for."
+            "en": "What the letters stand for.",
+            "tr": "Harflerin açılımı: Hızlı Yanıt."
           }
         }
       ],
@@ -1481,53 +1796,67 @@
       "status": "pending",
       "difficulty": "standard",
       "eyebrow": {
-        "en": "That is the question"
+        "en": "That is the question",
+        "tr": "İşte bütün mesele"
       },
       "text": {
-        "en": "Which Shakespeare play includes the line \"To be, or not to be\"?"
+        "en": "Which Shakespeare play includes the line \"To be, or not to be\"?",
+        "tr": "\"Olmak ya da olmamak\" repliği Shakespeare'in hangi oyununda geçer?"
       },
       "options": [
         {
-          "en": "Macbeth"
+          "en": "Macbeth",
+          "tr": "Macbeth"
         },
         {
-          "en": "King Lear"
+          "en": "King Lear",
+          "tr": "Kral Lear"
         },
         {
-          "en": "Othello"
+          "en": "Othello",
+          "tr": "Othello"
         },
         {
-          "en": "Hamlet"
+          "en": "Hamlet",
+          "tr": "Hamlet"
         }
       ],
       "correctIndex": 3,
       "answerTitle": {
-        "en": "Hamlet."
+        "en": "Hamlet.",
+        "tr": "Hamlet."
       },
       "summary": {
-        "en": "Prince Hamlet says it in Act 3 as he thinks about life and death. The play is set in Denmark, at Elsinore."
+        "en": "Prince Hamlet says it in Act 3 as he thinks about life and death. The play is set in Denmark, at Elsinore.",
+        "tr": "Prens Hamlet bunu 3. perdede yaşamı ve ölümü düşünürken söyler. Oyun Danimarka'da, Elsinore'da geçer."
       },
       "facts": [
         {
           "label": {
-            "en": "Who says it?"
+            "en": "Who says it?",
+            "tr": "Kim söylüyor?"
           },
           "value": {
-            "en": "Prince Hamlet"
+            "en": "Prince Hamlet",
+            "tr": "Prens Hamlet"
           },
           "detail": {
-            "en": "In Act 3, Scene 1."
+            "en": "In Act 3, Scene 1.",
+            "tr": "3. perde, 1. sahne."
           }
         },
         {
           "label": {
-            "en": "Set in"
+            "en": "Set in",
+            "tr": "Geçtiği yer"
           },
           "value": {
-            "en": "Denmark"
+            "en": "Denmark",
+            "tr": "Danimarka"
           },
           "detail": {
-            "en": "At Elsinore."
+            "en": "At Elsinore.",
+            "tr": "Elsinore'da."
           }
         }
       ],
@@ -1545,53 +1874,67 @@
       "status": "pending",
       "difficulty": "standard",
       "eyebrow": {
-        "en": "Tea at the top"
+        "en": "Tea at the top",
+        "tr": "Zirvede çay"
       },
       "text": {
-        "en": "As you climb a mountain, what happens to the temperature at which water boils?"
+        "en": "As you climb a mountain, what happens to the temperature at which water boils?",
+        "tr": "Bir dağa tırmandıkça suyun kaynama sıcaklığına ne olur?"
       },
       "options": [
         {
-          "en": "It gets higher"
+          "en": "It gets higher",
+          "tr": "Yükselir"
         },
         {
-          "en": "It stays the same"
+          "en": "It stays the same",
+          "tr": "Aynı kalır"
         },
         {
-          "en": "It gets lower"
+          "en": "It gets lower",
+          "tr": "Düşer"
         },
         {
-          "en": "It doubles"
+          "en": "It doubles",
+          "tr": "İki katına çıkar"
         }
       ],
       "correctIndex": 2,
       "answerTitle": {
-        "en": "It gets lower."
+        "en": "It gets lower.",
+        "tr": "Düşer."
       },
       "summary": {
-        "en": "Air pressure drops as you climb, so water boils at a lower temperature. At the top of Mount Everest it boils at about 70 °C."
+        "en": "Air pressure drops as you climb, so water boils at a lower temperature. At the top of Mount Everest it boils at about 70 °C.",
+        "tr": "Tırmandıkça hava basıncı düşer, bu yüzden su daha düşük sıcaklıkta kaynar. Everest'in zirvesinde yaklaşık 70 °C'de kaynar."
       },
       "facts": [
         {
           "label": {
-            "en": "At sea level"
+            "en": "At sea level",
+            "tr": "Deniz seviyesinde"
           },
           "value": {
-            "en": "≈ 100 °C"
+            "en": "≈ 100 °C",
+            "tr": "≈ 100 °C"
           },
           "detail": {
-            "en": "At normal air pressure."
+            "en": "At normal air pressure.",
+            "tr": "Normal hava basıncında."
           }
         },
         {
           "label": {
-            "en": "On top of Everest"
+            "en": "On top of Everest",
+            "tr": "Everest'in zirvesinde"
           },
           "value": {
-            "en": "≈ 70 °C"
+            "en": "≈ 70 °C",
+            "tr": "≈ 70 °C"
           },
           "detail": {
-            "en": "The exact figure changes with air pressure."
+            "en": "The exact figure changes with air pressure.",
+            "tr": "Tam değer hava basıncına göre değişir."
           }
         }
       ],
@@ -1609,53 +1952,67 @@
       "status": "pending",
       "difficulty": "expert",
       "eyebrow": {
-        "en": "What time is it?"
+        "en": "What time is it?",
+        "tr": "Saat kaç?"
       },
       "text": {
-        "en": "Counting overseas territories, which country uses the most time zones?"
+        "en": "Counting overseas territories, which country uses the most time zones?",
+        "tr": "Denizaşırı toprakları da sayınca en çok saat dilimini hangi ülke kullanır?"
       },
       "options": [
         {
-          "en": "Russia"
+          "en": "Russia",
+          "tr": "Rusya"
         },
         {
-          "en": "The United States"
+          "en": "The United States",
+          "tr": "Amerika Birleşik Devletleri"
         },
         {
-          "en": "France"
+          "en": "France",
+          "tr": "Fransa"
         },
         {
-          "en": "China"
+          "en": "China",
+          "tr": "Çin"
         }
       ],
       "correctIndex": 2,
       "answerTitle": {
-        "en": "France."
+        "en": "France.",
+        "tr": "Fransa."
       },
       "summary": {
-        "en": "France's territories stretch from the Pacific to the Caribbean and the Indian Ocean. Russia uses 11 time zones, while China officially uses just one."
+        "en": "France's territories stretch from the Pacific to the Caribbean and the Indian Ocean. Russia uses 11 time zones, while China officially uses just one.",
+        "tr": "Fransa'nın toprakları Pasifik'ten Karayipler'e ve Hint Okyanusu'na uzanır. Rusya 11 saat dilimi kullanırken Çin resmî olarak yalnızca bir tane kullanır."
       },
       "facts": [
         {
           "label": {
-            "en": "France"
+            "en": "France",
+            "tr": "Fransa"
           },
           "value": {
-            "en": "12"
+            "en": "12",
+            "tr": "12"
           },
           "detail": {
-            "en": "Or 13, counting its claim in Antarctica."
+            "en": "Or 13, counting its claim in Antarctica.",
+            "tr": "Antarktika'daki talebiyle 13."
           }
         },
         {
           "label": {
-            "en": "China"
+            "en": "China",
+            "tr": "Çin"
           },
           "value": {
-            "en": "1"
+            "en": "1",
+            "tr": "1"
           },
           "detail": {
-            "en": "Despite its width."
+            "en": "Despite its width.",
+            "tr": "Genişliğine rağmen."
           }
         }
       ],
@@ -1673,53 +2030,67 @@
       "status": "pending",
       "difficulty": "standard",
       "eyebrow": {
-        "en": "Listen closely"
+        "en": "Listen closely",
+        "tr": "Kulak ver"
       },
       "text": {
-        "en": "Through which of these does sound travel fastest?"
+        "en": "Through which of these does sound travel fastest?",
+        "tr": "Ses bunlardan hangisinde en hızlı yayılır?"
       },
       "options": [
         {
-          "en": "Water"
+          "en": "Water",
+          "tr": "Su"
         },
         {
-          "en": "Steel"
+          "en": "Steel",
+          "tr": "Çelik"
         },
         {
-          "en": "Air"
+          "en": "Air",
+          "tr": "Hava"
         },
         {
-          "en": "A vacuum"
+          "en": "A vacuum",
+          "tr": "Boşluk"
         }
       ],
       "correctIndex": 1,
       "answerTitle": {
-        "en": "Steel."
+        "en": "Steel.",
+        "tr": "Çelik."
       },
       "summary": {
-        "en": "Sound usually travels faster through stiff materials like steel. It can't travel through a vacuum because there's nothing there to vibrate."
+        "en": "Sound usually travels faster through stiff materials like steel. It can't travel through a vacuum because there's nothing there to vibrate.",
+        "tr": "Ses genellikle çelik gibi sert malzemelerde daha hızlı yayılır. Boşlukta ise yayılamaz çünkü orada titreşecek hiçbir şey yoktur."
       },
       "facts": [
         {
           "label": {
-            "en": "In air"
+            "en": "In air",
+            "tr": "Havada"
           },
           "value": {
-            "en": "≈ 343 m/s"
+            "en": "≈ 343 m/s",
+            "tr": "≈ 343 m/sn"
           },
           "detail": {
-            "en": "At 20 °C."
+            "en": "At 20 °C.",
+            "tr": "20 °C'de."
           }
         },
         {
           "label": {
-            "en": "In water"
+            "en": "In water",
+            "tr": "Suda"
           },
           "value": {
-            "en": "≈ 1,480 m/s"
+            "en": "≈ 1,480 m/s",
+            "tr": "≈ 1.480 m/sn"
           },
           "detail": {
-            "en": "More than four times faster."
+            "en": "More than four times faster.",
+            "tr": "Dört kattan fazla hızlı."
           }
         }
       ],
@@ -1737,53 +2108,67 @@
       "status": "pending",
       "difficulty": "expert",
       "eyebrow": {
-        "en": "A very odd shape"
+        "en": "A very odd shape",
+        "tr": "Çok tuhaf bir şekil"
       },
       "text": {
-        "en": "What shape is wombat poo famous for?"
+        "en": "What shape is wombat poo famous for?",
+        "tr": "Vombat kakası hangi şekliyle ünlüdür?"
       },
       "options": [
         {
-          "en": "Cubes"
+          "en": "Cubes",
+          "tr": "Küp"
         },
         {
-          "en": "Spirals"
+          "en": "Spirals",
+          "tr": "Sarmal"
         },
         {
-          "en": "Stars"
+          "en": "Stars",
+          "tr": "Yıldız"
         },
         {
-          "en": "Rings"
+          "en": "Rings",
+          "tr": "Halka"
         }
       ],
       "correctIndex": 0,
       "answerTitle": {
-        "en": "Cubes."
+        "en": "Cubes.",
+        "tr": "Küp."
       },
       "summary": {
-        "en": "Parts of a wombat's intestine are stiffer than others, which helps form the flat sides and corners. Wombats use their poo to mark territory."
+        "en": "Parts of a wombat's intestine are stiffer than others, which helps form the flat sides and corners. Wombats use their poo to mark territory.",
+        "tr": "Vombatın bağırsağının bazı bölümleri diğerlerinden daha serttir; bu da düz yüzleri ve köşeleri oluşturmaya yardım eder. Vombatlar kakalarını bölgelerini işaretlemek için kullanır."
       },
       "facts": [
         {
           "label": {
-            "en": "Home"
+            "en": "Home",
+            "tr": "Yurdu"
           },
           "value": {
-            "en": "Australia"
+            "en": "Australia",
+            "tr": "Avustralya"
           },
           "detail": {
-            "en": "Wombats live in burrows."
+            "en": "Wombats live in burrows.",
+            "tr": "Vombatlar yuvalarda yaşar."
           }
         },
         {
           "label": {
-            "en": "Used to"
+            "en": "Used to",
+            "tr": "Kullanımı"
           },
           "value": {
-            "en": "Mark territory"
+            "en": "Mark territory",
+            "tr": "Bölge işaretlemek"
           },
           "detail": {
-            "en": "Often on rocks and logs."
+            "en": "Often on rocks and logs.",
+            "tr": "Çoğu zaman kayaların ve kütüklerin üstünde."
           }
         }
       ],
@@ -1801,53 +2186,67 @@
       "status": "pending",
       "difficulty": "standard",
       "eyebrow": {
-        "en": "Found: one bug"
+        "en": "Found: one bug",
+        "tr": "Bulundu: bir böcek"
       },
       "text": {
-        "en": "In 1947, what was found in the Harvard Mark II computer and taped into its logbook?"
+        "en": "In 1947, what was found in the Harvard Mark II computer and taped into its logbook?",
+        "tr": "1947'de Harvard Mark II bilgisayarının içinde ne bulundu ve kayıt defterine bantla yapıştırıldı?"
       },
       "options": [
         {
-          "en": "A spider"
+          "en": "A spider",
+          "tr": "Bir örümcek"
         },
         {
-          "en": "A beetle"
+          "en": "A beetle",
+          "tr": "Bir böcek"
         },
         {
-          "en": "A fly"
+          "en": "A fly",
+          "tr": "Bir sinek"
         },
         {
-          "en": "A moth"
+          "en": "A moth",
+          "tr": "Bir güve"
         }
       ],
       "correctIndex": 3,
       "answerTitle": {
-        "en": "A moth."
+        "en": "A moth.",
+        "tr": "Bir güve."
       },
       "summary": {
-        "en": "The team wrote \"First actual case of bug being found\" beside it. It was a joke: engineers were already using \"bug\" to mean a fault."
+        "en": "The team wrote \"First actual case of bug being found\" beside it. It was a joke: engineers were already using \"bug\" to mean a fault.",
+        "tr": "Ekip yanına \"Bulunan ilk gerçek bug (böcek) vakası\" yazdı. Bu bir şakaydı: mühendisler zaten \"bug\" sözcüğünü arıza anlamında kullanıyordu."
       },
       "facts": [
         {
           "label": {
-            "en": "Date"
+            "en": "Date",
+            "tr": "Tarih"
           },
           "value": {
-            "en": "9 September 1947"
+            "en": "9 September 1947",
+            "tr": "9 Eylül 1947"
           },
           "detail": {
-            "en": "As recorded in the logbook."
+            "en": "As recorded in the logbook.",
+            "tr": "Kayıt defterine göre."
           }
         },
         {
           "label": {
-            "en": "Computer"
+            "en": "Computer",
+            "tr": "Bilgisayar"
           },
           "value": {
-            "en": "Harvard Mark II"
+            "en": "Harvard Mark II",
+            "tr": "Harvard Mark II"
           },
           "detail": {
-            "en": "It used electrical relays."
+            "en": "It used electrical relays.",
+            "tr": "Elektrik röleleriyle çalışıyordu."
           }
         }
       ],
@@ -1865,53 +2264,67 @@
       "status": "pending",
       "difficulty": "standard",
       "eyebrow": {
-        "en": "Once upon a time"
+        "en": "Once upon a time",
+        "tr": "Bir varmış bir yokmuş"
       },
       "text": {
-        "en": "What was Walt Disney's first full-length animated film?"
+        "en": "What was Walt Disney's first full-length animated film?",
+        "tr": "Walt Disney'in ilk uzun metrajlı animasyon filmi hangisiydi?"
       },
       "options": [
         {
-          "en": "Snow White and the Seven Dwarfs"
+          "en": "Snow White and the Seven Dwarfs",
+          "tr": "Pamuk Prenses ve Yedi Cüceler"
         },
         {
-          "en": "Pinocchio"
+          "en": "Pinocchio",
+          "tr": "Pinokyo"
         },
         {
-          "en": "Fantasia"
+          "en": "Fantasia",
+          "tr": "Fantasia"
         },
         {
-          "en": "Bambi"
+          "en": "Bambi",
+          "tr": "Bambi"
         }
       ],
       "correctIndex": 0,
       "answerTitle": {
-        "en": "Snow White and the Seven Dwarfs."
+        "en": "Snow White and the Seven Dwarfs.",
+        "tr": "Pamuk Prenses ve Yedi Cüceler."
       },
       "summary": {
-        "en": "Some people called the project \"Disney's Folly\", but it was a huge hit. Disney received a special Oscar: one full-size statuette and seven small ones."
+        "en": "Some people called the project \"Disney's Folly\", but it was a huge hit. Disney received a special Oscar: one full-size statuette and seven small ones.",
+        "tr": "Bazıları projeye \"Disney'in Çılgınlığı\" dedi ama film büyük bir başarı oldu. Disney özel bir Oscar aldı: bir normal boy heykelcik ve yedi küçük heykelcik."
       },
       "facts": [
         {
           "label": {
-            "en": "Premiere"
+            "en": "Premiere",
+            "tr": "Gala"
           },
           "value": {
-            "en": "December 1937"
+            "en": "December 1937",
+            "tr": "Aralık 1937"
           },
           "detail": {
-            "en": "In Los Angeles."
+            "en": "In Los Angeles.",
+            "tr": "Los Angeles'ta."
           }
         },
         {
           "label": {
-            "en": "Special Oscar"
+            "en": "Special Oscar",
+            "tr": "Özel Oscar"
           },
           "value": {
-            "en": "1 big, 7 small"
+            "en": "1 big, 7 small",
+            "tr": "1 büyük, 7 küçük"
           },
           "detail": {
-            "en": "Like the characters in the film."
+            "en": "Like the characters in the film.",
+            "tr": "Filmdeki karakterler gibi."
           }
         }
       ],
@@ -1929,53 +2342,67 @@
       "status": "pending",
       "difficulty": "expert",
       "eyebrow": {
-        "en": "Music from thin air"
+        "en": "Music from thin air",
+        "tr": "Havadan müzik"
       },
       "text": {
-        "en": "Which instrument is played without touching it?"
+        "en": "Which instrument is played without touching it?",
+        "tr": "Hangi çalgı ona dokunmadan çalınır?"
       },
       "options": [
         {
-          "en": "Accordion"
+          "en": "Accordion",
+          "tr": "Akordeon"
         },
         {
-          "en": "Harpsichord"
+          "en": "Harpsichord",
+          "tr": "Klavsen"
         },
         {
-          "en": "Theremin"
+          "en": "Theremin",
+          "tr": "Theremin"
         },
         {
-          "en": "Glockenspiel"
+          "en": "Glockenspiel",
+          "tr": "Glockenspiel"
         }
       ],
       "correctIndex": 2,
       "answerTitle": {
-        "en": "The theremin."
+        "en": "The theremin.",
+        "tr": "Theremin."
       },
       "summary": {
-        "en": "Players move their hands near two antennas. One controls the pitch and the other controls the volume."
+        "en": "Players move their hands near two antennas. One controls the pitch and the other controls the volume.",
+        "tr": "Çalan kişi ellerini iki antenin yakınında hareket ettirir. Antenlerden biri sesin perdesini, diğeri şiddetini kontrol eder."
       },
       "facts": [
         {
           "label": {
-            "en": "Inventor"
+            "en": "Inventor",
+            "tr": "Mucidi"
           },
           "value": {
-            "en": "Leon Theremin"
+            "en": "Leon Theremin",
+            "tr": "Leon Theremin"
           },
           "detail": {
-            "en": "He created it around 1920."
+            "en": "He created it around 1920.",
+            "tr": "1920 civarında yarattı."
           }
         },
         {
           "label": {
-            "en": "Antennas"
+            "en": "Antennas",
+            "tr": "Antenler"
           },
           "value": {
-            "en": "2"
+            "en": "2",
+            "tr": "2"
           },
           "detail": {
-            "en": "For pitch and volume."
+            "en": "For pitch and volume.",
+            "tr": "Perde ve ses şiddeti için."
           }
         }
       ],
@@ -1993,53 +2420,67 @@
       "status": "pending",
       "difficulty": "standard",
       "eyebrow": {
-        "en": "A light for ships"
+        "en": "A light for ships",
+        "tr": "Gemiler için bir ışık"
       },
       "text": {
-        "en": "Which of the Seven Wonders of the Ancient World stood in Alexandria?"
+        "en": "Which of the Seven Wonders of the Ancient World stood in Alexandria?",
+        "tr": "Antik Dünyanın Yedi Harikası'ndan hangisi İskenderiye'deydi?"
       },
       "options": [
         {
-          "en": "The Colossus"
+          "en": "The Colossus",
+          "tr": "Kolossos"
         },
         {
-          "en": "The Lighthouse"
+          "en": "The Lighthouse",
+          "tr": "Deniz Feneri"
         },
         {
-          "en": "The Temple of Artemis"
+          "en": "The Temple of Artemis",
+          "tr": "Artemis Tapınağı"
         },
         {
-          "en": "The Mausoleum"
+          "en": "The Mausoleum",
+          "tr": "Mozole"
         }
       ],
       "correctIndex": 1,
       "answerTitle": {
-        "en": "The Lighthouse."
+        "en": "The Lighthouse.",
+        "tr": "Deniz Feneri."
       },
       "summary": {
-        "en": "Also called the Pharos, it guided ships to the harbour. The Colossus was in Rhodes, the Temple of Artemis in Ephesus and the Mausoleum in Halicarnassus."
+        "en": "Also called the Pharos, it guided ships to the harbour. The Colossus was in Rhodes, the Temple of Artemis in Ephesus and the Mausoleum in Halicarnassus.",
+        "tr": "Pharos olarak da bilinen fener, gemileri limana yönlendirirdi. Kolossos Rodos'ta, Artemis Tapınağı Efes'te, Mozole ise Halikarnas'taydı."
       },
       "facts": [
         {
           "label": {
-            "en": "Built"
+            "en": "Built",
+            "tr": "Yapım"
           },
           "value": {
-            "en": "3rd century BC"
+            "en": "3rd century BC",
+            "tr": "MÖ 3. yüzyıl"
           },
           "detail": {
-            "en": "Under the Ptolemies."
+            "en": "Under the Ptolemies.",
+            "tr": "Ptolemaioslar döneminde."
           }
         },
         {
           "label": {
-            "en": "Height"
+            "en": "Height",
+            "tr": "Yükseklik"
           },
           "value": {
-            "en": "At least 100 m"
+            "en": "At least 100 m",
+            "tr": "En az 100 m"
           },
           "detail": {
-            "en": "By most estimates."
+            "en": "By most estimates.",
+            "tr": "Çoğu tahmine göre."
           }
         }
       ],
@@ -2057,53 +2498,67 @@
       "status": "pending",
       "difficulty": "standard",
       "eyebrow": {
-        "en": "Draw me a sheep"
+        "en": "Draw me a sheep",
+        "tr": "Bana bir koyun çiz"
       },
       "text": {
-        "en": "Who wrote The Little Prince?"
+        "en": "Who wrote The Little Prince?",
+        "tr": "Küçük Prens'i kim yazdı?"
       },
       "options": [
         {
-          "en": "Jules Verne"
+          "en": "Jules Verne",
+          "tr": "Jules Verne"
         },
         {
-          "en": "Victor Hugo"
+          "en": "Victor Hugo",
+          "tr": "Victor Hugo"
         },
         {
-          "en": "Albert Camus"
+          "en": "Albert Camus",
+          "tr": "Albert Camus"
         },
         {
-          "en": "Antoine de Saint-Exupéry"
+          "en": "Antoine de Saint-Exupéry",
+          "tr": "Antoine de Saint-Exupéry"
         }
       ],
       "correctIndex": 3,
       "answerTitle": {
-        "en": "Antoine de Saint-Exupéry."
+        "en": "Antoine de Saint-Exupéry.",
+        "tr": "Antoine de Saint-Exupéry."
       },
       "summary": {
-        "en": "Saint-Exupéry was also a pilot, like the story's narrator. He painted the book's illustrations himself."
+        "en": "Saint-Exupéry was also a pilot, like the story's narrator. He painted the book's illustrations himself.",
+        "tr": "Saint-Exupéry, hikâyenin anlatıcısı gibi bir pilottu. Kitabın resimlerini de kendisi çizdi."
       },
       "facts": [
         {
           "label": {
-            "en": "Published"
+            "en": "Published",
+            "tr": "Yayın"
           },
           "value": {
-            "en": "1943"
+            "en": "1943",
+            "tr": "1943"
           },
           "detail": {
-            "en": "In New York."
+            "en": "In New York.",
+            "tr": "New York'ta."
           }
         },
         {
           "label": {
-            "en": "Other job"
+            "en": "Other job",
+            "tr": "Diğer mesleği"
           },
           "value": {
-            "en": "Pilot"
+            "en": "Pilot",
+            "tr": "Pilot"
           },
           "detail": {
-            "en": "He disappeared on a flight in 1944."
+            "en": "He disappeared on a flight in 1944.",
+            "tr": "1944'te bir uçuşta kayboldu."
           }
         }
       ],

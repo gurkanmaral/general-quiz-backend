@@ -19,53 +19,67 @@
       "status": "pending",
       "difficulty": "standard",
       "eyebrow": {
-        "en": "Beep, beep"
+        "en": "Beep, beep",
+        "tr": "Bip, bip"
       },
       "text": {
-        "en": "What was the first artificial satellite?"
+        "en": "What was the first artificial satellite?",
+        "tr": "İlk yapay uydu hangisiydi?"
       },
       "options": [
         {
-          "en": "Sputnik 1"
+          "en": "Sputnik 1",
+          "tr": "Sputnik 1"
         },
         {
-          "en": "Explorer 1"
+          "en": "Explorer 1",
+          "tr": "Explorer 1"
         },
         {
-          "en": "Telstar 1"
+          "en": "Telstar 1",
+          "tr": "Telstar 1"
         },
         {
-          "en": "Vanguard 1"
+          "en": "Vanguard 1",
+          "tr": "Vanguard 1"
         }
       ],
       "correctIndex": 0,
       "answerTitle": {
-        "en": "Sputnik 1."
+        "en": "Sputnik 1.",
+        "tr": "Sputnik 1."
       },
       "summary": {
-        "en": "The Soviet Union launched Sputnik 1 in 1957. Its radio beeps were picked up around the world, and it helped start the Space Race."
+        "en": "The Soviet Union launched Sputnik 1 in 1957. Its radio beeps were picked up around the world, and it helped start the Space Race.",
+        "tr": "Sovyetler Birliği Sputnik 1'i 1957'de fırlattı. Radyo bip sesleri dünyanın her yerinde alındı ve Uzay Yarışı'nın başlamasına yardım etti."
       },
       "facts": [
         {
           "label": {
-            "en": "Launched"
+            "en": "Launched",
+            "tr": "Fırlatma"
           },
           "value": {
-            "en": "4 October 1957"
+            "en": "4 October 1957",
+            "tr": "4 Ekim 1957"
           },
           "detail": {
-            "en": "By the Soviet Union."
+            "en": "By the Soviet Union.",
+            "tr": "Sovyetler Birliği tarafından."
           }
         },
         {
           "label": {
-            "en": "Width"
+            "en": "Width",
+            "tr": "Genişlik"
           },
           "value": {
-            "en": "58 cm"
+            "en": "58 cm",
+            "tr": "58 cm"
           },
           "detail": {
-            "en": "Not counting its antennas."
+            "en": "Not counting its antennas.",
+            "tr": "Antenleri sayılmadan."
           }
         }
       ],
@@ -81,53 +95,67 @@
       "status": "pending",
       "difficulty": "standard",
       "eyebrow": {
-        "en": "Let's go!"
+        "en": "Let's go!",
+        "tr": "Haydi gidelim!"
       },
       "text": {
-        "en": "Who was the first human in space?"
+        "en": "Who was the first human in space?",
+        "tr": "Uzaya çıkan ilk insan kimdi?"
       },
       "options": [
         {
-          "en": "Alan Shepard"
+          "en": "Alan Shepard",
+          "tr": "Alan Shepard"
         },
         {
-          "en": "Yuri Gagarin"
+          "en": "Yuri Gagarin",
+          "tr": "Yuri Gagarin"
         },
         {
-          "en": "John Glenn"
+          "en": "John Glenn",
+          "tr": "John Glenn"
         },
         {
-          "en": "Gherman Titov"
+          "en": "Gherman Titov",
+          "tr": "Gherman Titov"
         }
       ],
       "correctIndex": 1,
       "answerTitle": {
-        "en": "Yuri Gagarin."
+        "en": "Yuri Gagarin.",
+        "tr": "Yuri Gagarin."
       },
       "summary": {
-        "en": "The Soviet cosmonaut orbited Earth once in Vostok 1. The flight lasted 108 minutes from launch to landing."
+        "en": "The Soviet cosmonaut orbited Earth once in Vostok 1. The flight lasted 108 minutes from launch to landing.",
+        "tr": "Sovyet kozmonot, Vostok 1 ile Dünya'nın çevresinde bir tur attı. Uçuş, fırlatmadan inişe 108 dakika sürdü."
       },
       "facts": [
         {
           "label": {
-            "en": "Date"
+            "en": "Date",
+            "tr": "Tarih"
           },
           "value": {
-            "en": "12 April 1961"
+            "en": "12 April 1961",
+            "tr": "12 Nisan 1961"
           },
           "detail": {
-            "en": "Aboard Vostok 1."
+            "en": "Aboard Vostok 1.",
+            "tr": "Vostok 1'de."
           }
         },
         {
           "label": {
-            "en": "Flight"
+            "en": "Flight",
+            "tr": "Uçuş"
           },
           "value": {
-            "en": "108 minutes"
+            "en": "108 minutes",
+            "tr": "108 dakika"
           },
           "detail": {
-            "en": "One orbit of Earth."
+            "en": "One orbit of Earth.",
+            "tr": "Dünya çevresinde bir tur."
           }
         }
       ],
@@ -143,53 +171,67 @@
       "status": "pending",
       "difficulty": "standard",
       "eyebrow": {
-        "en": "The Eagle has landed"
+        "en": "The Eagle has landed",
+        "tr": "Kartal indi"
       },
       "text": {
-        "en": "Which mission was the first to land people on the Moon?"
+        "en": "Which mission was the first to land people on the Moon?",
+        "tr": "İnsanları Ay'a indiren ilk görev hangisiydi?"
       },
       "options": [
         {
-          "en": "Apollo 11"
+          "en": "Apollo 11",
+          "tr": "Apollo 11"
         },
         {
-          "en": "Apollo 8"
+          "en": "Apollo 8",
+          "tr": "Apollo 8"
         },
         {
-          "en": "Apollo 13"
+          "en": "Apollo 13",
+          "tr": "Apollo 13"
         },
         {
-          "en": "Apollo 17"
+          "en": "Apollo 17",
+          "tr": "Apollo 17"
         }
       ],
       "correctIndex": 0,
       "answerTitle": {
-        "en": "Apollo 11."
+        "en": "Apollo 11.",
+        "tr": "Apollo 11."
       },
       "summary": {
-        "en": "Neil Armstrong and Buzz Aldrin landed in July 1969 while Michael Collins stayed in lunar orbit. Apollo 8 had orbited the Moon without landing."
+        "en": "Neil Armstrong and Buzz Aldrin landed in July 1969 while Michael Collins stayed in lunar orbit. Apollo 8 had orbited the Moon without landing.",
+        "tr": "Neil Armstrong ve Buzz Aldrin Temmuz 1969'da Ay'a inerken Michael Collins Ay yörüngesinde kaldı. Apollo 8 ise Ay'ın çevresinde inmeden dönmüştü."
       },
       "facts": [
         {
           "label": {
-            "en": "Landing"
+            "en": "Landing",
+            "tr": "İniş"
           },
           "value": {
-            "en": "20 July 1969"
+            "en": "20 July 1969",
+            "tr": "20 Temmuz 1969"
           },
           "detail": {
-            "en": "In the Sea of Tranquility."
+            "en": "In the Sea of Tranquility.",
+            "tr": "Huzur Denizi'ne."
           }
         },
         {
           "label": {
-            "en": "Crew"
+            "en": "Crew",
+            "tr": "Mürettebat"
           },
           "value": {
-            "en": "3"
+            "en": "3",
+            "tr": "3"
           },
           "detail": {
-            "en": "Two walked on the Moon."
+            "en": "Two walked on the Moon.",
+            "tr": "İkisi Ay'da yürüdü."
           }
         }
       ],
@@ -205,53 +247,67 @@
       "status": "pending",
       "difficulty": "standard",
       "eyebrow": {
-        "en": "Sixteen sunrises"
+        "en": "Sixteen sunrises",
+        "tr": "On altı gün doğumu"
       },
       "text": {
-        "en": "About how long does the International Space Station take to orbit Earth?"
+        "en": "About how long does the International Space Station take to orbit Earth?",
+        "tr": "Uluslararası Uzay İstasyonu Dünya'nın çevresini yaklaşık ne kadar sürede dolaşır?"
       },
       "options": [
         {
-          "en": "90 minutes"
+          "en": "90 minutes",
+          "tr": "90 dakika"
         },
         {
-          "en": "6 hours"
+          "en": "6 hours",
+          "tr": "6 saat"
         },
         {
-          "en": "24 hours"
+          "en": "24 hours",
+          "tr": "24 saat"
         },
         {
-          "en": "7 days"
+          "en": "7 days",
+          "tr": "7 gün"
         }
       ],
       "correctIndex": 0,
       "answerTitle": {
-        "en": "About 90 minutes."
+        "en": "About 90 minutes.",
+        "tr": "Yaklaşık 90 dakika."
       },
       "summary": {
-        "en": "The station travels at about 28,000 km/h. Its crew can see around 16 sunrises and 16 sunsets a day."
+        "en": "The station travels at about 28,000 km/h. Its crew can see around 16 sunrises and 16 sunsets a day.",
+        "tr": "İstasyon saatte yaklaşık 28.000 km hızla gider. Mürettebatı günde yaklaşık 16 gün doğumu ve 16 gün batımı görebilir."
       },
       "facts": [
         {
           "label": {
-            "en": "Speed"
+            "en": "Speed",
+            "tr": "Hız"
           },
           "value": {
-            "en": "≈ 28,000 km/h"
+            "en": "≈ 28,000 km/h",
+            "tr": "≈ 28.000 km/sa"
           },
           "detail": {
-            "en": "Relative to Earth."
+            "en": "Relative to Earth.",
+            "tr": "Dünya'ya göre."
           }
         },
         {
           "label": {
-            "en": "Crewed since"
+            "en": "Crewed since",
+            "tr": "Mürettebatlı olduğu tarih"
           },
           "value": {
-            "en": "November 2000"
+            "en": "November 2000",
+            "tr": "Kasım 2000'den beri"
           },
           "detail": {
-            "en": "When its first long-stay crew arrived."
+            "en": "When its first long-stay crew arrived.",
+            "tr": "İlk uzun süreli ekip geldiğinden beri."
           }
         }
       ],
@@ -267,53 +323,67 @@
       "status": "pending",
       "difficulty": "standard",
       "eyebrow": {
-        "en": "A passenger on Sputnik 2"
+        "en": "A passenger on Sputnik 2",
+        "tr": "Sputnik 2'nin yolcusu"
       },
       "text": {
-        "en": "Laika was one of the first animals in space and the first to orbit Earth. What was she?"
+        "en": "Laika was one of the first animals in space and the first to orbit Earth. What was she?",
+        "tr": "Laika uzaya çıkan ilk hayvanlardan biri ve Dünya yörüngesine giren ilk hayvandı. Laika neydi?"
       },
       "options": [
         {
-          "en": "A monkey"
+          "en": "A monkey",
+          "tr": "Bir maymun"
         },
         {
-          "en": "A cat"
+          "en": "A cat",
+          "tr": "Bir kedi"
         },
         {
-          "en": "A mouse"
+          "en": "A mouse",
+          "tr": "Bir fare"
         },
         {
-          "en": "A dog"
+          "en": "A dog",
+          "tr": "Bir köpek"
         }
       ],
       "correctIndex": 3,
       "answerTitle": {
-        "en": "A dog."
+        "en": "A dog.",
+        "tr": "Bir köpek."
       },
       "summary": {
-        "en": "Laika was a stray from Moscow. She flew on Sputnik 2 in 1957 but didn't survive; there was no way to bring her back."
+        "en": "Laika was a stray from Moscow. She flew on Sputnik 2 in 1957 but didn't survive; there was no way to bring her back.",
+        "tr": "Laika, Moskova'dan bir sokak köpeğiydi. 1957'de Sputnik 2 ile uçtu ama hayatta kalamadı; onu geri getirmenin bir yolu yoktu."
       },
       "facts": [
         {
           "label": {
-            "en": "Flight"
+            "en": "Flight",
+            "tr": "Uçuş"
           },
           "value": {
-            "en": "November 1957"
+            "en": "November 1957",
+            "tr": "Kasım 1957"
           },
           "detail": {
-            "en": "On Sputnik 2."
+            "en": "On Sputnik 2.",
+            "tr": "Sputnik 2 ile."
           }
         },
         {
           "label": {
-            "en": "Found in"
+            "en": "Found in",
+            "tr": "Bulunduğu yer"
           },
           "value": {
-            "en": "Moscow"
+            "en": "Moscow",
+            "tr": "Moskova"
           },
           "detail": {
-            "en": "She was a stray."
+            "en": "She was a stray.",
+            "tr": "Bir sokak köpeğiydi."
           }
         }
       ],
@@ -329,53 +399,67 @@
       "status": "pending",
       "difficulty": "standard",
       "eyebrow": {
-        "en": "Seeing the invisible"
+        "en": "Seeing the invisible",
+        "tr": "Görünmezi görmek"
       },
       "text": {
-        "en": "The James Webb Space Telescope mainly observes which kind of light?"
+        "en": "The James Webb Space Telescope mainly observes which kind of light?",
+        "tr": "James Webb Uzay Teleskobu esas olarak hangi tür ışığı gözler?"
       },
       "options": [
         {
-          "en": "X-rays"
+          "en": "X-rays",
+          "tr": "X ışınları"
         },
         {
-          "en": "Ultraviolet"
+          "en": "Ultraviolet",
+          "tr": "Morötesi"
         },
         {
-          "en": "Infrared"
+          "en": "Infrared",
+          "tr": "Kızılötesi"
         },
         {
-          "en": "Gamma rays"
+          "en": "Gamma rays",
+          "tr": "Gama ışınları"
         }
       ],
       "correctIndex": 2,
       "answerTitle": {
-        "en": "Infrared."
+        "en": "Infrared.",
+        "tr": "Kızılötesi."
       },
       "summary": {
-        "en": "Infrared light can pass through dust clouds and lets Webb study very distant galaxies. A sunshield keeps the telescope cold."
+        "en": "Infrared light can pass through dust clouds and lets Webb study very distant galaxies. A sunshield keeps the telescope cold.",
+        "tr": "Kızılötesi ışık toz bulutlarının içinden geçebilir ve Webb'in çok uzak galaksileri incelemesini sağlar. Bir güneş kalkanı teleskobu soğuk tutar."
       },
       "facts": [
         {
           "label": {
-            "en": "Launched"
+            "en": "Launched",
+            "tr": "Fırlatma"
           },
           "value": {
-            "en": "25 December 2021"
+            "en": "25 December 2021",
+            "tr": "25 Aralık 2021"
           },
           "detail": {
-            "en": "From French Guiana."
+            "en": "From French Guiana.",
+            "tr": "Fransız Guyanası'ndan."
           }
         },
         {
           "label": {
-            "en": "Main mirror"
+            "en": "Main mirror",
+            "tr": "Ana ayna"
           },
           "value": {
-            "en": "6.5 m wide"
+            "en": "6.5 m wide",
+            "tr": "6,5 m genişliğinde"
           },
           "detail": {
-            "en": "Made of 18 segments."
+            "en": "Made of 18 segments.",
+            "tr": "18 parçadan oluşur."
           }
         }
       ],
@@ -391,53 +475,67 @@
       "status": "pending",
       "difficulty": "standard",
       "eyebrow": {
-        "en": "Call sign: Seagull"
+        "en": "Call sign: Seagull",
+        "tr": "Çağrı adı: Martı"
       },
       "text": {
-        "en": "Who was the first woman in space?"
+        "en": "Who was the first woman in space?",
+        "tr": "Uzaya çıkan ilk kadın kimdi?"
       },
       "options": [
         {
-          "en": "Sally Ride"
+          "en": "Sally Ride",
+          "tr": "Sally Ride"
         },
         {
-          "en": "Valentina Tereshkova"
+          "en": "Valentina Tereshkova",
+          "tr": "Valentina Tereşkova"
         },
         {
-          "en": "Svetlana Savitskaya"
+          "en": "Svetlana Savitskaya",
+          "tr": "Svetlana Savitskaya"
         },
         {
-          "en": "Mae Jemison"
+          "en": "Mae Jemison",
+          "tr": "Mae Jemison"
         }
       ],
       "correctIndex": 1,
       "answerTitle": {
-        "en": "Valentina Tereshkova."
+        "en": "Valentina Tereshkova.",
+        "tr": "Valentina Tereşkova."
       },
       "summary": {
-        "en": "Tereshkova flew alone on Vostok 6 and orbited Earth 48 times. Her call sign was Chaika, Russian for \"seagull\"."
+        "en": "Tereshkova flew alone on Vostok 6 and orbited Earth 48 times. Her call sign was Chaika, Russian for \"seagull\".",
+        "tr": "Tereşkova, Vostok 6 ile tek başına uçtu ve Dünya'nın çevresinde 48 tur attı. Çağrı adı, Rusçada \"martı\" anlamına gelen Çayka'ydı."
       },
       "facts": [
         {
           "label": {
-            "en": "Flight"
+            "en": "Flight",
+            "tr": "Uçuş"
           },
           "value": {
-            "en": "June 1963"
+            "en": "June 1963",
+            "tr": "Haziran 1963"
           },
           "detail": {
-            "en": "On Vostok 6."
+            "en": "On Vostok 6.",
+            "tr": "Vostok 6 ile."
           }
         },
         {
           "label": {
-            "en": "Orbits"
+            "en": "Orbits",
+            "tr": "Turlar"
           },
           "value": {
-            "en": "48"
+            "en": "48",
+            "tr": "48"
           },
           "detail": {
-            "en": "In almost three days."
+            "en": "In almost three days.",
+            "tr": "Neredeyse üç günde."
           }
         }
       ],
@@ -453,53 +551,67 @@
       "status": "pending",
       "difficulty": "standard",
       "eyebrow": {
-        "en": "Flying on Mars"
+        "en": "Flying on Mars",
+        "tr": "Mars'ta uçmak"
       },
       "text": {
-        "en": "What was the helicopter that flew on Mars called?"
+        "en": "What was the helicopter that flew on Mars called?",
+        "tr": "Mars'ta uçan helikopterin adı neydi?"
       },
       "options": [
         {
-          "en": "Opportunity"
+          "en": "Opportunity",
+          "tr": "Opportunity"
         },
         {
-          "en": "Sojourner"
+          "en": "Sojourner",
+          "tr": "Sojourner"
         },
         {
-          "en": "Ingenuity"
+          "en": "Ingenuity",
+          "tr": "Ingenuity"
         },
         {
-          "en": "Curiosity"
+          "en": "Curiosity",
+          "tr": "Curiosity"
         }
       ],
       "correctIndex": 2,
       "answerTitle": {
-        "en": "Ingenuity."
+        "en": "Ingenuity.",
+        "tr": "Ingenuity."
       },
       "summary": {
-        "en": "Ingenuity travelled to Mars with the Perseverance rover. It was built for up to five test flights and made 72."
+        "en": "Ingenuity travelled to Mars with the Perseverance rover. It was built for up to five test flights and made 72.",
+        "tr": "Ingenuity, Mars'a Perseverance gezgini ile gitti. En fazla beş deneme uçuşu için yapılmıştı ama 72 uçuş yaptı."
       },
       "facts": [
         {
           "label": {
-            "en": "First flight"
+            "en": "First flight",
+            "tr": "İlk uçuş"
           },
           "value": {
-            "en": "19 April 2021"
+            "en": "19 April 2021",
+            "tr": "19 Nisan 2021"
           },
           "detail": {
-            "en": "The first powered flight on another planet."
+            "en": "The first powered flight on another planet.",
+            "tr": "Başka bir gezegendeki ilk motorlu uçuş."
           }
         },
         {
           "label": {
-            "en": "Flights"
+            "en": "Flights",
+            "tr": "Uçuşlar"
           },
           "value": {
-            "en": "72"
+            "en": "72",
+            "tr": "72"
           },
           "detail": {
-            "en": "The last was in January 2024."
+            "en": "The last was in January 2024.",
+            "tr": "Sonuncusu Ocak 2024'teydi."
           }
         }
       ],
@@ -515,53 +627,67 @@
       "status": "pending",
       "difficulty": "expert",
       "eyebrow": {
-        "en": "Far from home"
+        "en": "Far from home",
+        "tr": "Evden çok uzakta"
       },
       "text": {
-        "en": "Which spacecraft has travelled the farthest from Earth?"
+        "en": "Which spacecraft has travelled the farthest from Earth?",
+        "tr": "Dünya'dan en uzağa giden uzay aracı hangisidir?"
       },
       "options": [
         {
-          "en": "Pioneer 10"
+          "en": "Pioneer 10",
+          "tr": "Pioneer 10"
         },
         {
-          "en": "New Horizons"
+          "en": "New Horizons",
+          "tr": "New Horizons"
         },
         {
-          "en": "Cassini"
+          "en": "Cassini",
+          "tr": "Cassini"
         },
         {
-          "en": "Voyager 1"
+          "en": "Voyager 1",
+          "tr": "Voyager 1"
         }
       ],
       "correctIndex": 3,
       "answerTitle": {
-        "en": "Voyager 1."
+        "en": "Voyager 1.",
+        "tr": "Voyager 1."
       },
       "summary": {
-        "en": "Voyager 1 flew past Jupiter and Saturn, then entered interstellar space in 2012. It carries a Golden Record of sounds and images from Earth."
+        "en": "Voyager 1 flew past Jupiter and Saturn, then entered interstellar space in 2012. It carries a Golden Record of sounds and images from Earth.",
+        "tr": "Voyager 1, Jüpiter ve Satürn'ün yanından geçti, ardından 2012'de yıldızlararası uzaya girdi. Üzerinde Dünya'dan sesler ve görüntüler içeren bir Altın Plak taşır."
       },
       "facts": [
         {
           "label": {
-            "en": "Launched"
+            "en": "Launched",
+            "tr": "Fırlatma"
           },
           "value": {
-            "en": "1977"
+            "en": "1977",
+            "tr": "1977"
           },
           "detail": {
-            "en": "After its twin, Voyager 2."
+            "en": "After its twin, Voyager 2.",
+            "tr": "İkizi Voyager 2'den sonra."
           }
         },
         {
           "label": {
-            "en": "Interstellar space"
+            "en": "Interstellar space",
+            "tr": "Yıldızlararası uzay"
           },
           "value": {
-            "en": "2012"
+            "en": "2012",
+            "tr": "2012"
           },
           "detail": {
-            "en": "The first spacecraft to get there."
+            "en": "The first spacecraft to get there.",
+            "tr": "Oraya ulaşan ilk uzay aracı."
           }
         }
       ],
@@ -577,53 +703,67 @@
       "status": "pending",
       "difficulty": "expert",
       "eyebrow": {
-        "en": "Bouncing on a comet"
+        "en": "Bouncing on a comet",
+        "tr": "Kuyruklu yıldızda zıplamak"
       },
       "text": {
-        "en": "Which lander made the first soft landing on a comet?"
+        "en": "Which lander made the first soft landing on a comet?",
+        "tr": "Bir kuyruklu yıldıza ilk yumuşak inişi hangi iniş aracı yaptı?"
       },
       "options": [
         {
-          "en": "Huygens"
+          "en": "Huygens",
+          "tr": "Huygens"
         },
         {
-          "en": "Beagle 2"
+          "en": "Beagle 2",
+          "tr": "Beagle 2"
         },
         {
-          "en": "Philae"
+          "en": "Philae",
+          "tr": "Philae"
         },
         {
-          "en": "Schiaparelli"
+          "en": "Schiaparelli",
+          "tr": "Schiaparelli"
         }
       ],
       "correctIndex": 2,
       "answerTitle": {
-        "en": "Philae."
+        "en": "Philae.",
+        "tr": "Philae."
       },
       "summary": {
-        "en": "The Rosetta spacecraft released Philae over Comet 67P. Its anchoring harpoons didn't fire, so it bounced before coming to rest."
+        "en": "The Rosetta spacecraft released Philae over Comet 67P. Its anchoring harpoons didn't fire, so it bounced before coming to rest.",
+        "tr": "Rosetta uzay aracı Philae'yi 67P Kuyruklu Yıldızı'nın üzerine bıraktı. Sabitleme zıpkınları ateşlenmediği için durmadan önce zıpladı."
       },
       "facts": [
         {
           "label": {
-            "en": "Landing"
+            "en": "Landing",
+            "tr": "İniş"
           },
           "value": {
-            "en": "12 November 2014"
+            "en": "12 November 2014",
+            "tr": "12 Kasım 2014"
           },
           "detail": {
-            "en": "On Comet 67P."
+            "en": "On Comet 67P.",
+            "tr": "67P Kuyruklu Yıldızı'na."
           }
         },
         {
           "label": {
-            "en": "Carried by"
+            "en": "Carried by",
+            "tr": "Taşıyan"
           },
           "value": {
-            "en": "Rosetta"
+            "en": "Rosetta",
+            "tr": "Rosetta"
           },
           "detail": {
-            "en": "A European Space Agency mission."
+            "en": "A European Space Agency mission.",
+            "tr": "Bir Avrupa Uzay Ajansı görevi."
           }
         }
       ],
@@ -639,53 +779,67 @@
       "status": "pending",
       "difficulty": "expert",
       "eyebrow": {
-        "en": "Outside the airlock"
+        "en": "Outside the airlock",
+        "tr": "Hava kilidinin dışında"
       },
       "text": {
-        "en": "Who made the first spacewalk?"
+        "en": "Who made the first spacewalk?",
+        "tr": "İlk uzay yürüyüşünü kim yaptı?"
       },
       "options": [
         {
-          "en": "Ed White"
+          "en": "Ed White",
+          "tr": "Ed White"
         },
         {
-          "en": "Gherman Titov"
+          "en": "Gherman Titov",
+          "tr": "Gherman Titov"
         },
         {
-          "en": "Buzz Aldrin"
+          "en": "Buzz Aldrin",
+          "tr": "Buzz Aldrin"
         },
         {
-          "en": "Alexei Leonov"
+          "en": "Alexei Leonov",
+          "tr": "Aleksey Leonov"
         }
       ],
       "correctIndex": 3,
       "answerTitle": {
-        "en": "Alexei Leonov."
+        "en": "Alexei Leonov.",
+        "tr": "Aleksey Leonov."
       },
       "summary": {
-        "en": "Leonov spent about 12 minutes outside Voskhod 2. His suit stiffened, and he had to let out some air to get back in."
+        "en": "Leonov spent about 12 minutes outside Voskhod 2. His suit stiffened, and he had to let out some air to get back in.",
+        "tr": "Leonov, Voshod 2'nin dışında yaklaşık 12 dakika geçirdi. Giysisi şişip sertleşti ve içeri dönebilmek için biraz hava boşaltmak zorunda kaldı."
       },
       "facts": [
         {
           "label": {
-            "en": "Date"
+            "en": "Date",
+            "tr": "Tarih"
           },
           "value": {
-            "en": "18 March 1965"
+            "en": "18 March 1965",
+            "tr": "18 Mart 1965"
           },
           "detail": {
-            "en": "From Voskhod 2."
+            "en": "From Voskhod 2.",
+            "tr": "Voshod 2'den."
           }
         },
         {
           "label": {
-            "en": "Outside"
+            "en": "Outside",
+            "tr": "Dışarıda"
           },
           "value": {
-            "en": "≈ 12 minutes"
+            "en": "≈ 12 minutes",
+            "tr": "≈ 12 dakika"
           },
           "detail": {
-            "en": "Attached by a tether."
+            "en": "Attached by a tether.",
+            "tr": "Bir halatla bağlı."
           }
         }
       ],
@@ -701,53 +855,67 @@
       "status": "pending",
       "difficulty": "expert",
       "eyebrow": {
-        "en": "A heart on Pluto"
+        "en": "A heart on Pluto",
+        "tr": "Plüton'da bir kalp"
       },
       "text": {
-        "en": "Which spacecraft made the first flyby of Pluto?"
+        "en": "Which spacecraft made the first flyby of Pluto?",
+        "tr": "Plüton'un yanından ilk geçen uzay aracı hangisiydi?"
       },
       "options": [
         {
-          "en": "Voyager 2"
+          "en": "Voyager 2",
+          "tr": "Voyager 2"
         },
         {
-          "en": "New Horizons"
+          "en": "New Horizons",
+          "tr": "New Horizons"
         },
         {
-          "en": "Juno"
+          "en": "Juno",
+          "tr": "Juno"
         },
         {
-          "en": "Galileo"
+          "en": "Galileo",
+          "tr": "Galileo"
         }
       ],
       "correctIndex": 1,
       "answerTitle": {
-        "en": "New Horizons."
+        "en": "New Horizons.",
+        "tr": "New Horizons."
       },
       "summary": {
-        "en": "New Horizons flew past Pluto after a journey of more than nine years. Its photos showed a bright, heart-shaped region."
+        "en": "New Horizons flew past Pluto after a journey of more than nine years. Its photos showed a bright, heart-shaped region.",
+        "tr": "New Horizons, dokuz yılı aşkın bir yolculuğun ardından Plüton'un yanından geçti. Fotoğrafları parlak, kalp biçimli bir bölgeyi gösterdi."
       },
       "facts": [
         {
           "label": {
-            "en": "Launched"
+            "en": "Launched",
+            "tr": "Fırlatma"
           },
           "value": {
-            "en": "January 2006"
+            "en": "January 2006",
+            "tr": "Ocak 2006"
           },
           "detail": {
-            "en": "By NASA."
+            "en": "By NASA.",
+            "tr": "NASA tarafından."
           }
         },
         {
           "label": {
-            "en": "Flyby"
+            "en": "Flyby",
+            "tr": "Yakın geçiş"
           },
           "value": {
-            "en": "14 July 2015"
+            "en": "14 July 2015",
+            "tr": "14 Temmuz 2015"
           },
           "detail": {
-            "en": "The first visit to Pluto."
+            "en": "The first visit to Pluto.",
+            "tr": "Plüton'a ilk ziyaret."
           }
         }
       ],

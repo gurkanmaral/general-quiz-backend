@@ -74,42 +74,53 @@
       "status": "published",
       "difficulty": "standard",
       "eyebrow": {
-        "en": "Ab urbe condita"
+        "en": "Ab urbe condita",
+        "tr": "Ab urbe condita"
       },
       "text": {
-        "en": "In which year was Rome traditionally founded?"
+        "en": "In which year was Rome traditionally founded?",
+        "tr": "Geleneğe göre Roma hangi yıl kuruldu?"
       },
       "options": [
         {
-          "en": "1000 BC"
+          "en": "1000 BC",
+          "tr": "MÖ 1000"
         },
         {
-          "en": "753 BC"
+          "en": "753 BC",
+          "tr": "MÖ 753"
         },
         {
-          "en": "509 BC"
+          "en": "509 BC",
+          "tr": "MÖ 509"
         },
         {
-          "en": "44 BC"
+          "en": "44 BC",
+          "tr": "MÖ 44"
         }
       ],
       "correctIndex": 1,
       "answerTitle": {
-        "en": "Tradition dates it to 753 BC."
+        "en": "Tradition dates it to 753 BC.",
+        "tr": "Gelenek bunu MÖ 753'e tarihler."
       },
       "summary": {
-        "en": "Roman writers counted years \"from the founding of the city\", which they placed on 21 April 753 BC."
+        "en": "Roman writers counted years \"from the founding of the city\", which they placed on 21 April 753 BC.",
+        "tr": "Romalı yazarlar yılları \"kentin kuruluşundan itibaren\" sayar ve bu kuruluşu MÖ 753'ün 21 Nisan'ına yerleştirirdi."
       },
       "facts": [
         {
           "label": {
-            "en": "Date"
+            "en": "Date",
+            "tr": "Tarih"
           },
           "value": {
-            "en": "21 April"
+            "en": "21 April",
+            "tr": "21 Nisan"
           },
           "detail": {
-            "en": "Still celebrated in Rome as its birthday."
+            "en": "Still celebrated in Rome as its birthday.",
+            "tr": "Roma'da hâlâ kentin doğum günü olarak kutlanır."
           }
         }
       ],
@@ -125,42 +136,53 @@
       "status": "published",
       "difficulty": "standard",
       "eyebrow": {
-        "en": "Legend"
+        "en": "Legend",
+        "tr": "Efsane"
       },
       "text": {
-        "en": "Which twins are said to have founded Rome?"
+        "en": "Which twins are said to have founded Rome?",
+        "tr": "Roma'yı hangi ikizlerin kurduğu söylenir?"
       },
       "options": [
         {
-          "en": "Castor and Pollux"
+          "en": "Castor and Pollux",
+          "tr": "Kastor ile Polluks"
         },
         {
-          "en": "Romulus and Remus"
+          "en": "Romulus and Remus",
+          "tr": "Romulus ile Remus"
         },
         {
-          "en": "Cain and Abel"
+          "en": "Cain and Abel",
+          "tr": "Kabil ile Habil"
         },
         {
-          "en": "Apollo and Artemis"
+          "en": "Apollo and Artemis",
+          "tr": "Apollon ile Artemis"
         }
       ],
       "correctIndex": 1,
       "answerTitle": {
-        "en": "Romulus and Remus."
+        "en": "Romulus and Remus.",
+        "tr": "Romulus ile Remus."
       },
       "summary": {
-        "en": "In the legend a she-wolf nursed the abandoned twins. Romulus later killed Remus and named the city after himself."
+        "en": "In the legend a she-wolf nursed the abandoned twins. Romulus later killed Remus and named the city after himself.",
+        "tr": "Efsaneye göre terk edilen ikizleri bir dişi kurt emzirdi. Romulus daha sonra Remus'u öldürdü ve kente kendi adını verdi."
       },
       "facts": [
         {
           "label": {
-            "en": "Symbol"
+            "en": "Symbol",
+            "tr": "Simge"
           },
           "value": {
-            "en": "She-wolf"
+            "en": "She-wolf",
+            "tr": "Dişi kurt"
           },
           "detail": {
-            "en": "The Capitoline Wolf statue shows her with the twins."
+            "en": "The Capitoline Wolf statue shows her with the twins.",
+            "tr": "Kapitolin Kurdu heykeli onu ikizlerle gösterir."
           }
         }
       ],
@@ -176,42 +198,53 @@
       "status": "published",
       "difficulty": "standard",
       "eyebrow": {
-        "en": "Words"
+        "en": "Words",
+        "tr": "Sözcükler"
       },
       "text": {
-        "en": "What language did the ancient Romans speak?"
+        "en": "What language did the ancient Romans speak?",
+        "tr": "Antik Romalılar hangi dili konuşurdu?"
       },
       "options": [
         {
-          "en": "Greek"
+          "en": "Greek",
+          "tr": "Yunanca"
         },
         {
-          "en": "Etruscan"
+          "en": "Etruscan",
+          "tr": "Etrüskçe"
         },
         {
-          "en": "Latin"
+          "en": "Latin",
+          "tr": "Latince"
         },
         {
-          "en": "Aramaic"
+          "en": "Aramaic",
+          "tr": "Aramice"
         }
       ],
       "correctIndex": 2,
       "answerTitle": {
-        "en": "Latin."
+        "en": "Latin.",
+        "tr": "Latince."
       },
       "summary": {
-        "en": "Latin is the ancestor of Italian, Spanish, French, Portuguese and Romanian, and it gave English thousands of words."
+        "en": "Latin is the ancestor of Italian, Spanish, French, Portuguese and Romanian, and it gave English thousands of words.",
+        "tr": "Latince; İtalyanca, İspanyolca, Fransızca, Portekizce ve Rumencenin atasıdır ve İngilizceye binlerce sözcük kazandırmıştır."
       },
       "facts": [
         {
           "label": {
-            "en": "Descendants"
+            "en": "Descendants",
+            "tr": "Torunları"
           },
           "value": {
-            "en": "Romance languages"
+            "en": "Romance languages",
+            "tr": "Roman dilleri"
           },
           "detail": {
-            "en": "Spoken by hundreds of millions today."
+            "en": "Spoken by hundreds of millions today.",
+            "tr": "Bugün yüz milyonlarca kişi konuşuyor."
           }
         }
       ],
@@ -227,42 +260,53 @@
       "status": "published",
       "difficulty": "standard",
       "eyebrow": {
-        "en": "Emperors"
+        "en": "Emperors",
+        "tr": "İmparatorlar"
       },
       "text": {
-        "en": "Who was the first Roman emperor?"
+        "en": "Who was the first Roman emperor?",
+        "tr": "İlk Roma imparatoru kimdi?"
       },
       "options": [
         {
-          "en": "Julius Caesar"
+          "en": "Julius Caesar",
+          "tr": "Julius Caesar"
         },
         {
-          "en": "Nero"
+          "en": "Nero",
+          "tr": "Nero"
         },
         {
-          "en": "Augustus"
+          "en": "Augustus",
+          "tr": "Augustus"
         },
         {
-          "en": "Trajan"
+          "en": "Trajan",
+          "tr": "Traianus"
         }
       ],
       "correctIndex": 2,
       "answerTitle": {
-        "en": "Augustus."
+        "en": "Augustus.",
+        "tr": "Augustus."
       },
       "summary": {
-        "en": "Born Octavian, he became the first emperor in 27 BC. Julius Caesar, his great-uncle, was a dictator but never an emperor."
+        "en": "Born Octavian, he became the first emperor in 27 BC. Julius Caesar, his great-uncle, was a dictator but never an emperor.",
+        "tr": "Asıl adı Octavianus olan Augustus, MÖ 27'de ilk imparator oldu. Büyük dayısı Julius Caesar diktatördü ama hiçbir zaman imparator olmadı."
       },
       "facts": [
         {
           "label": {
-            "en": "Ruled"
+            "en": "Ruled",
+            "tr": "Hükümdarlığı"
           },
           "value": {
-            "en": "27 BC – AD 14"
+            "en": "27 BC – AD 14",
+            "tr": "MÖ 27 – MS 14"
           },
           "detail": {
-            "en": "Over forty years."
+            "en": "Over forty years.",
+            "tr": "Kırk yılı aşkın."
           }
         }
       ],
@@ -278,42 +322,53 @@
       "status": "published",
       "difficulty": "standard",
       "eyebrow": {
-        "en": "Pompeii"
+        "en": "Pompeii",
+        "tr": "Pompeii"
       },
       "text": {
-        "en": "Which volcano buried Pompeii in AD 79?"
+        "en": "Which volcano buried Pompeii in AD 79?",
+        "tr": "MS 79'da Pompeii'yi hangi yanardağ gömdü?"
       },
       "options": [
         {
-          "en": "Etna"
+          "en": "Etna",
+          "tr": "Etna"
         },
         {
-          "en": "Stromboli"
+          "en": "Stromboli",
+          "tr": "Stromboli"
         },
         {
-          "en": "Vesuvius"
+          "en": "Vesuvius",
+          "tr": "Vezüv"
         },
         {
-          "en": "Vulcano"
+          "en": "Vulcano",
+          "tr": "Vulcano"
         }
       ],
       "correctIndex": 2,
       "answerTitle": {
-        "en": "Mount Vesuvius."
+        "en": "Mount Vesuvius.",
+        "tr": "Vezüv Yanardağı."
       },
       "summary": {
-        "en": "The eruption covered Pompeii and Herculaneum in ash, preserving streets, houses and even graffiti for centuries."
+        "en": "The eruption covered Pompeii and Herculaneum in ash, preserving streets, houses and even graffiti for centuries.",
+        "tr": "Patlama Pompeii ve Herculaneum'u külle örttü; sokakları, evleri, hatta duvar yazılarını yüzyıllarca korudu."
       },
       "facts": [
         {
           "label": {
-            "en": "Rediscovered"
+            "en": "Rediscovered",
+            "tr": "Yeniden keşif"
           },
           "value": {
-            "en": "1700s"
+            "en": "1700s",
+            "tr": "1700'ler"
           },
           "detail": {
-            "en": "Excavations continue today."
+            "en": "Excavations continue today.",
+            "tr": "Kazılar bugün de sürüyor."
           }
         }
       ],
@@ -329,42 +384,53 @@
       "status": "published",
       "difficulty": "standard",
       "eyebrow": {
-        "en": "Games"
+        "en": "Games",
+        "tr": "Oyunlar"
       },
       "text": {
-        "en": "In which Roman amphitheatre did gladiators fight before tens of thousands of spectators?"
+        "en": "In which Roman amphitheatre did gladiators fight before tens of thousands of spectators?",
+        "tr": "Gladyatörler on binlerce seyirci önünde hangi Roma amfitiyatrosunda dövüşürdü?"
       },
       "options": [
         {
-          "en": "Pantheon"
+          "en": "Pantheon",
+          "tr": "Pantheon"
         },
         {
-          "en": "Circus Maximus"
+          "en": "Circus Maximus",
+          "tr": "Circus Maximus"
         },
         {
-          "en": "Colosseum"
+          "en": "Colosseum",
+          "tr": "Kolezyum"
         },
         {
-          "en": "Forum"
+          "en": "Forum",
+          "tr": "Forum"
         }
       ],
       "correctIndex": 2,
       "answerTitle": {
-        "en": "The Colosseum."
+        "en": "The Colosseum.",
+        "tr": "Kolezyum."
       },
       "summary": {
-        "en": "Completed in AD 80, it held an estimated 50,000 or more spectators for gladiator fights and animal hunts."
+        "en": "Completed in AD 80, it held an estimated 50,000 or more spectators for gladiator fights and animal hunts.",
+        "tr": "MS 80'de tamamlanan yapı, gladyatör dövüşleri ve hayvan avları için tahminen 50.000'i aşkın seyirci alırdı."
       },
       "facts": [
         {
           "label": {
-            "en": "Opened"
+            "en": "Opened",
+            "tr": "Açılış"
           },
           "value": {
-            "en": "AD 80"
+            "en": "AD 80",
+            "tr": "MS 80"
           },
           "detail": {
-            "en": "Under Emperor Titus."
+            "en": "Under Emperor Titus.",
+            "tr": "İmparator Titus döneminde."
           }
         }
       ],
@@ -380,42 +446,53 @@
       "status": "published",
       "difficulty": "standard",
       "eyebrow": {
-        "en": "Beware"
+        "en": "Beware",
+        "tr": "Dikkat et"
       },
       "text": {
-        "en": "On which date was Julius Caesar assassinated?"
+        "en": "On which date was Julius Caesar assassinated?",
+        "tr": "Julius Caesar hangi tarihte suikaste kurban gitti?"
       },
       "options": [
         {
-          "en": "1 January 49 BC"
+          "en": "1 January 49 BC",
+          "tr": "1 Ocak MÖ 49"
         },
         {
-          "en": "15 March 44 BC"
+          "en": "15 March 44 BC",
+          "tr": "15 Mart MÖ 44"
         },
         {
-          "en": "2 September 31 BC"
+          "en": "2 September 31 BC",
+          "tr": "2 Eylül MÖ 31"
         },
         {
-          "en": "21 April 27 BC"
+          "en": "21 April 27 BC",
+          "tr": "21 Nisan MÖ 27"
         }
       ],
       "correctIndex": 1,
       "answerTitle": {
-        "en": "The Ides of March, 44 BC."
+        "en": "The Ides of March, 44 BC.",
+        "tr": "MÖ 44, Mart'ın İdus'u."
       },
       "summary": {
-        "en": "A group of senators stabbed him during a Senate meeting, fearing he would make himself king."
+        "en": "A group of senators stabbed him during a Senate meeting, fearing he would make himself king.",
+        "tr": "Kendini kral ilan edeceğinden korkan bir grup senatör, onu bir Senato toplantısı sırasında bıçakladı."
       },
       "facts": [
         {
           "label": {
-            "en": "Conspirators"
+            "en": "Conspirators",
+            "tr": "Komplocular"
           },
           "value": {
-            "en": "60+"
+            "en": "60+",
+            "tr": "60+"
           },
           "detail": {
-            "en": "Led by Brutus and Cassius."
+            "en": "Led by Brutus and Cassius.",
+            "tr": "Brutus ile Cassius önderliğinde."
           }
         }
       ],
@@ -431,42 +508,53 @@
       "status": "published",
       "difficulty": "standard",
       "eyebrow": {
-        "en": "The city"
+        "en": "The city",
+        "tr": "Kent"
       },
       "text": {
-        "en": "Which river flows through Rome?"
+        "en": "Which river flows through Rome?",
+        "tr": "Roma'nın içinden hangi nehir geçer?"
       },
       "options": [
         {
-          "en": "Po"
+          "en": "Po",
+          "tr": "Po"
         },
         {
-          "en": "Arno"
+          "en": "Arno",
+          "tr": "Arno"
         },
         {
-          "en": "Tiber"
+          "en": "Tiber",
+          "tr": "Tiber"
         },
         {
-          "en": "Danube"
+          "en": "Danube",
+          "tr": "Tuna"
         }
       ],
       "correctIndex": 2,
       "answerTitle": {
-        "en": "The Tiber."
+        "en": "The Tiber.",
+        "tr": "Tiber."
       },
       "summary": {
-        "en": "Rome grew on the hills beside a crossing point of the Tiber, which also linked the city to the sea at Ostia."
+        "en": "Rome grew on the hills beside a crossing point of the Tiber, which also linked the city to the sea at Ostia.",
+        "tr": "Roma, Tiber'in bir geçit noktasının yanındaki tepelerde büyüdü; nehir kenti Ostia'da denize de bağladı."
       },
       "facts": [
         {
           "label": {
-            "en": "Hills"
+            "en": "Hills",
+            "tr": "Tepeler"
           },
           "value": {
-            "en": "Seven"
+            "en": "Seven",
+            "tr": "Yedi"
           },
           "detail": {
-            "en": "Rome is the city of seven hills."
+            "en": "Rome is the city of seven hills.",
+            "tr": "Roma, yedi tepeli kenttir."
           }
         }
       ],
@@ -482,42 +570,53 @@
       "status": "published",
       "difficulty": "expert",
       "eyebrow": {
-        "en": "The end"
+        "en": "The end",
+        "tr": "Son"
       },
       "text": {
-        "en": "In which year is the Western Roman Empire traditionally said to have fallen?"
+        "en": "In which year is the Western Roman Empire traditionally said to have fallen?",
+        "tr": "Geleneğe göre Batı Roma İmparatorluğu hangi yıl yıkıldı?"
       },
       "options": [
         {
-          "en": "410"
+          "en": "410",
+          "tr": "410"
         },
         {
-          "en": "455"
+          "en": "455",
+          "tr": "455"
         },
         {
-          "en": "476"
+          "en": "476",
+          "tr": "476"
         },
         {
-          "en": "1453"
+          "en": "1453",
+          "tr": "1453"
         }
       ],
       "correctIndex": 2,
       "answerTitle": {
-        "en": "AD 476."
+        "en": "AD 476.",
+        "tr": "MS 476."
       },
       "summary": {
-        "en": "That year Odoacer deposed the young emperor Romulus Augustulus. The Eastern Empire lasted until 1453."
+        "en": "That year Odoacer deposed the young emperor Romulus Augustulus. The Eastern Empire lasted until 1453.",
+        "tr": "O yıl Odoacer genç imparator Romulus Augustulus'u tahttan indirdi. Doğu Roma İmparatorluğu 1453'e kadar sürdü."
       },
       "facts": [
         {
           "label": {
-            "en": "Last emperor"
+            "en": "Last emperor",
+            "tr": "Son imparator"
           },
           "value": {
-            "en": "Romulus Augustulus"
+            "en": "Romulus Augustulus",
+            "tr": "Romulus Augustulus"
           },
           "detail": {
-            "en": "In the West."
+            "en": "In the West.",
+            "tr": "Batı'da."
           }
         }
       ],
@@ -533,42 +632,53 @@
       "status": "published",
       "difficulty": "expert",
       "eyebrow": {
-        "en": "Rome's enemies"
+        "en": "Rome's enemies",
+        "tr": "Roma'nın düşmanları"
       },
       "text": {
-        "en": "Which Carthaginian general crossed the Alps with war elephants to invade Italy?"
+        "en": "Which Carthaginian general crossed the Alps with war elephants to invade Italy?",
+        "tr": "Hangi Kartacalı general İtalya'yı istila etmek için savaş fillerini Alpler'den geçirdi?"
       },
       "options": [
         {
-          "en": "Hamilcar"
+          "en": "Hamilcar",
+          "tr": "Hamilkar"
         },
         {
-          "en": "Hannibal"
+          "en": "Hannibal",
+          "tr": "Hannibal"
         },
         {
-          "en": "Hasdrubal"
+          "en": "Hasdrubal",
+          "tr": "Hasdrubal"
         },
         {
-          "en": "Scipio"
+          "en": "Scipio",
+          "tr": "Scipio"
         }
       ],
       "correctIndex": 1,
       "answerTitle": {
-        "en": "Hannibal."
+        "en": "Hannibal.",
+        "tr": "Hannibal."
       },
       "summary": {
-        "en": "In 218 BC, during the Second Punic War, he crossed the Alps and won great victories, including Cannae in 216 BC."
+        "en": "In 218 BC, during the Second Punic War, he crossed the Alps and won great victories, including Cannae in 216 BC.",
+        "tr": "İkinci Pön Savaşı sırasında, MÖ 218'de Alpler'i aştı ve MÖ 216'daki Cannae dahil büyük zaferler kazandı."
       },
       "facts": [
         {
           "label": {
-            "en": "Defeated"
+            "en": "Defeated",
+            "tr": "Yenilgisi"
           },
           "value": {
-            "en": "202 BC"
+            "en": "202 BC",
+            "tr": "MÖ 202"
           },
           "detail": {
-            "en": "By Scipio Africanus at Zama."
+            "en": "By Scipio Africanus at Zama.",
+            "tr": "Zama'da Scipio Africanus'a karşı."
           }
         }
       ],
@@ -584,42 +694,53 @@
       "status": "published",
       "difficulty": "expert",
       "eyebrow": {
-        "en": "Faith"
+        "en": "Faith",
+        "tr": "İnanç"
       },
       "text": {
-        "en": "Which emperor, together with Licinius, issued the Edict of Milan in 313?"
+        "en": "Which emperor, together with Licinius, issued the Edict of Milan in 313?",
+        "tr": "Hangi imparator, Licinius'la birlikte 313'te Milano Fermanı'nı yayımladı?"
       },
       "options": [
         {
-          "en": "Diocletian"
+          "en": "Diocletian",
+          "tr": "Diocletianus"
         },
         {
-          "en": "Constantine"
+          "en": "Constantine",
+          "tr": "Konstantin"
         },
         {
-          "en": "Theodosius"
+          "en": "Theodosius",
+          "tr": "Theodosius"
         },
         {
-          "en": "Hadrian"
+          "en": "Hadrian",
+          "tr": "Hadrianus"
         }
       ],
       "correctIndex": 1,
       "answerTitle": {
-        "en": "Constantine."
+        "en": "Constantine.",
+        "tr": "Konstantin."
       },
       "summary": {
-        "en": "The agreement granted religious tolerance across the empire and ended the persecution of Christians."
+        "en": "The agreement granted religious tolerance across the empire and ended the persecution of Christians.",
+        "tr": "Bu anlaşma imparatorluk genelinde din hoşgörüsü getirdi ve Hristiyanlara yönelik zulmü sona erdirdi."
       },
       "facts": [
         {
           "label": {
-            "en": "Year"
+            "en": "Year",
+            "tr": "Yıl"
           },
           "value": {
-            "en": "313"
+            "en": "313",
+            "tr": "313"
           },
           "detail": {
-            "en": "Constantine later founded Constantinople."
+            "en": "Constantine later founded Constantinople.",
+            "tr": "Konstantin daha sonra Konstantinopolis'i kurdu."
           }
         }
       ],
@@ -635,42 +756,53 @@
       "status": "published",
       "difficulty": "expert",
       "eyebrow": {
-        "en": "Provinces"
+        "en": "Provinces",
+        "tr": "Eyaletler"
       },
       "text": {
-        "en": "What did the Romans call the city that is now London?"
+        "en": "What did the Romans call the city that is now London?",
+        "tr": "Romalılar bugünkü Londra'ya ne ad verirdi?"
       },
       "options": [
         {
-          "en": "Eboracum"
+          "en": "Eboracum",
+          "tr": "Eboracum"
         },
         {
-          "en": "Londinium"
+          "en": "Londinium",
+          "tr": "Londinium"
         },
         {
-          "en": "Aquae Sulis"
+          "en": "Aquae Sulis",
+          "tr": "Aquae Sulis"
         },
         {
-          "en": "Lutetia"
+          "en": "Lutetia",
+          "tr": "Lutetia"
         }
       ],
       "correctIndex": 1,
       "answerTitle": {
-        "en": "Londinium."
+        "en": "Londinium.",
+        "tr": "Londinium."
       },
       "summary": {
-        "en": "Founded around AD 47–50, it became the largest town of Roman Britain. Eboracum is York and Lutetia is Paris."
+        "en": "Founded around AD 47–50, it became the largest town of Roman Britain. Eboracum is York and Lutetia is Paris.",
+        "tr": "MS 47-50 civarında kurulan kent, Roma Britanyası'nın en büyük kenti oldu. Eboracum York, Lutetia ise Paris'tir."
       },
       "facts": [
         {
           "label": {
-            "en": "Founded"
+            "en": "Founded",
+            "tr": "Kuruluş"
           },
           "value": {
-            "en": "c. AD 50"
+            "en": "c. AD 50",
+            "tr": "MS y. 50"
           },
           "detail": {
-            "en": "Beside a bridge over the Thames."
+            "en": "Beside a bridge over the Thames.",
+            "tr": "Thames üzerindeki bir köprünün yanında."
           }
         }
       ],
@@ -686,53 +818,67 @@
       "status": "pending",
       "difficulty": "standard",
       "eyebrow": {
-        "en": "Counting in letters"
+        "en": "Counting in letters",
+        "tr": "Harflerle saymak"
       },
       "text": {
-        "en": "In Roman numerals, what number is L?"
+        "en": "In Roman numerals, what number is L?",
+        "tr": "Roma rakamlarında L hangi sayıdır?"
       },
       "options": [
         {
-          "en": "5"
+          "en": "5",
+          "tr": "5"
         },
         {
-          "en": "10"
+          "en": "10",
+          "tr": "10"
         },
         {
-          "en": "50"
+          "en": "50",
+          "tr": "50"
         },
         {
-          "en": "100"
+          "en": "100",
+          "tr": "100"
         }
       ],
       "correctIndex": 2,
       "answerTitle": {
-        "en": "L is 50."
+        "en": "L is 50.",
+        "tr": "L, 50'dir."
       },
       "summary": {
-        "en": "V is 5, X is 10, L is 50 and C is 100. A smaller numeral before a larger one is usually subtracted, so XL is 40."
+        "en": "V is 5, X is 10, L is 50 and C is 100. A smaller numeral before a larger one is usually subtracted, so XL is 40.",
+        "tr": "V 5, X 10, L 50, C ise 100'dür. Büyük bir rakamdan önce gelen küçük rakam genellikle çıkarılır; bu yüzden XL 40'tır."
       },
       "facts": [
         {
           "label": {
-            "en": "XL"
+            "en": "XL",
+            "tr": "XL"
           },
           "value": {
-            "en": "40"
+            "en": "40",
+            "tr": "40"
           },
           "detail": {
-            "en": "50 minus 10."
+            "en": "50 minus 10.",
+            "tr": "50 eksi 10."
           }
         },
         {
           "label": {
-            "en": "LX"
+            "en": "LX",
+            "tr": "LX"
           },
           "value": {
-            "en": "60"
+            "en": "60",
+            "tr": "60"
           },
           "detail": {
-            "en": "50 plus 10."
+            "en": "50 plus 10.",
+            "tr": "50 artı 10."
           }
         }
       ],
@@ -748,53 +894,67 @@
       "status": "pending",
       "difficulty": "standard",
       "eyebrow": {
-        "en": "Built to flow"
+        "en": "Built to flow",
+        "tr": "Akmak için yapıldı"
       },
       "text": {
-        "en": "What were Roman aqueducts built to carry?"
+        "en": "What were Roman aqueducts built to carry?",
+        "tr": "Roma su kemerleri ne taşımak için yapılmıştı?"
       },
       "options": [
         {
-          "en": "Grain"
+          "en": "Grain",
+          "tr": "Tahıl"
         },
         {
-          "en": "Water"
+          "en": "Water",
+          "tr": "Su"
         },
         {
-          "en": "Soldiers"
+          "en": "Soldiers",
+          "tr": "Asker"
         },
         {
-          "en": "Olive oil"
+          "en": "Olive oil",
+          "tr": "Zeytinyağı"
         }
       ],
       "correctIndex": 1,
       "answerTitle": {
-        "en": "Water."
+        "en": "Water.",
+        "tr": "Su."
       },
       "summary": {
-        "en": "Gravity carried water along a gentle slope to baths, fountains and some homes. Most of the channels ran underground."
+        "en": "Gravity carried water along a gentle slope to baths, fountains and some homes. Most of the channels ran underground.",
+        "tr": "Yerçekimi, suyu hafif bir eğim boyunca hamamlara, çeşmelere ve bazı evlere taşırdı. Kanalların çoğu yer altından geçiyordu."
       },
       "facts": [
         {
           "label": {
-            "en": "Powered by"
+            "en": "Powered by",
+            "tr": "İtici güç"
           },
           "value": {
-            "en": "Gravity"
+            "en": "Gravity",
+            "tr": "Yerçekimi"
           },
           "detail": {
-            "en": "Using a gentle slope."
+            "en": "Using a gentle slope.",
+            "tr": "Hafif bir eğimle."
           }
         },
         {
           "label": {
-            "en": "First in Rome"
+            "en": "First in Rome",
+            "tr": "Roma'daki ilk kemer"
           },
           "value": {
-            "en": "312 BC"
+            "en": "312 BC",
+            "tr": "MÖ 312"
           },
           "detail": {
-            "en": "The Aqua Appia."
+            "en": "The Aqua Appia.",
+            "tr": "Aqua Appia."
           }
         }
       ],
@@ -810,53 +970,67 @@
       "status": "pending",
       "difficulty": "expert",
       "eyebrow": {
-        "en": "Breaking free"
+        "en": "Breaking free",
+        "tr": "Özgürlüğe kaçış"
       },
       "text": {
-        "en": "Which gladiator helped lead a major slave uprising against Rome from 73 BC?"
+        "en": "Which gladiator helped lead a major slave uprising against Rome from 73 BC?",
+        "tr": "Hangi gladyatör, MÖ 73'ten itibaren Roma'ya karşı büyük bir köle ayaklanmasının önderlerinden oldu?"
       },
       "options": [
         {
-          "en": "Commodus"
+          "en": "Commodus",
+          "tr": "Commodus"
         },
         {
-          "en": "Flamma"
+          "en": "Flamma",
+          "tr": "Flamma"
         },
         {
-          "en": "Verus"
+          "en": "Verus",
+          "tr": "Verus"
         },
         {
-          "en": "Spartacus"
+          "en": "Spartacus",
+          "tr": "Spartaküs"
         }
       ],
       "correctIndex": 3,
       "answerTitle": {
-        "en": "Spartacus."
+        "en": "Spartacus.",
+        "tr": "Spartaküs."
       },
       "summary": {
-        "en": "Spartacus and other gladiators escaped from a training school in Capua. Their army defeated several Roman forces before Crassus beat them in 71 BC."
+        "en": "Spartacus and other gladiators escaped from a training school in Capua. Their army defeated several Roman forces before Crassus beat them in 71 BC.",
+        "tr": "Spartaküs ve diğer gladyatörler Capua'daki bir eğitim okulundan kaçtı. Orduları, MÖ 71'de Crassus onları yenene kadar birçok Roma birliğini bozguna uğrattı."
       },
       "facts": [
         {
           "label": {
-            "en": "Escaped from"
+            "en": "Escaped from",
+            "tr": "Kaçtığı yer"
           },
           "value": {
-            "en": "Capua"
+            "en": "Capua",
+            "tr": "Capua"
           },
           "detail": {
-            "en": "A gladiator school."
+            "en": "A gladiator school.",
+            "tr": "Bir gladyatör okulu."
           }
         },
         {
           "label": {
-            "en": "Defeated by"
+            "en": "Defeated by",
+            "tr": "Yenen"
           },
           "value": {
-            "en": "Crassus"
+            "en": "Crassus",
+            "tr": "Crassus"
           },
           "detail": {
-            "en": "In 71 BC."
+            "en": "In 71 BC.",
+            "tr": "MÖ 71'de."
           }
         }
       ],
@@ -872,53 +1046,67 @@
       "status": "pending",
       "difficulty": "expert",
       "eyebrow": {
-        "en": "The northern frontier"
+        "en": "The northern frontier",
+        "tr": "Kuzey sınırı"
       },
       "text": {
-        "en": "In which Roman province was Hadrian's Wall built?"
+        "en": "In which Roman province was Hadrian's Wall built?",
+        "tr": "Hadrian Duvarı hangi Roma eyaletinde inşa edildi?"
       },
       "options": [
         {
-          "en": "Britannia"
+          "en": "Britannia",
+          "tr": "Britannia"
         },
         {
-          "en": "Gaul"
+          "en": "Gaul",
+          "tr": "Galya"
         },
         {
-          "en": "Dacia"
+          "en": "Dacia",
+          "tr": "Dacia"
         },
         {
-          "en": "Hispania"
+          "en": "Hispania",
+          "tr": "Hispania"
         }
       ],
       "correctIndex": 0,
       "answerTitle": {
-        "en": "Britannia."
+        "en": "Britannia.",
+        "tr": "Britannia."
       },
       "summary": {
-        "en": "The wall crossed what is now northern England, almost from coast to coast. Work began in AD 122, during Emperor Hadrian's rule."
+        "en": "The wall crossed what is now northern England, almost from coast to coast. Work began in AD 122, during Emperor Hadrian's rule.",
+        "tr": "Duvar, bugünkü kuzey İngiltere'yi neredeyse kıyıdan kıyıya kesiyordu. Yapımına MS 122'de, İmparator Hadrianus döneminde başlandı."
       },
       "facts": [
         {
           "label": {
-            "en": "Started"
+            "en": "Started",
+            "tr": "Başlangıç"
           },
           "value": {
-            "en": "AD 122"
+            "en": "AD 122",
+            "tr": "MS 122"
           },
           "detail": {
-            "en": "Under Emperor Hadrian."
+            "en": "Under Emperor Hadrian.",
+            "tr": "İmparator Hadrianus döneminde."
           }
         },
         {
           "label": {
-            "en": "Length"
+            "en": "Length",
+            "tr": "Uzunluk"
           },
           "value": {
-            "en": "≈ 117 km"
+            "en": "≈ 117 km",
+            "tr": "≈ 117 km"
           },
           "detail": {
-            "en": "Or 73 modern miles."
+            "en": "Or 73 modern miles.",
+            "tr": "Yani 73 mil."
           }
         }
       ],

@@ -19,53 +19,67 @@
       "status": "pending",
       "difficulty": "standard",
       "eyebrow": {
-        "en": "Thunder on Olympus"
+        "en": "Thunder on Olympus",
+        "tr": "Olimpos'ta gök gürültüsü"
       },
       "text": {
-        "en": "Who is the king of the Greek gods?"
+        "en": "Who is the king of the Greek gods?",
+        "tr": "Yunan tanrılarının kralı kimdir?"
       },
       "options": [
         {
-          "en": "Poseidon"
+          "en": "Poseidon",
+          "tr": "Poseidon"
         },
         {
-          "en": "Apollo"
+          "en": "Apollo",
+          "tr": "Apollon"
         },
         {
-          "en": "Zeus"
+          "en": "Zeus",
+          "tr": "Zeus"
         },
         {
-          "en": "Ares"
+          "en": "Ares",
+          "tr": "Ares"
         }
       ],
       "correctIndex": 2,
       "answerTitle": {
-        "en": "Zeus."
+        "en": "Zeus.",
+        "tr": "Zeus."
       },
       "summary": {
-        "en": "Zeus rules the sky and throws thunderbolts. The Romans linked him with their own god, Jupiter."
+        "en": "Zeus rules the sky and throws thunderbolts. The Romans linked him with their own god, Jupiter.",
+        "tr": "Zeus gökyüzüne hükmeder ve yıldırımlar fırlatır. Romalılar onu kendi tanrıları Jüpiter'le eşleştirdi."
       },
       "facts": [
         {
           "label": {
-            "en": "Roman match"
+            "en": "Roman match",
+            "tr": "Roma'daki karşılığı"
           },
           "value": {
-            "en": "Jupiter"
+            "en": "Jupiter",
+            "tr": "Jüpiter"
           },
           "detail": {
-            "en": "Also king of the gods."
+            "en": "Also king of the gods.",
+            "tr": "O da tanrıların kralıydı."
           }
         },
         {
           "label": {
-            "en": "Home"
+            "en": "Home",
+            "tr": "Yurdu"
           },
           "value": {
-            "en": "Mount Olympus"
+            "en": "Mount Olympus",
+            "tr": "Olimpos Dağı"
           },
           "detail": {
-            "en": "Where the main gods lived."
+            "en": "Where the main gods lived.",
+            "tr": "Baş tanrıların yaşadığı yer."
           }
         }
       ],
@@ -81,53 +95,67 @@
       "status": "pending",
       "difficulty": "standard",
       "eyebrow": {
-        "en": "Don't look"
+        "en": "Don't look",
+        "tr": "Sakın bakma"
       },
       "text": {
-        "en": "What does Medusa have instead of hair?"
+        "en": "What does Medusa have instead of hair?",
+        "tr": "Medusa'nın saçları yerine ne vardır?"
       },
       "options": [
         {
-          "en": "Flames"
+          "en": "Flames",
+          "tr": "Alevler"
         },
         {
-          "en": "Snakes"
+          "en": "Snakes",
+          "tr": "Yılanlar"
         },
         {
-          "en": "Thorns"
+          "en": "Thorns",
+          "tr": "Dikenler"
         },
         {
-          "en": "Seaweed"
+          "en": "Seaweed",
+          "tr": "Deniz yosunu"
         }
       ],
       "correctIndex": 1,
       "answerTitle": {
-        "en": "Snakes."
+        "en": "Snakes.",
+        "tr": "Yılanlar."
       },
       "summary": {
-        "en": "Anyone who looked at Medusa turned to stone. Perseus used a shiny shield as a mirror so he could defeat her without looking at her directly."
+        "en": "Anyone who looked at Medusa turned to stone. Perseus used a shiny shield as a mirror so he could defeat her without looking at her directly.",
+        "tr": "Medusa'ya bakan herkes taşa dönüşürdü. Perseus, onu doğrudan bakmadan yenebilmek için parlak bir kalkanı ayna olarak kullandı."
       },
       "facts": [
         {
           "label": {
-            "en": "One of"
+            "en": "One of",
+            "tr": "Kimlerden biri"
           },
           "value": {
-            "en": "3 Gorgons"
+            "en": "3 Gorgons",
+            "tr": "3 Gorgon"
           },
           "detail": {
-            "en": "The only one who could die."
+            "en": "The only one who could die.",
+            "tr": "Ölümlü olan tek Gorgon."
           }
         },
         {
           "label": {
-            "en": "Defeated by"
+            "en": "Defeated by",
+            "tr": "Yenen"
           },
           "value": {
-            "en": "Perseus"
+            "en": "Perseus",
+            "tr": "Perseus"
           },
           "detail": {
-            "en": "With help from the gods."
+            "en": "With help from the gods.",
+            "tr": "Tanrıların yardımıyla."
           }
         }
       ],
@@ -143,53 +171,67 @@
       "status": "pending",
       "difficulty": "standard",
       "eyebrow": {
-        "en": "Lost in the Labyrinth"
+        "en": "Lost in the Labyrinth",
+        "tr": "Labirentte kaybolmak"
       },
       "text": {
-        "en": "The Minotaur is part human and part which animal?"
+        "en": "The Minotaur is part human and part which animal?",
+        "tr": "Minotor yarı insan, yarı hangi hayvandır?"
       },
       "options": [
         {
-          "en": "Lion"
+          "en": "Lion",
+          "tr": "Aslan"
         },
         {
-          "en": "Horse"
+          "en": "Horse",
+          "tr": "At"
         },
         {
-          "en": "Goat"
+          "en": "Goat",
+          "tr": "Keçi"
         },
         {
-          "en": "Bull"
+          "en": "Bull",
+          "tr": "Boğa"
         }
       ],
       "correctIndex": 3,
       "answerTitle": {
-        "en": "Bull."
+        "en": "Bull.",
+        "tr": "Boğa."
       },
       "summary": {
-        "en": "The Minotaur lived in the Labyrinth on Crete. Theseus killed it and followed Ariadne's thread back out."
+        "en": "The Minotaur lived in the Labyrinth on Crete. Theseus killed it and followed Ariadne's thread back out.",
+        "tr": "Minotor, Girit'teki Labirent'te yaşardı. Theseus onu öldürdü ve Ariadne'nin ipini izleyerek dışarı çıktı."
       },
       "facts": [
         {
           "label": {
-            "en": "Island"
+            "en": "Island",
+            "tr": "Ada"
           },
           "value": {
-            "en": "Crete"
+            "en": "Crete",
+            "tr": "Girit"
           },
           "detail": {
-            "en": "Ruled by King Minos."
+            "en": "Ruled by King Minos.",
+            "tr": "Kral Minos'un yönettiği ada."
           }
         },
         {
           "label": {
-            "en": "Maze builder"
+            "en": "Maze builder",
+            "tr": "Labirenti yapan"
           },
           "value": {
-            "en": "Daedalus"
+            "en": "Daedalus",
+            "tr": "Daidalos"
           },
           "detail": {
-            "en": "The father of Icarus."
+            "en": "The father of Icarus.",
+            "tr": "İkaros'un babası."
           }
         }
       ],
@@ -205,53 +247,67 @@
       "status": "pending",
       "difficulty": "standard",
       "eyebrow": {
-        "en": "Beware of gifts"
+        "en": "Beware of gifts",
+        "tr": "Hediyelere dikkat"
       },
       "text": {
-        "en": "How did Greek soldiers finally get into the city of Troy?"
+        "en": "How did Greek soldiers finally get into the city of Troy?",
+        "tr": "Yunan askerleri sonunda Truva şehrine nasıl girdi?"
       },
       "options": [
         {
-          "en": "Inside a wooden horse"
+          "en": "Inside a wooden horse",
+          "tr": "Tahta bir atın içinde"
         },
         {
-          "en": "Through a tunnel"
+          "en": "Through a tunnel",
+          "tr": "Bir tünelden"
         },
         {
-          "en": "Disguised as priests"
+          "en": "Disguised as priests",
+          "tr": "Rahip kılığında"
         },
         {
-          "en": "On the backs of eagles"
+          "en": "On the backs of eagles",
+          "tr": "Kartalların sırtında"
         }
       ],
       "correctIndex": 0,
       "answerTitle": {
-        "en": "Inside a wooden horse."
+        "en": "Inside a wooden horse.",
+        "tr": "Tahta bir atın içinde."
       },
       "summary": {
-        "en": "The Trojans pulled the horse into their city. That night, the soldiers hiding inside climbed out and opened the gates."
+        "en": "The Trojans pulled the horse into their city. That night, the soldiers hiding inside climbed out and opened the gates.",
+        "tr": "Truvalılar atı şehre çekti. O gece içinde saklanan askerler dışarı çıkıp kapıları açtı."
       },
       "facts": [
         {
           "label": {
-            "en": "Whose idea?"
+            "en": "Whose idea?",
+            "tr": "Kimin fikri?"
           },
           "value": {
-            "en": "Odysseus"
+            "en": "Odysseus",
+            "tr": "Odysseus"
           },
           "detail": {
-            "en": "He's usually given credit."
+            "en": "He's usually given credit.",
+            "tr": "Genellikle ona mal edilir."
           }
         },
         {
           "label": {
-            "en": "Told in"
+            "en": "Told in",
+            "tr": "Anlatıldığı eser"
           },
           "value": {
-            "en": "The Aeneid"
+            "en": "The Aeneid",
+            "tr": "Aeneis"
           },
           "detail": {
-            "en": "And briefly in the Odyssey."
+            "en": "And briefly in the Odyssey.",
+            "tr": "Odysseia'da da kısaca geçer."
           }
         }
       ],
@@ -267,53 +323,67 @@
       "status": "pending",
       "difficulty": "standard",
       "eyebrow": {
-        "en": "Below the earth"
+        "en": "Below the earth",
+        "tr": "Yerin altında"
       },
       "text": {
-        "en": "Which god rules the underworld?"
+        "en": "Which god rules the underworld?",
+        "tr": "Yeraltı dünyasını hangi tanrı yönetir?"
       },
       "options": [
         {
-          "en": "Hermes"
+          "en": "Hermes",
+          "tr": "Hermes"
         },
         {
-          "en": "Hades"
+          "en": "Hades",
+          "tr": "Hades"
         },
         {
-          "en": "Hephaestus"
+          "en": "Hephaestus",
+          "tr": "Hephaistos"
         },
         {
-          "en": "Dionysus"
+          "en": "Dionysus",
+          "tr": "Dionysos"
         }
       ],
       "correctIndex": 1,
       "answerTitle": {
-        "en": "Hades."
+        "en": "Hades.",
+        "tr": "Hades."
       },
       "summary": {
-        "en": "Hades and his brothers divided the world: Zeus got the sky, Poseidon the sea and Hades the underworld."
+        "en": "Hades and his brothers divided the world: Zeus got the sky, Poseidon the sea and Hades the underworld.",
+        "tr": "Hades ve kardeşleri dünyayı paylaştı: gökyüzü Zeus'a, deniz Poseidon'a, yeraltı dünyası Hades'e düştü."
       },
       "facts": [
         {
           "label": {
-            "en": "Brothers"
+            "en": "Brothers",
+            "tr": "Kardeşleri"
           },
           "value": {
-            "en": "Zeus and Poseidon"
+            "en": "Zeus and Poseidon",
+            "tr": "Zeus ve Poseidon"
           },
           "detail": {
-            "en": "Rulers of the sky and sea."
+            "en": "Rulers of the sky and sea.",
+            "tr": "Gökyüzünün ve denizin hükümdarları."
           }
         },
         {
           "label": {
-            "en": "Queen"
+            "en": "Queen",
+            "tr": "Kraliçesi"
           },
           "value": {
-            "en": "Persephone"
+            "en": "Persephone",
+            "tr": "Persephone"
           },
           "detail": {
-            "en": "Daughter of Demeter."
+            "en": "Daughter of Demeter.",
+            "tr": "Demeter'in kızı."
           }
         }
       ],
@@ -329,53 +399,67 @@
       "status": "pending",
       "difficulty": "standard",
       "eyebrow": {
-        "en": "One weak spot"
+        "en": "One weak spot",
+        "tr": "Tek zayıf nokta"
       },
       "text": {
-        "en": "In the famous story, which part of Achilles' body could be hurt?"
+        "en": "In the famous story, which part of Achilles' body could be hurt?",
+        "tr": "Ünlü hikâyeye göre Akhilleus'un vücudunun hangi bölümü yaralanabilirdi?"
       },
       "options": [
         {
-          "en": "His shoulder"
+          "en": "His shoulder",
+          "tr": "Omzu"
         },
         {
-          "en": "His eye"
+          "en": "His eye",
+          "tr": "Gözü"
         },
         {
-          "en": "His heel"
+          "en": "His heel",
+          "tr": "Topuğu"
         },
         {
-          "en": "His hand"
+          "en": "His hand",
+          "tr": "Eli"
         }
       ],
       "correctIndex": 2,
       "answerTitle": {
-        "en": "His heel."
+        "en": "His heel.",
+        "tr": "Topuğu."
       },
       "summary": {
-        "en": "His mother, Thetis, held him by the heel as she dipped him in the River Styx, so the water never touched it. This part isn't in Homer's Iliad; it comes from later stories."
+        "en": "His mother, Thetis, held him by the heel as she dipped him in the River Styx, so the water never touched it. This part isn't in Homer's Iliad; it comes from later stories.",
+        "tr": "Annesi Thetis onu Styks Nehri'ne daldırırken topuğundan tuttu, bu yüzden su oraya hiç değmedi. Bu bölüm Homeros'un İlyada'sında yoktur; sonraki anlatılardan gelir."
       },
       "facts": [
         {
           "label": {
-            "en": "Mother"
+            "en": "Mother",
+            "tr": "Annesi"
           },
           "value": {
-            "en": "Thetis"
+            "en": "Thetis",
+            "tr": "Thetis"
           },
           "detail": {
-            "en": "A sea nymph."
+            "en": "A sea nymph.",
+            "tr": "Bir deniz perisi."
           }
         },
         {
           "label": {
-            "en": "Today"
+            "en": "Today",
+            "tr": "Bugün"
           },
           "value": {
-            "en": "\"Achilles heel\""
+            "en": "\"Achilles heel\"",
+            "tr": "\"Aşil topuğu\""
           },
           "detail": {
-            "en": "It means a weak point."
+            "en": "It means a weak point.",
+            "tr": "Zayıf nokta anlamına gelir."
           }
         }
       ],
@@ -391,53 +475,67 @@
       "status": "pending",
       "difficulty": "standard",
       "eyebrow": {
-        "en": "A father's warning"
+        "en": "A father's warning",
+        "tr": "Bir babanın uyarısı"
       },
       "text": {
-        "en": "Icarus fell into the sea after flying too close to what?"
+        "en": "Icarus fell into the sea after flying too close to what?",
+        "tr": "İkaros neye fazla yaklaşınca denize düştü?"
       },
       "options": [
         {
-          "en": "The Moon"
+          "en": "The Moon",
+          "tr": "Ay'a"
         },
         {
-          "en": "Mount Olympus"
+          "en": "Mount Olympus",
+          "tr": "Olimpos Dağı'na"
         },
         {
-          "en": "A volcano"
+          "en": "A volcano",
+          "tr": "Bir yanardağa"
         },
         {
-          "en": "The Sun"
+          "en": "The Sun",
+          "tr": "Güneş'e"
         }
       ],
       "correctIndex": 3,
       "answerTitle": {
-        "en": "The Sun."
+        "en": "The Sun.",
+        "tr": "Güneş'e."
       },
       "summary": {
-        "en": "The Sun melted the wax in his wings. His father, Daedalus, had made them so they could escape from Crete."
+        "en": "The Sun melted the wax in his wings. His father, Daedalus, had made them so they could escape from Crete.",
+        "tr": "Güneş, kanatlarındaki balmumunu eritti. Kanatları, Girit'ten kaçabilsinler diye babası Daidalos yapmıştı."
       },
       "facts": [
         {
           "label": {
-            "en": "Father"
+            "en": "Father",
+            "tr": "Babası"
           },
           "value": {
-            "en": "Daedalus"
+            "en": "Daedalus",
+            "tr": "Daidalos"
           },
           "detail": {
-            "en": "A master craftsman."
+            "en": "A master craftsman.",
+            "tr": "Usta bir zanaatkâr."
           }
         },
         {
           "label": {
-            "en": "Escaping from"
+            "en": "Escaping from",
+            "tr": "Kaçtıkları yer"
           },
           "value": {
-            "en": "Crete"
+            "en": "Crete",
+            "tr": "Girit"
           },
           "detail": {
-            "en": "And its king, Minos."
+            "en": "And its king, Minos.",
+            "tr": "Ve kralı Minos."
           }
         }
       ],
@@ -453,53 +551,67 @@
       "status": "pending",
       "difficulty": "standard",
       "eyebrow": {
-        "en": "Wisdom with wings"
+        "en": "Wisdom with wings",
+        "tr": "Kanatlı bilgelik"
       },
       "text": {
-        "en": "Which bird is most closely linked with Athena?"
+        "en": "Which bird is most closely linked with Athena?",
+        "tr": "Athena ile en yakından ilişkilendirilen kuş hangisidir?"
       },
       "options": [
         {
-          "en": "Owl"
+          "en": "Owl",
+          "tr": "Baykuş"
         },
         {
-          "en": "Peacock"
+          "en": "Peacock",
+          "tr": "Tavus kuşu"
         },
         {
-          "en": "Eagle"
+          "en": "Eagle",
+          "tr": "Kartal"
         },
         {
-          "en": "Dove"
+          "en": "Dove",
+          "tr": "Güvercin"
         }
       ],
       "correctIndex": 0,
       "answerTitle": {
-        "en": "The owl."
+        "en": "The owl.",
+        "tr": "Baykuş."
       },
       "summary": {
-        "en": "Athena is the goddess of wisdom. The peacock is linked with Hera, the eagle with Zeus and the dove with Aphrodite."
+        "en": "Athena is the goddess of wisdom. The peacock is linked with Hera, the eagle with Zeus and the dove with Aphrodite.",
+        "tr": "Athena bilgelik tanrıçasıdır. Tavus kuşu Hera, kartal Zeus, güvercin ise Afrodit ile ilişkilendirilir."
       },
       "facts": [
         {
           "label": {
-            "en": "Goddess of"
+            "en": "Goddess of",
+            "tr": "Neyin tanrıçası"
           },
           "value": {
-            "en": "Wisdom"
+            "en": "Wisdom",
+            "tr": "Bilgelik"
           },
           "detail": {
-            "en": "And strategy in war."
+            "en": "And strategy in war.",
+            "tr": "Ve savaş stratejisi."
           }
         },
         {
           "label": {
-            "en": "City"
+            "en": "City",
+            "tr": "Şehir"
           },
           "value": {
-            "en": "Athens"
+            "en": "Athens",
+            "tr": "Atina"
           },
           "detail": {
-            "en": "Its coins showed her owl."
+            "en": "Its coins showed her owl.",
+            "tr": "Sikkelerinde onun baykuşu vardı."
           }
         }
       ],
@@ -515,53 +627,67 @@
       "status": "pending",
       "difficulty": "expert",
       "eyebrow": {
-        "en": "Don't look back"
+        "en": "Don't look back",
+        "tr": "Arkana bakma"
       },
       "text": {
-        "en": "Which instrument is Orpheus famous for playing?"
+        "en": "Which instrument is Orpheus famous for playing?",
+        "tr": "Orfeus hangi çalgıyı çalmasıyla ünlüdür?"
       },
       "options": [
         {
-          "en": "Drum"
+          "en": "Drum",
+          "tr": "Davul"
         },
         {
-          "en": "Trumpet"
+          "en": "Trumpet",
+          "tr": "Trompet"
         },
         {
-          "en": "Lyre"
+          "en": "Lyre",
+          "tr": "Lir"
         },
         {
-          "en": "Panpipes"
+          "en": "Panpipes",
+          "tr": "Pan flütü"
         }
       ],
       "correctIndex": 2,
       "answerTitle": {
-        "en": "The lyre."
+        "en": "The lyre.",
+        "tr": "Lir."
       },
       "summary": {
-        "en": "His music persuaded the rulers of the underworld to let his wife, Eurydice, leave. But he looked back too soon and lost her again."
+        "en": "His music persuaded the rulers of the underworld to let his wife, Eurydice, leave. But he looked back too soon and lost her again.",
+        "tr": "Müziği, yeraltı dünyasının hükümdarlarını karısı Eurydike'nin gitmesine izin vermeye ikna etti. Ama çok erken arkasına baktı ve onu yeniden kaybetti."
       },
       "facts": [
         {
           "label": {
-            "en": "Wife"
+            "en": "Wife",
+            "tr": "Karısı"
           },
           "value": {
-            "en": "Eurydice"
+            "en": "Eurydice",
+            "tr": "Eurydike"
           },
           "detail": {
-            "en": "She died from a snake bite."
+            "en": "She died from a snake bite.",
+            "tr": "Bir yılan ısırığından öldü."
           }
         },
         {
           "label": {
-            "en": "The rule"
+            "en": "The rule",
+            "tr": "Kural"
           },
           "value": {
-            "en": "Don't look back"
+            "en": "Don't look back",
+            "tr": "Arkana bakma"
           },
           "detail": {
-            "en": "Until they had both got out."
+            "en": "Until they had both got out.",
+            "tr": "İkisi de dışarı çıkana kadar."
           }
         }
       ],
@@ -577,53 +703,67 @@
       "status": "pending",
       "difficulty": "expert",
       "eyebrow": {
-        "en": "A very good guard dog"
+        "en": "A very good guard dog",
+        "tr": "Çok iyi bir bekçi köpeği"
       },
       "text": {
-        "en": "What does Cerberus guard?"
+        "en": "What does Cerberus guard?",
+        "tr": "Kerberos neyi korur?"
       },
       "options": [
         {
-          "en": "The Golden Fleece"
+          "en": "The Golden Fleece",
+          "tr": "Altın Post'u"
         },
         {
-          "en": "The underworld"
+          "en": "The underworld",
+          "tr": "Yeraltı dünyasını"
         },
         {
-          "en": "The Labyrinth"
+          "en": "The Labyrinth",
+          "tr": "Labirent'i"
         },
         {
-          "en": "The golden apples of the Hesperides"
+          "en": "The golden apples of the Hesperides",
+          "tr": "Hesperidlerin altın elmalarını"
         }
       ],
       "correctIndex": 1,
       "answerTitle": {
-        "en": "The underworld."
+        "en": "The underworld.",
+        "tr": "Yeraltı dünyasını."
       },
       "summary": {
-        "en": "Cerberus, usually shown with three heads, stops the dead from leaving. Capturing him was one of Heracles' twelve labours."
+        "en": "Cerberus, usually shown with three heads, stops the dead from leaving. Capturing him was one of Heracles' twelve labours.",
+        "tr": "Genellikle üç başlı gösterilen Kerberos, ölülerin çıkmasını engeller. Onu yakalamak Herakles'in on iki görevinden biriydi."
       },
       "facts": [
         {
           "label": {
-            "en": "Heads"
+            "en": "Heads",
+            "tr": "Başlar"
           },
           "value": {
-            "en": "Usually 3"
+            "en": "Usually 3",
+            "tr": "Genellikle 3"
           },
           "detail": {
-            "en": "Some versions have more."
+            "en": "Some versions have more.",
+            "tr": "Bazı anlatılarda daha fazla."
           }
         },
         {
           "label": {
-            "en": "Captured by"
+            "en": "Captured by",
+            "tr": "Yakalayan"
           },
           "value": {
-            "en": "Heracles"
+            "en": "Heracles",
+            "tr": "Herakles"
           },
           "detail": {
-            "en": "Usually as his last labour."
+            "en": "Usually as his last labour.",
+            "tr": "Genellikle son görevi olarak."
           }
         }
       ],
@@ -639,53 +779,67 @@
       "status": "pending",
       "difficulty": "expert",
       "eyebrow": {
-        "en": "Weaving for time"
+        "en": "Weaving for time",
+        "tr": "Zaman kazanmak için dokumak"
       },
       "text": {
-        "en": "Who is Odysseus's wife, who waits 20 years for him to return?"
+        "en": "Who is Odysseus's wife, who waits 20 years for him to return?",
+        "tr": "Dönüşünü 20 yıl bekleyen Odysseus'un karısı kimdir?"
       },
       "options": [
         {
-          "en": "Penelope"
+          "en": "Penelope",
+          "tr": "Penelope"
         },
         {
-          "en": "Helen"
+          "en": "Helen",
+          "tr": "Helen"
         },
         {
-          "en": "Andromache"
+          "en": "Andromache",
+          "tr": "Andromakhe"
         },
         {
-          "en": "Clytemnestra"
+          "en": "Clytemnestra",
+          "tr": "Klytaimnestra"
         }
       ],
       "correctIndex": 0,
       "answerTitle": {
-        "en": "Penelope."
+        "en": "Penelope.",
+        "tr": "Penelope."
       },
       "summary": {
-        "en": "Penelope told her suitors she would choose one when she finished weaving a shroud. Each night, she secretly undid that day's work."
+        "en": "Penelope told her suitors she would choose one when she finished weaving a shroud. Each night, she secretly undid that day's work.",
+        "tr": "Penelope taliplerine, dokuduğu kefeni bitirince birini seçeceğini söyledi. Her gece o günkü işini gizlice söküyordu."
       },
       "facts": [
         {
           "label": {
-            "en": "Home"
+            "en": "Home",
+            "tr": "Yurdu"
           },
           "value": {
-            "en": "Ithaca"
+            "en": "Ithaca",
+            "tr": "İthaka"
           },
           "detail": {
-            "en": "The island Odysseus rules."
+            "en": "The island Odysseus rules.",
+            "tr": "Odysseus'un yönettiği ada."
           }
         },
         {
           "label": {
-            "en": "Son"
+            "en": "Son",
+            "tr": "Oğlu"
           },
           "value": {
-            "en": "Telemachus"
+            "en": "Telemachus",
+            "tr": "Telemakhos"
           },
           "detail": {
-            "en": "He goes looking for news of his father."
+            "en": "He goes looking for news of his father.",
+            "tr": "Babasından haber almak için yola çıkar."
           }
         }
       ],
@@ -701,53 +855,67 @@
       "status": "pending",
       "difficulty": "expert",
       "eyebrow": {
-        "en": "Have a coin ready"
+        "en": "Have a coin ready",
+        "tr": "Bozuk paranı hazırla"
       },
       "text": {
-        "en": "Who ferries the dead across the river to the underworld?"
+        "en": "Who ferries the dead across the river to the underworld?",
+        "tr": "Ölüleri nehrin karşısına, yeraltı dünyasına kim taşır?"
       },
       "options": [
         {
-          "en": "Thanatos"
+          "en": "Thanatos",
+          "tr": "Thanatos"
         },
         {
-          "en": "Hypnos"
+          "en": "Hypnos",
+          "tr": "Hypnos"
         },
         {
-          "en": "Triton"
+          "en": "Triton",
+          "tr": "Triton"
         },
         {
-          "en": "Charon"
+          "en": "Charon",
+          "tr": "Kharon"
         }
       ],
       "correctIndex": 3,
       "answerTitle": {
-        "en": "Charon."
+        "en": "Charon.",
+        "tr": "Kharon."
       },
       "summary": {
-        "en": "Some ancient Greeks placed a coin in a dead person's mouth to pay Charon. Stories name the river as either the Acheron or the Styx."
+        "en": "Some ancient Greeks placed a coin in a dead person's mouth to pay Charon. Stories name the river as either the Acheron or the Styx.",
+        "tr": "Bazı antik Yunanlılar, Kharon'a ödemek için ölünün ağzına bir sikke koyardı. Hikâyelerde nehrin adı Akheron ya da Styks olarak geçer."
       },
       "facts": [
         {
           "label": {
-            "en": "Payment"
+            "en": "Payment",
+            "tr": "Ücret"
           },
           "value": {
-            "en": "A coin"
+            "en": "A coin",
+            "tr": "Bir sikke"
           },
           "detail": {
-            "en": "Often an obol, a small coin."
+            "en": "Often an obol, a small coin.",
+            "tr": "Çoğu zaman küçük bir sikke olan obolos."
           }
         },
         {
           "label": {
-            "en": "River"
+            "en": "River",
+            "tr": "Nehir"
           },
           "value": {
-            "en": "Acheron or Styx"
+            "en": "Acheron or Styx",
+            "tr": "Akheron ya da Styks"
           },
           "detail": {
-            "en": "It depends on the story."
+            "en": "It depends on the story.",
+            "tr": "Hikâyeye göre değişir."
           }
         }
       ],

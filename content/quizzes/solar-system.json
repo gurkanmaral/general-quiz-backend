@@ -19,53 +19,67 @@
       "status": "published",
       "difficulty": "standard",
       "eyebrow": {
-        "en": "King of the planets"
+        "en": "King of the planets",
+        "tr": "Gezegenlerin kralı"
       },
       "text": {
-        "en": "Which is the largest planet in the Solar System?"
+        "en": "Which is the largest planet in the Solar System?",
+        "tr": "Güneş Sistemi'nin en büyük gezegeni hangisidir?"
       },
       "options": [
         {
-          "en": "Saturn"
+          "en": "Saturn",
+          "tr": "Satürn"
         },
         {
-          "en": "Jupiter"
+          "en": "Jupiter",
+          "tr": "Jüpiter"
         },
         {
-          "en": "Neptune"
+          "en": "Neptune",
+          "tr": "Neptün"
         },
         {
-          "en": "Earth"
+          "en": "Earth",
+          "tr": "Dünya"
         }
       ],
       "correctIndex": 1,
       "answerTitle": {
-        "en": "Jupiter is the largest planet."
+        "en": "Jupiter is the largest planet.",
+        "tr": "En büyük gezegen Jüpiter'dir."
       },
       "summary": {
-        "en": "Jupiter is more than twice as massive as all the other planets combined, and about 11 Earths would fit across its equator."
+        "en": "Jupiter is more than twice as massive as all the other planets combined, and about 11 Earths would fit across its equator.",
+        "tr": "Jüpiter'in kütlesi diğer tüm gezegenlerin toplamının iki katından fazladır; ekvatoru boyunca yaklaşık 11 Dünya yan yana sığar."
       },
       "facts": [
         {
           "label": {
-            "en": "Width"
+            "en": "Width",
+            "tr": "Genişlik"
           },
           "value": {
-            "en": "≈ 11 Earths"
+            "en": "≈ 11 Earths",
+            "tr": "≈ 11 Dünya"
           },
           "detail": {
-            "en": "Across Jupiter's equator."
+            "en": "Across Jupiter's equator.",
+            "tr": "Jüpiter'in ekvatoru boyunca."
           }
         },
         {
           "label": {
-            "en": "Type"
+            "en": "Type",
+            "tr": "Tür"
           },
           "value": {
-            "en": "Gas giant"
+            "en": "Gas giant",
+            "tr": "Gaz devi"
           },
           "detail": {
-            "en": "Mostly hydrogen and helium."
+            "en": "Mostly hydrogen and helium.",
+            "tr": "Çoğunlukla hidrojen ve helyum."
           }
         }
       ],
@@ -81,53 +95,67 @@
       "status": "published",
       "difficulty": "standard",
       "eyebrow": {
-        "en": "Closest to the Sun"
+        "en": "Closest to the Sun",
+        "tr": "Güneş'e en yakın"
       },
       "text": {
-        "en": "Which planet orbits closest to the Sun?"
+        "en": "Which planet orbits closest to the Sun?",
+        "tr": "Hangi gezegen Güneş'e en yakın yörüngede döner?"
       },
       "options": [
         {
-          "en": "Venus"
+          "en": "Venus",
+          "tr": "Venüs"
         },
         {
-          "en": "Mars"
+          "en": "Mars",
+          "tr": "Mars"
         },
         {
-          "en": "Mercury"
+          "en": "Mercury",
+          "tr": "Merkür"
         },
         {
-          "en": "Earth"
+          "en": "Earth",
+          "tr": "Dünya"
         }
       ],
       "correctIndex": 2,
       "answerTitle": {
-        "en": "Mercury is the closest planet to the Sun."
+        "en": "Mercury is the closest planet to the Sun.",
+        "tr": "Güneş'e en yakın gezegen Merkür'dür."
       },
       "summary": {
-        "en": "Mercury is also the smallest planet. It races around the Sun in just 88 Earth days."
+        "en": "Mercury is also the smallest planet. It races around the Sun in just 88 Earth days.",
+        "tr": "Merkür aynı zamanda en küçük gezegendir. Güneş'in çevresini yalnızca 88 Dünya gününde dolaşır."
       },
       "facts": [
         {
           "label": {
-            "en": "Year"
+            "en": "Year",
+            "tr": "Yılı"
           },
           "value": {
-            "en": "88 days"
+            "en": "88 days",
+            "tr": "88 gün"
           },
           "detail": {
-            "en": "Its orbit around the Sun."
+            "en": "Its orbit around the Sun.",
+            "tr": "Güneş çevresindeki yörüngesi."
           }
         },
         {
           "label": {
-            "en": "Size"
+            "en": "Size",
+            "tr": "Boyut"
           },
           "value": {
-            "en": "Smallest"
+            "en": "Smallest",
+            "tr": "En küçük"
           },
           "detail": {
-            "en": "Only slightly larger than Earth's Moon."
+            "en": "Only slightly larger than Earth's Moon.",
+            "tr": "Ay'dan yalnızca biraz büyük."
           }
         }
       ],
@@ -143,53 +171,67 @@
       "status": "published",
       "difficulty": "standard",
       "eyebrow": {
-        "en": "Rusty world"
+        "en": "Rusty world",
+        "tr": "Paslı dünya"
       },
       "text": {
-        "en": "Which planet is known as the Red Planet?"
+        "en": "Which planet is known as the Red Planet?",
+        "tr": "Hangi gezegen Kızıl Gezegen olarak bilinir?"
       },
       "options": [
         {
-          "en": "Mars"
+          "en": "Mars",
+          "tr": "Mars"
         },
         {
-          "en": "Jupiter"
+          "en": "Jupiter",
+          "tr": "Jüpiter"
         },
         {
-          "en": "Mercury"
+          "en": "Mercury",
+          "tr": "Merkür"
         },
         {
-          "en": "Venus"
+          "en": "Venus",
+          "tr": "Venüs"
         }
       ],
       "correctIndex": 0,
       "answerTitle": {
-        "en": "Mars is the Red Planet."
+        "en": "Mars is the Red Planet.",
+        "tr": "Kızıl Gezegen Mars'tır."
       },
       "summary": {
-        "en": "Iron minerals in Martian dust and rock have oxidized, or rusted, giving the surface and sky their reddish colour."
+        "en": "Iron minerals in Martian dust and rock have oxidized, or rusted, giving the surface and sky their reddish colour.",
+        "tr": "Mars'ın toz ve kayalarındaki demir mineralleri oksitlenmiş, yani paslanmıştır; yüzeyine ve gökyüzüne kırmızımsı rengini bu verir."
       },
       "facts": [
         {
           "label": {
-            "en": "Colour from"
+            "en": "Colour from",
+            "tr": "Rengin kaynağı"
           },
           "value": {
-            "en": "Iron oxide"
+            "en": "Iron oxide",
+            "tr": "Demir oksit"
           },
           "detail": {
-            "en": "Rust in the soil."
+            "en": "Rust in the soil.",
+            "tr": "Topraktaki pas."
           }
         },
         {
           "label": {
-            "en": "Moons"
+            "en": "Moons",
+            "tr": "Uydular"
           },
           "value": {
-            "en": "2"
+            "en": "2",
+            "tr": "2"
           },
           "detail": {
-            "en": "Phobos and Deimos."
+            "en": "Phobos and Deimos.",
+            "tr": "Phobos ve Deimos."
           }
         }
       ],
@@ -205,53 +247,67 @@
       "status": "published",
       "difficulty": "standard",
       "eyebrow": {
-        "en": "Greenhouse world"
+        "en": "Greenhouse world",
+        "tr": "Sera dünyası"
       },
       "text": {
-        "en": "Which planet has the hottest surface?"
+        "en": "Which planet has the hottest surface?",
+        "tr": "Yüzeyi en sıcak olan gezegen hangisidir?"
       },
       "options": [
         {
-          "en": "Mercury"
+          "en": "Mercury",
+          "tr": "Merkür"
         },
         {
-          "en": "Venus"
+          "en": "Venus",
+          "tr": "Venüs"
         },
         {
-          "en": "Mars"
+          "en": "Mars",
+          "tr": "Mars"
         },
         {
-          "en": "Jupiter"
+          "en": "Jupiter",
+          "tr": "Jüpiter"
         }
       ],
       "correctIndex": 1,
       "answerTitle": {
-        "en": "Venus is the hottest planet."
+        "en": "Venus is the hottest planet.",
+        "tr": "En sıcak gezegen Venüs'tür."
       },
       "summary": {
-        "en": "Although Mercury is closer to the Sun, Venus's thick carbon dioxide atmosphere traps heat, keeping its surface around 465 °C — hot enough to melt lead."
+        "en": "Although Mercury is closer to the Sun, Venus's thick carbon dioxide atmosphere traps heat, keeping its surface around 465 °C — hot enough to melt lead.",
+        "tr": "Merkür Güneş'e daha yakın olsa da Venüs'ün kalın karbondioksit atmosferi ısıyı hapseder ve yüzeyini kurşunu eritecek kadar sıcak, yaklaşık 465 °C'de tutar."
       },
       "facts": [
         {
           "label": {
-            "en": "Surface"
+            "en": "Surface",
+            "tr": "Yüzey"
           },
           "value": {
-            "en": "≈ 465 °C"
+            "en": "≈ 465 °C",
+            "tr": "≈ 465 °C"
           },
           "detail": {
-            "en": "Hotter than Mercury."
+            "en": "Hotter than Mercury.",
+            "tr": "Merkür'den daha sıcak."
           }
         },
         {
           "label": {
-            "en": "Atmosphere"
+            "en": "Atmosphere",
+            "tr": "Atmosfer"
           },
           "value": {
-            "en": "Carbon dioxide"
+            "en": "Carbon dioxide",
+            "tr": "Karbondioksit"
           },
           "detail": {
-            "en": "A runaway greenhouse effect."
+            "en": "A runaway greenhouse effect.",
+            "tr": "Kontrolden çıkmış bir sera etkisi."
           }
         }
       ],
@@ -267,53 +323,67 @@
       "status": "published",
       "difficulty": "standard",
       "eyebrow": {
-        "en": "Light on its way"
+        "en": "Light on its way",
+        "tr": "Yoldaki ışık"
       },
       "text": {
-        "en": "About how long does sunlight take to reach Earth?"
+        "en": "About how long does sunlight take to reach Earth?",
+        "tr": "Güneş ışığının Dünya'ya ulaşması yaklaşık ne kadar sürer?"
       },
       "options": [
         {
-          "en": "8 seconds"
+          "en": "8 seconds",
+          "tr": "8 saniye"
         },
         {
-          "en": "8 minutes"
+          "en": "8 minutes",
+          "tr": "8 dakika"
         },
         {
-          "en": "8 hours"
+          "en": "8 hours",
+          "tr": "8 saat"
         },
         {
-          "en": "8 days"
+          "en": "8 days",
+          "tr": "8 gün"
         }
       ],
       "correctIndex": 1,
       "answerTitle": {
-        "en": "Sunlight takes about 8 minutes."
+        "en": "Sunlight takes about 8 minutes.",
+        "tr": "Güneş ışığı yaklaşık 8 dakikada ulaşır."
       },
       "summary": {
-        "en": "Light travels about 300,000 km every second, and the Sun is about 150 million km away, so its light takes roughly 8 minutes and 20 seconds to arrive."
+        "en": "Light travels about 300,000 km every second, and the Sun is about 150 million km away, so its light takes roughly 8 minutes and 20 seconds to arrive.",
+        "tr": "Işık saniyede yaklaşık 300.000 km yol alır ve Güneş yaklaşık 150 milyon km uzaktadır; bu yüzden ışığı yaklaşık 8 dakika 20 saniyede gelir."
       },
       "facts": [
         {
           "label": {
-            "en": "Distance"
+            "en": "Distance",
+            "tr": "Uzaklık"
           },
           "value": {
-            "en": "≈ 150 million km"
+            "en": "≈ 150 million km",
+            "tr": "≈ 150 milyon km"
           },
           "detail": {
-            "en": "One astronomical unit."
+            "en": "One astronomical unit.",
+            "tr": "Bir astronomik birim."
           }
         },
         {
           "label": {
-            "en": "Speed of light"
+            "en": "Speed of light",
+            "tr": "Işık hızı"
           },
           "value": {
-            "en": "≈ 300,000 km/s"
+            "en": "≈ 300,000 km/s",
+            "tr": "≈ 300.000 km/sn"
           },
           "detail": {
-            "en": "In a vacuum."
+            "en": "In a vacuum.",
+            "tr": "Boşlukta."
           }
         }
       ],
@@ -329,53 +399,67 @@
       "status": "published",
       "difficulty": "standard",
       "eyebrow": {
-        "en": "Lord of the rings"
+        "en": "Lord of the rings",
+        "tr": "Halkaların efendisi"
       },
       "text": {
-        "en": "Which planet has the largest and brightest ring system?"
+        "en": "Which planet has the largest and brightest ring system?",
+        "tr": "En büyük ve en parlak halka sistemi hangi gezegendedir?"
       },
       "options": [
         {
-          "en": "Uranus"
+          "en": "Uranus",
+          "tr": "Uranüs"
         },
         {
-          "en": "Neptune"
+          "en": "Neptune",
+          "tr": "Neptün"
         },
         {
-          "en": "Saturn"
+          "en": "Saturn",
+          "tr": "Satürn"
         },
         {
-          "en": "Jupiter"
+          "en": "Jupiter",
+          "tr": "Jüpiter"
         }
       ],
       "correctIndex": 2,
       "answerTitle": {
-        "en": "Saturn's rings are the most spectacular."
+        "en": "Saturn's rings are the most spectacular.",
+        "tr": "En göz alıcı halkalar Satürn'ündür."
       },
       "summary": {
-        "en": "All four giant planets have rings, but Saturn's are by far the largest and brightest. They are made of countless pieces of ice and rock."
+        "en": "All four giant planets have rings, but Saturn's are by far the largest and brightest. They are made of countless pieces of ice and rock.",
+        "tr": "Dört dev gezegenin hepsinin halkası var ama Satürn'ünkiler açık ara en büyük ve en parlak olanlar. Sayısız buz ve kaya parçasından oluşurlar."
       },
       "facts": [
         {
           "label": {
-            "en": "Made of"
+            "en": "Made of",
+            "tr": "Yapısı"
           },
           "value": {
-            "en": "Ice and rock"
+            "en": "Ice and rock",
+            "tr": "Buz ve kaya"
           },
           "detail": {
-            "en": "From dust grains to house-sized chunks."
+            "en": "From dust grains to house-sized chunks.",
+            "tr": "Toz tanelerinden ev büyüklüğünde parçalara kadar."
           }
         },
         {
           "label": {
-            "en": "Ringed planets"
+            "en": "Ringed planets",
+            "tr": "Halkalı gezegenler"
           },
           "value": {
-            "en": "4"
+            "en": "4",
+            "tr": "4"
           },
           "detail": {
-            "en": "Jupiter, Saturn, Uranus and Neptune."
+            "en": "Jupiter, Saturn, Uranus and Neptune.",
+            "tr": "Jüpiter, Satürn, Uranüs ve Neptün."
           }
         }
       ],
@@ -391,53 +475,67 @@
       "status": "published",
       "difficulty": "standard",
       "eyebrow": {
-        "en": "Roll call"
+        "en": "Roll call",
+        "tr": "Yoklama"
       },
       "text": {
-        "en": "How many planets are in the Solar System?"
+        "en": "How many planets are in the Solar System?",
+        "tr": "Güneş Sistemi'nde kaç gezegen var?"
       },
       "options": [
         {
-          "en": "Seven"
+          "en": "Seven",
+          "tr": "Yedi"
         },
         {
-          "en": "Eight"
+          "en": "Eight",
+          "tr": "Sekiz"
         },
         {
-          "en": "Nine"
+          "en": "Nine",
+          "tr": "Dokuz"
         },
         {
-          "en": "Ten"
+          "en": "Ten",
+          "tr": "On"
         }
       ],
       "correctIndex": 1,
       "answerTitle": {
-        "en": "There are eight planets."
+        "en": "There are eight planets.",
+        "tr": "Sekiz gezegen var."
       },
       "summary": {
-        "en": "Mercury, Venus, Earth, Mars, Jupiter, Saturn, Uranus and Neptune. Pluto was counted as the ninth until 2006."
+        "en": "Mercury, Venus, Earth, Mars, Jupiter, Saturn, Uranus and Neptune. Pluto was counted as the ninth until 2006.",
+        "tr": "Merkür, Venüs, Dünya, Mars, Jüpiter, Satürn, Uranüs ve Neptün. Plüton 2006'ya kadar dokuzuncu gezegen sayılıyordu."
       },
       "facts": [
         {
           "label": {
-            "en": "Rocky"
+            "en": "Rocky",
+            "tr": "Kayalık"
           },
           "value": {
-            "en": "4"
+            "en": "4",
+            "tr": "4"
           },
           "detail": {
-            "en": "Mercury, Venus, Earth, Mars."
+            "en": "Mercury, Venus, Earth, Mars.",
+            "tr": "Merkür, Venüs, Dünya, Mars."
           }
         },
         {
           "label": {
-            "en": "Giants"
+            "en": "Giants",
+            "tr": "Devler"
           },
           "value": {
-            "en": "4"
+            "en": "4",
+            "tr": "4"
           },
           "detail": {
-            "en": "Jupiter, Saturn, Uranus, Neptune."
+            "en": "Jupiter, Saturn, Uranus, Neptune.",
+            "tr": "Jüpiter, Satürn, Uranüs, Neptün."
           }
         }
       ],
@@ -453,53 +551,67 @@
       "status": "published",
       "difficulty": "standard",
       "eyebrow": {
-        "en": "Demoted"
+        "en": "Demoted",
+        "tr": "Rütbesi düşürüldü"
       },
       "text": {
-        "en": "In which year was Pluto reclassified as a dwarf planet?"
+        "en": "In which year was Pluto reclassified as a dwarf planet?",
+        "tr": "Plüton hangi yıl cüce gezegen olarak yeniden sınıflandırıldı?"
       },
       "options": [
         {
-          "en": "1998"
+          "en": "1998",
+          "tr": "1998"
         },
         {
-          "en": "2002"
+          "en": "2002",
+          "tr": "2002"
         },
         {
-          "en": "2006"
+          "en": "2006",
+          "tr": "2006"
         },
         {
-          "en": "2012"
+          "en": "2012",
+          "tr": "2012"
         }
       ],
       "correctIndex": 2,
       "answerTitle": {
-        "en": "Pluto became a dwarf planet in 2006."
+        "en": "Pluto became a dwarf planet in 2006.",
+        "tr": "Plüton 2006'da cüce gezegen oldu."
       },
       "summary": {
-        "en": "The International Astronomical Union defined \"planet\" in 2006. Pluto had not cleared its orbit of other objects, so it became a dwarf planet."
+        "en": "The International Astronomical Union defined \"planet\" in 2006. Pluto had not cleared its orbit of other objects, so it became a dwarf planet.",
+        "tr": "Uluslararası Astronomi Birliği 2006'da \"gezegen\" tanımını yaptı. Plüton yörüngesini diğer cisimlerden temizlememişti, bu yüzden cüce gezegen oldu."
       },
       "facts": [
         {
           "label": {
-            "en": "Decided by"
+            "en": "Decided by",
+            "tr": "Karar veren"
           },
           "value": {
-            "en": "IAU"
+            "en": "IAU",
+            "tr": "IAU"
           },
           "detail": {
-            "en": "The International Astronomical Union."
+            "en": "The International Astronomical Union.",
+            "tr": "Uluslararası Astronomi Birliği."
           }
         },
         {
           "label": {
-            "en": "Discovered"
+            "en": "Discovered",
+            "tr": "Keşif"
           },
           "value": {
-            "en": "1930"
+            "en": "1930",
+            "tr": "1930"
           },
           "detail": {
-            "en": "By Clyde Tombaugh."
+            "en": "By Clyde Tombaugh.",
+            "tr": "Clyde Tombaugh tarafından."
           }
         }
       ],
@@ -515,53 +627,67 @@
       "status": "published",
       "difficulty": "standard",
       "eyebrow": {
-        "en": "A famous spot"
+        "en": "A famous spot",
+        "tr": "Ünlü bir leke"
       },
       "text": {
-        "en": "What is Jupiter's Great Red Spot?"
+        "en": "What is Jupiter's Great Red Spot?",
+        "tr": "Jüpiter'in Büyük Kırmızı Lekesi nedir?"
       },
       "options": [
         {
-          "en": "A volcano"
+          "en": "A volcano",
+          "tr": "Bir yanardağ"
         },
         {
-          "en": "A giant storm"
+          "en": "A giant storm",
+          "tr": "Dev bir fırtına"
         },
         {
-          "en": "An impact crater"
+          "en": "An impact crater",
+          "tr": "Bir çarpma krateri"
         },
         {
-          "en": "A frozen ocean"
+          "en": "A frozen ocean",
+          "tr": "Donmuş bir okyanus"
         }
       ],
       "correctIndex": 1,
       "answerTitle": {
-        "en": "It is a giant storm."
+        "en": "It is a giant storm.",
+        "tr": "Dev bir fırtınadır."
       },
       "summary": {
-        "en": "The Great Red Spot is a storm wider than Earth that has been raging for at least 150 years — and probably much longer."
+        "en": "The Great Red Spot is a storm wider than Earth that has been raging for at least 150 years — and probably much longer.",
+        "tr": "Büyük Kırmızı Leke, Dünya'dan geniş ve en az 150 yıldır, büyük olasılıkla çok daha uzun süredir esen bir fırtınadır."
       },
       "facts": [
         {
           "label": {
-            "en": "Size"
+            "en": "Size",
+            "tr": "Boyut"
           },
           "value": {
-            "en": "Wider than Earth"
+            "en": "Wider than Earth",
+            "tr": "Dünya'dan geniş"
           },
           "detail": {
-            "en": "Though it has been shrinking."
+            "en": "Though it has been shrinking.",
+            "tr": "Gerçi giderek küçülüyor."
           }
         },
         {
           "label": {
-            "en": "Age"
+            "en": "Age",
+            "tr": "Yaş"
           },
           "value": {
-            "en": "150+ years"
+            "en": "150+ years",
+            "tr": "150+ yıl"
           },
           "detail": {
-            "en": "Watched since the 1800s."
+            "en": "Watched since the 1800s.",
+            "tr": "1800'lerden beri gözleniyor."
           }
         }
       ],
@@ -577,53 +703,67 @@
       "status": "published",
       "difficulty": "standard",
       "eyebrow": {
-        "en": "One small step"
+        "en": "One small step",
+        "tr": "Küçük bir adım"
       },
       "text": {
-        "en": "Who was the first person to walk on the Moon?"
+        "en": "Who was the first person to walk on the Moon?",
+        "tr": "Ay'da yürüyen ilk insan kimdir?"
       },
       "options": [
         {
-          "en": "Buzz Aldrin"
+          "en": "Buzz Aldrin",
+          "tr": "Buzz Aldrin"
         },
         {
-          "en": "Yuri Gagarin"
+          "en": "Yuri Gagarin",
+          "tr": "Yuri Gagarin"
         },
         {
-          "en": "Neil Armstrong"
+          "en": "Neil Armstrong",
+          "tr": "Neil Armstrong"
         },
         {
-          "en": "Michael Collins"
+          "en": "Michael Collins",
+          "tr": "Michael Collins"
         }
       ],
       "correctIndex": 2,
       "answerTitle": {
-        "en": "Neil Armstrong, in July 1969."
+        "en": "Neil Armstrong, in July 1969.",
+        "tr": "Temmuz 1969'da Neil Armstrong."
       },
       "summary": {
-        "en": "Armstrong stepped onto the Moon on 20 July 1969 (US time; 21 July UTC) during Apollo 11, followed by Buzz Aldrin. Michael Collins stayed in lunar orbit."
+        "en": "Armstrong stepped onto the Moon on 20 July 1969 (US time; 21 July UTC) during Apollo 11, followed by Buzz Aldrin. Michael Collins stayed in lunar orbit.",
+        "tr": "Armstrong, Apollo 11 görevinde 20 Temmuz 1969'da (ABD saatiyle; UTC'ye göre 21 Temmuz) Ay'a ayak bastı, ardından Buzz Aldrin indi. Michael Collins Ay yörüngesinde kaldı."
       },
       "facts": [
         {
           "label": {
-            "en": "Mission"
+            "en": "Mission",
+            "tr": "Görev"
           },
           "value": {
-            "en": "Apollo 11"
+            "en": "Apollo 11",
+            "tr": "Apollo 11"
           },
           "detail": {
-            "en": "Launched 16 July 1969."
+            "en": "Launched 16 July 1969.",
+            "tr": "16 Temmuz 1969'da fırlatıldı."
           }
         },
         {
           "label": {
-            "en": "Second on the Moon"
+            "en": "Second on the Moon",
+            "tr": "Ay'daki ikinci kişi"
           },
           "value": {
-            "en": "Buzz Aldrin"
+            "en": "Buzz Aldrin",
+            "tr": "Buzz Aldrin"
           },
           "detail": {
-            "en": "About 20 minutes later."
+            "en": "About 20 minutes later.",
+            "tr": "Yaklaşık 20 dakika sonra."
           }
         }
       ],
@@ -639,53 +779,67 @@
       "status": "published",
       "difficulty": "expert",
       "eyebrow": {
-        "en": "Moon of moons"
+        "en": "Moon of moons",
+        "tr": "Uyduların uydusu"
       },
       "text": {
-        "en": "Which is the largest moon in the Solar System?"
+        "en": "Which is the largest moon in the Solar System?",
+        "tr": "Güneş Sistemi'nin en büyük uydusu hangisidir?"
       },
       "options": [
         {
-          "en": "Titan"
+          "en": "Titan",
+          "tr": "Titan"
         },
         {
-          "en": "Ganymede"
+          "en": "Ganymede",
+          "tr": "Ganymede"
         },
         {
-          "en": "Callisto"
+          "en": "Callisto",
+          "tr": "Callisto"
         },
         {
-          "en": "Earth's Moon"
+          "en": "Earth's Moon",
+          "tr": "Ay"
         }
       ],
       "correctIndex": 1,
       "answerTitle": {
-        "en": "Jupiter's Ganymede is the largest moon."
+        "en": "Jupiter's Ganymede is the largest moon.",
+        "tr": "En büyük uydu Jüpiter'in uydusu Ganymede'dir."
       },
       "summary": {
-        "en": "Ganymede is bigger than the planet Mercury and is the only moon known to have its own magnetic field."
+        "en": "Ganymede is bigger than the planet Mercury and is the only moon known to have its own magnetic field.",
+        "tr": "Ganymede, Merkür gezegeninden büyüktür ve kendi manyetik alanı olduğu bilinen tek uydudur."
       },
       "facts": [
         {
           "label": {
-            "en": "Orbits"
+            "en": "Orbits",
+            "tr": "Yörüngesi"
           },
           "value": {
-            "en": "Jupiter"
+            "en": "Jupiter",
+            "tr": "Jüpiter"
           },
           "detail": {
-            "en": "One of the four Galilean moons."
+            "en": "One of the four Galilean moons.",
+            "tr": "Dört Galileo uydusundan biri."
           }
         },
         {
           "label": {
-            "en": "Bigger than"
+            "en": "Bigger than",
+            "tr": "Kendisinden büyük olduğu"
           },
           "value": {
-            "en": "Mercury"
+            "en": "Mercury",
+            "tr": "Merkür"
           },
           "detail": {
-            "en": "In diameter, though less massive."
+            "en": "In diameter, though less massive.",
+            "tr": "Çapta; kütlesi daha az."
           }
         }
       ],
@@ -701,53 +855,67 @@
       "status": "published",
       "difficulty": "expert",
       "eyebrow": {
-        "en": "Rolling along"
+        "en": "Rolling along",
+        "tr": "Yuvarlanarak"
       },
       "text": {
-        "en": "Which planet spins on its side, tilted about 98 degrees?"
+        "en": "Which planet spins on its side, tilted about 98 degrees?",
+        "tr": "Hangi gezegen yaklaşık 98 derece eğik, yan yatmış hâlde döner?"
       },
       "options": [
         {
-          "en": "Neptune"
+          "en": "Neptune",
+          "tr": "Neptün"
         },
         {
-          "en": "Saturn"
+          "en": "Saturn",
+          "tr": "Satürn"
         },
         {
-          "en": "Uranus"
+          "en": "Uranus",
+          "tr": "Uranüs"
         },
         {
-          "en": "Venus"
+          "en": "Venus",
+          "tr": "Venüs"
         }
       ],
       "correctIndex": 2,
       "answerTitle": {
-        "en": "Uranus rotates on its side."
+        "en": "Uranus rotates on its side.",
+        "tr": "Uranüs yan yatmış hâlde döner."
       },
       "summary": {
-        "en": "Uranus's axis is tilted about 98°, so it rolls around the Sun like a ball. A giant collision long ago may have knocked it over."
+        "en": "Uranus's axis is tilted about 98°, so it rolls around the Sun like a ball. A giant collision long ago may have knocked it over.",
+        "tr": "Uranüs'ün ekseni yaklaşık 98° eğiktir, bu yüzden Güneş'in çevresinde bir top gibi yuvarlanır. Uzun zaman önceki dev bir çarpışma onu devirmiş olabilir."
       },
       "facts": [
         {
           "label": {
-            "en": "Tilt"
+            "en": "Tilt",
+            "tr": "Eğiklik"
           },
           "value": {
-            "en": "≈ 98°"
+            "en": "≈ 98°",
+            "tr": "≈ 98°"
           },
           "detail": {
-            "en": "Earth's is about 23.4°."
+            "en": "Earth's is about 23.4°.",
+            "tr": "Dünya'nınki yaklaşık 23,4°."
           }
         },
         {
           "label": {
-            "en": "Seasons"
+            "en": "Seasons",
+            "tr": "Mevsimler"
           },
           "value": {
-            "en": "≈ 21 years"
+            "en": "≈ 21 years",
+            "tr": "≈ 21 yıl"
           },
           "detail": {
-            "en": "Each pole gets decades of sunlight, then darkness."
+            "en": "Each pole gets decades of sunlight, then darkness.",
+            "tr": "Her kutup on yıllarca güneş, ardından karanlık görür."
           }
         }
       ],
@@ -763,53 +931,67 @@
       "status": "published",
       "difficulty": "expert",
       "eyebrow": {
-        "en": "Sky-high"
+        "en": "Sky-high",
+        "tr": "Göğe uzanan"
       },
       "text": {
-        "en": "Where is Olympus Mons, the tallest volcano in the Solar System?"
+        "en": "Where is Olympus Mons, the tallest volcano in the Solar System?",
+        "tr": "Güneş Sistemi'nin en yüksek yanardağı Olympus Mons nerededir?"
       },
       "options": [
         {
-          "en": "Venus"
+          "en": "Venus",
+          "tr": "Venüs"
         },
         {
-          "en": "Io"
+          "en": "Io",
+          "tr": "Io"
         },
         {
-          "en": "Mars"
+          "en": "Mars",
+          "tr": "Mars"
         },
         {
-          "en": "Earth"
+          "en": "Earth",
+          "tr": "Dünya"
         }
       ],
       "correctIndex": 2,
       "answerTitle": {
-        "en": "Olympus Mons is on Mars."
+        "en": "Olympus Mons is on Mars.",
+        "tr": "Olympus Mons, Mars'tadır."
       },
       "summary": {
-        "en": "Olympus Mons is a shield volcano more than 20 km high — about two and a half times the height of Mount Everest."
+        "en": "Olympus Mons is a shield volcano more than 20 km high — about two and a half times the height of Mount Everest.",
+        "tr": "Olympus Mons, 20 km'den yüksek bir kalkan yanardağdır; Everest Dağı'nın yaklaşık iki buçuk katı."
       },
       "facts": [
         {
           "label": {
-            "en": "Height"
+            "en": "Height",
+            "tr": "Yükseklik"
           },
           "value": {
-            "en": "≈ 22 km"
+            "en": "≈ 22 km",
+            "tr": "≈ 22 km"
           },
           "detail": {
-            "en": "About 2.5 Everests."
+            "en": "About 2.5 Everests.",
+            "tr": "Yaklaşık 2,5 Everest."
           }
         },
         {
           "label": {
-            "en": "Type"
+            "en": "Type",
+            "tr": "Tür"
           },
           "value": {
-            "en": "Shield volcano"
+            "en": "Shield volcano",
+            "tr": "Kalkan yanardağ"
           },
           "detail": {
-            "en": "Like Hawaii's, but far larger."
+            "en": "Like Hawaii's, but far larger.",
+            "tr": "Hawaii'dekiler gibi ama çok daha büyük."
           }
         }
       ],
@@ -825,53 +1007,67 @@
       "status": "published",
       "difficulty": "expert",
       "eyebrow": {
-        "en": "A very long day"
+        "en": "A very long day",
+        "tr": "Çok uzun bir gün"
       },
       "text": {
-        "en": "On which planet is a day (one rotation) longer than its year?"
+        "en": "On which planet is a day (one rotation) longer than its year?",
+        "tr": "Hangi gezegende bir gün (bir dönüş) yılından uzundur?"
       },
       "options": [
         {
-          "en": "Mercury"
+          "en": "Mercury",
+          "tr": "Merkür"
         },
         {
-          "en": "Venus"
+          "en": "Venus",
+          "tr": "Venüs"
         },
         {
-          "en": "Mars"
+          "en": "Mars",
+          "tr": "Mars"
         },
         {
-          "en": "Neptune"
+          "en": "Neptune",
+          "tr": "Neptün"
         }
       ],
       "correctIndex": 1,
       "answerTitle": {
-        "en": "On Venus, a day outlasts a year."
+        "en": "On Venus, a day outlasts a year.",
+        "tr": "Venüs'te bir gün, bir yıldan uzun sürer."
       },
       "summary": {
-        "en": "Venus takes about 243 Earth days to spin once but only about 225 Earth days to orbit the Sun. It also spins backwards compared with most planets."
+        "en": "Venus takes about 243 Earth days to spin once but only about 225 Earth days to orbit the Sun. It also spins backwards compared with most planets.",
+        "tr": "Venüs kendi çevresinde bir kez dönmek için yaklaşık 243 Dünya günü harcar, ama Güneş'in çevresini yalnızca yaklaşık 225 Dünya gününde dolaşır. Üstelik çoğu gezegene göre ters yönde döner."
       },
       "facts": [
         {
           "label": {
-            "en": "Rotation"
+            "en": "Rotation",
+            "tr": "Dönüş"
           },
           "value": {
-            "en": "≈ 243 days"
+            "en": "≈ 243 days",
+            "tr": "≈ 243 gün"
           },
           "detail": {
-            "en": "Retrograde, east to west."
+            "en": "Retrograde, east to west.",
+            "tr": "Geri yönlü, doğudan batıya."
           }
         },
         {
           "label": {
-            "en": "Orbit"
+            "en": "Orbit",
+            "tr": "Yörünge"
           },
           "value": {
-            "en": "≈ 225 days"
+            "en": "≈ 225 days",
+            "tr": "≈ 225 gün"
           },
           "detail": {
-            "en": "One Venusian year."
+            "en": "One Venusian year.",
+            "tr": "Bir Venüs yılı."
           }
         }
       ],
@@ -887,53 +1083,67 @@
       "status": "published",
       "difficulty": "expert",
       "eyebrow": {
-        "en": "Methane seas"
+        "en": "Methane seas",
+        "tr": "Metan denizleri"
       },
       "text": {
-        "en": "Which moon has a thick atmosphere and lakes of liquid methane?"
+        "en": "Which moon has a thick atmosphere and lakes of liquid methane?",
+        "tr": "Hangi uydunun kalın bir atmosferi ve sıvı metan gölleri vardır?"
       },
       "options": [
         {
-          "en": "Europa"
+          "en": "Europa",
+          "tr": "Europa"
         },
         {
-          "en": "Enceladus"
+          "en": "Enceladus",
+          "tr": "Enceladus"
         },
         {
-          "en": "Triton"
+          "en": "Triton",
+          "tr": "Triton"
         },
         {
-          "en": "Titan"
+          "en": "Titan",
+          "tr": "Titan"
         }
       ],
       "correctIndex": 3,
       "answerTitle": {
-        "en": "Saturn's moon Titan."
+        "en": "Saturn's moon Titan.",
+        "tr": "Satürn'ün uydusu Titan."
       },
       "summary": {
-        "en": "Titan's thick nitrogen atmosphere and its lakes and seas of liquid methane and ethane make it the only place besides Earth known to have stable liquid on its surface."
+        "en": "Titan's thick nitrogen atmosphere and its lakes and seas of liquid methane and ethane make it the only place besides Earth known to have stable liquid on its surface.",
+        "tr": "Titan'ın kalın azot atmosferi ve sıvı metan ile etandan oluşan göl ve denizleri, onu Dünya dışında yüzeyinde kalıcı sıvı bulunduğu bilinen tek yer yapar."
       },
       "facts": [
         {
           "label": {
-            "en": "Atmosphere"
+            "en": "Atmosphere",
+            "tr": "Atmosfer"
           },
           "value": {
-            "en": "Mostly nitrogen"
+            "en": "Mostly nitrogen",
+            "tr": "Çoğunlukla azot"
           },
           "detail": {
-            "en": "Thicker than Earth's."
+            "en": "Thicker than Earth's.",
+            "tr": "Dünya'nınkinden kalın."
           }
         },
         {
           "label": {
-            "en": "Visited by"
+            "en": "Visited by",
+            "tr": "Ziyaret eden"
           },
           "value": {
-            "en": "Huygens"
+            "en": "Huygens",
+            "tr": "Huygens"
           },
           "detail": {
-            "en": "The probe landed there in 2005."
+            "en": "The probe landed there in 2005.",
+            "tr": "Sonda 2005'te oraya indi."
           }
         }
       ],

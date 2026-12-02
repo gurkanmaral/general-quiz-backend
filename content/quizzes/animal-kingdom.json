@@ -19,53 +19,67 @@
       "status": "pending",
       "difficulty": "standard",
       "eyebrow": {
-        "en": "Built for speed"
+        "en": "Built for speed",
+        "tr": "Hız için yaratılmış"
       },
       "text": {
-        "en": "What is the fastest land animal?"
+        "en": "What is the fastest land animal?",
+        "tr": "Karadaki en hızlı hayvan hangisidir?"
       },
       "options": [
         {
-          "en": "Lion"
+          "en": "Lion",
+          "tr": "Aslan"
         },
         {
-          "en": "Pronghorn"
+          "en": "Pronghorn",
+          "tr": "Çatal boynuzlu antilop"
         },
         {
-          "en": "Greyhound"
+          "en": "Greyhound",
+          "tr": "Tazı"
         },
         {
-          "en": "Cheetah"
+          "en": "Cheetah",
+          "tr": "Çita"
         }
       ],
       "correctIndex": 3,
       "answerTitle": {
-        "en": "The cheetah."
+        "en": "The cheetah.",
+        "tr": "Çita."
       },
       "summary": {
-        "en": "Cheetahs can reach about 100 km/h in short bursts, accelerating faster than most sports cars. They can only keep it up for a few hundred metres."
+        "en": "Cheetahs can reach about 100 km/h in short bursts, accelerating faster than most sports cars. They can only keep it up for a few hundred metres.",
+        "tr": "Çitalar kısa atılışlarda yaklaşık 100 km/sa hıza ulaşabilir ve çoğu spor otomobilden hızlı ivmelenir. Bu hızı ancak birkaç yüz metre sürdürebilirler."
       },
       "facts": [
         {
           "label": {
-            "en": "Top speed"
+            "en": "Top speed",
+            "tr": "En yüksek hız"
           },
           "value": {
-            "en": "≈ 100 km/h"
+            "en": "≈ 100 km/h",
+            "tr": "≈ 100 km/sa"
           },
           "detail": {
-            "en": "In short sprints."
+            "en": "In short sprints.",
+            "tr": "Kısa koşularda."
           }
         },
         {
           "label": {
-            "en": "Sprint"
+            "en": "Sprint",
+            "tr": "Koşu"
           },
           "value": {
-            "en": "A few hundred m"
+            "en": "A few hundred m",
+            "tr": "Birkaç yüz m"
           },
           "detail": {
-            "en": "Then it must rest."
+            "en": "Then it must rest.",
+            "tr": "Ardından dinlenmesi gerekir."
           }
         }
       ],
@@ -81,53 +95,67 @@
       "status": "pending",
       "difficulty": "standard",
       "eyebrow": {
-        "en": "Giant of the ocean"
+        "en": "Giant of the ocean",
+        "tr": "Okyanusun devi"
       },
       "text": {
-        "en": "What is the largest animal known to have ever lived?"
+        "en": "What is the largest animal known to have ever lived?",
+        "tr": "Bilinen, yaşamış en büyük hayvan hangisidir?"
       },
       "options": [
         {
-          "en": "Blue whale"
+          "en": "Blue whale",
+          "tr": "Mavi balina"
         },
         {
-          "en": "African elephant"
+          "en": "African elephant",
+          "tr": "Afrika fili"
         },
         {
-          "en": "Argentinosaurus"
+          "en": "Argentinosaurus",
+          "tr": "Argentinosaurus"
         },
         {
-          "en": "Whale shark"
+          "en": "Whale shark",
+          "tr": "Balina köpekbalığı"
         }
       ],
       "correctIndex": 0,
       "answerTitle": {
-        "en": "The blue whale."
+        "en": "The blue whale.",
+        "tr": "Mavi balina."
       },
       "summary": {
-        "en": "Blue whales can grow to about 30 metres long. Their hearts alone are the size of a small car, and their calls can travel hundreds of kilometres underwater."
+        "en": "Blue whales can grow to about 30 metres long. Their hearts alone are the size of a small car, and their calls can travel hundreds of kilometres underwater.",
+        "tr": "Mavi balinalar yaklaşık 30 metre boya ulaşabilir. Yalnızca kalpleri küçük bir otomobil büyüklüğündedir ve sesleri su altında yüzlerce kilometre yol alabilir."
       },
       "facts": [
         {
           "label": {
-            "en": "Length"
+            "en": "Length",
+            "tr": "Boy"
           },
           "value": {
-            "en": "Up to ≈ 30 m"
+            "en": "Up to ≈ 30 m",
+            "tr": "≈ 30 m'ye kadar"
           },
           "detail": {
-            "en": "Longer than a basketball court."
+            "en": "Longer than a basketball court.",
+            "tr": "Bir basketbol sahasından uzun."
           }
         },
         {
           "label": {
-            "en": "Food"
+            "en": "Food",
+            "tr": "Besin"
           },
           "value": {
-            "en": "Krill"
+            "en": "Krill",
+            "tr": "Kril"
           },
           "detail": {
-            "en": "Several tonnes a day."
+            "en": "Several tonnes a day.",
+            "tr": "Günde birkaç ton."
           }
         }
       ],
@@ -143,53 +171,67 @@
       "status": "pending",
       "difficulty": "standard",
       "eyebrow": {
-        "en": "Blue blood"
+        "en": "Blue blood",
+        "tr": "Mavi kan"
       },
       "text": {
-        "en": "How many hearts does an octopus have?"
+        "en": "How many hearts does an octopus have?",
+        "tr": "Bir ahtapotun kaç kalbi vardır?"
       },
       "options": [
         {
-          "en": "1"
+          "en": "1",
+          "tr": "1"
         },
         {
-          "en": "2"
+          "en": "2",
+          "tr": "2"
         },
         {
-          "en": "3"
+          "en": "3",
+          "tr": "3"
         },
         {
-          "en": "4"
+          "en": "4",
+          "tr": "4"
         }
       ],
       "correctIndex": 2,
       "answerTitle": {
-        "en": "Three hearts."
+        "en": "Three hearts.",
+        "tr": "Üç kalbi."
       },
       "summary": {
-        "en": "Two hearts pump blood through the gills, and the third pumps it around the body. Their blood is blue because it uses copper, not iron, to carry oxygen."
+        "en": "Two hearts pump blood through the gills, and the third pumps it around the body. Their blood is blue because it uses copper, not iron, to carry oxygen.",
+        "tr": "İki kalp kanı solungaçlara pompalar, üçüncüsü vücudun geri kalanına. Kanları mavidir, çünkü oksijeni taşımak için demir değil bakır kullanır."
       },
       "facts": [
         {
           "label": {
-            "en": "Hearts"
+            "en": "Hearts",
+            "tr": "Kalpler"
           },
           "value": {
-            "en": "3"
+            "en": "3",
+            "tr": "3"
           },
           "detail": {
-            "en": "Two for the gills, one for the body."
+            "en": "Two for the gills, one for the body.",
+            "tr": "İkisi solungaçlar, biri vücut için."
           }
         },
         {
           "label": {
-            "en": "Blood"
+            "en": "Blood",
+            "tr": "Kan"
           },
           "value": {
-            "en": "Blue"
+            "en": "Blue",
+            "tr": "Mavi"
           },
           "detail": {
-            "en": "Copper-based hemocyanin."
+            "en": "Copper-based hemocyanin.",
+            "tr": "Bakır temelli hemosiyanin."
           }
         }
       ],
@@ -205,53 +247,67 @@
       "status": "pending",
       "difficulty": "standard",
       "eyebrow": {
-        "en": "Black and white"
+        "en": "Black and white",
+        "tr": "Siyah ve beyaz"
       },
       "text": {
-        "en": "What makes up almost all of a giant panda's diet?"
+        "en": "What makes up almost all of a giant panda's diet?",
+        "tr": "Dev pandanın beslenmesinin neredeyse tamamını ne oluşturur?"
       },
       "options": [
         {
-          "en": "Bamboo"
+          "en": "Bamboo",
+          "tr": "Bambu"
         },
         {
-          "en": "Fish"
+          "en": "Fish",
+          "tr": "Balık"
         },
         {
-          "en": "Fruit"
+          "en": "Fruit",
+          "tr": "Meyve"
         },
         {
-          "en": "Insects"
+          "en": "Insects",
+          "tr": "Böcekler"
         }
       ],
       "correctIndex": 0,
       "answerTitle": {
-        "en": "Bamboo."
+        "en": "Bamboo.",
+        "tr": "Bambu."
       },
       "summary": {
-        "en": "Bamboo makes up about 99% of what a giant panda eats. Because it is so low in nutrients, a panda spends up to 14 hours a day eating."
+        "en": "Bamboo makes up about 99% of what a giant panda eats. Because it is so low in nutrients, a panda spends up to 14 hours a day eating.",
+        "tr": "Bambu, dev pandanın yediklerinin yaklaşık %99'unu oluşturur. Besin değeri çok düşük olduğu için panda günde 14 saate kadar yemek yer."
       },
       "facts": [
         {
           "label": {
-            "en": "Bamboo"
+            "en": "Bamboo",
+            "tr": "Bambu"
           },
           "value": {
-            "en": "≈ 99%"
+            "en": "≈ 99%",
+            "tr": "≈ %99"
           },
           "detail": {
-            "en": "Of the diet."
+            "en": "Of the diet.",
+            "tr": "Beslenmesinin."
           }
         },
         {
           "label": {
-            "en": "Eating"
+            "en": "Eating",
+            "tr": "Yemek"
           },
           "value": {
-            "en": "Up to 14 h"
+            "en": "Up to 14 h",
+            "tr": "14 saate kadar"
           },
           "detail": {
-            "en": "A day."
+            "en": "A day.",
+            "tr": "Günde."
           }
         }
       ],
@@ -267,53 +323,67 @@
       "status": "pending",
       "difficulty": "standard",
       "eyebrow": {
-        "en": "Night flyers"
+        "en": "Night flyers",
+        "tr": "Gece uçucuları"
       },
       "text": {
-        "en": "Which are the only mammals capable of true, flapping flight?"
+        "en": "Which are the only mammals capable of true, flapping flight?",
+        "tr": "Gerçek anlamda kanat çırparak uçabilen tek memeliler hangileridir?"
       },
       "options": [
         {
-          "en": "Flying squirrels"
+          "en": "Flying squirrels",
+          "tr": "Uçan sincaplar"
         },
         {
-          "en": "Bats"
+          "en": "Bats",
+          "tr": "Yarasalar"
         },
         {
-          "en": "Sugar gliders"
+          "en": "Sugar gliders",
+          "tr": "Şeker planörleri"
         },
         {
-          "en": "Colugos"
+          "en": "Colugos",
+          "tr": "Kolugolar"
         }
       ],
       "correctIndex": 1,
       "answerTitle": {
-        "en": "Bats."
+        "en": "Bats.",
+        "tr": "Yarasalar."
       },
       "summary": {
-        "en": "Flying squirrels, sugar gliders and colugos can only glide. Bats flap wings made of skin stretched over long finger bones. There are more than 1,400 species."
+        "en": "Flying squirrels, sugar gliders and colugos can only glide. Bats flap wings made of skin stretched over long finger bones. There are more than 1,400 species.",
+        "tr": "Uçan sincaplar, şeker planörleri ve kolugolar yalnızca süzülebilir. Yarasalar ise uzun parmak kemiklerinin üzerine gerili deriden kanatlarını çırpar. 1.400'den fazla türü var."
       },
       "facts": [
         {
           "label": {
-            "en": "Species"
+            "en": "Species",
+            "tr": "Türler"
           },
           "value": {
-            "en": "1,400+"
+            "en": "1,400+",
+            "tr": "1.400+"
           },
           "detail": {
-            "en": "About a fifth of all mammals."
+            "en": "About a fifth of all mammals.",
+            "tr": "Tüm memelilerin yaklaşık beşte biri."
           }
         },
         {
           "label": {
-            "en": "Wings"
+            "en": "Wings",
+            "tr": "Kanatlar"
           },
           "value": {
-            "en": "Skin over fingers"
+            "en": "Skin over fingers",
+            "tr": "Parmaklar üzerinde deri"
           },
           "detail": {
-            "en": "Like a webbed hand."
+            "en": "Like a webbed hand.",
+            "tr": "Perdeli bir el gibi."
           }
         }
       ],
@@ -329,53 +399,67 @@
       "status": "pending",
       "difficulty": "standard",
       "eyebrow": {
-        "en": "Eight of them"
+        "en": "Eight of them",
+        "tr": "Sekiz tane"
       },
       "text": {
-        "en": "How many legs does a spider have?"
+        "en": "How many legs does a spider have?",
+        "tr": "Bir örümceğin kaç bacağı vardır?"
       },
       "options": [
         {
-          "en": "6"
+          "en": "6",
+          "tr": "6"
         },
         {
-          "en": "8"
+          "en": "8",
+          "tr": "8"
         },
         {
-          "en": "10"
+          "en": "10",
+          "tr": "10"
         },
         {
-          "en": "12"
+          "en": "12",
+          "tr": "12"
         }
       ],
       "correctIndex": 1,
       "answerTitle": {
-        "en": "Eight legs."
+        "en": "Eight legs.",
+        "tr": "Sekiz bacağı."
       },
       "summary": {
-        "en": "Spiders are arachnids, not insects. Insects have six legs; arachnids, which include scorpions and ticks, have eight."
+        "en": "Spiders are arachnids, not insects. Insects have six legs; arachnids, which include scorpions and ticks, have eight.",
+        "tr": "Örümcekler böcek değil, örümceğimsidir. Böceklerin altı bacağı vardır; akrepleri ve keneleri de kapsayan örümceğimsilerin ise sekiz."
       },
       "facts": [
         {
           "label": {
-            "en": "Group"
+            "en": "Group",
+            "tr": "Grup"
           },
           "value": {
-            "en": "Arachnids"
+            "en": "Arachnids",
+            "tr": "Örümceğimsiler"
           },
           "detail": {
-            "en": "With scorpions, ticks and mites."
+            "en": "With scorpions, ticks and mites.",
+            "tr": "Akrepler, keneler ve akarlarla."
           }
         },
         {
           "label": {
-            "en": "Insects"
+            "en": "Insects",
+            "tr": "Böcekler"
           },
           "value": {
-            "en": "6 legs"
+            "en": "6 legs",
+            "tr": "6 bacak"
           },
           "detail": {
-            "en": "The difference."
+            "en": "The difference.",
+            "tr": "Aradaki fark."
           }
         }
       ],
@@ -391,53 +475,67 @@
       "status": "pending",
       "difficulty": "standard",
       "eyebrow": {
-        "en": "Head and shoulders"
+        "en": "Head and shoulders",
+        "tr": "Herkesten bir baş uzun"
       },
       "text": {
-        "en": "What is the tallest living animal?"
+        "en": "What is the tallest living animal?",
+        "tr": "Yaşayan en uzun hayvan hangisidir?"
       },
       "options": [
         {
-          "en": "African elephant"
+          "en": "African elephant",
+          "tr": "Afrika fili"
         },
         {
-          "en": "Ostrich"
+          "en": "Ostrich",
+          "tr": "Devekuşu"
         },
         {
-          "en": "Moose"
+          "en": "Moose",
+          "tr": "Mus geyiği"
         },
         {
-          "en": "Giraffe"
+          "en": "Giraffe",
+          "tr": "Zürafa"
         }
       ],
       "correctIndex": 3,
       "answerTitle": {
-        "en": "The giraffe."
+        "en": "The giraffe.",
+        "tr": "Zürafa."
       },
       "summary": {
-        "en": "Giraffes can be over 5 metres tall. Despite their long necks, they have the same number of neck bones as humans: seven."
+        "en": "Giraffes can be over 5 metres tall. Despite their long necks, they have the same number of neck bones as humans: seven.",
+        "tr": "Zürafalar 5 metreyi aşabilir. Uzun boyunlarına rağmen insanlarla aynı sayıda boyun kemikleri vardır: yedi."
       },
       "facts": [
         {
           "label": {
-            "en": "Height"
+            "en": "Height",
+            "tr": "Boy"
           },
           "value": {
-            "en": "Up to ≈ 5.5 m"
+            "en": "Up to ≈ 5.5 m",
+            "tr": "≈ 5,5 m'ye kadar"
           },
           "detail": {
-            "en": "Males are taller."
+            "en": "Males are taller.",
+            "tr": "Erkekler daha uzundur."
           }
         },
         {
           "label": {
-            "en": "Neck bones"
+            "en": "Neck bones",
+            "tr": "Boyun kemikleri"
           },
           "value": {
-            "en": "7"
+            "en": "7",
+            "tr": "7"
           },
           "detail": {
-            "en": "The same as yours."
+            "en": "The same as yours.",
+            "tr": "Seninkiyle aynı."
           }
         }
       ],
@@ -453,53 +551,67 @@
       "status": "pending",
       "difficulty": "standard",
       "eyebrow": {
-        "en": "Collective nouns"
+        "en": "Collective nouns",
+        "tr": "Topluluk adları"
       },
       "text": {
-        "en": "What is a group of crows called?"
+        "en": "What is a group of crows called?",
+        "tr": "İngilizcede bir karga sürüsüne ne ad verilir?"
       },
       "options": [
         {
-          "en": "A parliament"
+          "en": "A parliament",
+          "tr": "Parliament (meclis)"
         },
         {
-          "en": "A murder"
+          "en": "A murder",
+          "tr": "Murder (cinayet)"
         },
         {
-          "en": "A pride"
+          "en": "A pride",
+          "tr": "Pride (gurur)"
         },
         {
-          "en": "A pod"
+          "en": "A pod",
+          "tr": "Pod (kapsül)"
         }
       ],
       "correctIndex": 1,
       "answerTitle": {
-        "en": "A murder of crows."
+        "en": "A murder of crows.",
+        "tr": "\"A murder of crows\", yani karga cinayeti."
       },
       "summary": {
-        "en": "The name dates from the 15th century. A parliament is a group of owls, a pride is lions and a pod is whales or dolphins."
+        "en": "The name dates from the 15th century. A parliament is a group of owls, a pride is lions and a pod is whales or dolphins.",
+        "tr": "Bu ad 15. yüzyıldan kalmadır. İngilizcede \"parliament\" baykuş, \"pride\" aslan, \"pod\" ise balina ya da yunus sürüsüdür."
       },
       "facts": [
         {
           "label": {
-            "en": "Owls"
+            "en": "Owls",
+            "tr": "Baykuşlar"
           },
           "value": {
-            "en": "Parliament"
+            "en": "Parliament",
+            "tr": "Parliament"
           },
           "detail": {
-            "en": "A group of owls."
+            "en": "A group of owls.",
+            "tr": "Bir baykuş topluluğu."
           }
         },
         {
           "label": {
-            "en": "Lions"
+            "en": "Lions",
+            "tr": "Aslanlar"
           },
           "value": {
-            "en": "Pride"
+            "en": "Pride",
+            "tr": "Pride"
           },
           "detail": {
-            "en": "A group of lions."
+            "en": "A group of lions.",
+            "tr": "Bir aslan sürüsü."
           }
         }
       ],
@@ -515,53 +627,67 @@
       "status": "pending",
       "difficulty": "expert",
       "eyebrow": {
-        "en": "Odd one out"
+        "en": "Odd one out",
+        "tr": "Farklı olan"
       },
       "text": {
-        "en": "Which of these mammals lays eggs?"
+        "en": "Which of these mammals lays eggs?",
+        "tr": "Bu memelilerden hangisi yumurtlar?"
       },
       "options": [
         {
-          "en": "Pangolin"
+          "en": "Pangolin",
+          "tr": "Pangolin"
         },
         {
-          "en": "Armadillo"
+          "en": "Armadillo",
+          "tr": "Armadillo"
         },
         {
-          "en": "Sloth"
+          "en": "Sloth",
+          "tr": "Tembel hayvan"
         },
         {
-          "en": "Platypus"
+          "en": "Platypus",
+          "tr": "Ornitorenk"
         }
       ],
       "correctIndex": 3,
       "answerTitle": {
-        "en": "The platypus."
+        "en": "The platypus.",
+        "tr": "Ornitorenk."
       },
       "summary": {
-        "en": "The platypus is a monotreme, one of only a few mammals that lay eggs; the echidnas are the others. It also has a duck-like bill and males have venomous spurs."
+        "en": "The platypus is a monotreme, one of only a few mammals that lay eggs; the echidnas are the others. It also has a duck-like bill and males have venomous spurs.",
+        "tr": "Ornitorenk, yumurtlayan birkaç memeliden biri olan bir monotremdir; diğerleri ekidnelerdir. Ayrıca ördeğinkine benzer bir gagası vardır ve erkeklerinin zehirli mahmuzları bulunur."
       },
       "facts": [
         {
           "label": {
-            "en": "Group"
+            "en": "Group",
+            "tr": "Grup"
           },
           "value": {
-            "en": "Monotremes"
+            "en": "Monotremes",
+            "tr": "Monotremler"
           },
           "detail": {
-            "en": "Egg-laying mammals."
+            "en": "Egg-laying mammals.",
+            "tr": "Yumurtlayan memeliler."
           }
         },
         {
           "label": {
-            "en": "Home"
+            "en": "Home",
+            "tr": "Yurdu"
           },
           "value": {
-            "en": "Eastern Australia"
+            "en": "Eastern Australia",
+            "tr": "Doğu Avustralya"
           },
           "detail": {
-            "en": "Rivers and streams."
+            "en": "Rivers and streams.",
+            "tr": "Nehirler ve dereler."
           }
         }
       ],
@@ -577,53 +703,67 @@
       "status": "pending",
       "difficulty": "expert",
       "eyebrow": {
-        "en": "Tiny survivors"
+        "en": "Tiny survivors",
+        "tr": "Minik hayatta kalanlar"
       },
       "text": {
-        "en": "Which microscopic animals are nicknamed \"water bears\"?"
+        "en": "Which microscopic animals are nicknamed \"water bears\"?",
+        "tr": "Hangi mikroskobik hayvanlara \"su ayıcığı\" lakabı verilir?"
       },
       "options": [
         {
-          "en": "Tardigrades"
+          "en": "Tardigrades",
+          "tr": "Tardigradlar"
         },
         {
-          "en": "Rotifers"
+          "en": "Rotifers",
+          "tr": "Rotiferler"
         },
         {
-          "en": "Copepods"
+          "en": "Copepods",
+          "tr": "Kopepodlar"
         },
         {
-          "en": "Nematodes"
+          "en": "Nematodes",
+          "tr": "Nematodlar"
         }
       ],
       "correctIndex": 0,
       "answerTitle": {
-        "en": "Tardigrades."
+        "en": "Tardigrades.",
+        "tr": "Tardigradlar."
       },
       "summary": {
-        "en": "Tardigrades are less than a millimetre long and can survive extreme cold, heat, radiation and drying out. In 2007 some even survived exposure to open space."
+        "en": "Tardigrades are less than a millimetre long and can survive extreme cold, heat, radiation and drying out. In 2007 some even survived exposure to open space.",
+        "tr": "Tardigradlar bir milimetreden kısadır ve aşırı soğuğa, sıcağa, radyasyona ve kurumaya dayanabilir. 2007'de bazıları açık uzaya maruz kalmaktan bile sağ çıktı."
       },
       "facts": [
         {
           "label": {
-            "en": "Size"
+            "en": "Size",
+            "tr": "Boyut"
           },
           "value": {
-            "en": "< 1 mm"
+            "en": "< 1 mm",
+            "tr": "< 1 mm"
           },
           "detail": {
-            "en": "Usually about 0.5 mm."
+            "en": "Usually about 0.5 mm.",
+            "tr": "Genellikle yaklaşık 0,5 mm."
           }
         },
         {
           "label": {
-            "en": "Space"
+            "en": "Space",
+            "tr": "Uzay"
           },
           "value": {
-            "en": "2007"
+            "en": "2007",
+            "tr": "2007"
           },
           "detail": {
-            "en": "Survived on the FOTON-M3 mission."
+            "en": "Survived on the FOTON-M3 mission.",
+            "tr": "FOTON-M3 görevinden sağ çıktılar."
           }
         }
       ],
@@ -639,53 +779,67 @@
       "status": "pending",
       "difficulty": "expert",
       "eyebrow": {
-        "en": "The walking fish"
+        "en": "The walking fish",
+        "tr": "Yürüyen balık"
       },
       "text": {
-        "en": "In which country does the axolotl live in the wild?"
+        "en": "In which country does the axolotl live in the wild?",
+        "tr": "Aksolotl doğada hangi ülkede yaşar?"
       },
       "options": [
         {
-          "en": "Brazil"
+          "en": "Brazil",
+          "tr": "Brezilya"
         },
         {
-          "en": "Japan"
+          "en": "Japan",
+          "tr": "Japonya"
         },
         {
-          "en": "Mexico"
+          "en": "Mexico",
+          "tr": "Meksika"
         },
         {
-          "en": "Australia"
+          "en": "Australia",
+          "tr": "Avustralya"
         }
       ],
       "correctIndex": 2,
       "answerTitle": {
-        "en": "Mexico."
+        "en": "Mexico.",
+        "tr": "Meksika."
       },
       "summary": {
-        "en": "The axolotl is a salamander that keeps its juvenile features all its life. Wild axolotls survive only in the canals of Xochimilco near Mexico City and are critically endangered."
+        "en": "The axolotl is a salamander that keeps its juvenile features all its life. Wild axolotls survive only in the canals of Xochimilco near Mexico City and are critically endangered.",
+        "tr": "Aksolotl, ömrü boyunca yavru özelliklerini koruyan bir semenderdir. Yabani aksolotllar yalnızca Mexico City yakınlarındaki Xochimilco kanallarında yaşar ve nesilleri kritik tehlike altındadır."
       },
       "facts": [
         {
           "label": {
-            "en": "Home"
+            "en": "Home",
+            "tr": "Yurdu"
           },
           "value": {
-            "en": "Xochimilco"
+            "en": "Xochimilco",
+            "tr": "Xochimilco"
           },
           "detail": {
-            "en": "Near Mexico City."
+            "en": "Near Mexico City.",
+            "tr": "Mexico City yakınlarında."
           }
         },
         {
           "label": {
-            "en": "Superpower"
+            "en": "Superpower",
+            "tr": "Süper gücü"
           },
           "value": {
-            "en": "Regeneration"
+            "en": "Regeneration",
+            "tr": "Yenilenme"
           },
           "detail": {
-            "en": "It can regrow limbs."
+            "en": "It can regrow limbs.",
+            "tr": "Uzuvlarını yeniden büyütebilir."
           }
         }
       ],
@@ -701,53 +855,67 @@
       "status": "pending",
       "difficulty": "expert",
       "eyebrow": {
-        "en": "Old timer"
+        "en": "Old timer",
+        "tr": "Yaşlı kurt"
       },
       "text": {
-        "en": "Scientists estimate the Greenland shark can live for roughly how long?"
+        "en": "Scientists estimate the Greenland shark can live for roughly how long?",
+        "tr": "Bilim insanlarına göre Grönland köpekbalığı yaklaşık ne kadar yaşayabilir?"
       },
       "options": [
         {
-          "en": "About 50 years"
+          "en": "About 50 years",
+          "tr": "Yaklaşık 50 yıl"
         },
         {
-          "en": "About 100 years"
+          "en": "About 100 years",
+          "tr": "Yaklaşık 100 yıl"
         },
         {
-          "en": "About 400 years"
+          "en": "About 400 years",
+          "tr": "Yaklaşık 400 yıl"
         },
         {
-          "en": "About 1,000 years"
+          "en": "About 1,000 years",
+          "tr": "Yaklaşık 1.000 yıl"
         }
       ],
       "correctIndex": 2,
       "answerTitle": {
-        "en": "Possibly around 400 years."
+        "en": "Possibly around 400 years.",
+        "tr": "Muhtemelen 400 yıl civarı."
       },
       "summary": {
-        "en": "A 2016 study dated Greenland sharks using their eye lenses. The oldest was estimated at 272 to 512 years, making it the longest-lived vertebrate known."
+        "en": "A 2016 study dated Greenland sharks using their eye lenses. The oldest was estimated at 272 to 512 years, making it the longest-lived vertebrate known.",
+        "tr": "2016'daki bir çalışma, Grönland köpekbalıklarının yaşını göz merceklerinden belirledi. En yaşlısının 272 ile 512 yaş arasında olduğu tahmin edildi; bu da onu bilinen en uzun ömürlü omurgalı yapar."
       },
       "facts": [
         {
           "label": {
-            "en": "Study"
+            "en": "Study",
+            "tr": "Çalışma"
           },
           "value": {
-            "en": "2016"
+            "en": "2016",
+            "tr": "2016"
           },
           "detail": {
-            "en": "Dated using eye lenses."
+            "en": "Dated using eye lenses.",
+            "tr": "Göz mercekleriyle yaş belirlendi."
           }
         },
         {
           "label": {
-            "en": "Growth"
+            "en": "Growth",
+            "tr": "Büyüme"
           },
           "value": {
-            "en": "≈ 1 cm a year"
+            "en": "≈ 1 cm a year",
+            "tr": "≈ yılda 1 cm"
           },
           "detail": {
-            "en": "Very slow."
+            "en": "Very slow.",
+            "tr": "Çok yavaş."
           }
         }
       ],

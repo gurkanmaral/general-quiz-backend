@@ -74,42 +74,53 @@
       "status": "published",
       "difficulty": "standard",
       "eyebrow": {
-        "en": "Oceans"
+        "en": "Oceans",
+        "tr": "Okyanuslar"
       },
       "text": {
-        "en": "Which is the largest ocean on Earth?"
+        "en": "Which is the largest ocean on Earth?",
+        "tr": "Dünya'nın en büyük okyanusu hangisidir?"
       },
       "options": [
         {
-          "en": "Atlantic"
+          "en": "Atlantic",
+          "tr": "Atlas"
         },
         {
-          "en": "Indian"
+          "en": "Indian",
+          "tr": "Hint"
         },
         {
-          "en": "Arctic"
+          "en": "Arctic",
+          "tr": "Arktik"
         },
         {
-          "en": "Pacific"
+          "en": "Pacific",
+          "tr": "Pasifik"
         }
       ],
       "correctIndex": 3,
       "answerTitle": {
-        "en": "The Pacific Ocean."
+        "en": "The Pacific Ocean.",
+        "tr": "Pasifik Okyanusu."
       },
       "summary": {
-        "en": "It covers about a third of the planet's surface, more than all the land on Earth combined."
+        "en": "It covers about a third of the planet's surface, more than all the land on Earth combined.",
+        "tr": "Gezegen yüzeyinin yaklaşık üçte birini kaplar; bu, Dünya'daki tüm karaların toplamından fazladır."
       },
       "facts": [
         {
           "label": {
-            "en": "Deepest point"
+            "en": "Deepest point",
+            "tr": "En derin nokta"
           },
           "value": {
-            "en": "Challenger Deep"
+            "en": "Challenger Deep",
+            "tr": "Challenger Çukuru"
           },
           "detail": {
-            "en": "In the Mariana Trench."
+            "en": "In the Mariana Trench.",
+            "tr": "Mariana Çukuru'nda."
           }
         }
       ],
@@ -125,42 +136,53 @@
       "status": "published",
       "difficulty": "standard",
       "eyebrow": {
-        "en": "Capitals"
+        "en": "Capitals",
+        "tr": "Başkentler"
       },
       "text": {
-        "en": "What is the capital of Australia?"
+        "en": "What is the capital of Australia?",
+        "tr": "Avustralya'nın başkenti neresidir?"
       },
       "options": [
         {
-          "en": "Sydney"
+          "en": "Sydney",
+          "tr": "Sidney"
         },
         {
-          "en": "Melbourne"
+          "en": "Melbourne",
+          "tr": "Melbourne"
         },
         {
-          "en": "Canberra"
+          "en": "Canberra",
+          "tr": "Kanberra"
         },
         {
-          "en": "Perth"
+          "en": "Perth",
+          "tr": "Perth"
         }
       ],
       "correctIndex": 2,
       "answerTitle": {
-        "en": "Canberra."
+        "en": "Canberra.",
+        "tr": "Kanberra."
       },
       "summary": {
-        "en": "It was purpose-built as a compromise between rivals Sydney and Melbourne, and Parliament moved there in 1927."
+        "en": "It was purpose-built as a compromise between rivals Sydney and Melbourne, and Parliament moved there in 1927.",
+        "tr": "Rakip Sidney ile Melbourne arasında bir uzlaşma olarak özel olarak kuruldu; Parlamento 1927'de buraya taşındı."
       },
       "facts": [
         {
           "label": {
-            "en": "Designed by"
+            "en": "Designed by",
+            "tr": "Tasarlayan"
           },
           "value": {
-            "en": "Walter & Marion Griffin"
+            "en": "Walter & Marion Griffin",
+            "tr": "Walter ve Marion Griffin"
           },
           "detail": {
-            "en": "American architects."
+            "en": "American architects.",
+            "tr": "Amerikalı mimarlar."
           }
         }
       ],
@@ -176,42 +198,53 @@
       "status": "published",
       "difficulty": "standard",
       "eyebrow": {
-        "en": "Mountains"
+        "en": "Mountains",
+        "tr": "Dağlar"
       },
       "text": {
-        "en": "What is the highest mountain above sea level?"
+        "en": "What is the highest mountain above sea level?",
+        "tr": "Deniz seviyesinden en yüksek dağ hangisidir?"
       },
       "options": [
         {
-          "en": "K2"
+          "en": "K2",
+          "tr": "K2"
         },
         {
-          "en": "Kangchenjunga"
+          "en": "Kangchenjunga",
+          "tr": "Kançenjunga"
         },
         {
-          "en": "Mount Everest"
+          "en": "Mount Everest",
+          "tr": "Everest Dağı"
         },
         {
-          "en": "Denali"
+          "en": "Denali",
+          "tr": "Denali"
         }
       ],
       "correctIndex": 2,
       "answerTitle": {
-        "en": "Mount Everest."
+        "en": "Mount Everest.",
+        "tr": "Everest Dağı."
       },
       "summary": {
-        "en": "It rises 8,849 m on the border of Nepal and China and was first climbed in 1953."
+        "en": "It rises 8,849 m on the border of Nepal and China and was first climbed in 1953.",
+        "tr": "Nepal-Çin sınırında 8.849 m yükselir ve ilk kez 1953'te tırmanıldı."
       },
       "facts": [
         {
           "label": {
-            "en": "Height"
+            "en": "Height",
+            "tr": "Yükseklik"
           },
           "value": {
-            "en": "8,849 m"
+            "en": "8,849 m",
+            "tr": "8.849 m"
           },
           "detail": {
-            "en": "Measured in 2020."
+            "en": "Measured in 2020.",
+            "tr": "2020'de ölçüldü."
           }
         }
       ],
@@ -227,42 +260,53 @@
       "status": "published",
       "difficulty": "standard",
       "eyebrow": {
-        "en": "Countries"
+        "en": "Countries",
+        "tr": "Ülkeler"
       },
       "text": {
-        "en": "Which country has the largest area?"
+        "en": "Which country has the largest area?",
+        "tr": "Yüzölçümü en büyük ülke hangisidir?"
       },
       "options": [
         {
-          "en": "Canada"
+          "en": "Canada",
+          "tr": "Kanada"
         },
         {
-          "en": "China"
+          "en": "China",
+          "tr": "Çin"
         },
         {
-          "en": "United States"
+          "en": "United States",
+          "tr": "Amerika Birleşik Devletleri"
         },
         {
-          "en": "Russia"
+          "en": "Russia",
+          "tr": "Rusya"
         }
       ],
       "correctIndex": 3,
       "answerTitle": {
-        "en": "Russia."
+        "en": "Russia.",
+        "tr": "Rusya."
       },
       "summary": {
-        "en": "It spans eleven time zones and covers more than an eighth of the world's inhabited land."
+        "en": "It spans eleven time zones and covers more than an eighth of the world's inhabited land.",
+        "tr": "On bir saat dilimine yayılır ve dünyanın yerleşim olan karalarının sekizde birinden fazlasını kaplar."
       },
       "facts": [
         {
           "label": {
-            "en": "Time zones"
+            "en": "Time zones",
+            "tr": "Saat dilimleri"
           },
           "value": {
-            "en": "11"
+            "en": "11",
+            "tr": "11"
           },
           "detail": {
-            "en": "From Kaliningrad to Kamchatka."
+            "en": "From Kaliningrad to Kamchatka.",
+            "tr": "Kaliningrad'dan Kamçatka'ya."
           }
         }
       ],
@@ -278,42 +322,53 @@
       "status": "published",
       "difficulty": "standard",
       "eyebrow": {
-        "en": "Continents"
+        "en": "Continents",
+        "tr": "Kıtalar"
       },
       "text": {
-        "en": "Which continent has the most countries?"
+        "en": "Which continent has the most countries?",
+        "tr": "En çok ülkesi olan kıta hangisidir?"
       },
       "options": [
         {
-          "en": "Asia"
+          "en": "Asia",
+          "tr": "Asya"
         },
         {
-          "en": "Europe"
+          "en": "Europe",
+          "tr": "Avrupa"
         },
         {
-          "en": "Africa"
+          "en": "Africa",
+          "tr": "Afrika"
         },
         {
-          "en": "South America"
+          "en": "South America",
+          "tr": "Güney Amerika"
         }
       ],
       "correctIndex": 2,
       "answerTitle": {
-        "en": "Africa."
+        "en": "Africa.",
+        "tr": "Afrika."
       },
       "summary": {
-        "en": "It has 54 internationally recognised sovereign states, more than any other continent."
+        "en": "It has 54 internationally recognised sovereign states, more than any other continent.",
+        "tr": "Uluslararası alanda tanınan 54 egemen devleti var; bu, diğer tüm kıtalardan fazla."
       },
       "facts": [
         {
           "label": {
-            "en": "Countries"
+            "en": "Countries",
+            "tr": "Ülkeler"
           },
           "value": {
-            "en": "54"
+            "en": "54",
+            "tr": "54"
           },
           "detail": {
-            "en": "All members of the UN."
+            "en": "All members of the UN.",
+            "tr": "Hepsi BM üyesi."
           }
         }
       ],
@@ -329,42 +384,53 @@
       "status": "published",
       "difficulty": "standard",
       "eyebrow": {
-        "en": "Capitals"
+        "en": "Capitals",
+        "tr": "Başkentler"
       },
       "text": {
-        "en": "What is the capital of Canada?"
+        "en": "What is the capital of Canada?",
+        "tr": "Kanada'nın başkenti neresidir?"
       },
       "options": [
         {
-          "en": "Toronto"
+          "en": "Toronto",
+          "tr": "Toronto"
         },
         {
-          "en": "Vancouver"
+          "en": "Vancouver",
+          "tr": "Vancouver"
         },
         {
-          "en": "Montreal"
+          "en": "Montreal",
+          "tr": "Montreal"
         },
         {
-          "en": "Ottawa"
+          "en": "Ottawa",
+          "tr": "Ottawa"
         }
       ],
       "correctIndex": 3,
       "answerTitle": {
-        "en": "Ottawa."
+        "en": "Ottawa.",
+        "tr": "Ottawa."
       },
       "summary": {
-        "en": "Queen Victoria chose it in 1857, partly because it sat between English- and French-speaking Canada."
+        "en": "Queen Victoria chose it in 1857, partly because it sat between English- and French-speaking Canada.",
+        "tr": "Kraliçe Victoria onu 1857'de seçti; bunun bir nedeni kentin İngilizce ve Fransızca konuşulan Kanada'nın arasında yer almasıydı."
       },
       "facts": [
         {
           "label": {
-            "en": "River"
+            "en": "River",
+            "tr": "Nehir"
           },
           "value": {
-            "en": "Ottawa River"
+            "en": "Ottawa River",
+            "tr": "Ottawa Nehri"
           },
           "detail": {
-            "en": "The border with Quebec."
+            "en": "The border with Quebec.",
+            "tr": "Quebec ile sınır."
           }
         }
       ],
@@ -380,42 +446,53 @@
       "status": "published",
       "difficulty": "standard",
       "eyebrow": {
-        "en": "Two continents"
+        "en": "Two continents",
+        "tr": "İki kıta"
       },
       "text": {
-        "en": "Which city lies on both Europe and Asia?"
+        "en": "Which city lies on both Europe and Asia?",
+        "tr": "Hangi şehir hem Avrupa'da hem Asya'dadır?"
       },
       "options": [
         {
-          "en": "Athens"
+          "en": "Athens",
+          "tr": "Atina"
         },
         {
-          "en": "Istanbul"
+          "en": "Istanbul",
+          "tr": "İstanbul"
         },
         {
-          "en": "Cairo"
+          "en": "Cairo",
+          "tr": "Kahire"
         },
         {
-          "en": "Moscow"
+          "en": "Moscow",
+          "tr": "Moskova"
         }
       ],
       "correctIndex": 1,
       "answerTitle": {
-        "en": "Istanbul."
+        "en": "Istanbul.",
+        "tr": "İstanbul."
       },
       "summary": {
-        "en": "The Bosphorus strait runs through the city and separates its European and Asian sides."
+        "en": "The Bosphorus strait runs through the city and separates its European and Asian sides.",
+        "tr": "İstanbul Boğazı şehrin ortasından geçer ve Avrupa yakasını Asya yakasından ayırır."
       },
       "facts": [
         {
           "label": {
-            "en": "Strait"
+            "en": "Strait",
+            "tr": "Boğaz"
           },
           "value": {
-            "en": "Bosphorus"
+            "en": "Bosphorus",
+            "tr": "İstanbul Boğazı"
           },
           "detail": {
-            "en": "Links the Black Sea and the Sea of Marmara."
+            "en": "Links the Black Sea and the Sea of Marmara.",
+            "tr": "Karadeniz'i Marmara Denizi'ne bağlar."
           }
         }
       ],
@@ -431,42 +508,53 @@
       "status": "published",
       "difficulty": "standard",
       "eyebrow": {
-        "en": "Rivers"
+        "en": "Rivers",
+        "tr": "Nehirler"
       },
       "text": {
-        "en": "What is the longest river in South America?"
+        "en": "What is the longest river in South America?",
+        "tr": "Güney Amerika'nın en uzun nehri hangisidir?"
       },
       "options": [
         {
-          "en": "Orinoco"
+          "en": "Orinoco",
+          "tr": "Orinoco"
         },
         {
-          "en": "Paraná"
+          "en": "Paraná",
+          "tr": "Paraná"
         },
         {
-          "en": "Amazon"
+          "en": "Amazon",
+          "tr": "Amazon"
         },
         {
-          "en": "Magdalena"
+          "en": "Magdalena",
+          "tr": "Magdalena"
         }
       ],
       "correctIndex": 2,
       "answerTitle": {
-        "en": "The Amazon."
+        "en": "The Amazon.",
+        "tr": "Amazon."
       },
       "summary": {
-        "en": "It carries more water than any other river on Earth and flows through the world's largest rainforest."
+        "en": "It carries more water than any other river on Earth and flows through the world's largest rainforest.",
+        "tr": "Dünyadaki diğer tüm nehirlerden daha fazla su taşır ve dünyanın en büyük yağmur ormanından geçer."
       },
       "facts": [
         {
           "label": {
-            "en": "Mouth"
+            "en": "Mouth",
+            "tr": "Döküldüğü yer"
           },
           "value": {
-            "en": "Atlantic"
+            "en": "Atlantic",
+            "tr": "Atlas Okyanusu"
           },
           "detail": {
-            "en": "In northern Brazil."
+            "en": "In northern Brazil.",
+            "tr": "Kuzey Brezilya'da."
           }
         }
       ],
@@ -482,42 +570,53 @@
       "status": "published",
       "difficulty": "expert",
       "eyebrow": {
-        "en": "Tiny states"
+        "en": "Tiny states",
+        "tr": "Minik devletler"
       },
       "text": {
-        "en": "What is the smallest country in the world by area?"
+        "en": "What is the smallest country in the world by area?",
+        "tr": "Yüzölçümüne göre dünyanın en küçük ülkesi hangisidir?"
       },
       "options": [
         {
-          "en": "Monaco"
+          "en": "Monaco",
+          "tr": "Monako"
         },
         {
-          "en": "San Marino"
+          "en": "San Marino",
+          "tr": "San Marino"
         },
         {
-          "en": "Vatican City"
+          "en": "Vatican City",
+          "tr": "Vatikan"
         },
         {
-          "en": "Liechtenstein"
+          "en": "Liechtenstein",
+          "tr": "Lihtenştayn"
         }
       ],
       "correctIndex": 2,
       "answerTitle": {
-        "en": "Vatican City."
+        "en": "Vatican City.",
+        "tr": "Vatikan."
       },
       "summary": {
-        "en": "It covers about 0.44 km² inside Rome and is ruled by the Pope."
+        "en": "It covers about 0.44 km² inside Rome and is ruled by the Pope.",
+        "tr": "Roma'nın içinde yaklaşık 0,44 km²'lik bir alanı kaplar ve Papa tarafından yönetilir."
       },
       "facts": [
         {
           "label": {
-            "en": "Area"
+            "en": "Area",
+            "tr": "Yüzölçümü"
           },
           "value": {
-            "en": "~0.44 km²"
+            "en": "~0.44 km²",
+            "tr": "~0,44 km²"
           },
           "detail": {
-            "en": "Smaller than many city parks."
+            "en": "Smaller than many city parks.",
+            "tr": "Birçok kent parkından küçük."
           }
         }
       ],
@@ -533,42 +632,53 @@
       "status": "published",
       "difficulty": "expert",
       "eyebrow": {
-        "en": "Extremes"
+        "en": "Extremes",
+        "tr": "Uç noktalar"
       },
       "text": {
-        "en": "Where is the lowest point on dry land?"
+        "en": "Where is the lowest point on dry land?",
+        "tr": "Karadaki en alçak nokta nerededir?"
       },
       "options": [
         {
-          "en": "Death Valley"
+          "en": "Death Valley",
+          "tr": "Ölüm Vadisi"
         },
         {
-          "en": "The Dead Sea shore"
+          "en": "The Dead Sea shore",
+          "tr": "Lut Gölü kıyısı"
         },
         {
-          "en": "Lake Assal"
+          "en": "Lake Assal",
+          "tr": "Assal Gölü"
         },
         {
-          "en": "The Caspian shore"
+          "en": "The Caspian shore",
+          "tr": "Hazar kıyısı"
         }
       ],
       "correctIndex": 1,
       "answerTitle": {
-        "en": "The shore of the Dead Sea."
+        "en": "The shore of the Dead Sea.",
+        "tr": "Lut Gölü'nün kıyısı."
       },
       "summary": {
-        "en": "It lies more than 400 m below sea level, between Jordan, Israel and the West Bank, and the level is still falling."
+        "en": "It lies more than 400 m below sea level, between Jordan, Israel and the West Bank, and the level is still falling.",
+        "tr": "Ürdün, İsrail ve Batı Şeria arasında, deniz seviyesinin 400 m'den fazla altındadır ve seviyesi hâlâ düşmektedir."
       },
       "facts": [
         {
           "label": {
-            "en": "Saltiness"
+            "en": "Saltiness",
+            "tr": "Tuzluluk"
           },
           "value": {
-            "en": "~34%"
+            "en": "~34%",
+            "tr": "~%34"
           },
           "detail": {
-            "en": "About ten times saltier than the ocean."
+            "en": "About ten times saltier than the ocean.",
+            "tr": "Okyanustan yaklaşık on kat daha tuzlu."
           }
         }
       ],
@@ -584,42 +694,53 @@
       "status": "published",
       "difficulty": "expert",
       "eyebrow": {
-        "en": "Capitals"
+        "en": "Capitals",
+        "tr": "Başkentler"
       },
       "text": {
-        "en": "What is the capital of Kazakhstan?"
+        "en": "What is the capital of Kazakhstan?",
+        "tr": "Kazakistan'ın başkenti neresidir?"
       },
       "options": [
         {
-          "en": "Almaty"
+          "en": "Almaty",
+          "tr": "Almatı"
         },
         {
-          "en": "Astana"
+          "en": "Astana",
+          "tr": "Astana"
         },
         {
-          "en": "Tashkent"
+          "en": "Tashkent",
+          "tr": "Taşkent"
         },
         {
-          "en": "Bishkek"
+          "en": "Bishkek",
+          "tr": "Bişkek"
         }
       ],
       "correctIndex": 1,
       "answerTitle": {
-        "en": "Astana."
+        "en": "Astana.",
+        "tr": "Astana."
       },
       "summary": {
-        "en": "It replaced Almaty as capital in 1997. It was named Nur-Sultan from 2019 to 2022."
+        "en": "It replaced Almaty as capital in 1997. It was named Nur-Sultan from 2019 to 2022.",
+        "tr": "1997'de başkent olarak Almatı'nın yerini aldı. 2019-2022 arasında adı Nur-Sultan'dı."
       },
       "facts": [
         {
           "label": {
-            "en": "Capital since"
+            "en": "Capital since",
+            "tr": "Başkentliği"
           },
           "value": {
-            "en": "1997"
+            "en": "1997",
+            "tr": "1997'den beri"
           },
           "detail": {
-            "en": "Moved from Almaty."
+            "en": "Moved from Almaty.",
+            "tr": "Almatı'dan taşındı."
           }
         }
       ],
@@ -635,42 +756,53 @@
       "status": "published",
       "difficulty": "expert",
       "eyebrow": {
-        "en": "Lakes"
+        "en": "Lakes",
+        "tr": "Göller"
       },
       "text": {
-        "en": "What is the deepest lake in the world?"
+        "en": "What is the deepest lake in the world?",
+        "tr": "Dünyanın en derin gölü hangisidir?"
       },
       "options": [
         {
-          "en": "Lake Tanganyika"
+          "en": "Lake Tanganyika",
+          "tr": "Tanganika Gölü"
         },
         {
-          "en": "Lake Superior"
+          "en": "Lake Superior",
+          "tr": "Superior Gölü"
         },
         {
-          "en": "Lake Baikal"
+          "en": "Lake Baikal",
+          "tr": "Baykal Gölü"
         },
         {
-          "en": "Caspian Sea"
+          "en": "Caspian Sea",
+          "tr": "Hazar Denizi"
         }
       ],
       "correctIndex": 2,
       "answerTitle": {
-        "en": "Lake Baikal."
+        "en": "Lake Baikal.",
+        "tr": "Baykal Gölü."
       },
       "summary": {
-        "en": "In Siberia, it is over 1,600 m deep and holds roughly a fifth of the world's unfrozen fresh surface water."
+        "en": "In Siberia, it is over 1,600 m deep and holds roughly a fifth of the world's unfrozen fresh surface water.",
+        "tr": "Sibirya'daki göl 1.600 m'den derindir ve dünyadaki donmamış yüzey tatlı suyunun yaklaşık beşte birini barındırır."
       },
       "facts": [
         {
           "label": {
-            "en": "Depth"
+            "en": "Depth",
+            "tr": "Derinlik"
           },
           "value": {
-            "en": "1,642 m"
+            "en": "1,642 m",
+            "tr": "1.642 m"
           },
           "detail": {
-            "en": "At its deepest."
+            "en": "At its deepest.",
+            "tr": "En derin noktasında."
           }
         }
       ],
@@ -686,53 +818,67 @@
       "status": "pending",
       "difficulty": "standard",
       "eyebrow": {
-        "en": "Not the largest city"
+        "en": "Not the largest city",
+        "tr": "En büyük şehir değil"
       },
       "text": {
-        "en": "What is the capital of Türkiye?"
+        "en": "What is the capital of Türkiye?",
+        "tr": "Türkiye'nin başkenti neresidir?"
       },
       "options": [
         {
-          "en": "Ankara"
+          "en": "Ankara",
+          "tr": "Ankara"
         },
         {
-          "en": "Istanbul"
+          "en": "Istanbul",
+          "tr": "İstanbul"
         },
         {
-          "en": "Izmir"
+          "en": "Izmir",
+          "tr": "İzmir"
         },
         {
-          "en": "Bursa"
+          "en": "Bursa",
+          "tr": "Bursa"
         }
       ],
       "correctIndex": 0,
       "answerTitle": {
-        "en": "Ankara."
+        "en": "Ankara.",
+        "tr": "Ankara."
       },
       "summary": {
-        "en": "Ankara became the capital on 13 October 1923, just before the republic was founded. Istanbul is the country's largest city."
+        "en": "Ankara became the capital on 13 October 1923, just before the republic was founded. Istanbul is the country's largest city.",
+        "tr": "Ankara, Cumhuriyet'in ilanından hemen önce, 13 Ekim 1923'te başkent oldu. Ülkenin en büyük şehri İstanbul'dur."
       },
       "facts": [
         {
           "label": {
-            "en": "Capital since"
+            "en": "Capital since",
+            "tr": "Başkentliği"
           },
           "value": {
-            "en": "1923"
+            "en": "1923",
+            "tr": "1923'ten beri"
           },
           "detail": {
-            "en": "The year the republic began."
+            "en": "The year the republic began.",
+            "tr": "Cumhuriyet'in kurulduğu yıl."
           }
         },
         {
           "label": {
-            "en": "Largest city"
+            "en": "Largest city",
+            "tr": "En büyük şehir"
           },
           "value": {
-            "en": "Istanbul"
+            "en": "Istanbul",
+            "tr": "İstanbul"
           },
           "detail": {
-            "en": "On both sides of the Bosphorus."
+            "en": "On both sides of the Bosphorus.",
+            "tr": "Boğaz'ın iki yakasında."
           }
         }
       ],
@@ -748,53 +894,67 @@
       "status": "pending",
       "difficulty": "standard",
       "eyebrow": {
-        "en": "Mostly ice"
+        "en": "Mostly ice",
+        "tr": "Çoğunlukla buz"
       },
       "text": {
-        "en": "What is the largest island in the world that isn't a continent?"
+        "en": "What is the largest island in the world that isn't a continent?",
+        "tr": "Kıta olmayan, dünyanın en büyük adası hangisidir?"
       },
       "options": [
         {
-          "en": "New Guinea"
+          "en": "New Guinea",
+          "tr": "Yeni Gine"
         },
         {
-          "en": "Borneo"
+          "en": "Borneo",
+          "tr": "Borneo"
         },
         {
-          "en": "Madagascar"
+          "en": "Madagascar",
+          "tr": "Madagaskar"
         },
         {
-          "en": "Greenland"
+          "en": "Greenland",
+          "tr": "Grönland"
         }
       ],
       "correctIndex": 3,
       "answerTitle": {
-        "en": "Greenland."
+        "en": "Greenland.",
+        "tr": "Grönland."
       },
       "summary": {
-        "en": "Ice covers about 80% of Greenland. It's a self-governing part of the Kingdom of Denmark."
+        "en": "Ice covers about 80% of Greenland. It's a self-governing part of the Kingdom of Denmark.",
+        "tr": "Grönland'ın yaklaşık %80'ini buz kaplar. Danimarka Krallığı'na bağlı özerk bir bölgedir."
       },
       "facts": [
         {
           "label": {
-            "en": "Area"
+            "en": "Area",
+            "tr": "Yüzölçümü"
           },
           "value": {
-            "en": "≈ 2.2 million km²"
+            "en": "≈ 2.2 million km²",
+            "tr": "≈ 2,2 milyon km²"
           },
           "detail": {
-            "en": "Including the ice sheet."
+            "en": "Including the ice sheet.",
+            "tr": "Buz örtüsü dahil."
           }
         },
         {
           "label": {
-            "en": "Capital"
+            "en": "Capital",
+            "tr": "Başkent"
           },
           "value": {
-            "en": "Nuuk"
+            "en": "Nuuk",
+            "tr": "Nuuk"
           },
           "detail": {
-            "en": "On the south-west coast."
+            "en": "On the south-west coast.",
+            "tr": "Güneybatı kıyısında."
           }
         }
       ],
@@ -810,53 +970,67 @@
       "status": "pending",
       "difficulty": "expert",
       "eyebrow": {
-        "en": "A country within a country"
+        "en": "A country within a country",
+        "tr": "Ülke içinde ülke"
       },
       "text": {
-        "en": "Which country is completely surrounded by South Africa?"
+        "en": "Which country is completely surrounded by South Africa?",
+        "tr": "Hangi ülke tamamen Güney Afrika ile çevrilidir?"
       },
       "options": [
         {
-          "en": "Eswatini"
+          "en": "Eswatini",
+          "tr": "Esvatini"
         },
         {
-          "en": "Botswana"
+          "en": "Botswana",
+          "tr": "Botsvana"
         },
         {
-          "en": "Lesotho"
+          "en": "Lesotho",
+          "tr": "Lesotho"
         },
         {
-          "en": "Malawi"
+          "en": "Malawi",
+          "tr": "Malavi"
         }
       ],
       "correctIndex": 2,
       "answerTitle": {
-        "en": "Lesotho."
+        "en": "Lesotho.",
+        "tr": "Lesotho."
       },
       "summary": {
-        "en": "All of Lesotho is more than 1,000 metres above sea level. Eswatini isn't fully surrounded because it also borders Mozambique."
+        "en": "All of Lesotho is more than 1,000 metres above sea level. Eswatini isn't fully surrounded because it also borders Mozambique.",
+        "tr": "Lesotho'nun tamamı deniz seviyesinden 1.000 metreden yüksektir. Esvatini tamamen çevrili değildir çünkü Mozambik'le de sınırı vardır."
       },
       "facts": [
         {
           "label": {
-            "en": "Capital"
+            "en": "Capital",
+            "tr": "Başkent"
           },
           "value": {
-            "en": "Maseru"
+            "en": "Maseru",
+            "tr": "Maseru"
           },
           "detail": {
-            "en": "Near the South African border."
+            "en": "Near the South African border.",
+            "tr": "Güney Afrika sınırına yakın."
           }
         },
         {
           "label": {
-            "en": "Lowest point"
+            "en": "Lowest point",
+            "tr": "En alçak noktası"
           },
           "value": {
-            "en": "1,400 m"
+            "en": "1,400 m",
+            "tr": "1.400 m"
           },
           "detail": {
-            "en": "The highest lowest point of any country."
+            "en": "The highest lowest point of any country.",
+            "tr": "Dünyadaki en yüksek \"en alçak nokta\"."
           }
         }
       ],
@@ -872,53 +1046,67 @@
       "status": "pending",
       "difficulty": "expert",
       "eyebrow": {
-        "en": "A very long drop"
+        "en": "A very long drop",
+        "tr": "Çok uzun bir düşüş"
       },
       "text": {
-        "en": "In which country is Angel Falls, the world's tallest uninterrupted waterfall?"
+        "en": "In which country is Angel Falls, the world's tallest uninterrupted waterfall?",
+        "tr": "Dünyanın kesintisiz en yüksek şelalesi Angel Şelalesi hangi ülkededir?"
       },
       "options": [
         {
-          "en": "Brazil"
+          "en": "Brazil",
+          "tr": "Brezilya"
         },
         {
-          "en": "Venezuela"
+          "en": "Venezuela",
+          "tr": "Venezuela"
         },
         {
-          "en": "Guyana"
+          "en": "Guyana",
+          "tr": "Guyana"
         },
         {
-          "en": "Colombia"
+          "en": "Colombia",
+          "tr": "Kolombiya"
         }
       ],
       "correctIndex": 1,
       "answerTitle": {
-        "en": "Venezuela."
+        "en": "Venezuela.",
+        "tr": "Venezuela."
       },
       "summary": {
-        "en": "Angel Falls drops from the flat-topped mountain Auyán-tepui. Its English name comes from the American pilot Jimmie Angel."
+        "en": "Angel Falls drops from the flat-topped mountain Auyán-tepui. Its English name comes from the American pilot Jimmie Angel.",
+        "tr": "Angel Şelalesi, düz tepeli Auyán-tepui dağından dökülür. Adını Amerikalı pilot Jimmie Angel'dan alır."
       },
       "facts": [
         {
           "label": {
-            "en": "Total height"
+            "en": "Total height",
+            "tr": "Toplam yükseklik"
           },
           "value": {
-            "en": "979 m"
+            "en": "979 m",
+            "tr": "979 m"
           },
           "detail": {
-            "en": "The usual measurement."
+            "en": "The usual measurement.",
+            "tr": "Genel kabul gören ölçüm."
           }
         },
         {
           "label": {
-            "en": "Longest drop"
+            "en": "Longest drop",
+            "tr": "En uzun düşüş"
           },
           "value": {
-            "en": "807 m"
+            "en": "807 m",
+            "tr": "807 m"
           },
           "detail": {
-            "en": "Without a break."
+            "en": "Without a break.",
+            "tr": "Hiç kesintisiz."
           }
         }
       ],

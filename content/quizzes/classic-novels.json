@@ -19,53 +19,67 @@
       "status": "pending",
       "difficulty": "standard",
       "eyebrow": {
-        "en": "A truth universally acknowledged"
+        "en": "A truth universally acknowledged",
+        "tr": "Herkesçe kabul edilen bir gerçek"
       },
       "text": {
-        "en": "Who wrote Pride and Prejudice?"
+        "en": "Who wrote Pride and Prejudice?",
+        "tr": "Aşk ve Gurur'u (Pride and Prejudice) kim yazdı?"
       },
       "options": [
         {
-          "en": "Charlotte Brontë"
+          "en": "Charlotte Brontë",
+          "tr": "Charlotte Brontë"
         },
         {
-          "en": "George Eliot"
+          "en": "George Eliot",
+          "tr": "George Eliot"
         },
         {
-          "en": "Jane Austen"
+          "en": "Jane Austen",
+          "tr": "Jane Austen"
         },
         {
-          "en": "Mary Shelley"
+          "en": "Mary Shelley",
+          "tr": "Mary Shelley"
         }
       ],
       "correctIndex": 2,
       "answerTitle": {
-        "en": "Jane Austen."
+        "en": "Jane Austen.",
+        "tr": "Jane Austen."
       },
       "summary": {
-        "en": "Published in 1813, the story of Elizabeth Bennet and Mr Darcy has sold millions of copies and been adapted again and again."
+        "en": "Published in 1813, the story of Elizabeth Bennet and Mr Darcy has sold millions of copies and been adapted again and again.",
+        "tr": "1813'te yayımlanan Elizabeth Bennet ile Bay Darcy'nin hikâyesi milyonlarca sattı ve defalarca uyarlandı."
       },
       "facts": [
         {
           "label": {
-            "en": "Published"
+            "en": "Published",
+            "tr": "Yayın"
           },
           "value": {
-            "en": "1813"
+            "en": "1813",
+            "tr": "1813"
           },
           "detail": {
-            "en": "Anonymously, \"by the author of Sense and Sensibility\"."
+            "en": "Anonymously, \"by the author of Sense and Sensibility\".",
+            "tr": "İmzasız olarak, \"Akıl ve Tutku'nun yazarı tarafından\"."
           }
         },
         {
           "label": {
-            "en": "Heroine"
+            "en": "Heroine",
+            "tr": "Kahraman"
           },
           "value": {
-            "en": "Elizabeth Bennet"
+            "en": "Elizabeth Bennet",
+            "tr": "Elizabeth Bennet"
           },
           "detail": {
-            "en": "The second of five sisters."
+            "en": "The second of five sisters.",
+            "tr": "Beş kız kardeşin ikincisi."
           }
         }
       ],
@@ -81,53 +95,67 @@
       "status": "pending",
       "difficulty": "standard",
       "eyebrow": {
-        "en": "Big Brother is watching"
+        "en": "Big Brother is watching",
+        "tr": "Büyük Birader seni izliyor"
       },
       "text": {
-        "en": "Who wrote Nineteen Eighty-Four?"
+        "en": "Who wrote Nineteen Eighty-Four?",
+        "tr": "Bin Dokuz Yüz Seksen Dört'ü kim yazdı?"
       },
       "options": [
         {
-          "en": "Aldous Huxley"
+          "en": "Aldous Huxley",
+          "tr": "Aldous Huxley"
         },
         {
-          "en": "Ray Bradbury"
+          "en": "Ray Bradbury",
+          "tr": "Ray Bradbury"
         },
         {
-          "en": "H. G. Wells"
+          "en": "H. G. Wells",
+          "tr": "H. G. Wells"
         },
         {
-          "en": "George Orwell"
+          "en": "George Orwell",
+          "tr": "George Orwell"
         }
       ],
       "correctIndex": 3,
       "answerTitle": {
-        "en": "George Orwell."
+        "en": "George Orwell.",
+        "tr": "George Orwell."
       },
       "summary": {
-        "en": "Published in 1949, the novel gave us \"Big Brother\", \"thoughtcrime\" and \"doublethink\". Orwell was the pen name of Eric Arthur Blair."
+        "en": "Published in 1949, the novel gave us \"Big Brother\", \"thoughtcrime\" and \"doublethink\". Orwell was the pen name of Eric Arthur Blair.",
+        "tr": "1949'da yayımlanan roman bize \"Büyük Birader\", \"düşünce suçu\" ve \"çiftdüşün\" kavramlarını kazandırdı. Orwell, Eric Arthur Blair'in takma adıydı."
       },
       "facts": [
         {
           "label": {
-            "en": "Published"
+            "en": "Published",
+            "tr": "Yayın"
           },
           "value": {
-            "en": "1949"
+            "en": "1949",
+            "tr": "1949"
           },
           "detail": {
-            "en": "A year before Orwell died."
+            "en": "A year before Orwell died.",
+            "tr": "Orwell'in ölümünden bir yıl önce."
           }
         },
         {
           "label": {
-            "en": "Real name"
+            "en": "Real name",
+            "tr": "Gerçek adı"
           },
           "value": {
-            "en": "Eric Blair"
+            "en": "Eric Blair",
+            "tr": "Eric Blair"
           },
           "detail": {
-            "en": "Orwell was a pen name."
+            "en": "Orwell was a pen name.",
+            "tr": "Orwell bir takma addı."
           }
         }
       ],
@@ -143,53 +171,67 @@
       "status": "pending",
       "difficulty": "standard",
       "eyebrow": {
-        "en": "It's alive"
+        "en": "It's alive",
+        "tr": "Yaşıyor"
       },
       "text": {
-        "en": "Who wrote Frankenstein?"
+        "en": "Who wrote Frankenstein?",
+        "tr": "Frankenstein'ı kim yazdı?"
       },
       "options": [
         {
-          "en": "Mary Shelley"
+          "en": "Mary Shelley",
+          "tr": "Mary Shelley"
         },
         {
-          "en": "Bram Stoker"
+          "en": "Bram Stoker",
+          "tr": "Bram Stoker"
         },
         {
-          "en": "Emily Brontë"
+          "en": "Emily Brontë",
+          "tr": "Emily Brontë"
         },
         {
-          "en": "Edgar Allan Poe"
+          "en": "Edgar Allan Poe",
+          "tr": "Edgar Allan Poe"
         }
       ],
       "correctIndex": 0,
       "answerTitle": {
-        "en": "Mary Shelley."
+        "en": "Mary Shelley.",
+        "tr": "Mary Shelley."
       },
       "summary": {
-        "en": "Mary Shelley began the story at 18, during a ghost-story contest with Lord Byron near Lake Geneva. It is often called the first science-fiction novel."
+        "en": "Mary Shelley began the story at 18, during a ghost-story contest with Lord Byron near Lake Geneva. It is often called the first science-fiction novel.",
+        "tr": "Mary Shelley hikâyeye 18 yaşında, Cenevre Gölü yakınlarında Lord Byron'la yapılan bir hayalet hikâyesi yarışması sırasında başladı. Sık sık ilk bilimkurgu romanı olarak anılır."
       },
       "facts": [
         {
           "label": {
-            "en": "Published"
+            "en": "Published",
+            "tr": "Yayın"
           },
           "value": {
-            "en": "1818"
+            "en": "1818",
+            "tr": "1818"
           },
           "detail": {
-            "en": "Anonymously, in London."
+            "en": "Anonymously, in London.",
+            "tr": "İmzasız olarak, Londra'da."
           }
         },
         {
           "label": {
-            "en": "Age"
+            "en": "Age",
+            "tr": "Yaşı"
           },
           "value": {
-            "en": "18"
+            "en": "18",
+            "tr": "18"
           },
           "detail": {
-            "en": "When she started writing it."
+            "en": "When she started writing it.",
+            "tr": "Yazmaya başladığında."
           }
         }
       ],
@@ -205,53 +247,67 @@
       "status": "pending",
       "difficulty": "standard",
       "eyebrow": {
-        "en": "Tilting at windmills"
+        "en": "Tilting at windmills",
+        "tr": "Yel değirmenlerine karşı"
       },
       "text": {
-        "en": "In which language was Don Quixote originally written?"
+        "en": "In which language was Don Quixote originally written?",
+        "tr": "Don Kişot ilk olarak hangi dilde yazıldı?"
       },
       "options": [
         {
-          "en": "Italian"
+          "en": "Italian",
+          "tr": "İtalyanca"
         },
         {
-          "en": "Portuguese"
+          "en": "Portuguese",
+          "tr": "Portekizce"
         },
         {
-          "en": "French"
+          "en": "French",
+          "tr": "Fransızca"
         },
         {
-          "en": "Spanish"
+          "en": "Spanish",
+          "tr": "İspanyolca"
         }
       ],
       "correctIndex": 3,
       "answerTitle": {
-        "en": "Spanish."
+        "en": "Spanish.",
+        "tr": "İspanyolca."
       },
       "summary": {
-        "en": "Miguel de Cervantes published Don Quixote in two parts, in 1605 and 1615. It is often called the first modern novel."
+        "en": "Miguel de Cervantes published Don Quixote in two parts, in 1605 and 1615. It is often called the first modern novel.",
+        "tr": "Miguel de Cervantes, Don Kişot'u 1605 ve 1615'te iki bölüm hâlinde yayımladı. Sık sık ilk modern roman olarak anılır."
       },
       "facts": [
         {
           "label": {
-            "en": "Author"
+            "en": "Author",
+            "tr": "Yazar"
           },
           "value": {
-            "en": "Miguel de Cervantes"
+            "en": "Miguel de Cervantes",
+            "tr": "Miguel de Cervantes"
           },
           "detail": {
-            "en": "Spain's most famous writer."
+            "en": "Spain's most famous writer.",
+            "tr": "İspanya'nın en ünlü yazarı."
           }
         },
         {
           "label": {
-            "en": "Published"
+            "en": "Published",
+            "tr": "Yayın"
           },
           "value": {
-            "en": "1605 & 1615"
+            "en": "1605 & 1615",
+            "tr": "1605 ve 1615"
           },
           "detail": {
-            "en": "In two parts."
+            "en": "In two parts.",
+            "tr": "İki bölüm hâlinde."
           }
         }
       ],
@@ -267,53 +323,67 @@
       "status": "pending",
       "difficulty": "standard",
       "eyebrow": {
-        "en": "The detective's door"
+        "en": "The detective's door",
+        "tr": "Dedektifin kapısı"
       },
       "text": {
-        "en": "At what address does Sherlock Holmes live?"
+        "en": "At what address does Sherlock Holmes live?",
+        "tr": "Sherlock Holmes hangi adreste yaşar?"
       },
       "options": [
         {
-          "en": "10 Downing Street"
+          "en": "10 Downing Street",
+          "tr": "10 Downing Street"
         },
         {
-          "en": "221B Baker Street"
+          "en": "221B Baker Street",
+          "tr": "221B Baker Street"
         },
         {
-          "en": "32 Windsor Gardens"
+          "en": "32 Windsor Gardens",
+          "tr": "32 Windsor Gardens"
         },
         {
-          "en": "12 Grimmauld Place"
+          "en": "12 Grimmauld Place",
+          "tr": "12 Grimmauld Place"
         }
       ],
       "correctIndex": 1,
       "answerTitle": {
-        "en": "221B Baker Street."
+        "en": "221B Baker Street.",
+        "tr": "221B Baker Street."
       },
       "summary": {
-        "en": "Arthur Conan Doyle put Holmes and Dr Watson at 221B Baker Street in London. When the books were written, the address didn't really exist."
+        "en": "Arthur Conan Doyle put Holmes and Dr Watson at 221B Baker Street in London. When the books were written, the address didn't really exist.",
+        "tr": "Arthur Conan Doyle, Holmes ile Dr. Watson'ı Londra'daki 221B Baker Street'e yerleştirdi. Kitaplar yazıldığında bu adres gerçekte yoktu."
       },
       "facts": [
         {
           "label": {
-            "en": "City"
+            "en": "City",
+            "tr": "Şehir"
           },
           "value": {
-            "en": "London"
+            "en": "London",
+            "tr": "Londra"
           },
           "detail": {
-            "en": "Marylebone."
+            "en": "Marylebone.",
+            "tr": "Marylebone."
           }
         },
         {
           "label": {
-            "en": "First story"
+            "en": "First story",
+            "tr": "İlk hikâye"
           },
           "value": {
-            "en": "1887"
+            "en": "1887",
+            "tr": "1887"
           },
           "detail": {
-            "en": "A Study in Scarlet."
+            "en": "A Study in Scarlet.",
+            "tr": "Kızıl Dosya."
           }
         }
       ],
@@ -329,53 +399,67 @@
       "status": "pending",
       "difficulty": "standard",
       "eyebrow": {
-        "en": "Scout and Atticus"
+        "en": "Scout and Atticus",
+        "tr": "Scout ve Atticus"
       },
       "text": {
-        "en": "Who wrote To Kill a Mockingbird?"
+        "en": "Who wrote To Kill a Mockingbird?",
+        "tr": "Bülbülü Öldürmek'i kim yazdı?"
       },
       "options": [
         {
-          "en": "Truman Capote"
+          "en": "Truman Capote",
+          "tr": "Truman Capote"
         },
         {
-          "en": "John Steinbeck"
+          "en": "John Steinbeck",
+          "tr": "John Steinbeck"
         },
         {
-          "en": "Harper Lee"
+          "en": "Harper Lee",
+          "tr": "Harper Lee"
         },
         {
-          "en": "Toni Morrison"
+          "en": "Toni Morrison",
+          "tr": "Toni Morrison"
         }
       ],
       "correctIndex": 2,
       "answerTitle": {
-        "en": "Harper Lee."
+        "en": "Harper Lee.",
+        "tr": "Harper Lee."
       },
       "summary": {
-        "en": "Published in 1960 and set in 1930s Alabama, the novel won the Pulitzer Prize. Truman Capote was Lee's childhood friend and inspired the character Dill."
+        "en": "Published in 1960 and set in 1930s Alabama, the novel won the Pulitzer Prize. Truman Capote was Lee's childhood friend and inspired the character Dill.",
+        "tr": "1960'ta yayımlanan ve 1930'ların Alabama'sında geçen roman Pulitzer Ödülü kazandı. Truman Capote, Lee'nin çocukluk arkadaşıydı ve Dill karakterine ilham verdi."
       },
       "facts": [
         {
           "label": {
-            "en": "Published"
+            "en": "Published",
+            "tr": "Yayın"
           },
           "value": {
-            "en": "1960"
+            "en": "1960",
+            "tr": "1960"
           },
           "detail": {
-            "en": "Lee's first novel."
+            "en": "Lee's first novel.",
+            "tr": "Lee'nin ilk romanı."
           }
         },
         {
           "label": {
-            "en": "Pulitzer"
+            "en": "Pulitzer",
+            "tr": "Pulitzer"
           },
           "value": {
-            "en": "1961"
+            "en": "1961",
+            "tr": "1961"
           },
           "detail": {
-            "en": "For fiction."
+            "en": "For fiction.",
+            "tr": "Kurmaca dalında."
           }
         }
       ],
@@ -391,53 +475,67 @@
       "status": "pending",
       "difficulty": "standard",
       "eyebrow": {
-        "en": "A long read"
+        "en": "A long read",
+        "tr": "Uzun bir okuma"
       },
       "text": {
-        "en": "Who wrote War and Peace?"
+        "en": "Who wrote War and Peace?",
+        "tr": "Savaş ve Barış'ı kim yazdı?"
       },
       "options": [
         {
-          "en": "Leo Tolstoy"
+          "en": "Leo Tolstoy",
+          "tr": "Lev Tolstoy"
         },
         {
-          "en": "Fyodor Dostoevsky"
+          "en": "Fyodor Dostoevsky",
+          "tr": "Fyodor Dostoyevski"
         },
         {
-          "en": "Anton Chekhov"
+          "en": "Anton Chekhov",
+          "tr": "Anton Çehov"
         },
         {
-          "en": "Alexander Pushkin"
+          "en": "Alexander Pushkin",
+          "tr": "Aleksandr Puşkin"
         }
       ],
       "correctIndex": 0,
       "answerTitle": {
-        "en": "Leo Tolstoy."
+        "en": "Leo Tolstoy.",
+        "tr": "Lev Tolstoy."
       },
       "summary": {
-        "en": "Set during Napoleon's invasion of Russia, War and Peace follows five aristocratic families and runs to well over 1,000 pages."
+        "en": "Set during Napoleon's invasion of Russia, War and Peace follows five aristocratic families and runs to well over 1,000 pages.",
+        "tr": "Napolyon'un Rusya'yı işgali sırasında geçen Savaş ve Barış, beş aristokrat aileyi izler ve 1.000 sayfayı rahatça aşar."
       },
       "facts": [
         {
           "label": {
-            "en": "Published"
+            "en": "Published",
+            "tr": "Yayın"
           },
           "value": {
-            "en": "1869"
+            "en": "1869",
+            "tr": "1869"
           },
           "detail": {
-            "en": "As a complete book."
+            "en": "As a complete book.",
+            "tr": "Tam bir kitap olarak."
           }
         },
         {
           "label": {
-            "en": "Setting"
+            "en": "Setting",
+            "tr": "Dönem"
           },
           "value": {
-            "en": "1805–1820"
+            "en": "1805–1820",
+            "tr": "1805–1820"
           },
           "detail": {
-            "en": "The Napoleonic era."
+            "en": "The Napoleonic era.",
+            "tr": "Napolyon çağı."
           }
         }
       ],
@@ -453,53 +551,67 @@
       "status": "pending",
       "difficulty": "standard",
       "eyebrow": {
-        "en": "Old sport"
+        "en": "Old sport",
+        "tr": "Eski dostum"
       },
       "text": {
-        "en": "Who narrates The Great Gatsby?"
+        "en": "Who narrates The Great Gatsby?",
+        "tr": "Muhteşem Gatsby'yi kim anlatır?"
       },
       "options": [
         {
-          "en": "Jay Gatsby"
+          "en": "Jay Gatsby",
+          "tr": "Jay Gatsby"
         },
         {
-          "en": "Tom Buchanan"
+          "en": "Tom Buchanan",
+          "tr": "Tom Buchanan"
         },
         {
-          "en": "Nick Carraway"
+          "en": "Nick Carraway",
+          "tr": "Nick Carraway"
         },
         {
-          "en": "Daisy Buchanan"
+          "en": "Daisy Buchanan",
+          "tr": "Daisy Buchanan"
         }
       ],
       "correctIndex": 2,
       "answerTitle": {
-        "en": "Nick Carraway."
+        "en": "Nick Carraway.",
+        "tr": "Nick Carraway."
       },
       "summary": {
-        "en": "F. Scott Fitzgerald tells the story through Nick, Gatsby's neighbour on Long Island and Daisy's cousin."
+        "en": "F. Scott Fitzgerald tells the story through Nick, Gatsby's neighbour on Long Island and Daisy's cousin.",
+        "tr": "F. Scott Fitzgerald hikâyeyi, Gatsby'nin Long Island'daki komşusu ve Daisy'nin kuzeni Nick'in ağzından anlatır."
       },
       "facts": [
         {
           "label": {
-            "en": "Published"
+            "en": "Published",
+            "tr": "Yayın"
           },
           "value": {
-            "en": "1925"
+            "en": "1925",
+            "tr": "1925"
           },
           "detail": {
-            "en": "The Jazz Age."
+            "en": "The Jazz Age.",
+            "tr": "Caz Çağı."
           }
         },
         {
           "label": {
-            "en": "Author"
+            "en": "Author",
+            "tr": "Yazar"
           },
           "value": {
-            "en": "F. Scott Fitzgerald"
+            "en": "F. Scott Fitzgerald",
+            "tr": "F. Scott Fitzgerald"
           },
           "detail": {
-            "en": "American novelist."
+            "en": "American novelist.",
+            "tr": "Amerikalı romancı."
           }
         }
       ],
@@ -515,53 +627,67 @@
       "status": "pending",
       "difficulty": "expert",
       "eyebrow": {
-        "en": "A ship runs aground"
+        "en": "A ship runs aground",
+        "tr": "Karaya oturan bir gemi"
       },
       "text": {
-        "en": "In Dracula, at which English town does the Count first come ashore?"
+        "en": "In Dracula, at which English town does the Count first come ashore?",
+        "tr": "Drakula'da Kont ilk olarak hangi İngiliz kasabasında karaya çıkar?"
       },
       "options": [
         {
-          "en": "Whitby"
+          "en": "Whitby",
+          "tr": "Whitby"
         },
         {
-          "en": "Dover"
+          "en": "Dover",
+          "tr": "Dover"
         },
         {
-          "en": "Brighton"
+          "en": "Brighton",
+          "tr": "Brighton"
         },
         {
-          "en": "Liverpool"
+          "en": "Liverpool",
+          "tr": "Liverpool"
         }
       ],
       "correctIndex": 0,
       "answerTitle": {
-        "en": "Whitby."
+        "en": "Whitby.",
+        "tr": "Whitby."
       },
       "summary": {
-        "en": "The ship Demeter runs aground at Whitby in a storm, and a large dog leaps ashore. Bram Stoker stayed in Whitby while working on the novel."
+        "en": "The ship Demeter runs aground at Whitby in a storm, and a large dog leaps ashore. Bram Stoker stayed in Whitby while working on the novel.",
+        "tr": "Demeter gemisi bir fırtınada Whitby'de karaya oturur ve büyük bir köpek kıyıya atlar. Bram Stoker romanı yazarken Whitby'de kalmıştı."
       },
       "facts": [
         {
           "label": {
-            "en": "Published"
+            "en": "Published",
+            "tr": "Yayın"
           },
           "value": {
-            "en": "1897"
+            "en": "1897",
+            "tr": "1897"
           },
           "detail": {
-            "en": "By Bram Stoker."
+            "en": "By Bram Stoker.",
+            "tr": "Bram Stoker tarafından."
           }
         },
         {
           "label": {
-            "en": "Ship"
+            "en": "Ship",
+            "tr": "Gemi"
           },
           "value": {
-            "en": "Demeter"
+            "en": "Demeter",
+            "tr": "Demeter"
           },
           "detail": {
-            "en": "From Varna."
+            "en": "From Varna.",
+            "tr": "Varna'dan."
           }
         }
       ],
@@ -577,53 +703,67 @@
       "status": "pending",
       "difficulty": "expert",
       "eyebrow": {
-        "en": "Magical realism"
+        "en": "Magical realism",
+        "tr": "Büyülü gerçekçilik"
       },
       "text": {
-        "en": "What is the name of the town in One Hundred Years of Solitude?"
+        "en": "What is the name of the town in One Hundred Years of Solitude?",
+        "tr": "Yüzyıllık Yalnızlık'taki kasabanın adı nedir?"
       },
       "options": [
         {
-          "en": "Comala"
+          "en": "Comala",
+          "tr": "Comala"
         },
         {
-          "en": "Macondo"
+          "en": "Macondo",
+          "tr": "Macondo"
         },
         {
-          "en": "Yoknapatawpha"
+          "en": "Yoknapatawpha",
+          "tr": "Yoknapatawpha"
         },
         {
-          "en": "Castle Rock"
+          "en": "Castle Rock",
+          "tr": "Castle Rock"
         }
       ],
       "correctIndex": 1,
       "answerTitle": {
-        "en": "Macondo."
+        "en": "Macondo.",
+        "tr": "Macondo."
       },
       "summary": {
-        "en": "Gabriel García Márquez's town follows seven generations of the Buendía family. Comala is from Pedro Páramo, Yoknapatawpha is Faulkner's and Castle Rock is Stephen King's."
+        "en": "Gabriel García Márquez's town follows seven generations of the Buendía family. Comala is from Pedro Páramo, Yoknapatawpha is Faulkner's and Castle Rock is Stephen King's.",
+        "tr": "Gabriel García Márquez'in kasabası, Buendía ailesinin yedi kuşağını izler. Comala Pedro Páramo'dan, Yoknapatawpha Faulkner'dan, Castle Rock ise Stephen King'den."
       },
       "facts": [
         {
           "label": {
-            "en": "Published"
+            "en": "Published",
+            "tr": "Yayın"
           },
           "value": {
-            "en": "1967"
+            "en": "1967",
+            "tr": "1967"
           },
           "detail": {
-            "en": "In Buenos Aires."
+            "en": "In Buenos Aires.",
+            "tr": "Buenos Aires'te."
           }
         },
         {
           "label": {
-            "en": "Nobel"
+            "en": "Nobel",
+            "tr": "Nobel"
           },
           "value": {
-            "en": "1982"
+            "en": "1982",
+            "tr": "1982"
           },
           "detail": {
-            "en": "García Márquez won the Nobel Prize."
+            "en": "García Márquez won the Nobel Prize.",
+            "tr": "García Márquez Nobel Ödülü'nü kazandı."
           }
         }
       ],
@@ -639,53 +779,67 @@
       "status": "pending",
       "difficulty": "expert",
       "eyebrow": {
-        "en": "Guilty conscience"
+        "en": "Guilty conscience",
+        "tr": "Vicdan azabı"
       },
       "text": {
-        "en": "Raskolnikov is the main character of which novel?"
+        "en": "Raskolnikov is the main character of which novel?",
+        "tr": "Raskolnikov hangi romanın ana karakteridir?"
       },
       "options": [
         {
-          "en": "The Idiot"
+          "en": "The Idiot",
+          "tr": "Budala"
         },
         {
-          "en": "The Brothers Karamazov"
+          "en": "The Brothers Karamazov",
+          "tr": "Karamazov Kardeşler"
         },
         {
-          "en": "Oblomov"
+          "en": "Oblomov",
+          "tr": "Oblomov"
         },
         {
-          "en": "Crime and Punishment"
+          "en": "Crime and Punishment",
+          "tr": "Suç ve Ceza"
         }
       ],
       "correctIndex": 3,
       "answerTitle": {
-        "en": "Crime and Punishment."
+        "en": "Crime and Punishment.",
+        "tr": "Suç ve Ceza."
       },
       "summary": {
-        "en": "Dostoevsky's 1866 novel follows a poor former student in St Petersburg who commits a murder and is tormented by guilt."
+        "en": "Dostoevsky's 1866 novel follows a poor former student in St Petersburg who commits a murder and is tormented by guilt.",
+        "tr": "Dostoyevski'nin 1866 tarihli romanı, St. Petersburg'da bir cinayet işleyip suçluluk duygusuyla kıvranan yoksul bir eski öğrenciyi izler."
       },
       "facts": [
         {
           "label": {
-            "en": "Published"
+            "en": "Published",
+            "tr": "Yayın"
           },
           "value": {
-            "en": "1866"
+            "en": "1866",
+            "tr": "1866"
           },
           "detail": {
-            "en": "As a magazine serial."
+            "en": "As a magazine serial.",
+            "tr": "Dergide tefrika olarak."
           }
         },
         {
           "label": {
-            "en": "City"
+            "en": "City",
+            "tr": "Şehir"
           },
           "value": {
-            "en": "St Petersburg"
+            "en": "St Petersburg",
+            "tr": "St. Petersburg"
           },
           "detail": {
-            "en": "Where the story is set."
+            "en": "Where the story is set.",
+            "tr": "Hikâyenin geçtiği yer."
           }
         }
       ],
@@ -701,53 +855,67 @@
       "status": "pending",
       "difficulty": "expert",
       "eyebrow": {
-        "en": "One day in Dublin"
+        "en": "One day in Dublin",
+        "tr": "Dublin'de bir gün"
       },
       "text": {
-        "en": "James Joyce's Ulysses takes place over a single day in 1904. Which date?"
+        "en": "James Joyce's Ulysses takes place over a single day in 1904. Which date?",
+        "tr": "James Joyce'un Ulysses'i 1904'te tek bir günde geçer. Hangi tarihte?"
       },
       "options": [
         {
-          "en": "1 May"
+          "en": "1 May",
+          "tr": "1 Mayıs"
         },
         {
-          "en": "16 June"
+          "en": "16 June",
+          "tr": "16 Haziran"
         },
         {
-          "en": "31 October"
+          "en": "31 October",
+          "tr": "31 Ekim"
         },
         {
-          "en": "25 December"
+          "en": "25 December",
+          "tr": "25 Aralık"
         }
       ],
       "correctIndex": 1,
       "answerTitle": {
-        "en": "16 June 1904."
+        "en": "16 June 1904.",
+        "tr": "16 Haziran 1904."
       },
       "summary": {
-        "en": "The date is celebrated every year as Bloomsday, after the hero Leopold Bloom. Fans dress in Edwardian clothes and retrace his walk around Dublin."
+        "en": "The date is celebrated every year as Bloomsday, after the hero Leopold Bloom. Fans dress in Edwardian clothes and retrace his walk around Dublin.",
+        "tr": "Bu tarih, kahraman Leopold Bloom'un adıyla her yıl Bloomsday olarak kutlanır. Hayranlar Edward dönemi kıyafetleri giyip onun Dublin'deki yürüyüşünü yeniden yapar."
       },
       "facts": [
         {
           "label": {
-            "en": "Published"
+            "en": "Published",
+            "tr": "Yayın"
           },
           "value": {
-            "en": "1922"
+            "en": "1922",
+            "tr": "1922"
           },
           "detail": {
-            "en": "In Paris."
+            "en": "In Paris.",
+            "tr": "Paris'te."
           }
         },
         {
           "label": {
-            "en": "Celebration"
+            "en": "Celebration",
+            "tr": "Kutlama"
           },
           "value": {
-            "en": "Bloomsday"
+            "en": "Bloomsday",
+            "tr": "Bloomsday"
           },
           "detail": {
-            "en": "Every 16 June."
+            "en": "Every 16 June.",
+            "tr": "Her 16 Haziran'da."
           }
         }
       ],

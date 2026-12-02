@@ -19,53 +19,67 @@
       "status": "pending",
       "difficulty": "standard",
       "eyebrow": {
-        "en": "www"
+        "en": "www",
+        "tr": "www"
       },
       "text": {
-        "en": "Who invented the World Wide Web?"
+        "en": "Who invented the World Wide Web?",
+        "tr": "World Wide Web'i kim icat etti?"
       },
       "options": [
         {
-          "en": "Bill Gates"
+          "en": "Bill Gates",
+          "tr": "Bill Gates"
         },
         {
-          "en": "Vint Cerf"
+          "en": "Vint Cerf",
+          "tr": "Vint Cerf"
         },
         {
-          "en": "Tim Berners-Lee"
+          "en": "Tim Berners-Lee",
+          "tr": "Tim Berners-Lee"
         },
         {
-          "en": "Steve Jobs"
+          "en": "Steve Jobs",
+          "tr": "Steve Jobs"
         }
       ],
       "correctIndex": 2,
       "answerTitle": {
-        "en": "Tim Berners-Lee invented the Web."
+        "en": "Tim Berners-Lee invented the Web.",
+        "tr": "Web'i Tim Berners-Lee icat etti."
       },
       "summary": {
-        "en": "Working at CERN in 1989, Berners-Lee proposed a system of linked documents. He wrote the first web browser and server, and the first website went live in 1991."
+        "en": "Working at CERN in 1989, Berners-Lee proposed a system of linked documents. He wrote the first web browser and server, and the first website went live in 1991.",
+        "tr": "1989'da CERN'de çalışan Berners-Lee, birbirine bağlı belgelerden oluşan bir sistem önerdi. İlk web tarayıcısını ve sunucusunu yazdı; ilk web sitesi 1991'de yayına girdi."
       },
       "facts": [
         {
           "label": {
-            "en": "Proposed"
+            "en": "Proposed",
+            "tr": "Öneri"
           },
           "value": {
-            "en": "1989"
+            "en": "1989",
+            "tr": "1989"
           },
           "detail": {
-            "en": "At CERN, near Geneva."
+            "en": "At CERN, near Geneva.",
+            "tr": "Cenevre yakınlarındaki CERN'de."
           }
         },
         {
           "label": {
-            "en": "First site"
+            "en": "First site",
+            "tr": "İlk site"
           },
           "value": {
-            "en": "1991"
+            "en": "1991",
+            "tr": "1991"
           },
           "detail": {
-            "en": "info.cern.ch"
+            "en": "info.cern.ch",
+            "tr": "info.cern.ch"
           }
         }
       ],
@@ -81,53 +95,67 @@
       "status": "pending",
       "difficulty": "standard",
       "eyebrow": {
-        "en": "The brain of a computer"
+        "en": "The brain of a computer",
+        "tr": "Bilgisayarın beyni"
       },
       "text": {
-        "en": "What does CPU stand for?"
+        "en": "What does CPU stand for?",
+        "tr": "CPU neyin kısaltmasıdır?"
       },
       "options": [
         {
-          "en": "Central Processing Unit"
+          "en": "Central Processing Unit",
+          "tr": "Central Processing Unit"
         },
         {
-          "en": "Computer Personal Unit"
+          "en": "Computer Personal Unit",
+          "tr": "Computer Personal Unit"
         },
         {
-          "en": "Central Program Utility"
+          "en": "Central Program Utility",
+          "tr": "Central Program Utility"
         },
         {
-          "en": "Core Power Unit"
+          "en": "Core Power Unit",
+          "tr": "Core Power Unit"
         }
       ],
       "correctIndex": 0,
       "answerTitle": {
-        "en": "Central Processing Unit."
+        "en": "Central Processing Unit.",
+        "tr": "Central Processing Unit (Merkezî İşlem Birimi)."
       },
       "summary": {
-        "en": "The CPU carries out the instructions of a program: arithmetic, logic and moving data around. Modern CPUs have several cores working in parallel."
+        "en": "The CPU carries out the instructions of a program: arithmetic, logic and moving data around. Modern CPUs have several cores working in parallel.",
+        "tr": "CPU bir programın komutlarını yürütür: aritmetik, mantık ve verileri taşıma. Modern CPU'larda paralel çalışan birkaç çekirdek bulunur."
       },
       "facts": [
         {
           "label": {
-            "en": "Job"
+            "en": "Job",
+            "tr": "Görevi"
           },
           "value": {
-            "en": "Runs instructions"
+            "en": "Runs instructions",
+            "tr": "Komut yürütmek"
           },
           "detail": {
-            "en": "Billions per second."
+            "en": "Billions per second.",
+            "tr": "Saniyede milyarlarca."
           }
         },
         {
           "label": {
-            "en": "Cores"
+            "en": "Cores",
+            "tr": "Çekirdekler"
           },
           "value": {
-            "en": "Several"
+            "en": "Several",
+            "tr": "Birkaç tane"
           },
           "detail": {
-            "en": "Each can run its own work."
+            "en": "Each can run its own work.",
+            "tr": "Her biri kendi işini yürütebilir."
           }
         }
       ],
@@ -143,53 +171,67 @@
       "status": "pending",
       "difficulty": "standard",
       "eyebrow": {
-        "en": "Ones and zeros"
+        "en": "Ones and zeros",
+        "tr": "Birler ve sıfırlar"
       },
       "text": {
-        "en": "How many bits are there in a byte?"
+        "en": "How many bits are there in a byte?",
+        "tr": "Bir baytta kaç bit vardır?"
       },
       "options": [
         {
-          "en": "4"
+          "en": "4",
+          "tr": "4"
         },
         {
-          "en": "8"
+          "en": "8",
+          "tr": "8"
         },
         {
-          "en": "16"
+          "en": "16",
+          "tr": "16"
         },
         {
-          "en": "32"
+          "en": "32",
+          "tr": "32"
         }
       ],
       "correctIndex": 1,
       "answerTitle": {
-        "en": "A byte is 8 bits."
+        "en": "A byte is 8 bits.",
+        "tr": "Bir bayt 8 bittir."
       },
       "summary": {
-        "en": "A bit is a single 0 or 1. Eight of them make a byte, enough to store 256 different values, such as one letter of text."
+        "en": "A bit is a single 0 or 1. Eight of them make a byte, enough to store 256 different values, such as one letter of text.",
+        "tr": "Bit tek bir 0 ya da 1'dir. Sekizi bir bayt eder; bu, metindeki bir harf gibi 256 farklı değeri saklamaya yeter."
       },
       "facts": [
         {
           "label": {
-            "en": "Values"
+            "en": "Values",
+            "tr": "Değerler"
           },
           "value": {
-            "en": "256"
+            "en": "256",
+            "tr": "256"
           },
           "detail": {
-            "en": "Combinations of 8 bits."
+            "en": "Combinations of 8 bits.",
+            "tr": "8 bitin kombinasyonları."
           }
         },
         {
           "label": {
-            "en": "Bit"
+            "en": "Bit",
+            "tr": "Bit"
           },
           "value": {
-            "en": "0 or 1"
+            "en": "0 or 1",
+            "tr": "0 ya da 1"
           },
           "detail": {
-            "en": "Short for binary digit."
+            "en": "Short for binary digit.",
+            "tr": "\"Binary digit\" (ikili basamak) kısaltması."
           }
         }
       ],
@@ -205,53 +247,67 @@
       "status": "pending",
       "difficulty": "standard",
       "eyebrow": {
-        "en": "In a garage"
+        "en": "In a garage",
+        "tr": "Bir garajda"
       },
       "text": {
-        "en": "In which year was Apple founded?"
+        "en": "In which year was Apple founded?",
+        "tr": "Apple hangi yıl kuruldu?"
       },
       "options": [
         {
-          "en": "1971"
+          "en": "1971",
+          "tr": "1971"
         },
         {
-          "en": "1976"
+          "en": "1976",
+          "tr": "1976"
         },
         {
-          "en": "1984"
+          "en": "1984",
+          "tr": "1984"
         },
         {
-          "en": "1990"
+          "en": "1990",
+          "tr": "1990"
         }
       ],
       "correctIndex": 1,
       "answerTitle": {
-        "en": "Apple was founded in 1976."
+        "en": "Apple was founded in 1976.",
+        "tr": "Apple 1976'da kuruldu."
       },
       "summary": {
-        "en": "Steve Jobs, Steve Wozniak and Ronald Wayne started Apple on 1 April 1976 to sell Wozniak's Apple I computer. The Macintosh arrived in 1984."
+        "en": "Steve Jobs, Steve Wozniak and Ronald Wayne started Apple on 1 April 1976 to sell Wozniak's Apple I computer. The Macintosh arrived in 1984.",
+        "tr": "Steve Jobs, Steve Wozniak ve Ronald Wayne, Wozniak'ın Apple I bilgisayarını satmak için Apple'ı 1 Nisan 1976'da kurdu. Macintosh 1984'te geldi."
       },
       "facts": [
         {
           "label": {
-            "en": "Founded"
+            "en": "Founded",
+            "tr": "Kuruluş"
           },
           "value": {
-            "en": "1 April 1976"
+            "en": "1 April 1976",
+            "tr": "1 Nisan 1976"
           },
           "detail": {
-            "en": "In California."
+            "en": "In California.",
+            "tr": "Kaliforniya'da."
           }
         },
         {
           "label": {
-            "en": "Founders"
+            "en": "Founders",
+            "tr": "Kurucular"
           },
           "value": {
-            "en": "3"
+            "en": "3",
+            "tr": "3"
           },
           "detail": {
-            "en": "Jobs, Wozniak and Wayne."
+            "en": "Jobs, Wozniak and Wayne.",
+            "tr": "Jobs, Wozniak ve Wayne."
           }
         }
       ],
@@ -267,53 +323,67 @@
       "status": "pending",
       "difficulty": "standard",
       "eyebrow": {
-        "en": "The first program"
+        "en": "The first program",
+        "tr": "İlk program"
       },
       "text": {
-        "en": "Who is often called the first computer programmer?"
+        "en": "Who is often called the first computer programmer?",
+        "tr": "Sık sık ilk bilgisayar programcısı olarak anılan kimdir?"
       },
       "options": [
         {
-          "en": "Grace Hopper"
+          "en": "Grace Hopper",
+          "tr": "Grace Hopper"
         },
         {
-          "en": "Alan Turing"
+          "en": "Alan Turing",
+          "tr": "Alan Turing"
         },
         {
-          "en": "Charles Babbage"
+          "en": "Charles Babbage",
+          "tr": "Charles Babbage"
         },
         {
-          "en": "Ada Lovelace"
+          "en": "Ada Lovelace",
+          "tr": "Ada Lovelace"
         }
       ],
       "correctIndex": 3,
       "answerTitle": {
-        "en": "Ada Lovelace."
+        "en": "Ada Lovelace.",
+        "tr": "Ada Lovelace."
       },
       "summary": {
-        "en": "In 1843 Ada Lovelace published notes on Charles Babbage's Analytical Engine, a mechanical computer that was never built. They included a method for calculating numbers, seen as the first computer program."
+        "en": "In 1843 Ada Lovelace published notes on Charles Babbage's Analytical Engine, a mechanical computer that was never built. They included a method for calculating numbers, seen as the first computer program.",
+        "tr": "Ada Lovelace 1843'te, Charles Babbage'ın hiç yapılmamış mekanik bilgisayarı Analitik Makine üzerine notlar yayımladı. Notlarda sayı hesaplamak için bir yöntem vardı; bu, ilk bilgisayar programı olarak kabul edilir."
       },
       "facts": [
         {
           "label": {
-            "en": "Published"
+            "en": "Published",
+            "tr": "Yayın"
           },
           "value": {
-            "en": "1843"
+            "en": "1843",
+            "tr": "1843"
           },
           "detail": {
-            "en": "Her notes on the Analytical Engine."
+            "en": "Her notes on the Analytical Engine.",
+            "tr": "Analitik Makine üzerine notları."
           }
         },
         {
           "label": {
-            "en": "Machine"
+            "en": "Machine",
+            "tr": "Makine"
           },
           "value": {
-            "en": "Never built"
+            "en": "Never built",
+            "tr": "Hiç yapılmadı"
           },
           "detail": {
-            "en": "Babbage's design was ahead of its time."
+            "en": "Babbage's design was ahead of its time.",
+            "tr": "Babbage'ın tasarımı çağının ötesindeydi."
           }
         }
       ],
@@ -329,53 +399,67 @@
       "status": "pending",
       "difficulty": "standard",
       "eyebrow": {
-        "en": "What's in a name"
+        "en": "What's in a name",
+        "tr": "İsmin hikâyesi"
       },
       "text": {
-        "en": "Google's name comes from \"googol\". What is a googol?"
+        "en": "Google's name comes from \"googol\". What is a googol?",
+        "tr": "Google'ın adı \"googol\" sözcüğünden gelir. Googol nedir?"
       },
       "options": [
         {
-          "en": "1 followed by 10 zeros"
+          "en": "1 followed by 10 zeros",
+          "tr": "1 ve ardından 10 sıfır"
         },
         {
-          "en": "1 followed by 100 zeros"
+          "en": "1 followed by 100 zeros",
+          "tr": "1 ve ardından 100 sıfır"
         },
         {
-          "en": "1 followed by 1,000 zeros"
+          "en": "1 followed by 1,000 zeros",
+          "tr": "1 ve ardından 1.000 sıfır"
         },
         {
-          "en": "A million million"
+          "en": "A million million",
+          "tr": "Bir milyon kere milyon"
         }
       ],
       "correctIndex": 1,
       "answerTitle": {
-        "en": "1 followed by 100 zeros."
+        "en": "1 followed by 100 zeros.",
+        "tr": "1 ve ardından 100 sıfır."
       },
       "summary": {
-        "en": "The term was coined in 1920 by nine-year-old Milton Sirotta, nephew of mathematician Edward Kasner. Google's founders picked it to suggest the huge amount of information they wanted to organise."
+        "en": "The term was coined in 1920 by nine-year-old Milton Sirotta, nephew of mathematician Edward Kasner. Google's founders picked it to suggest the huge amount of information they wanted to organise.",
+        "tr": "Terimi 1920'de, matematikçi Edward Kasner'ın dokuz yaşındaki yeğeni Milton Sirotta türetti. Google'ın kurucuları, düzenlemek istedikleri muazzam bilgi miktarını çağrıştırsın diye bu adı seçti."
       },
       "facts": [
         {
           "label": {
-            "en": "Written"
+            "en": "Written",
+            "tr": "Yazılışı"
           },
           "value": {
-            "en": "10¹⁰⁰"
+            "en": "10¹⁰⁰",
+            "tr": "10¹⁰⁰"
           },
           "detail": {
-            "en": "Ten to the power of 100."
+            "en": "Ten to the power of 100.",
+            "tr": "10 üzeri 100."
           }
         },
         {
           "label": {
-            "en": "Coined"
+            "en": "Coined",
+            "tr": "Türetilmesi"
           },
           "value": {
-            "en": "1920"
+            "en": "1920",
+            "tr": "1920"
           },
           "detail": {
-            "en": "By a nine-year-old."
+            "en": "By a nine-year-old.",
+            "tr": "Dokuz yaşında bir çocuk tarafından."
           }
         }
       ],
@@ -391,53 +475,67 @@
       "status": "pending",
       "difficulty": "standard",
       "eyebrow": {
-        "en": "On your keyboard"
+        "en": "On your keyboard",
+        "tr": "Klavyende"
       },
       "text": {
-        "en": "The QWERTY keyboard layout is named after what?"
+        "en": "The QWERTY keyboard layout is named after what?",
+        "tr": "QWERTY klavye düzeni adını neden alır?"
       },
       "options": [
         {
-          "en": "The first six letters on the top letter row"
+          "en": "The first six letters on the top letter row",
+          "tr": "Üst harf sırasının ilk altı harfinden"
         },
         {
-          "en": "Its inventor"
+          "en": "Its inventor",
+          "tr": "Mucidinden"
         },
         {
-          "en": "A typewriter company"
+          "en": "A typewriter company",
+          "tr": "Bir daktilo şirketinden"
         },
         {
-          "en": "A Greek word for \"writing\""
+          "en": "A Greek word for \"writing\"",
+          "tr": "\"Yazı\" anlamına gelen Yunanca bir sözcükten"
         }
       ],
       "correctIndex": 0,
       "answerTitle": {
-        "en": "The first six letters of the top row."
+        "en": "The first six letters of the top row.",
+        "tr": "Üst sıranın ilk altı harfinden."
       },
       "summary": {
-        "en": "QWERTY was designed for typewriters by Christopher Latham Sholes in the 1870s, and it stuck when computers came along."
+        "en": "QWERTY was designed for typewriters by Christopher Latham Sholes in the 1870s, and it stuck when computers came along.",
+        "tr": "QWERTY, 1870'lerde Christopher Latham Sholes tarafından daktilolar için tasarlandı ve bilgisayarlar gelince de kaldı."
       },
       "facts": [
         {
           "label": {
-            "en": "Designed"
+            "en": "Designed",
+            "tr": "Tasarım"
           },
           "value": {
-            "en": "1870s"
+            "en": "1870s",
+            "tr": "1870'ler"
           },
           "detail": {
-            "en": "For the Sholes and Glidden typewriter."
+            "en": "For the Sholes and Glidden typewriter.",
+            "tr": "Sholes ve Glidden daktilosu için."
           }
         },
         {
           "label": {
-            "en": "Inventor"
+            "en": "Inventor",
+            "tr": "Mucit"
           },
           "value": {
-            "en": "C. L. Sholes"
+            "en": "C. L. Sholes",
+            "tr": "C. L. Sholes"
           },
           "detail": {
-            "en": "An American newspaper publisher."
+            "en": "An American newspaper publisher.",
+            "tr": "Amerikalı bir gazete yayıncısı."
           }
         }
       ],
@@ -453,53 +551,67 @@
       "status": "pending",
       "difficulty": "standard",
       "eyebrow": {
-        "en": "Mascots"
+        "en": "Mascots",
+        "tr": "Maskotlar"
       },
       "text": {
-        "en": "Tux, the mascot of Linux, is what kind of animal?"
+        "en": "Tux, the mascot of Linux, is what kind of animal?",
+        "tr": "Linux'un maskotu Tux ne tür bir hayvandır?"
       },
       "options": [
         {
-          "en": "A fox"
+          "en": "A fox",
+          "tr": "Tilki"
         },
         {
-          "en": "An owl"
+          "en": "An owl",
+          "tr": "Baykuş"
         },
         {
-          "en": "A seal"
+          "en": "A seal",
+          "tr": "Fok"
         },
         {
-          "en": "A penguin"
+          "en": "A penguin",
+          "tr": "Penguen"
         }
       ],
       "correctIndex": 3,
       "answerTitle": {
-        "en": "Tux is a penguin."
+        "en": "Tux is a penguin.",
+        "tr": "Tux bir penguendir."
       },
       "summary": {
-        "en": "Linux's creator Linus Torvalds liked penguins, so a penguin became the mascot in 1996. Linux now runs most of the world's servers and every Android phone."
+        "en": "Linux's creator Linus Torvalds liked penguins, so a penguin became the mascot in 1996. Linux now runs most of the world's servers and every Android phone.",
+        "tr": "Linux'un yaratıcısı Linus Torvalds penguenleri severdi; bu yüzden 1996'da maskot bir penguen oldu. Linux bugün dünyadaki sunucuların çoğunda ve bütün Android telefonlarda çalışır."
       },
       "facts": [
         {
           "label": {
-            "en": "Mascot since"
+            "en": "Mascot since",
+            "tr": "Maskotluğu"
           },
           "value": {
-            "en": "1996"
+            "en": "1996",
+            "tr": "1996'dan beri"
           },
           "detail": {
-            "en": "Designed by Larry Ewing."
+            "en": "Designed by Larry Ewing.",
+            "tr": "Larry Ewing tasarladı."
           }
         },
         {
           "label": {
-            "en": "Linux created"
+            "en": "Linux created",
+            "tr": "Linux'un doğuşu"
           },
           "value": {
-            "en": "1991"
+            "en": "1991",
+            "tr": "1991"
           },
           "detail": {
-            "en": "By Linus Torvalds."
+            "en": "By Linus Torvalds.",
+            "tr": "Linus Torvalds tarafından."
           }
         }
       ],
@@ -515,53 +627,67 @@
       "status": "pending",
       "difficulty": "expert",
       "eyebrow": {
-        "en": "Codebreakers"
+        "en": "Codebreakers",
+        "tr": "Şifre kırıcılar"
       },
       "text": {
-        "en": "Where did Alan Turing work as a codebreaker during the Second World War?"
+        "en": "Where did Alan Turing work as a codebreaker during the Second World War?",
+        "tr": "Alan Turing, İkinci Dünya Savaşı sırasında şifre kırıcı olarak nerede çalıştı?"
       },
       "options": [
         {
-          "en": "Los Alamos"
+          "en": "Los Alamos",
+          "tr": "Los Alamos"
         },
         {
-          "en": "Porton Down"
+          "en": "Porton Down",
+          "tr": "Porton Down"
         },
         {
-          "en": "Bletchley Park"
+          "en": "Bletchley Park",
+          "tr": "Bletchley Park"
         },
         {
-          "en": "Greenwich"
+          "en": "Greenwich",
+          "tr": "Greenwich"
         }
       ],
       "correctIndex": 2,
       "answerTitle": {
-        "en": "Bletchley Park."
+        "en": "Bletchley Park.",
+        "tr": "Bletchley Park."
       },
       "summary": {
-        "en": "At Bletchley Park in England, Turing helped design the Bombe, a machine that found the daily settings of the German Enigma cipher."
+        "en": "At Bletchley Park in England, Turing helped design the Bombe, a machine that found the daily settings of the German Enigma cipher.",
+        "tr": "Turing, İngiltere'deki Bletchley Park'ta, Alman Enigma şifresinin günlük ayarlarını bulan Bombe adlı makinenin tasarlanmasına yardım etti."
       },
       "facts": [
         {
           "label": {
-            "en": "Machine"
+            "en": "Machine",
+            "tr": "Makine"
           },
           "value": {
-            "en": "The Bombe"
+            "en": "The Bombe",
+            "tr": "Bombe"
           },
           "detail": {
-            "en": "Used to break Enigma."
+            "en": "Used to break Enigma.",
+            "tr": "Enigma'yı kırmak için kullanıldı."
           }
         },
         {
           "label": {
-            "en": "Location"
+            "en": "Location",
+            "tr": "Konum"
           },
           "value": {
-            "en": "Buckinghamshire"
+            "en": "Buckinghamshire",
+            "tr": "Buckinghamshire"
           },
           "detail": {
-            "en": "England."
+            "en": "England.",
+            "tr": "İngiltere."
           }
         }
       ],
@@ -577,53 +703,67 @@
       "status": "pending",
       "difficulty": "expert",
       "eyebrow": {
-        "en": "\"LO\""
+        "en": "\"LO\"",
+        "tr": "\"LO\""
       },
       "text": {
-        "en": "In which year was the first message sent over ARPANET, the internet's ancestor?"
+        "en": "In which year was the first message sent over ARPANET, the internet's ancestor?",
+        "tr": "İnternetin atası ARPANET üzerinden ilk mesaj hangi yıl gönderildi?"
       },
       "options": [
         {
-          "en": "1959"
+          "en": "1959",
+          "tr": "1959"
         },
         {
-          "en": "1969"
+          "en": "1969",
+          "tr": "1969"
         },
         {
-          "en": "1979"
+          "en": "1979",
+          "tr": "1979"
         },
         {
-          "en": "1989"
+          "en": "1989",
+          "tr": "1989"
         }
       ],
       "correctIndex": 1,
       "answerTitle": {
-        "en": "1969."
+        "en": "1969.",
+        "tr": "1969."
       },
       "summary": {
-        "en": "On 29 October 1969, a computer at UCLA tried to send \"LOGIN\" to one at Stanford Research Institute. The system crashed after two letters, so the first message was \"LO\"."
+        "en": "On 29 October 1969, a computer at UCLA tried to send \"LOGIN\" to one at Stanford Research Institute. The system crashed after two letters, so the first message was \"LO\".",
+        "tr": "29 Ekim 1969'da UCLA'deki bir bilgisayar, Stanford Araştırma Enstitüsü'ndeki bir bilgisayara \"LOGIN\" göndermeye çalıştı. Sistem iki harften sonra çöktü; bu yüzden ilk mesaj \"LO\" oldu."
       },
       "facts": [
         {
           "label": {
-            "en": "Date"
+            "en": "Date",
+            "tr": "Tarih"
           },
           "value": {
-            "en": "29 Oct 1969"
+            "en": "29 Oct 1969",
+            "tr": "29 Eki 1969"
           },
           "detail": {
-            "en": "UCLA to SRI."
+            "en": "UCLA to SRI.",
+            "tr": "UCLA'den SRI'ya."
           }
         },
         {
           "label": {
-            "en": "Message"
+            "en": "Message",
+            "tr": "Mesaj"
           },
           "value": {
-            "en": "\"LO\""
+            "en": "\"LO\"",
+            "tr": "\"LO\""
           },
           "detail": {
-            "en": "It crashed after two letters."
+            "en": "It crashed after two letters.",
+            "tr": "İki harften sonra çöktü."
           }
         }
       ],
@@ -639,53 +779,67 @@
       "status": "pending",
       "difficulty": "expert",
       "eyebrow": {
-        "en": "Not the snake"
+        "en": "Not the snake",
+        "tr": "Yılan değil"
       },
       "text": {
-        "en": "The Python programming language is named after what?"
+        "en": "The Python programming language is named after what?",
+        "tr": "Python programlama dili adını neden alır?"
       },
       "options": [
         {
-          "en": "A snake"
+          "en": "A snake",
+          "tr": "Bir yılandan"
         },
         {
-          "en": "A Greek myth"
+          "en": "A Greek myth",
+          "tr": "Bir Yunan mitinden"
         },
         {
-          "en": "Its inventor's dog"
+          "en": "Its inventor's dog",
+          "tr": "Mucidinin köpeğinden"
         },
         {
-          "en": "Monty Python's Flying Circus"
+          "en": "Monty Python's Flying Circus",
+          "tr": "Monty Python's Flying Circus'tan"
         }
       ],
       "correctIndex": 3,
       "answerTitle": {
-        "en": "Monty Python's Flying Circus."
+        "en": "Monty Python's Flying Circus.",
+        "tr": "Monty Python's Flying Circus'tan."
       },
       "summary": {
-        "en": "Guido van Rossum named Python after the British comedy group because he wanted a short, slightly mysterious name. The first release came in 1991."
+        "en": "Guido van Rossum named Python after the British comedy group because he wanted a short, slightly mysterious name. The first release came in 1991.",
+        "tr": "Guido van Rossum, kısa ve biraz gizemli bir ad istediği için Python'a bu İngiliz komedi grubunun adını verdi. İlk sürüm 1991'de çıktı."
       },
       "facts": [
         {
           "label": {
-            "en": "Creator"
+            "en": "Creator",
+            "tr": "Yaratıcısı"
           },
           "value": {
-            "en": "Guido van Rossum"
+            "en": "Guido van Rossum",
+            "tr": "Guido van Rossum"
           },
           "detail": {
-            "en": "A Dutch programmer."
+            "en": "A Dutch programmer.",
+            "tr": "Hollandalı bir programcı."
           }
         },
         {
           "label": {
-            "en": "First release"
+            "en": "First release",
+            "tr": "İlk sürüm"
           },
           "value": {
-            "en": "1991"
+            "en": "1991",
+            "tr": "1991"
           },
           "detail": {
-            "en": "Python 0.9.0."
+            "en": "Python 0.9.0.",
+            "tr": "Python 0.9.0."
           }
         }
       ],
@@ -701,53 +855,67 @@
       "status": "pending",
       "difficulty": "expert",
       "eyebrow": {
-        "en": "Smaller and faster"
+        "en": "Smaller and faster",
+        "tr": "Daha küçük, daha hızlı"
       },
       "text": {
-        "en": "Moore's law says the number of transistors on a chip doubles about every…"
+        "en": "Moore's law says the number of transistors on a chip doubles about every…",
+        "tr": "Moore yasasına göre bir çipteki transistör sayısı yaklaşık her … ikiye katlanır."
       },
       "options": [
         {
-          "en": "6 months"
+          "en": "6 months",
+          "tr": "6 ayda bir"
         },
         {
-          "en": "2 years"
+          "en": "2 years",
+          "tr": "2 yılda bir"
         },
         {
-          "en": "5 years"
+          "en": "5 years",
+          "tr": "5 yılda bir"
         },
         {
-          "en": "10 years"
+          "en": "10 years",
+          "tr": "10 yılda bir"
         }
       ],
       "correctIndex": 1,
       "answerTitle": {
-        "en": "About every two years."
+        "en": "About every two years.",
+        "tr": "Yaklaşık iki yılda bir."
       },
       "summary": {
-        "en": "Gordon Moore, who later co-founded Intel, made the prediction in 1965 and revised it to every two years in 1975. It held for decades and drove the growth of computing power."
+        "en": "Gordon Moore, who later co-founded Intel, made the prediction in 1965 and revised it to every two years in 1975. It held for decades and drove the growth of computing power.",
+        "tr": "Sonradan Intel'in kurucuları arasında yer alan Gordon Moore bu öngörüyü 1965'te yaptı ve 1975'te iki yılda bire güncelledi. Öngörü on yıllarca geçerli kaldı ve bilgi işlem gücündeki büyümeyi sürükledi."
       },
       "facts": [
         {
           "label": {
-            "en": "First stated"
+            "en": "First stated",
+            "tr": "İlk ifade"
           },
           "value": {
-            "en": "1965"
+            "en": "1965",
+            "tr": "1965"
           },
           "detail": {
-            "en": "Revised in 1975."
+            "en": "Revised in 1975.",
+            "tr": "1975'te güncellendi."
           }
         },
         {
           "label": {
-            "en": "Gordon Moore"
+            "en": "Gordon Moore",
+            "tr": "Gordon Moore"
           },
           "value": {
-            "en": "Intel"
+            "en": "Intel",
+            "tr": "Intel"
           },
           "detail": {
-            "en": "Co-founder."
+            "en": "Co-founder.",
+            "tr": "Kurucu ortak."
           }
         }
       ],

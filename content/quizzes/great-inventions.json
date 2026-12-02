@@ -19,53 +19,67 @@
       "status": "pending",
       "difficulty": "standard",
       "eyebrow": {
-        "en": "Hello?"
+        "en": "Hello?",
+        "tr": "Alo?"
       },
       "text": {
-        "en": "Who received a US patent for the telephone in March 1876?"
+        "en": "Who received a US patent for the telephone in March 1876?",
+        "tr": "Mart 1876'da telefon için ABD patentini kim aldı?"
       },
       "options": [
         {
-          "en": "Thomas Edison"
+          "en": "Thomas Edison",
+          "tr": "Thomas Edison"
         },
         {
-          "en": "Nikola Tesla"
+          "en": "Nikola Tesla",
+          "tr": "Nikola Tesla"
         },
         {
-          "en": "Alexander Graham Bell"
+          "en": "Alexander Graham Bell",
+          "tr": "Alexander Graham Bell"
         },
         {
-          "en": "Guglielmo Marconi"
+          "en": "Guglielmo Marconi",
+          "tr": "Guglielmo Marconi"
         }
       ],
       "correctIndex": 2,
       "answerTitle": {
-        "en": "Alexander Graham Bell."
+        "en": "Alexander Graham Bell.",
+        "tr": "Alexander Graham Bell."
       },
       "summary": {
-        "en": "Days after the patent, Bell made a famous call to his assistant, Thomas Watson. Others were working on similar devices, and who was first is still debated."
+        "en": "Days after the patent, Bell made a famous call to his assistant, Thomas Watson. Others were working on similar devices, and who was first is still debated.",
+        "tr": "Patentten birkaç gün sonra Bell, asistanı Thomas Watson'a ünlü bir çağrı yaptı. Başkaları da benzer cihazlar üzerinde çalışıyordu ve ilk kimin olduğu hâlâ tartışılıyor."
       },
       "facts": [
         {
           "label": {
-            "en": "Patent"
+            "en": "Patent",
+            "tr": "Patent"
           },
           "value": {
-            "en": "7 March 1876"
+            "en": "7 March 1876",
+            "tr": "7 Mart 1876"
           },
           "detail": {
-            "en": "In the United States."
+            "en": "In the United States.",
+            "tr": "Amerika Birleşik Devletleri'nde."
           }
         },
         {
           "label": {
-            "en": "Assistant"
+            "en": "Assistant",
+            "tr": "Asistan"
           },
           "value": {
-            "en": "Thomas Watson"
+            "en": "Thomas Watson",
+            "tr": "Thomas Watson"
           },
           "detail": {
-            "en": "He heard Bell's famous call."
+            "en": "He heard Bell's famous call.",
+            "tr": "Bell'in ünlü çağrısını o duydu."
           }
         }
       ],
@@ -81,53 +95,67 @@
       "status": "pending",
       "difficulty": "standard",
       "eyebrow": {
-        "en": "Twelve seconds"
+        "en": "Twelve seconds",
+        "tr": "On iki saniye"
       },
       "text": {
-        "en": "Who made a famous powered, controlled airplane flight near Kitty Hawk in 1903?"
+        "en": "Who made a famous powered, controlled airplane flight near Kitty Hawk in 1903?",
+        "tr": "1903'te Kitty Hawk yakınlarında motorlu ve kontrollü ünlü bir uçuşu kim yaptı?"
       },
       "options": [
         {
-          "en": "The Wright brothers"
+          "en": "The Wright brothers",
+          "tr": "Wright kardeşler"
         },
         {
-          "en": "The Montgolfier brothers"
+          "en": "The Montgolfier brothers",
+          "tr": "Montgolfier kardeşler"
         },
         {
-          "en": "Louis Blériot"
+          "en": "Louis Blériot",
+          "tr": "Louis Blériot"
         },
         {
-          "en": "Alberto Santos-Dumont"
+          "en": "Alberto Santos-Dumont",
+          "tr": "Alberto Santos-Dumont"
         }
       ],
       "correctIndex": 0,
       "answerTitle": {
-        "en": "The Wright brothers."
+        "en": "The Wright brothers.",
+        "tr": "Wright kardeşler."
       },
       "summary": {
-        "en": "Orville Wright's first flight that day lasted 12 seconds. The Montgolfier brothers are famous for hot-air balloons."
+        "en": "Orville Wright's first flight that day lasted 12 seconds. The Montgolfier brothers are famous for hot-air balloons.",
+        "tr": "Orville Wright'ın o günkü ilk uçuşu 12 saniye sürdü. Montgolfier kardeşler ise sıcak hava balonlarıyla ünlüdür."
       },
       "facts": [
         {
           "label": {
-            "en": "Date"
+            "en": "Date",
+            "tr": "Tarih"
           },
           "value": {
-            "en": "17 December 1903"
+            "en": "17 December 1903",
+            "tr": "17 Aralık 1903"
           },
           "detail": {
-            "en": "In North Carolina."
+            "en": "In North Carolina.",
+            "tr": "Kuzey Karolina'da."
           }
         },
         {
           "label": {
-            "en": "First flight"
+            "en": "First flight",
+            "tr": "İlk uçuş"
           },
           "value": {
-            "en": "12 seconds"
+            "en": "12 seconds",
+            "tr": "12 saniye"
           },
           "detail": {
-            "en": "It covered about 37 metres."
+            "en": "It covered about 37 metres.",
+            "tr": "Yaklaşık 37 metre yol aldı."
           }
         }
       ],
@@ -143,53 +171,67 @@
       "status": "pending",
       "difficulty": "standard",
       "eyebrow": {
-        "en": "Letter by letter"
+        "en": "Letter by letter",
+        "tr": "Harf harf"
       },
       "text": {
-        "en": "Who introduced printing with movable metal type to Europe in the 15th century?"
+        "en": "Who introduced printing with movable metal type to Europe in the 15th century?",
+        "tr": "15. yüzyılda Avrupa'ya hareketli metal harflerle baskıyı kim getirdi?"
       },
       "options": [
         {
-          "en": "William Caxton"
+          "en": "William Caxton",
+          "tr": "William Caxton"
         },
         {
-          "en": "Aldus Manutius"
+          "en": "Aldus Manutius",
+          "tr": "Aldus Manutius"
         },
         {
-          "en": "Albrecht Dürer"
+          "en": "Albrecht Dürer",
+          "tr": "Albrecht Dürer"
         },
         {
-          "en": "Johannes Gutenberg"
+          "en": "Johannes Gutenberg",
+          "tr": "Johannes Gutenberg"
         }
       ],
       "correctIndex": 3,
       "answerTitle": {
-        "en": "Johannes Gutenberg."
+        "en": "Johannes Gutenberg.",
+        "tr": "Johannes Gutenberg."
       },
       "summary": {
-        "en": "Gutenberg's press in Mainz made it much faster to copy books. Movable type had already been used in East Asia."
+        "en": "Gutenberg's press in Mainz made it much faster to copy books. Movable type had already been used in East Asia.",
+        "tr": "Gutenberg'in Mainz'daki matbaası kitap çoğaltmayı çok hızlandırdı. Hareketli harfler Doğu Asya'da daha önce de kullanılmıştı."
       },
       "facts": [
         {
           "label": {
-            "en": "City"
+            "en": "City",
+            "tr": "Şehir"
           },
           "value": {
-            "en": "Mainz"
+            "en": "Mainz",
+            "tr": "Mainz"
           },
           "detail": {
-            "en": "In today's Germany."
+            "en": "In today's Germany.",
+            "tr": "Bugünkü Almanya'da."
           }
         },
         {
           "label": {
-            "en": "Famous book"
+            "en": "Famous book",
+            "tr": "Ünlü kitap"
           },
           "value": {
-            "en": "Gutenberg Bible"
+            "en": "Gutenberg Bible",
+            "tr": "Gutenberg İncili"
           },
           "detail": {
-            "en": "Printed in the 1450s."
+            "en": "Printed in the 1450s.",
+            "tr": "1450'lerde basıldı."
           }
         }
       ],
@@ -205,53 +247,67 @@
       "status": "pending",
       "difficulty": "standard",
       "eyebrow": {
-        "en": "A mouldy dish"
+        "en": "A mouldy dish",
+        "tr": "Küflenmiş bir kap"
       },
       "text": {
-        "en": "Who discovered penicillin in 1928?"
+        "en": "Who discovered penicillin in 1928?",
+        "tr": "Penisilini 1928'de kim keşfetti?"
       },
       "options": [
         {
-          "en": "Louis Pasteur"
+          "en": "Louis Pasteur",
+          "tr": "Louis Pasteur"
         },
         {
-          "en": "Alexander Fleming"
+          "en": "Alexander Fleming",
+          "tr": "Alexander Fleming"
         },
         {
-          "en": "Edward Jenner"
+          "en": "Edward Jenner",
+          "tr": "Edward Jenner"
         },
         {
-          "en": "Robert Koch"
+          "en": "Robert Koch",
+          "tr": "Robert Koch"
         }
       ],
       "correctIndex": 1,
       "answerTitle": {
-        "en": "Alexander Fleming."
+        "en": "Alexander Fleming.",
+        "tr": "Alexander Fleming."
       },
       "summary": {
-        "en": "Fleming noticed that mould in a dish was stopping bacteria from growing. Howard Florey, Ernst Chain and their team later helped turn penicillin into a medicine."
+        "en": "Fleming noticed that mould in a dish was stopping bacteria from growing. Howard Florey, Ernst Chain and their team later helped turn penicillin into a medicine.",
+        "tr": "Fleming, bir kaptaki küfün bakterilerin üremesini durdurduğunu fark etti. Howard Florey, Ernst Chain ve ekipleri daha sonra penisilinin ilaca dönüşmesine yardım etti."
       },
       "facts": [
         {
           "label": {
-            "en": "Discovered"
+            "en": "Discovered",
+            "tr": "Keşif"
           },
           "value": {
-            "en": "1928"
+            "en": "1928",
+            "tr": "1928"
           },
           "detail": {
-            "en": "In London."
+            "en": "In London.",
+            "tr": "Londra'da."
           }
         },
         {
           "label": {
-            "en": "Nobel Prize"
+            "en": "Nobel Prize",
+            "tr": "Nobel Ödülü"
           },
           "value": {
-            "en": "1945"
+            "en": "1945",
+            "tr": "1945"
           },
           "detail": {
-            "en": "Shared with Florey and Chain."
+            "en": "Shared with Florey and Chain.",
+            "tr": "Florey ve Chain ile paylaştı."
           }
         }
       ],
@@ -267,53 +323,67 @@
       "status": "pending",
       "difficulty": "standard",
       "eyebrow": {
-        "en": "An explosive idea"
+        "en": "An explosive idea",
+        "tr": "Patlayıcı bir fikir"
       },
       "text": {
-        "en": "Who invented dynamite?"
+        "en": "Who invented dynamite?",
+        "tr": "Dinamiti kim icat etti?"
       },
       "options": [
         {
-          "en": "Robert Bunsen"
+          "en": "Robert Bunsen",
+          "tr": "Robert Bunsen"
         },
         {
-          "en": "Dmitri Mendeleev"
+          "en": "Dmitri Mendeleev",
+          "tr": "Dmitri Mendeleyev"
         },
         {
-          "en": "Alfred Nobel"
+          "en": "Alfred Nobel",
+          "tr": "Alfred Nobel"
         },
         {
-          "en": "Michael Faraday"
+          "en": "Michael Faraday",
+          "tr": "Michael Faraday"
         }
       ],
       "correctIndex": 2,
       "answerTitle": {
-        "en": "Alfred Nobel."
+        "en": "Alfred Nobel.",
+        "tr": "Alfred Nobel."
       },
       "summary": {
-        "en": "Dynamite made the explosive nitroglycerine safer to handle. Nobel left most of his fortune to create the Nobel Prizes."
+        "en": "Dynamite made the explosive nitroglycerine safer to handle. Nobel left most of his fortune to create the Nobel Prizes.",
+        "tr": "Dinamit, patlayıcı nitrogliserini taşımayı daha güvenli hâle getirdi. Nobel servetinin büyük kısmını Nobel Ödülleri'nin kurulmasına bıraktı."
       },
       "facts": [
         {
           "label": {
-            "en": "Patented"
+            "en": "Patented",
+            "tr": "Patent"
           },
           "value": {
-            "en": "1867"
+            "en": "1867",
+            "tr": "1867"
           },
           "detail": {
-            "en": "By the Swedish chemist."
+            "en": "By the Swedish chemist.",
+            "tr": "İsveçli kimyager tarafından."
           }
         },
         {
           "label": {
-            "en": "First prizes"
+            "en": "First prizes",
+            "tr": "İlk ödüller"
           },
           "value": {
-            "en": "1901"
+            "en": "1901",
+            "tr": "1901"
           },
           "detail": {
-            "en": "Five years after he died."
+            "en": "Five years after he died.",
+            "tr": "Ölümünden beş yıl sonra."
           }
         }
       ],
@@ -329,53 +399,67 @@
       "status": "pending",
       "difficulty": "standard",
       "eyebrow": {
-        "en": "Stuck to the dog"
+        "en": "Stuck to the dog",
+        "tr": "Köpeğe yapışanlar"
       },
       "text": {
-        "en": "What inspired the invention of Velcro?"
+        "en": "What inspired the invention of Velcro?",
+        "tr": "Cırt cırtın icadına ne ilham verdi?"
       },
       "options": [
         {
-          "en": "Gecko feet"
+          "en": "Gecko feet",
+          "tr": "Kertenkele ayakları"
         },
         {
-          "en": "Spider webs"
+          "en": "Spider webs",
+          "tr": "Örümcek ağları"
         },
         {
-          "en": "Shark skin"
+          "en": "Shark skin",
+          "tr": "Köpekbalığı derisi"
         },
         {
-          "en": "Burrs stuck to clothes and a dog"
+          "en": "Burrs stuck to clothes and a dog",
+          "tr": "Kıyafetlere ve bir köpeğe yapışan dikenli tohumlar"
         }
       ],
       "correctIndex": 3,
       "answerTitle": {
-        "en": "Burrs."
+        "en": "Burrs.",
+        "tr": "Dikenli tohumlar."
       },
       "summary": {
-        "en": "Swiss engineer George de Mestral studied burrs under a microscope after a walk with his dog. Their tiny hooks gave him the idea for a hook-and-loop fastener."
+        "en": "Swiss engineer George de Mestral studied burrs under a microscope after a walk with his dog. Their tiny hooks gave him the idea for a hook-and-loop fastener.",
+        "tr": "İsviçreli mühendis George de Mestral, köpeğiyle yaptığı bir yürüyüşün ardından dikenli tohumları mikroskop altında inceledi. Minik kancaları ona kanca-ilmek bağlantısı fikrini verdi."
       },
       "facts": [
         {
           "label": {
-            "en": "Inventor"
+            "en": "Inventor",
+            "tr": "Mucit"
           },
           "value": {
-            "en": "George de Mestral"
+            "en": "George de Mestral",
+            "tr": "George de Mestral"
           },
           "detail": {
-            "en": "A Swiss engineer."
+            "en": "A Swiss engineer.",
+            "tr": "İsviçreli bir mühendis."
           }
         },
         {
           "label": {
-            "en": "Idea"
+            "en": "Idea",
+            "tr": "Fikir"
           },
           "value": {
-            "en": "Tiny hooks"
+            "en": "Tiny hooks",
+            "tr": "Minik kancalar"
           },
           "detail": {
-            "en": "They catch on fabric and fur."
+            "en": "They catch on fabric and fur.",
+            "tr": "Kumaşa ve tüye takılırlar."
           }
         }
       ],
@@ -391,53 +475,67 @@
       "status": "pending",
       "difficulty": "standard",
       "eyebrow": {
-        "en": "Before notebooks"
+        "en": "Before notebooks",
+        "tr": "Defterlerden önce"
       },
       "text": {
-        "en": "In which country was papermaking invented?"
+        "en": "In which country was papermaking invented?",
+        "tr": "Kâğıt yapımı hangi ülkede icat edildi?"
       },
       "options": [
         {
-          "en": "Egypt"
+          "en": "Egypt",
+          "tr": "Mısır"
         },
         {
-          "en": "China"
+          "en": "China",
+          "tr": "Çin"
         },
         {
-          "en": "Greece"
+          "en": "Greece",
+          "tr": "Yunanistan"
         },
         {
-          "en": "India"
+          "en": "India",
+          "tr": "Hindistan"
         }
       ],
       "correctIndex": 1,
       "answerTitle": {
-        "en": "China."
+        "en": "China.",
+        "tr": "Çin."
       },
       "summary": {
-        "en": "Court official Cai Lun is traditionally credited with improving papermaking around AD 105. Egyptian papyrus was made differently, from strips of a plant."
+        "en": "Court official Cai Lun is traditionally credited with improving papermaking around AD 105. Egyptian papyrus was made differently, from strips of a plant.",
+        "tr": "Geleneksel olarak kâğıt yapımını MS 105 civarında geliştirenin saray memuru Cai Lun olduğu kabul edilir. Mısır papirüsü ise farklı biçimde, bir bitkinin şeritlerinden yapılırdı."
       },
       "facts": [
         {
           "label": {
-            "en": "Cai Lun"
+            "en": "Cai Lun",
+            "tr": "Cai Lun"
           },
           "value": {
-            "en": "c. AD 105"
+            "en": "c. AD 105",
+            "tr": "MS y. 105"
           },
           "detail": {
-            "en": "He worked at the Han court."
+            "en": "He worked at the Han court.",
+            "tr": "Han sarayında çalışıyordu."
           }
         },
         {
           "label": {
-            "en": "Papyrus"
+            "en": "Papyrus",
+            "tr": "Papirüs"
           },
           "value": {
-            "en": "Not true paper"
+            "en": "Not true paper",
+            "tr": "Gerçek kâğıt değil"
           },
           "detail": {
-            "en": "Made from strips of a plant."
+            "en": "Made from strips of a plant.",
+            "tr": "Bir bitkinin şeritlerinden yapılır."
           }
         }
       ],
@@ -453,53 +551,67 @@
       "status": "pending",
       "difficulty": "standard",
       "eyebrow": {
-        "en": "A melted clue"
+        "en": "A melted clue",
+        "tr": "Erimiş bir ipucu"
       },
       "text": {
-        "en": "According to a well-known story, what melted in Percy Spencer's pocket and led to the microwave oven?"
+        "en": "According to a well-known story, what melted in Percy Spencer's pocket and led to the microwave oven?",
+        "tr": "Bilinen bir hikâyeye göre Percy Spencer'ın cebinde ne eridi ve mikrodalga fırına yol açtı?"
       },
       "options": [
         {
-          "en": "A candy bar"
+          "en": "A candy bar",
+          "tr": "Bir çikolata"
         },
         {
-          "en": "A candle"
+          "en": "A candle",
+          "tr": "Bir mum"
         },
         {
-          "en": "A crayon"
+          "en": "A crayon",
+          "tr": "Bir pastel boya"
         },
         {
-          "en": "A stick of butter"
+          "en": "A stick of butter",
+          "tr": "Bir kalıp tereyağı"
         }
       ],
       "correctIndex": 0,
       "answerTitle": {
-        "en": "A candy bar."
+        "en": "A candy bar.",
+        "tr": "Bir çikolata."
       },
       "summary": {
-        "en": "Spencer was working with radar equipment at Raytheon. He went on to test microwaves on other foods, including popcorn."
+        "en": "Spencer was working with radar equipment at Raytheon. He went on to test microwaves on other foods, including popcorn.",
+        "tr": "Spencer, Raytheon'da radar ekipmanıyla çalışıyordu. Ardından mikrodalgaları patlamış mısır dahil başka yiyeceklerde de denedi."
       },
       "facts": [
         {
           "label": {
-            "en": "Company"
+            "en": "Company",
+            "tr": "Şirket"
           },
           "value": {
-            "en": "Raytheon"
+            "en": "Raytheon",
+            "tr": "Raytheon"
           },
           "detail": {
-            "en": "It made radar equipment."
+            "en": "It made radar equipment.",
+            "tr": "Radar ekipmanı üretiyordu."
           }
         },
         {
           "label": {
-            "en": "Patent filed"
+            "en": "Patent filed",
+            "tr": "Patent başvurusu"
           },
           "value": {
-            "en": "1945"
+            "en": "1945",
+            "tr": "1945"
           },
           "detail": {
-            "en": "For cooking with microwaves."
+            "en": "For cooking with microwaves.",
+            "tr": "Mikrodalgayla pişirme için."
           }
         }
       ],
@@ -515,53 +627,67 @@
       "status": "pending",
       "difficulty": "expert",
       "eyebrow": {
-        "en": "Help from cowpox"
+        "en": "Help from cowpox",
+        "tr": "İnek çiçeğinden yardım"
       },
       "text": {
-        "en": "Edward Jenner's 1796 vaccine protected people from which disease?"
+        "en": "Edward Jenner's 1796 vaccine protected people from which disease?",
+        "tr": "Edward Jenner'ın 1796'daki aşısı insanları hangi hastalıktan korudu?"
       },
       "options": [
         {
-          "en": "Polio"
+          "en": "Polio",
+          "tr": "Çocuk felci"
         },
         {
-          "en": "Smallpox"
+          "en": "Smallpox",
+          "tr": "Çiçek hastalığı"
         },
         {
-          "en": "Rabies"
+          "en": "Rabies",
+          "tr": "Kuduz"
         },
         {
-          "en": "Measles"
+          "en": "Measles",
+          "tr": "Kızamık"
         }
       ],
       "correctIndex": 1,
       "answerTitle": {
-        "en": "Smallpox."
+        "en": "Smallpox.",
+        "tr": "Çiçek hastalığı."
       },
       "summary": {
-        "en": "Jenner used material from a milder disease, cowpox, to protect against smallpox. In 1980, smallpox was declared wiped out."
+        "en": "Jenner used material from a milder disease, cowpox, to protect against smallpox. In 1980, smallpox was declared wiped out.",
+        "tr": "Jenner, çiçek hastalığına karşı korumak için daha hafif bir hastalık olan inek çiçeğinden alınan maddeyi kullandı. 1980'de çiçek hastalığının yok edildiği ilan edildi."
       },
       "facts": [
         {
           "label": {
-            "en": "Test"
+            "en": "Test",
+            "tr": "Deneme"
           },
           "value": {
-            "en": "1796"
+            "en": "1796",
+            "tr": "1796"
           },
           "detail": {
-            "en": "In England."
+            "en": "In England.",
+            "tr": "İngiltere'de."
           }
         },
         {
           "label": {
-            "en": "Wiped out"
+            "en": "Wiped out",
+            "tr": "Yok edilme"
           },
           "value": {
-            "en": "1980"
+            "en": "1980",
+            "tr": "1980"
           },
           "detail": {
-            "en": "As declared by world health officials."
+            "en": "As declared by world health officials.",
+            "tr": "Dünya sağlık yetkililerinin açıklamasıyla."
           }
         }
       ],
@@ -577,53 +703,67 @@
       "status": "pending",
       "difficulty": "expert",
       "eyebrow": {
-        "en": "A mysterious ray"
+        "en": "A mysterious ray",
+        "tr": "Gizemli bir ışın"
       },
       "text": {
-        "en": "Who discovered X-rays in 1895?"
+        "en": "Who discovered X-rays in 1895?",
+        "tr": "X ışınlarını 1895'te kim keşfetti?"
       },
       "options": [
         {
-          "en": "Marie Curie"
+          "en": "Marie Curie",
+          "tr": "Marie Curie"
         },
         {
-          "en": "Henri Becquerel"
+          "en": "Henri Becquerel",
+          "tr": "Henri Becquerel"
         },
         {
-          "en": "Wilhelm Röntgen"
+          "en": "Wilhelm Röntgen",
+          "tr": "Wilhelm Röntgen"
         },
         {
-          "en": "J. J. Thomson"
+          "en": "J. J. Thomson",
+          "tr": "J. J. Thomson"
         }
       ],
       "correctIndex": 2,
       "answerTitle": {
-        "en": "Wilhelm Röntgen."
+        "en": "Wilhelm Röntgen.",
+        "tr": "Wilhelm Röntgen."
       },
       "summary": {
-        "en": "Röntgen used \"X\" because the rays were unknown. One of his first X-ray images showed his wife's hand."
+        "en": "Röntgen used \"X\" because the rays were unknown. One of his first X-ray images showed his wife's hand.",
+        "tr": "Röntgen, ışınlar bilinmediği için \"X\" harfini kullandı. İlk X ışını görüntülerinden biri karısının elini gösteriyordu."
       },
       "facts": [
         {
           "label": {
-            "en": "Discovered"
+            "en": "Discovered",
+            "tr": "Keşif"
           },
           "value": {
-            "en": "November 1895"
+            "en": "November 1895",
+            "tr": "Kasım 1895"
           },
           "detail": {
-            "en": "In Würzburg, Germany."
+            "en": "In Würzburg, Germany.",
+            "tr": "Almanya'nın Würzburg kentinde."
           }
         },
         {
           "label": {
-            "en": "Nobel Prize"
+            "en": "Nobel Prize",
+            "tr": "Nobel Ödülü"
           },
           "value": {
-            "en": "1901"
+            "en": "1901",
+            "tr": "1901"
           },
           "detail": {
-            "en": "The first one for physics."
+            "en": "The first one for physics.",
+            "tr": "İlk Nobel Fizik Ödülü."
           }
         }
       ],
@@ -639,53 +779,67 @@
       "status": "pending",
       "difficulty": "expert",
       "eyebrow": {
-        "en": "Hollywood inventor"
+        "en": "Hollywood inventor",
+        "tr": "Hollywood'lu mucit"
       },
       "text": {
-        "en": "Which film star co-invented a frequency-hopping system to guide torpedoes?"
+        "en": "Which film star co-invented a frequency-hopping system to guide torpedoes?",
+        "tr": "Hangi film yıldızı torpidoları yönlendirmek için frekans atlamalı bir sistemi birlikte icat etti?"
       },
       "options": [
         {
-          "en": "Hedy Lamarr"
+          "en": "Hedy Lamarr",
+          "tr": "Hedy Lamarr"
         },
         {
-          "en": "Greta Garbo"
+          "en": "Greta Garbo",
+          "tr": "Greta Garbo"
         },
         {
-          "en": "Ingrid Bergman"
+          "en": "Ingrid Bergman",
+          "tr": "Ingrid Bergman"
         },
         {
-          "en": "Marlene Dietrich"
+          "en": "Marlene Dietrich",
+          "tr": "Marlene Dietrich"
         }
       ],
       "correctIndex": 0,
       "answerTitle": {
-        "en": "Hedy Lamarr."
+        "en": "Hedy Lamarr.",
+        "tr": "Hedy Lamarr."
       },
       "summary": {
-        "en": "Lamarr and composer George Antheil patented a way to make radio signals harder to jam by switching frequencies."
+        "en": "Lamarr and composer George Antheil patented a way to make radio signals harder to jam by switching frequencies.",
+        "tr": "Lamarr ve besteci George Antheil, frekans değiştirerek radyo sinyallerinin karıştırılmasını zorlaştıran bir yöntemin patentini aldı."
       },
       "facts": [
         {
           "label": {
-            "en": "Patent"
+            "en": "Patent",
+            "tr": "Patent"
           },
           "value": {
-            "en": "1942"
+            "en": "1942",
+            "tr": "1942"
           },
           "detail": {
-            "en": "During the Second World War."
+            "en": "During the Second World War.",
+            "tr": "İkinci Dünya Savaşı sırasında."
           }
         },
         {
           "label": {
-            "en": "Partner"
+            "en": "Partner",
+            "tr": "Ortağı"
           },
           "value": {
-            "en": "George Antheil"
+            "en": "George Antheil",
+            "tr": "George Antheil"
           },
           "detail": {
-            "en": "A composer."
+            "en": "A composer.",
+            "tr": "Bir besteci."
           }
         }
       ],
@@ -701,53 +855,67 @@
       "status": "pending",
       "difficulty": "expert",
       "eyebrow": {
-        "en": "Tiny switches"
+        "en": "Tiny switches",
+        "tr": "Minik anahtarlar"
       },
       "text": {
-        "en": "Where was the first working transistor demonstrated in 1947?"
+        "en": "Where was the first working transistor demonstrated in 1947?",
+        "tr": "İlk çalışan transistör 1947'de nerede tanıtıldı?"
       },
       "options": [
         {
-          "en": "Xerox PARC"
+          "en": "Xerox PARC",
+          "tr": "Xerox PARC"
         },
         {
-          "en": "CERN"
+          "en": "CERN",
+          "tr": "CERN"
         },
         {
-          "en": "Fairchild Semiconductor"
+          "en": "Fairchild Semiconductor",
+          "tr": "Fairchild Semiconductor"
         },
         {
-          "en": "Bell Labs"
+          "en": "Bell Labs",
+          "tr": "Bell Labs"
         }
       ],
       "correctIndex": 3,
       "answerTitle": {
-        "en": "Bell Labs."
+        "en": "Bell Labs.",
+        "tr": "Bell Labs."
       },
       "summary": {
-        "en": "John Bardeen and Walter Brattain built the first working transistor at Bell Labs. They shared a Nobel Prize with William Shockley, who led their group."
+        "en": "John Bardeen and Walter Brattain built the first working transistor at Bell Labs. They shared a Nobel Prize with William Shockley, who led their group.",
+        "tr": "John Bardeen ve Walter Brattain ilk çalışan transistörü Bell Labs'te yaptı. Nobel Ödülü'nü, gruplarının başındaki William Shockley ile paylaştılar."
       },
       "facts": [
         {
           "label": {
-            "en": "Demonstrated"
+            "en": "Demonstrated",
+            "tr": "Tanıtım"
           },
           "value": {
-            "en": "December 1947"
+            "en": "December 1947",
+            "tr": "Aralık 1947"
           },
           "detail": {
-            "en": "In New Jersey."
+            "en": "In New Jersey.",
+            "tr": "New Jersey'de."
           }
         },
         {
           "label": {
-            "en": "Nobel Prize"
+            "en": "Nobel Prize",
+            "tr": "Nobel Ödülü"
           },
           "value": {
-            "en": "1956"
+            "en": "1956",
+            "tr": "1956"
           },
           "detail": {
-            "en": "For physics."
+            "en": "For physics.",
+            "tr": "Fizik dalında."
           }
         }
       ],
