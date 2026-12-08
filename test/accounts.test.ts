@@ -133,7 +133,7 @@ describe('Username and avatar step (Story 1.3)', () => {
       { username: 'a'.repeat(21), avatar: 'owl' },
       { username: 'has space', avatar: 'owl' },
       { username: 'émile', avatar: 'owl' },
-      { username: 'valid_name', avatar: 'dragon' },
+      { username: 'valid_name', avatar: 'basilisk' },
     ]) {
       await expectProblem(await app.request('/api/v1/me/profile', jsonRequest('PUT', body, cookie)), 400, 'accounts.invalidProfile');
     }

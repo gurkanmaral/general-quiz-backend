@@ -2,7 +2,11 @@ import { z } from 'zod';
 import { LocalizedTextSchema } from './common';
 
 /** The KNO. avatar set a player picks from (rendered by the client). */
-export const AVATAR_IDS = ['owl', 'scout', 'fox', 'robot', 'cat', 'octopus', 'rocket', 'cactus'] as const;
+export const AVATAR_IDS = [
+  'owl', 'scout', 'fox', 'robot', 'cat', 'octopus', 'rocket', 'cactus',
+  'panda', 'frog', 'penguin', 'unicorn', 'dragon', 'bee', 'turtle', 'whale',
+  'lion', 'koala', 'alien', 'ghost', 'wizard', 'ufo', 'dj', 'planet',
+] as const;
 export const AvatarIdSchema = z.enum(AVATAR_IDS);
 export type AvatarId = z.infer<typeof AvatarIdSchema>;
 
