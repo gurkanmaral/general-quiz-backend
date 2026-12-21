@@ -2570,6 +2570,1098 @@
       },
       "category": "Books",
       "theme": "amber"
+    },
+    {
+      "slug": "tungsten-melting-point",
+      "status": "pending",
+      "difficulty": "expert",
+      "category": "Science",
+      "theme": "emerald",
+      "eyebrow": {
+        "en": "Hotter than lava",
+        "tr": "Lavdan daha sıcak"
+      },
+      "text": {
+        "en": "Which metal has the highest melting point?",
+        "tr": "En yüksek erime noktasına sahip metal hangisidir?"
+      },
+      "options": [
+        {
+          "en": "Titanium",
+          "tr": "Titanyum"
+        },
+        {
+          "en": "Platinum",
+          "tr": "Platin"
+        },
+        {
+          "en": "Tungsten",
+          "tr": "Tungsten"
+        },
+        {
+          "en": "Osmium",
+          "tr": "Osmiyum"
+        }
+      ],
+      "correctIndex": 2,
+      "answerTitle": {
+        "en": "Tungsten melts at about 3,422 °C.",
+        "tr": "Tungsten yaklaşık 3.422 °C'de erir."
+      },
+      "summary": {
+        "en": "No other metal holds out longer against heat, which is why tungsten was used for light-bulb filaments and is still used in rocket nozzles and welding electrodes. Its chemical symbol, W, comes from its old German name, wolfram.",
+        "tr": "Isıya hiçbir metal bu kadar dayanamaz; bu yüzden tungsten ampul flamanlarında kullanıldı, bugün de roket nozullarında ve kaynak elektrotlarında kullanılıyor. Kimyasal sembolü W, eski Almanca adı wolfram'dan gelir."
+      },
+      "facts": [
+        {
+          "label": {
+            "en": "Tungsten",
+            "tr": "Tungsten"
+          },
+          "value": {
+            "en": "3,422 °C",
+            "tr": "3.422 °C"
+          },
+          "detail": {
+            "en": "The highest of all metals.",
+            "tr": "Tüm metallerin en yükseği."
+          }
+        },
+        {
+          "label": {
+            "en": "Platinum",
+            "tr": "Platin"
+          },
+          "value": {
+            "en": "1,768 °C",
+            "tr": "1.768 °C"
+          },
+          "detail": {
+            "en": "Less than half as hot.",
+            "tr": "Yarısı kadar bile değil."
+          }
+        }
+      ],
+      "source": {
+        "label": {
+          "en": "Britannica — Tungsten"
+        },
+        "url": "https://www.britannica.com/science/tungsten-chemical-element"
+      }
+    },
+    {
+      "slug": "ab-plasma-donor",
+      "status": "pending",
+      "difficulty": "expert",
+      "category": "Science",
+      "theme": "emerald",
+      "eyebrow": {
+        "en": "The other universal donor",
+        "tr": "Öteki evrensel verici"
+      },
+      "text": {
+        "en": "Which blood type is the universal donor for plasma?",
+        "tr": "Plazmada evrensel verici hangi kan grubudur?"
+      },
+      "options": [
+        {
+          "en": "O negative",
+          "tr": "0 Rh negatif"
+        },
+        {
+          "en": "AB",
+          "tr": "AB"
+        },
+        {
+          "en": "A positive",
+          "tr": "A Rh pozitif"
+        },
+        {
+          "en": "B negative",
+          "tr": "B Rh negatif"
+        }
+      ],
+      "correctIndex": 1,
+      "answerTitle": {
+        "en": "Type AB plasma can go to anyone.",
+        "tr": "AB grubu plazma herkese verilebilir."
+      },
+      "summary": {
+        "en": "For red cells it is the other way round: O negative is the universal donor. AB plasma carries no anti-A or anti-B antibodies, so it is safe for patients of every blood type, which makes it especially valuable in emergencies.",
+        "tr": "Kırmızı hücrelerde durum tersidir: evrensel verici 0 Rh negatiftir. AB plazması anti-A ya da anti-B antikoru taşımaz; bu yüzden her kan grubundan hastaya güvenle verilebilir ve acil durumlarda özellikle değerlidir."
+      },
+      "facts": [
+        {
+          "label": {
+            "en": "Plasma",
+            "tr": "Plazma"
+          },
+          "value": {
+            "en": "AB",
+            "tr": "AB"
+          },
+          "detail": {
+            "en": "No anti-A or anti-B antibodies.",
+            "tr": "Anti-A ya da anti-B antikoru yok."
+          }
+        },
+        {
+          "label": {
+            "en": "Red cells",
+            "tr": "Kırmızı hücreler"
+          },
+          "value": {
+            "en": "O negative",
+            "tr": "0 Rh negatif"
+          },
+          "detail": {
+            "en": "The universal donor for red cells.",
+            "tr": "Kırmızı hücrelerde evrensel verici."
+          }
+        }
+      ],
+      "source": {
+        "label": {
+          "en": "American Red Cross — Blood types"
+        },
+        "url": "https://www.redcrossblood.org/donate-blood/blood-types.html"
+      }
+    },
+    {
+      "slug": "first-email-year",
+      "status": "pending",
+      "difficulty": "expert",
+      "category": "Technology",
+      "theme": "violet",
+      "eyebrow": {
+        "en": "Before the inbox",
+        "tr": "Gelen kutusundan önce"
+      },
+      "text": {
+        "en": "In which year did Ray Tomlinson send the first email between two computers?",
+        "tr": "Ray Tomlinson iki bilgisayar arasındaki ilk e-postayı hangi yıl gönderdi?"
+      },
+      "options": [
+        {
+          "en": "1965",
+          "tr": "1965"
+        },
+        {
+          "en": "1971",
+          "tr": "1971"
+        },
+        {
+          "en": "1983",
+          "tr": "1983"
+        },
+        {
+          "en": "1991",
+          "tr": "1991"
+        }
+      ],
+      "correctIndex": 1,
+      "answerTitle": {
+        "en": "It was 1971, on ARPANET.",
+        "tr": "1971'de, ARPANET üzerinde."
+      },
+      "summary": {
+        "en": "Tomlinson sent a test message between two machines sitting side by side. He also chose the @ sign to separate a user's name from their computer's, a choice still in every email address today.",
+        "tr": "Tomlinson yan yana duran iki makine arasında bir deneme mesajı gönderdi. Kullanıcı adını bilgisayarın adından ayırmak için @ işaretini de o seçti; bu seçim bugün her e-posta adresinde duruyor."
+      },
+      "facts": [
+        {
+          "label": {
+            "en": "Year",
+            "tr": "Yıl"
+          },
+          "value": {
+            "en": "1971",
+            "tr": "1971"
+          },
+          "detail": {
+            "en": "Sent over ARPANET.",
+            "tr": "ARPANET üzerinden gönderildi."
+          }
+        },
+        {
+          "label": {
+            "en": "His mark",
+            "tr": "İzi"
+          },
+          "value": {
+            "en": "@",
+            "tr": "@"
+          },
+          "detail": {
+            "en": "Separates user from host.",
+            "tr": "Kullanıcıyı sunucudan ayırır."
+          }
+        }
+      ],
+      "source": {
+        "label": {
+          "en": "Wikipedia — Ray Tomlinson"
+        },
+        "url": "https://en.wikipedia.org/wiki/Ray_Tomlinson"
+      }
+    },
+    {
+      "slug": "first-dot-com",
+      "status": "pending",
+      "difficulty": "expert",
+      "category": "Technology",
+      "theme": "violet",
+      "eyebrow": {
+        "en": "Number one on the web",
+        "tr": "Webin bir numarası"
+      },
+      "text": {
+        "en": "Which was the first .com domain ever registered?",
+        "tr": "İlk kaydedilen .com alan adı hangisidir?"
+      },
+      "options": [
+        {
+          "en": "ibm.com",
+          "tr": "ibm.com"
+        },
+        {
+          "en": "apple.com",
+          "tr": "apple.com"
+        },
+        {
+          "en": "symbolics.com",
+          "tr": "symbolics.com"
+        },
+        {
+          "en": "xerox.com",
+          "tr": "xerox.com"
+        }
+      ],
+      "correctIndex": 2,
+      "answerTitle": {
+        "en": "symbolics.com, on 15 March 1985.",
+        "tr": "symbolics.com, 15 Mart 1985'te."
+      },
+      "summary": {
+        "en": "Symbolics was a Massachusetts computer maker that built machines for running Lisp. Its domain came years before the web went public, and it is still online today as a small piece of internet history.",
+        "tr": "Symbolics, Lisp çalıştıran makineler üreten Massachusetts'li bir bilgisayar şirketiydi. Alan adı, web herkese açılmadan yıllar önce alındı ve bugün hâlâ küçük bir internet tarihi parçası olarak yayında."
+      },
+      "facts": [
+        {
+          "label": {
+            "en": "Registered",
+            "tr": "Kayıt"
+          },
+          "value": {
+            "en": "15 Mar 1985",
+            "tr": "15 Mart 1985"
+          },
+          "detail": {
+            "en": "Years before the web went public.",
+            "tr": "Web herkese açılmadan yıllar önce."
+          }
+        },
+        {
+          "label": {
+            "en": "Owner",
+            "tr": "Sahibi"
+          },
+          "value": {
+            "en": "Symbolics",
+            "tr": "Symbolics"
+          },
+          "detail": {
+            "en": "A maker of Lisp machines.",
+            "tr": "Lisp makineleri üreticisi."
+          }
+        }
+      ],
+      "source": {
+        "label": {
+          "en": "Wikipedia — Symbolics"
+        },
+        "url": "https://en.wikipedia.org/wiki/Symbolics"
+      }
+    },
+    {
+      "slug": "big-five-first",
+      "status": "pending",
+      "difficulty": "expert",
+      "category": "Movies",
+      "theme": "crimson",
+      "eyebrow": {
+        "en": "All five, at once",
+        "tr": "Beşi birden"
+      },
+      "text": {
+        "en": "Which film was the first to win all five major Academy Awards?",
+        "tr": "Beş büyük Oscar'ın hepsini kazanan ilk film hangisidir?"
+      },
+      "options": [
+        {
+          "en": "Gone with the Wind",
+          "tr": "Rüzgâr Gibi Geçti"
+        },
+        {
+          "en": "Casablanca",
+          "tr": "Kazablanka"
+        },
+        {
+          "en": "It Happened One Night",
+          "tr": "Bir Gecede Oldu"
+        },
+        {
+          "en": "One Flew Over the Cuckoo's Nest",
+          "tr": "Guguk Kuşu"
+        }
+      ],
+      "correctIndex": 2,
+      "answerTitle": {
+        "en": "It Happened One Night, in 1935.",
+        "tr": "Bir Gecede Oldu, 1935'te."
+      },
+      "summary": {
+        "en": "Frank Capra's comedy won Best Picture, Director, Actor, Actress and Screenplay. Only two films have done it since: One Flew Over the Cuckoo's Nest and The Silence of the Lambs.",
+        "tr": "Frank Capra'nın komedisi En İyi Film, Yönetmen, Erkek Oyuncu, Kadın Oyuncu ve Senaryo ödüllerini aldı. O günden beri bunu yalnızca iki film başardı: Guguk Kuşu ve Kuzuların Sessizliği."
+      },
+      "facts": [
+        {
+          "label": {
+            "en": "Big Five",
+            "tr": "Büyük Beşli"
+          },
+          "value": {
+            "en": "3 films",
+            "tr": "3 film"
+          },
+          "detail": {
+            "en": "Only three films have ever won all five.",
+            "tr": "Beşini birden kazanan yalnızca üç film var."
+          }
+        },
+        {
+          "label": {
+            "en": "Director",
+            "tr": "Yönetmen"
+          },
+          "value": {
+            "en": "Frank Capra",
+            "tr": "Frank Capra"
+          },
+          "detail": {
+            "en": "His first Best Director Oscar.",
+            "tr": "İlk En İyi Yönetmen Oscar'ı."
+          }
+        }
+      ],
+      "source": {
+        "label": {
+          "en": "Wikipedia — It Happened One Night"
+        },
+        "url": "https://en.wikipedia.org/wiki/It_Happened_One_Night"
+      }
+    },
+    {
+      "slug": "psycho-composer",
+      "status": "pending",
+      "difficulty": "expert",
+      "category": "Movies",
+      "theme": "crimson",
+      "eyebrow": {
+        "en": "Shrieking strings",
+        "tr": "Çığlık atan yaylılar"
+      },
+      "text": {
+        "en": "Who composed the score for Hitchcock's Psycho (1960)?",
+        "tr": "Hitchcock'un Sapık (1960) filminin müziğini kim besteledi?"
+      },
+      "options": [
+        {
+          "en": "John Williams",
+          "tr": "John Williams"
+        },
+        {
+          "en": "Bernard Herrmann",
+          "tr": "Bernard Herrmann"
+        },
+        {
+          "en": "Ennio Morricone",
+          "tr": "Ennio Morricone"
+        },
+        {
+          "en": "Max Steiner",
+          "tr": "Max Steiner"
+        }
+      ],
+      "correctIndex": 1,
+      "answerTitle": {
+        "en": "Bernard Herrmann wrote it.",
+        "tr": "Bernard Herrmann besteledi."
+      },
+      "summary": {
+        "en": "Herrmann scored Psycho for strings alone, to match the film's black-and-white look. Hitchcock first wanted the shower scene silent; after hearing Herrmann's stabbing violins he changed his mind.",
+        "tr": "Herrmann, filmin siyah-beyaz görüntüsüne uysun diye Sapık'ı yalnızca yaylılarla besteledi. Hitchcock duş sahnesini önce müziksiz istiyordu; Herrmann'ın bıçak gibi kemanlarını duyunca fikrini değiştirdi."
+      },
+      "facts": [
+        {
+          "label": {
+            "en": "Orchestra",
+            "tr": "Orkestra"
+          },
+          "value": {
+            "en": "Strings only",
+            "tr": "Yalnızca yaylılar"
+          },
+          "detail": {
+            "en": "No brass, no percussion.",
+            "tr": "Ne bakır ne vurmalı."
+          }
+        },
+        {
+          "label": {
+            "en": "Also scored",
+            "tr": "Diğer işleri"
+          },
+          "value": {
+            "en": "Vertigo",
+            "tr": "Vertigo"
+          },
+          "detail": {
+            "en": "And Citizen Kane, Taxi Driver.",
+            "tr": "Ayrıca Yurttaş Kane, Taksi Şoförü."
+          }
+        }
+      ],
+      "source": {
+        "label": {
+          "en": "Wikipedia — Bernard Herrmann"
+        },
+        "url": "https://en.wikipedia.org/wiki/Bernard_Herrmann"
+      }
+    },
+    {
+      "slug": "a-cappella-meaning",
+      "status": "pending",
+      "difficulty": "expert",
+      "category": "Music",
+      "theme": "coral",
+      "eyebrow": {
+        "en": "Voices only",
+        "tr": "Yalnızca sesler"
+      },
+      "text": {
+        "en": "What does \"a cappella\" literally mean in Italian?",
+        "tr": "\"A cappella\" İtalyancada tam olarak ne demektir?"
+      },
+      "options": [
+        {
+          "en": "Without instruments",
+          "tr": "Enstrümansız"
+        },
+        {
+          "en": "In the manner of the chapel",
+          "tr": "Şapeldeki gibi"
+        },
+        {
+          "en": "With one voice",
+          "tr": "Tek sesle"
+        },
+        {
+          "en": "From the heart",
+          "tr": "Yürekten"
+        }
+      ],
+      "correctIndex": 1,
+      "answerTitle": {
+        "en": "\"In the manner of the chapel.\"",
+        "tr": "\"Şapeldeki gibi.\""
+      },
+      "summary": {
+        "en": "The phrase comes from church music sung by voices alone. Over time it came to mean any singing without instrumental accompaniment, from Renaissance choirs to modern vocal groups.",
+        "tr": "İfade, yalnızca insan sesiyle söylenen kilise müziğinden gelir. Zamanla Rönesans korolarından bugünün vokal gruplarına kadar enstrüman eşliği olmayan her şarkı için kullanılır oldu."
+      },
+      "facts": [
+        {
+          "label": {
+            "en": "Cappella",
+            "tr": "Cappella"
+          },
+          "value": {
+            "en": "Chapel",
+            "tr": "Şapel"
+          },
+          "detail": {
+            "en": "The Italian word inside the phrase.",
+            "tr": "İfadenin içindeki İtalyanca kelime."
+          }
+        },
+        {
+          "label": {
+            "en": "Today",
+            "tr": "Bugün"
+          },
+          "value": {
+            "en": "No instruments",
+            "tr": "Enstrüman yok"
+          },
+          "detail": {
+            "en": "The meaning most people know.",
+            "tr": "Çoğu kişinin bildiği anlam."
+          }
+        }
+      ],
+      "source": {
+        "label": {
+          "en": "Britannica — A cappella"
+        },
+        "url": "https://www.britannica.com/art/a-cappella"
+      }
+    },
+    {
+      "slug": "charlie-parker-instrument",
+      "status": "pending",
+      "difficulty": "expert",
+      "category": "Music",
+      "theme": "coral",
+      "eyebrow": {
+        "en": "They called him Bird",
+        "tr": "Ona Bird derlerdi"
+      },
+      "text": {
+        "en": "Which instrument did jazz legend Charlie Parker play?",
+        "tr": "Caz efsanesi Charlie Parker hangi enstrümanı çalardı?"
+      },
+      "options": [
+        {
+          "en": "Trumpet",
+          "tr": "Trompet"
+        },
+        {
+          "en": "Alto saxophone",
+          "tr": "Alto saksafon"
+        },
+        {
+          "en": "Piano",
+          "tr": "Piyano"
+        },
+        {
+          "en": "Clarinet",
+          "tr": "Klarnet"
+        }
+      ],
+      "correctIndex": 1,
+      "answerTitle": {
+        "en": "The alto saxophone.",
+        "tr": "Alto saksafon."
+      },
+      "summary": {
+        "en": "Parker, nicknamed Bird, helped invent bebop in the 1940s with fast, complex lines that changed jazz. He recorded classics such as Ko-Ko and Ornithology alongside trumpeter Dizzy Gillespie.",
+        "tr": "Bird lakaplı Parker, 1940'larda cazı değiştiren hızlı ve karmaşık cümlelerle bebop'un doğuşunda başrol oynadı. Trompetçi Dizzy Gillespie ile Ko-Ko ve Ornithology gibi klasikleri kaydetti."
+      },
+      "facts": [
+        {
+          "label": {
+            "en": "Style",
+            "tr": "Tarz"
+          },
+          "value": {
+            "en": "Bebop",
+            "tr": "Bebop"
+          },
+          "detail": {
+            "en": "Born in the 1940s.",
+            "tr": "1940'larda doğdu."
+          }
+        },
+        {
+          "label": {
+            "en": "Partner",
+            "tr": "Partneri"
+          },
+          "value": {
+            "en": "Dizzy Gillespie",
+            "tr": "Dizzy Gillespie"
+          },
+          "detail": {
+            "en": "Trumpet to Parker's sax.",
+            "tr": "Parker'ın saksafonuna trompet."
+          }
+        }
+      ],
+      "source": {
+        "label": {
+          "en": "Britannica — Charlie Parker"
+        },
+        "url": "https://www.britannica.com/biography/Charlie-Parker"
+      }
+    },
+    {
+      "slug": "first-women-vote",
+      "status": "pending",
+      "difficulty": "expert",
+      "category": "History",
+      "theme": "amber",
+      "eyebrow": {
+        "en": "Votes for women",
+        "tr": "Kadınlara oy"
+      },
+      "text": {
+        "en": "Which was the first self-governing country to give women the vote in national elections?",
+        "tr": "Ulusal seçimlerde kadınlara oy hakkı veren ilk kendi kendini yöneten ülke hangisidir?"
+      },
+      "options": [
+        {
+          "en": "United States",
+          "tr": "Amerika Birleşik Devletleri"
+        },
+        {
+          "en": "United Kingdom",
+          "tr": "Birleşik Krallık"
+        },
+        {
+          "en": "New Zealand",
+          "tr": "Yeni Zelanda"
+        },
+        {
+          "en": "Finland",
+          "tr": "Finlandiya"
+        }
+      ],
+      "correctIndex": 2,
+      "answerTitle": {
+        "en": "New Zealand, in 1893.",
+        "tr": "Yeni Zelanda, 1893'te."
+      },
+      "summary": {
+        "en": "After years of petitions led by Kate Sheppard, New Zealand's Electoral Act became law on 19 September 1893. Women voted for the first time that November, decades before the UK and the US.",
+        "tr": "Kate Sheppard'ın öncülük ettiği yıllar süren dilekçelerden sonra Yeni Zelanda'nın Seçim Yasası 19 Eylül 1893'te yürürlüğe girdi. Kadınlar ilk kez o kasımda oy kullandı; Birleşik Krallık ve ABD'den onlarca yıl önce."
+      },
+      "facts": [
+        {
+          "label": {
+            "en": "Law",
+            "tr": "Yasa"
+          },
+          "value": {
+            "en": "19 Sep 1893",
+            "tr": "19 Eylül 1893"
+          },
+          "detail": {
+            "en": "The Electoral Act.",
+            "tr": "Seçim Yasası."
+          }
+        },
+        {
+          "label": {
+            "en": "Leader",
+            "tr": "Öncü"
+          },
+          "value": {
+            "en": "Kate Sheppard",
+            "tr": "Kate Sheppard"
+          },
+          "detail": {
+            "en": "She is on the NZ $10 note.",
+            "tr": "10 dolarlık Yeni Zelanda banknotunda."
+          }
+        }
+      ],
+      "source": {
+        "label": {
+          "en": "NZ History — Women and the vote"
+        },
+        "url": "https://nzhistory.govt.nz/politics/womens-suffrage"
+      }
+    },
+    {
+      "slug": "hundred-years-war-length",
+      "status": "pending",
+      "difficulty": "expert",
+      "category": "History",
+      "theme": "amber",
+      "eyebrow": {
+        "en": "Not quite a hundred",
+        "tr": "Tam yüz değil"
+      },
+      "text": {
+        "en": "How long did the Hundred Years' War actually last?",
+        "tr": "Yüz Yıl Savaşları aslında ne kadar sürdü?"
+      },
+      "options": [
+        {
+          "en": "99 years",
+          "tr": "99 yıl"
+        },
+        {
+          "en": "100 years",
+          "tr": "100 yıl"
+        },
+        {
+          "en": "116 years",
+          "tr": "116 yıl"
+        },
+        {
+          "en": "134 years",
+          "tr": "134 yıl"
+        }
+      ],
+      "correctIndex": 2,
+      "answerTitle": {
+        "en": "116 years, from 1337 to 1453.",
+        "tr": "116 yıl, 1337'den 1453'e."
+      },
+      "summary": {
+        "en": "The war between England and France was really a string of conflicts broken by long truces. It ended in 1453, the same year Constantinople fell to the Ottomans.",
+        "tr": "İngiltere ile Fransa arasındaki savaş aslında uzun ateşkeslerle bölünen bir dizi çatışmaydı. 1453'te, İstanbul'un Osmanlılar tarafından fethedildiği yıl sona erdi."
+      },
+      "facts": [
+        {
+          "label": {
+            "en": "Began",
+            "tr": "Başlangıç"
+          },
+          "value": {
+            "en": "1337",
+            "tr": "1337"
+          },
+          "detail": {
+            "en": "Edward III claimed the French throne.",
+            "tr": "III. Edward Fransız tahtında hak iddia etti."
+          }
+        },
+        {
+          "label": {
+            "en": "Ended",
+            "tr": "Bitiş"
+          },
+          "value": {
+            "en": "1453",
+            "tr": "1453"
+          },
+          "detail": {
+            "en": "Same year as the fall of Constantinople.",
+            "tr": "İstanbul'un fethiyle aynı yıl."
+          }
+        }
+      ],
+      "source": {
+        "label": {
+          "en": "Britannica — Hundred Years' War"
+        },
+        "url": "https://www.britannica.com/event/Hundred-Years-War"
+      }
+    },
+    {
+      "slug": "orwell-real-name",
+      "status": "pending",
+      "difficulty": "expert",
+      "category": "Books",
+      "theme": "amber",
+      "eyebrow": {
+        "en": "A pen name",
+        "tr": "Bir mahlas"
+      },
+      "text": {
+        "en": "What was George Orwell's real name?",
+        "tr": "George Orwell'in gerçek adı neydi?"
+      },
+      "options": [
+        {
+          "en": "Eric Arthur Blair",
+          "tr": "Eric Arthur Blair"
+        },
+        {
+          "en": "Arthur Eric Wells",
+          "tr": "Arthur Eric Wells"
+        },
+        {
+          "en": "George Edward Moore",
+          "tr": "George Edward Moore"
+        },
+        {
+          "en": "Edward Arthur Gray",
+          "tr": "Edward Arthur Gray"
+        }
+      ],
+      "correctIndex": 0,
+      "answerTitle": {
+        "en": "Eric Arthur Blair.",
+        "tr": "Eric Arthur Blair."
+      },
+      "summary": {
+        "en": "Blair was born in 1903 in Motihari, India. He took the name George Orwell in 1933, partly after the River Orwell in Suffolk, and wrote Animal Farm and Nineteen Eighty-Four under it.",
+        "tr": "Blair 1903'te Hindistan'ın Motihari kentinde doğdu. George Orwell adını 1933'te, kısmen Suffolk'taki Orwell Nehri'nden esinlenerek aldı; Hayvan Çiftliği ve Bin Dokuz Yüz Seksen Dört'ü bu adla yazdı."
+      },
+      "facts": [
+        {
+          "label": {
+            "en": "Born",
+            "tr": "Doğum"
+          },
+          "value": {
+            "en": "1903, India",
+            "tr": "1903, Hindistan"
+          },
+          "detail": {
+            "en": "In Motihari, Bihar.",
+            "tr": "Bihar'daki Motihari'de."
+          }
+        },
+        {
+          "label": {
+            "en": "Pen name",
+            "tr": "Mahlas"
+          },
+          "value": {
+            "en": "1933",
+            "tr": "1933"
+          },
+          "detail": {
+            "en": "First used for Down and Out in Paris and London.",
+            "tr": "İlk kez Paris ve Londra'da Beş Parasız'da kullandı."
+          }
+        }
+      ],
+      "source": {
+        "label": {
+          "en": "Britannica — George Orwell"
+        },
+        "url": "https://www.britannica.com/biography/George-Orwell"
+      }
+    },
+    {
+      "slug": "raskolnikov-novel",
+      "status": "pending",
+      "difficulty": "expert",
+      "category": "Books",
+      "theme": "amber",
+      "eyebrow": {
+        "en": "A student with an axe",
+        "tr": "Baltalı bir öğrenci"
+      },
+      "text": {
+        "en": "In which novel is Raskolnikov the main character?",
+        "tr": "Raskolnikov hangi romanın ana karakteridir?"
+      },
+      "options": [
+        {
+          "en": "The Brothers Karamazov",
+          "tr": "Karamazov Kardeşler"
+        },
+        {
+          "en": "Anna Karenina",
+          "tr": "Anna Karenina"
+        },
+        {
+          "en": "Crime and Punishment",
+          "tr": "Suç ve Ceza"
+        },
+        {
+          "en": "Dead Souls",
+          "tr": "Ölü Canlar"
+        }
+      ],
+      "correctIndex": 2,
+      "answerTitle": {
+        "en": "Crime and Punishment, by Dostoevsky.",
+        "tr": "Dostoyevski'nin Suç ve Ceza'sı."
+      },
+      "summary": {
+        "en": "Published in 1866, the novel follows a poor former student in St Petersburg who commits a murder and is then consumed by guilt. Much of the book is a duel of minds with the investigator Porfiry Petrovich.",
+        "tr": "1866'da yayımlanan roman, St. Petersburg'da bir cinayet işleyen ve ardından vicdan azabıyla kıvranan yoksul bir eski öğrenciyi anlatır. Kitabın büyük kısmı, sorgu yargıcı Porfiri Petroviç ile bir zekâ düellosudur."
+      },
+      "facts": [
+        {
+          "label": {
+            "en": "Published",
+            "tr": "Yayın"
+          },
+          "value": {
+            "en": "1866",
+            "tr": "1866"
+          },
+          "detail": {
+            "en": "First as a magazine serial.",
+            "tr": "Önce dergide tefrika olarak."
+          }
+        },
+        {
+          "label": {
+            "en": "Setting",
+            "tr": "Mekân"
+          },
+          "value": {
+            "en": "St Petersburg",
+            "tr": "St. Petersburg"
+          },
+          "detail": {
+            "en": "The city is almost a character.",
+            "tr": "Şehir neredeyse bir karakter."
+          }
+        }
+      ],
+      "source": {
+        "label": {
+          "en": "Britannica — Crime and Punishment"
+        },
+        "url": "https://www.britannica.com/topic/Crime-and-Punishment-novel"
+      }
+    },
+    {
+      "slug": "nepal-flag-shape",
+      "status": "pending",
+      "difficulty": "expert",
+      "category": "World",
+      "theme": "blue",
+      "eyebrow": {
+        "en": "Not a rectangle",
+        "tr": "Dikdörtgen değil"
+      },
+      "text": {
+        "en": "Which is the only country whose national flag is not a rectangle?",
+        "tr": "Ulusal bayrağı dikdörtgen olmayan tek ülke hangisidir?"
+      },
+      "options": [
+        {
+          "en": "Switzerland",
+          "tr": "İsviçre"
+        },
+        {
+          "en": "Nepal",
+          "tr": "Nepal"
+        },
+        {
+          "en": "Bhutan",
+          "tr": "Butan"
+        },
+        {
+          "en": "Vatican City",
+          "tr": "Vatikan"
+        }
+      ],
+      "correctIndex": 1,
+      "answerTitle": {
+        "en": "Nepal.",
+        "tr": "Nepal."
+      },
+      "summary": {
+        "en": "Nepal's flag is two stacked pennants, said to stand for the Himalayas and for the country's two main religions. Switzerland and Vatican City have square flags, but those are still rectangles of a kind.",
+        "tr": "Nepal'in bayrağı üst üste iki flamadan oluşur; Himalayaları ve ülkenin iki ana dinini simgelediği söylenir. İsviçre ve Vatikan'ın bayrakları karedir ama kare de bir tür dikdörtgendir."
+      },
+      "facts": [
+        {
+          "label": {
+            "en": "Shape",
+            "tr": "Şekil"
+          },
+          "value": {
+            "en": "Two pennants",
+            "tr": "İki flama"
+          },
+          "detail": {
+            "en": "Stacked one above the other.",
+            "tr": "Üst üste duran."
+          }
+        },
+        {
+          "label": {
+            "en": "Symbols",
+            "tr": "Simgeler"
+          },
+          "value": {
+            "en": "Moon and sun",
+            "tr": "Ay ve güneş"
+          },
+          "detail": {
+            "en": "One in each pennant.",
+            "tr": "Her flamada bir tane."
+          }
+        }
+      ],
+      "source": {
+        "label": {
+          "en": "Wikipedia — Flag of Nepal"
+        },
+        "url": "https://en.wikipedia.org/wiki/Flag_of_Nepal"
+      }
+    },
+    {
+      "slug": "sudan-pyramids",
+      "status": "pending",
+      "difficulty": "expert",
+      "category": "World",
+      "theme": "blue",
+      "eyebrow": {
+        "en": "Beyond Giza",
+        "tr": "Gize'nin ötesinde"
+      },
+      "text": {
+        "en": "Which country has more pyramids than Egypt?",
+        "tr": "Hangi ülkede Mısır'dan daha fazla piramit vardır?"
+      },
+      "options": [
+        {
+          "en": "Mexico",
+          "tr": "Meksika"
+        },
+        {
+          "en": "Sudan",
+          "tr": "Sudan"
+        },
+        {
+          "en": "Peru",
+          "tr": "Peru"
+        },
+        {
+          "en": "China",
+          "tr": "Çin"
+        }
+      ],
+      "correctIndex": 1,
+      "answerTitle": {
+        "en": "Sudan, with around 200 or more.",
+        "tr": "Sudan, 200'ü aşkın piramitle."
+      },
+      "summary": {
+        "en": "The Nubian pyramids were built by the kings and queens of the Kingdom of Kush, mostly around Meroë. They are smaller and steeper than Egypt's, but there are far more of them: roughly 200 or more against about 120.",
+        "tr": "Nubya piramitleri Kuş Krallığı'nın kral ve kraliçeleri tarafından, çoğu Meroe çevresine yapıldı. Mısır'dakilerden daha küçük ve diktirler ama sayıca çok daha fazlalar: yaklaşık 120'ye karşı 200'ü aşkın."
+      },
+      "facts": [
+        {
+          "label": {
+            "en": "Sudan",
+            "tr": "Sudan"
+          },
+          "value": {
+            "en": "200+",
+            "tr": "200+"
+          },
+          "detail": {
+            "en": "Built by the Kingdom of Kush.",
+            "tr": "Kuş Krallığı yaptırdı."
+          }
+        },
+        {
+          "label": {
+            "en": "Egypt",
+            "tr": "Mısır"
+          },
+          "value": {
+            "en": "~120",
+            "tr": "~120"
+          },
+          "detail": {
+            "en": "Including the three at Giza.",
+            "tr": "Gize'deki üçü dahil."
+          }
+        }
+      ],
+      "source": {
+        "label": {
+          "en": "Wikipedia — Nubian pyramids"
+        },
+        "url": "https://en.wikipedia.org/wiki/Nubian_pyramids"
+      }
     }
   ]
 }
