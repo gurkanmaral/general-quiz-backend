@@ -87,7 +87,7 @@ export function dailyRoutes(service: DailyService, now: () => Date, requireUser:
             status: 400,
             code: DAILY_PROBLEM_CODES.invalidAnswer,
             title: 'Invalid answer',
-            detail: 'Send { selectedIndex: 0-3, playedOn: "YYYY-MM-DD" }.',
+            detail: 'Send { position: 0-4, selectedIndex: 0-3, playedOn: "YYYY-MM-DD" }.',
           });
         }
         if (!isTodaySomewhere(body.data.playedOn, at)) return invalidToday(c, 'playedOn');
@@ -101,6 +101,14 @@ export function dailyRoutes(service: DailyService, now: () => Date, requireUser:
           });
         }
         const result = await service.answer(user.id, dailyDate, body.data, at);
+        if (!result.ok && result.reason === 'invalidPosition') {
+          return problem(c, {
+            status: 400,
+            code: DAILY_PROBLEM_CODES.invalidAnswer,
+            title: 'Invalid answer',
+            detail: `The Daily for ${dailyDate} has no question at that position.`,
+          });
+        }
         if (!result.ok) {
           return result.reason === 'notScheduled'
             ? notScheduled(c, dailyDate)

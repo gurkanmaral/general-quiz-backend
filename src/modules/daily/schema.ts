@@ -20,8 +20,8 @@ export const scheduleEntry = knoDaily.table('schedule_entry', {
 });
 
 /**
- * A signed-in player's answer to one Daily Date (FR-8: one row per player and date, first answer
- * final). The only cross-module reference is the user id (AD-2); rows go with the account.
+ * A signed-in player's answer to one question of a Daily Date (FR-8: one row per player, date and
+ * position, first answer final). The only cross-module reference is the user id (AD-2); rows go with the account.
  */
 export const answer = knoDaily.table(
   'answer',
@@ -30,6 +30,8 @@ export const answer = knoDaily.table(
       .notNull()
       .references(() => accountsUserTable.id, { onDelete: 'cascade' }),
     dailyDate: date('daily_date', { mode: 'string' }).notNull(),
+    /** Which of the day's questions (0 = the scheduled one; single-question days only have 0). */
+    position: smallint('position').notNull().default(0),
     questionSlug: text('question_slug').notNull(),
     selectedIndex: smallint('selected_index').notNull(),
     correct: boolean('correct').notNull(),
@@ -38,7 +40,7 @@ export const answer = knoDaily.table(
     playedOn: date('played_on', { mode: 'string' }).notNull(),
     createdAt: timestamp('created_at', { withTimezone: true }).notNull().defaultNow(),
   },
-  (table) => [primaryKey({ columns: [table.userId, table.dailyDate] })],
+  (table) => [primaryKey({ columns: [table.userId, table.dailyDate, table.position] })],
 );
 
 /**
@@ -50,3 +52,19 @@ export const fallbackAssignment = knoDaily.table('fallback_assignment', {
   questionSlug: text('question_slug').notNull(),
   assignedAt: timestamp('assigned_at', { withTimezone: true }).notNull().defaultNow(),
 });
+
+/**
+ * The questions of one Daily Date in play order, stored the first time the date is served so the
+ * set never changes once played. Position 0 is the scheduled question; the rest come from the
+ * Daily pool, one per island where it allows. Dates before DAILY_FIVE_SINCE have no rows.
+ */
+export const dailySet = knoDaily.table(
+  'daily_set',
+  {
+    dailyDate: date('daily_date', { mode: 'string' }).notNull(),
+    position: smallint('position').notNull(),
+    questionSlug: text('question_slug').notNull(),
+    createdAt: timestamp('created_at', { withTimezone: true }).notNull().defaultNow(),
+  },
+  (table) => [primaryKey({ columns: [table.dailyDate, table.position] })],
+);

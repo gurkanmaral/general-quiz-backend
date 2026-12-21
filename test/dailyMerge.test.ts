@@ -26,6 +26,7 @@ async function correctIndexOf(dailyDate: string): Promise<number> {
 function localPlay(dailyDate: string, overrides: Partial<DailyPlay> = {}): DailyPlay {
   return {
     dailyDate,
+    position: 0,
     questionSlug: rotationSlug(schedule.rotation, dailyDate)!,
     selectedIndex: 0,
     correct: false,

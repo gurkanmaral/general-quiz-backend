@@ -24,7 +24,7 @@ describe('contracts', () => {
       video: { title: text, creator: 'c', url: 'https://example.com' }, source: { label: text, url: 'https://example.com' },
     };
     expect(DailyResponseSchema.safeParse({ dailyDate: '2026-11-16', question }).success).toBe(false);
-    expect(DailyResponseSchema.safeParse({ dailyDate: '2026-11-16', question: { ...question, options: [text, text, text, text] } }).success).toBe(true);
+    expect(DailyResponseSchema.safeParse({ dailyDate: '2026-11-16', question: { ...question, options: [text, text, text, text] }, questions: [{ ...question, options: [text, text, text, text] }] }).success).toBe(true);
   });
 
   it('labels Rarity with a "<1%" floor (FR-19)', () => {

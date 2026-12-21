@@ -4,6 +4,12 @@ import { DailyDateSchema, LocalizedTextSchema } from './common';
 export const QUESTION_CATEGORIES = ['Movies', 'Books', 'Science', 'History', 'Music', 'Technology', 'World'] as const;
 export const QUESTION_THEMES = ['violet', 'crimson', 'cyan', 'amber', 'coral', 'blue', 'emerald'] as const;
 export const OPTIONS_PER_DAILY_QUESTION = 4;
+/** Questions in one Daily: five, each from a different island when the pool allows. */
+export const DAILY_QUESTION_COUNT = 5;
+/** The first Daily Date with five questions; earlier dates keep their single question. */
+export const DAILY_FIVE_SINCE = '2026-12-21';
+/** Index of a question within its Daily (0 = the scheduled one). */
+export const DailyPositionSchema = z.number().int().min(0).max(DAILY_QUESTION_COUNT - 1);
 
 export const QuestionCategorySchema = z.enum(QUESTION_CATEGORIES);
 export type QuestionCategory = z.infer<typeof QuestionCategorySchema>;
@@ -44,7 +50,10 @@ export const DailyParamsSchema = z.object({ dailyDate: DailyDateSchema });
 /** `GET /api/v1/daily/{dailyDate}` response body. */
 export const DailyResponseSchema = z.object({
   dailyDate: DailyDateSchema,
+  /** The day's first question, `questions[0]` (for clients that show a single question). */
   question: DailyQuestionSchema,
+  /** The day's questions in play order. A Daily Date counts for the Streak once all are answered. */
+  questions: z.array(DailyQuestionSchema).min(1).max(DAILY_QUESTION_COUNT),
 });
 export type DailyResponse = z.infer<typeof DailyResponseSchema>;
 
@@ -74,6 +83,8 @@ export type Streak = z.infer<typeof StreakSchema>;
 /** One answered Daily Date of a signed-in player. */
 export const DailyPlaySchema = z.object({
   dailyDate: DailyDateSchema,
+  /** Which of the day's questions this answers; 0 when absent (single-question clients). */
+  position: DailyPositionSchema.default(0),
   questionSlug: z.string().min(1),
   selectedIndex: z.number().int().min(0).max(OPTIONS_PER_DAILY_QUESTION - 1),
   correct: z.boolean(),
@@ -85,6 +96,8 @@ export type DailyPlay = z.infer<typeof DailyPlaySchema>;
 
 /** `POST /api/v1/daily/{dailyDate}/answer` body. */
 export const DailyAnswerBodySchema = z.object({
+  /** Which of the day's questions is answered; 0 when absent. */
+  position: DailyPositionSchema.default(0),
   selectedIndex: z.number().int().min(0).max(OPTIONS_PER_DAILY_QUESTION - 1),
   /** The player's local date now (AD-5). */
   playedOn: DailyDateSchema,
@@ -102,8 +115,10 @@ export type DailyAnswerResponse = z.infer<typeof DailyAnswerResponseSchema>;
 export const DailyHistoryQuerySchema = z.object({ today: DailyDateSchema });
 
 export const DailyHistoryResponseSchema = z.object({
-  /** Every answered Daily Date, oldest first. Unlisted dates are "not played". */
+  /** Every answered question, oldest Daily Date first. Unlisted dates are "not played". */
   plays: z.array(DailyPlaySchema),
+  /** Daily Dates whose questions are all answered (only these count for the Streak). */
+  complete: z.array(DailyDateSchema),
   streak: StreakSchema,
 });
 export type DailyHistoryResponse = z.infer<typeof DailyHistoryResponseSchema>;

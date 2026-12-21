@@ -1,9 +1,9 @@
 import { and, asc, eq, gte, inArray, notInArray, sql } from 'drizzle-orm';
-import { isCalendarDate, type DailyPlay, type DailyQuestion, type DailyResponse, type Streak } from '../../contracts';
+import { DAILY_FIVE_SINCE, DAILY_QUESTION_COUNT, isCalendarDate, type DailyPlay, type DailyQuestion, type DailyResponse, type Streak } from '../../contracts';
 import { computeStreak, dayNumber, daysBetween, rotationSlug, type DailyRotation } from '../../shared';
 import type { DbExecutor } from '../../db/client';
 import { anyChanged, excluded } from '../../db/upsert';
-import { answer, fallbackAssignment, rotation, scheduleEntry } from './schema';
+import { answer, dailySet, fallbackAssignment, rotation, scheduleEntry } from './schema';
 
 /** Supplied by the app factory (from the quizzes module) so `daily` does not import `quizzes`. */
 export type QuestionLookup = (slug: string) => Promise<DailyQuestion | undefined>;
@@ -44,6 +44,7 @@ type AnswerRow = typeof answer.$inferSelect;
 function toPlay(row: AnswerRow): DailyPlay {
   return {
     dailyDate: row.dailyDate,
+    position: row.position,
     questionSlug: row.questionSlug,
     selectedIndex: row.selectedIndex,
     correct: row.correct,
@@ -52,11 +53,102 @@ function toPlay(row: AnswerRow): DailyPlay {
   };
 }
 
-function streakOf(plays: readonly DailyPlay[], today: string): Streak {
-  return computeStreak(plays, today);
+/**
+ * Daily Dates whose questions are all answered: as many distinct positions as the date's stored
+ * set (a date without one, such as any date before DAILY_FIVE_SINCE, has a single question).
+ */
+export function completeDates(plays: readonly DailyPlay[], setSizes: ReadonlyMap<string, number>): string[] {
+  const answered = new Map<string, Set<number>>();
+  for (const play of plays) {
+    const positions = answered.get(play.dailyDate) ?? new Set<number>();
+    positions.add(play.position);
+    answered.set(play.dailyDate, positions);
+  }
+  return [...answered]
+    .filter(([dailyDate, positions]) => positions.size >= (setSizes.get(dailyDate) ?? 1))
+    .map(([dailyDate]) => dailyDate)
+    .sort();
 }
 
-export type MergeResult = { plays: DailyPlay[]; streak: Streak; merged: number; skipped: number };
+/** The Streak counts complete Daily Dates only, on the day the last of their questions was answered. */
+function streakOf(plays: readonly DailyPlay[], complete: readonly string[], today: string): Streak {
+  const done = new Set(complete);
+  const finishedOn = new Map<string, string>();
+  for (const play of plays) {
+    if (!done.has(play.dailyDate)) continue;
+    const seen = finishedOn.get(play.dailyDate);
+    if (!seen || play.playedOn > seen) finishedOn.set(play.dailyDate, play.playedOn);
+  }
+  return computeStreak([...finishedOn].map(([dailyDate, playedOn]) => ({ dailyDate, playedOn })), today);
+}
+
+/** Stored set sizes for the given Daily Dates. */
+async function setSizesOf(db: DbExecutor, dates: readonly string[]): Promise<Map<string, number>> {
+  if (dates.length === 0) return new Map();
+  const rows = await db
+    .select({ dailyDate: dailySet.dailyDate, size: sql<number>`count(*)::int` })
+    .from(dailySet)
+    .where(inArray(dailySet.dailyDate, [...new Set(dates)]))
+    .groupBy(dailySet.dailyDate);
+  return new Map(rows.map((row) => [row.dailyDate, row.size]));
+}
+
+/** Completion and Streak of one player's plays. */
+async function progressOf(db: DbExecutor, plays: readonly DailyPlay[], today: string): Promise<{ complete: string[]; streak: Streak }> {
+  const complete = completeDates(plays, await setSizesOf(db, plays.map((play) => play.dailyDate)));
+  return { complete, streak: streakOf(plays, complete, today) };
+}
+
+/** A Daily-pool question as the set builder sees it. */
+export type SetCandidate = { slug: string; category: string };
+
+/** FNV-1a: a stable tie-break so the same date and pool always give the same set. */
+function hashOf(text: string): number {
+  let hash = 0x811c9dc5;
+  for (let index = 0; index < text.length; index += 1) {
+    hash ^= text.charCodeAt(index);
+    hash = Math.imul(hash, 0x01000193);
+  }
+  return hash >>> 0;
+}
+
+/**
+ * The questions of a five-question Daily: `first` (the scheduled one), then pool questions from
+ * islands not yet in the set, least used first; when there are not enough islands, any least-used
+ * question fills the rest. Questions pinned to other dates (`reserved`) are used only as a last
+ * resort. Deterministic for the same inputs.
+ */
+export function pickDailySet(
+  first: SetCandidate,
+  pool: readonly SetCandidate[],
+  uses: ReadonlyMap<string, number>,
+  reserved: ReadonlySet<string>,
+  dailyDate: string,
+  size = DAILY_QUESTION_COUNT,
+): string[] {
+  const rank = (a: SetCandidate, b: SetCandidate) =>
+    (uses.get(a.slug) ?? 0) - (uses.get(b.slug) ?? 0) || hashOf(dailyDate + a.slug) - hashOf(dailyDate + b.slug) || a.slug.localeCompare(b.slug);
+  const others = pool.filter((candidate) => candidate.slug !== first.slug);
+  const free = others.filter((candidate) => !reserved.has(candidate.slug)).sort(rank);
+  const pinned = others.filter((candidate) => reserved.has(candidate.slug)).sort(rank);
+  const picked = [first];
+  const islands = new Set([first.category]);
+  for (const list of [free, pinned]) {
+    for (const candidate of list) {
+      if (picked.length >= size) break;
+      if (islands.has(candidate.category)) continue;
+      picked.push(candidate);
+      islands.add(candidate.category);
+    }
+  }
+  for (const candidate of [...free, ...pinned]) {
+    if (picked.length >= size) break;
+    if (!picked.includes(candidate)) picked.push(candidate);
+  }
+  return picked.map((candidate) => candidate.slug);
+}
+
+export type MergeResult = { plays: DailyPlay[]; complete: string[]; streak: Streak; merged: number; skipped: number };
 
 /** A local play the server can accept: real dates in order, nothing after "today" anywhere, nothing answered in the future. */
 function isPlausible(play: DailyPlay, now: Date): boolean {
@@ -74,7 +166,7 @@ function isPlausible(play: DailyPlay, now: Date): boolean {
 
 export type AnswerResult =
   | { ok: true; play: DailyPlay; correctIndex: number; streak: Streak }
-  | { ok: false; reason: 'notScheduled' | 'alreadyAnswered' };
+  | { ok: false; reason: 'notScheduled' | 'alreadyAnswered' | 'invalidPosition' };
 
 /**
  * AD-5 for reads: a real `YYYY-MM-DD` that is not after the latest "today on Earth".
@@ -136,6 +228,58 @@ export function createDailyService(db: DbExecutor, lookupQuestion: QuestionLooku
     return stored ? lookupQuestion(stored.questionSlug) : undefined;
   }
 
+  /** Pool questions with their islands; unpublished slugs drop out. */
+  async function candidates(): Promise<SetCandidate[]> {
+    const found = await Promise.all((await dailyPool()).map(async (slug) => ({ slug, question: await lookupQuestion(slug) })));
+    return found.flatMap(({ slug, question }) => (question ? [{ slug, category: question.category }] : []));
+  }
+
+  /** How often each question already appears in a stored set, and the slugs pinned to other dates. */
+  async function usage(dailyDate: string): Promise<{ uses: Map<string, number>; reserved: Set<string> }> {
+    const [counts, pinned] = await Promise.all([
+      db.select({ slug: dailySet.questionSlug, uses: sql<number>`count(*)::int` }).from(dailySet).groupBy(dailySet.questionSlug),
+      db.select({ slug: scheduleEntry.questionSlug, dailyDate: scheduleEntry.dailyDate }).from(scheduleEntry),
+    ]);
+    return {
+      uses: new Map(counts.map((row) => [row.slug, row.uses])),
+      reserved: new Set(pinned.filter((row) => row.dailyDate !== dailyDate).map((row) => row.slug)),
+    };
+  }
+
+  /**
+   * The stored set of a date, built and stored on first use; a stored question that is no longer
+   * published is replaced at its position (so positions, and answers to them, stay put).
+   */
+  async function questionsOf(dailyDate: string, first: DailyQuestion): Promise<DailyQuestion[]> {
+    let rows = await db.select().from(dailySet).where(eq(dailySet.dailyDate, dailyDate)).orderBy(asc(dailySet.position));
+    if (rows.length === 0) {
+      const { uses, reserved } = await usage(dailyDate);
+      const slugs = pickDailySet({ slug: first.slug, category: first.category }, await candidates(), uses, reserved, dailyDate);
+      await db
+        .insert(dailySet)
+        .values(slugs.map((questionSlug, position) => ({ dailyDate, position, questionSlug })))
+        .onConflictDoNothing();
+      rows = await db.select().from(dailySet).where(eq(dailySet.dailyDate, dailyDate)).orderBy(asc(dailySet.position));
+    }
+    const questions: DailyQuestion[] = [];
+    for (const row of rows) {
+      const question = await lookupQuestion(row.questionSlug);
+      if (question) {
+        questions.push(question);
+        continue;
+      }
+      const taken = new Set(rows.map((other) => other.questionSlug));
+      const { uses, reserved } = await usage(dailyDate);
+      const pool = (await candidates()).filter((candidate) => !taken.has(candidate.slug));
+      const [replacement] = pickDailySet({ slug: '', category: '' }, pool, uses, reserved, dailyDate, 2).slice(1);
+      const next = replacement ? await lookupQuestion(replacement) : undefined;
+      if (!next) continue;
+      await db.update(dailySet).set({ questionSlug: next.slug }).where(and(eq(dailySet.dailyDate, dailyDate), eq(dailySet.position, row.position)));
+      questions.push(next);
+    }
+    return questions.length ? questions : [first];
+  }
+
   return {
     /**
      * The Daily for a date: an entry whose Question is no longer published falls back to the
@@ -143,9 +287,18 @@ export function createDailyService(db: DbExecutor, lookupQuestion: QuestionLooku
      * (FR-37). Callers validate the date first (AD-5), so future dates never get one.
      */
     async getDaily(dailyDate: string): Promise<DailyResponse | undefined> {
+      const first = await this.firstQuestion(dailyDate);
+      if (!first) return undefined;
+      if (dailyDate < DAILY_FIVE_SINCE) return { dailyDate, question: first, questions: [first] };
+      const questions = await questionsOf(dailyDate, first);
+      return { dailyDate, question: questions[0]!, questions };
+    },
+
+    /** The scheduled (first) question of a date: entry, stored fallback, rotation, or a new fallback. */
+    async firstQuestion(dailyDate: string): Promise<DailyQuestion | undefined> {
       for (const slug of await scheduledSlugs(db, dailyDate)) {
         const question = await lookupQuestion(slug);
-        if (question) return { dailyDate, question };
+        if (question) return question;
       }
       // A stored fallback whose Question was unpublished is replaced (only that stale row).
       const [stale] = await db.select().from(fallbackAssignment).where(eq(fallbackAssignment.dailyDate, dailyDate)).limit(1);
@@ -154,41 +307,43 @@ export function createDailyService(db: DbExecutor, lookupQuestion: QuestionLooku
           .delete(fallbackAssignment)
           .where(and(eq(fallbackAssignment.dailyDate, dailyDate), eq(fallbackAssignment.questionSlug, stale.questionSlug)));
       }
-      const question = await assignFallback(dailyDate);
-      return question ? { dailyDate, question } : undefined;
+      return assignFallback(dailyDate);
     },
 
     /** Every answered Daily of a player (oldest first) and the Streak as of the player's `today`. */
-    async getHistory(userId: string, today: string): Promise<{ plays: DailyPlay[]; streak: Streak }> {
-      const rows = await db.select().from(answer).where(eq(answer.userId, userId)).orderBy(asc(answer.dailyDate));
+    async getHistory(userId: string, today: string): Promise<{ plays: DailyPlay[]; complete: string[]; streak: Streak }> {
+      const rows = await db.select().from(answer).where(eq(answer.userId, userId)).orderBy(asc(answer.dailyDate), asc(answer.position));
       const plays = rows.map(toPlay);
-      return { plays, streak: streakOf(plays, today) };
+      return { plays, ...(await progressOf(db, plays, today)) };
     },
 
     /**
      * Records a player's answer; the first answer per Daily Date is final (FR-8). Correctness is
      * decided here against the scheduled Question (AD-3). Callers validate dates first (AD-5).
      */
-    async answer(userId: string, dailyDate: string, input: { selectedIndex: number; playedOn: string }, now: Date): Promise<AnswerResult> {
+    async answer(userId: string, dailyDate: string, input: { position: number; selectedIndex: number; playedOn: string }, now: Date): Promise<AnswerResult> {
       const daily = await this.getDaily(dailyDate);
       if (!daily) return { ok: false, reason: 'notScheduled' };
+      const question = daily.questions[input.position];
+      if (!question) return { ok: false, reason: 'invalidPosition' };
       const inserted = await db
         .insert(answer)
         .values({
           userId,
           dailyDate,
-          questionSlug: daily.question.slug,
+          position: input.position,
+          questionSlug: question.slug,
           selectedIndex: input.selectedIndex,
-          correct: input.selectedIndex === daily.question.correctIndex,
+          correct: input.selectedIndex === question.correctIndex,
           answeredAt: now,
           playedOn: input.playedOn,
         })
-        .onConflictDoNothing({ target: [answer.userId, answer.dailyDate] })
+        .onConflictDoNothing({ target: [answer.userId, answer.dailyDate, answer.position] })
         .returning();
       const row = inserted[0];
       if (!row) return { ok: false, reason: 'alreadyAnswered' };
       const { streak } = await this.getHistory(userId, input.playedOn);
-      return { ok: true, play: toPlay(row), correctIndex: daily.question.correctIndex, streak };
+      return { ok: true, play: toPlay(row), correctIndex: question.correctIndex, streak };
     },
 
     /**
@@ -204,8 +359,9 @@ export function createDailyService(db: DbExecutor, lookupQuestion: QuestionLooku
           skipped += 1;
           continue;
         }
-        const seen = byDate.get(play.dailyDate);
-        if (!seen || Date.parse(play.answeredAt) < Date.parse(seen.answeredAt)) byDate.set(play.dailyDate, play);
+        const key = `${play.dailyDate}#${play.position}`;
+        const seen = byDate.get(key);
+        if (!seen || Date.parse(play.answeredAt) < Date.parse(seen.answeredAt)) byDate.set(key, play);
       }
       const questions = new Map<string, DailyQuestion | undefined>();
       const rows = [];
@@ -215,6 +371,7 @@ export function createDailyService(db: DbExecutor, lookupQuestion: QuestionLooku
         rows.push({
           userId,
           dailyDate: play.dailyDate,
+          position: play.position,
           questionSlug: play.questionSlug,
           selectedIndex: play.selectedIndex,
           correct: question ? play.selectedIndex === question.correctIndex : play.correct,
@@ -228,7 +385,7 @@ export function createDailyService(db: DbExecutor, lookupQuestion: QuestionLooku
           .insert(answer)
           .values(rows)
           .onConflictDoUpdate({
-            target: [answer.userId, answer.dailyDate],
+            target: [answer.userId, answer.dailyDate, answer.position],
             set: {
               questionSlug: excluded(answer.questionSlug),
               selectedIndex: excluded(answer.selectedIndex),
@@ -312,7 +469,11 @@ export async function dailyStatusOf(db: DbExecutor, userIds: readonly string[], 
   const rows = await db.select().from(answer).where(inArray(answer.userId, [...new Set(userIds)])).orderBy(asc(answer.dailyDate));
   const plays = new Map<string, DailyPlay[]>(userIds.map((id) => [id, []]));
   for (const row of rows) plays.get(row.userId)?.push(toPlay(row));
-  for (const [id, list] of plays) result.set(id, { streak: streakOf(list, today), played: list.some((play) => play.dailyDate === today) });
+  const sizes = await setSizesOf(db, rows.map((row) => row.dailyDate));
+  for (const [id, list] of plays) {
+    const complete = completeDates(list, sizes);
+    result.set(id, { streak: streakOf(list, complete, today), played: complete.includes(today) });
+  }
   return result;
 }
 
