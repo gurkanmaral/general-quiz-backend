@@ -7,8 +7,8 @@ import { DEFAULT_AUTH_URL, DEV_AUTH_SECRET } from '../env';
 import { AUTH_BASE_PATH, createAccounts, createDevMailer, type AuthConfig } from '../modules/accounts';
 import { createDailyService, dailyPlayerIds, dailyRoutes, dailyStatusOf, deleteDailyUserData, isTodaySomewhere } from '../modules/daily';
 import { addMissed, createProgress, deleteProgressUserData, playerRoutes, profileRoutes, reviewRoutes, type Progress, type RecordedGameResult } from '../modules/progress';
-import { createSocial, deleteSocialUserData, friendsRoutes, linkRoutes, notificationRoutes, socialSettingsRoutes } from '../modules/social';
-import { createLobbyHub, deleteLobbiesUserData, lobbyPlayerIds, lobbyRoutes, playedTogether, saveLobbyGame, type Clock } from '../modules/lobbies';
+import { createSocial, deleteSocialUserData, friendsRoutes, groupRoutes, linkRoutes, newLinkToken, notificationRoutes, socialSettingsRoutes } from '../modules/social';
+import { createLobbyHub, deleteLobbiesUserData, isGuestId, lobbyPlayerIds, lobbyRoutes, playedTogether, saveLobbyGame, type Clock } from '../modules/lobbies';
 import { createDuels, deleteDuelsUserData, duelRoutes } from '../modules/duels';
 import { createPush, deletePushUserData, pushRoutes, type PushSender } from '../modules/push';
 import { MIXED_QUIZ_TITLE, questionsBySlug, quizTitles, createSoloGames, deleteQuizzesUserData, drawQuestions, getPublishedQuestion, publishedDailyPoolSlugs, playableQuiz, quizzesRoutes, soloGameRoutes, soloPlayerIds, type Random } from '../modules/quizzes';
@@ -80,16 +80,19 @@ export function createApp({ db, logger, now = () => new Date(), random, auth, lo
     // Lobby Games update Quiz Records, Badges and Titles through `progress` (AD-8, FR-34); one transaction.
     recordGame: (result) =>
       db.transaction(async (tx) => {
+        // Guests play along, but only accounts have records.
+        const standings = result.standings.filter((standing) => !isGuestId(standing.userId));
+        if (standings.length === 0) return new Map<string, UnlockedAward[]>();
         const endedAt = now();
         await saveLobbyGame(tx, {
           code: result.code,
           quizSlug: result.quizSlug,
           questionCount: result.questionCount,
           endedAt,
-          players: result.standings.map(({ userId, score, correct, rank }) => ({ userId, score, correct, rank })),
+          players: standings.map(({ userId, score, correct, rank }) => ({ userId, score, correct, rank })),
         });
         const unlocks = new Map<string, UnlockedAward[]>();
-        for (const standing of result.standings) {
+        for (const standing of standings) {
           const answers = result.outcomes.get(standing.userId) ?? [];
           if (answers.length === 0) continue;
           await addMissed(tx, standing.userId, answers.filter((item) => !item.correct).map((item) => item.questionSlug), endedAt);
@@ -118,6 +121,7 @@ export function createApp({ db, logger, now = () => new Date(), random, auth, lo
     titles: async (slugs) => new Map([...(await quizTitles(db, slugs)), [MIXED_QUIZ_SLUG, MIXED_QUIZ_TITLE]]),
     draw: (slug, count) => drawQuestions(db, slug, count, random),
     questions: questionsBySlug,
+    newToken: newLinkToken,
     notify: (toId, fromId, data) => social.notifications.notify(toId, 'duel', fromId, data),
     onMissed,
   });
@@ -184,9 +188,10 @@ export function createApp({ db, logger, now = () => new Date(), random, auth, lo
   app.route('/api/v1/profile', profileRoutes(profileDeps));
   app.route('/api/v1/players', playerRoutes(profileDeps));
   app.route('/api/v1/friends', friendsRoutes({ social, requireUser: accounts.requireUser, isToday: (date) => isTodaySomewhere(date, now()), rateLimit }));
+  app.route('/api/v1/groups', groupRoutes({ social, requireUser: accounts.requireUser, optionalUser: accounts.optionalUser, isToday: (date) => isTodaySomewhere(date, now()), rateLimit }));
   app.route('/api/v1/links', linkRoutes({ social, optionalUser: accounts.optionalUser }));
-  app.route('/api/v1/lobbies', lobbyRoutes({ hub: lobbies, requireUser: accounts.requireUser, invite: social.inviteToLobby, rateLimit }));
-  app.route('/api/v1/duels', duelRoutes({ duels, requireUser: accounts.requireUser, rateLimit }));
+  app.route('/api/v1/lobbies', lobbyRoutes({ hub: lobbies, requireUser: accounts.requireUser, invite: social.inviteToLobby, rateLimit, secureCookies: (auth?.baseURL ?? DEFAULT_AUTH_URL).startsWith('https:') }));
+  app.route('/api/v1/duels', duelRoutes({ duels, requireUser: accounts.requireUser, optionalUser: accounts.optionalUser, rateLimit }));
   app.route('/api/v1/review', reviewRoutes({ db, now, requireUser: accounts.requireUser }));
   app.route('/api/v1/push', pushRoutes({ push, publicKey: pushConfig?.publicKey, requireUser: accounts.requireUser }));
   app.route('/api/v1/social', socialSettingsRoutes({ social, requireUser: accounts.requireUser }));

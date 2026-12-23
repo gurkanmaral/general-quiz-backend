@@ -1,6 +1,7 @@
 import type { SendFriendRequestBody } from '../../contracts';
 import type { Db, DbExecutor } from '../../db/client';
 import { createFriends, deleteFriendsUserData, type PlayerDirectory, type SendRequestResult } from './friends';
+import { createGroups, deleteGroupsUserData } from './groups';
 import { createNotifications, deleteNotificationsUserData } from './notifications';
 import { createNudges, deleteNudgesUserData } from './nudges';
 
@@ -15,8 +16,10 @@ export function createSocial(db: Db, deps: SocialDeps) {
   const notifications = createNotifications(db, deps.directory, now);
   const nudges = createNudges(db, notifications, now);
   const friends = createFriends(db, deps.directory, now, nudges);
+  const groups = createGroups(db, deps.directory, friends.cards, now);
   return {
     friends,
+    groups,
     notifications,
     nudges,
     friendsList: (userId: string, today: string) => friends.list(userId, today),
@@ -44,4 +47,5 @@ export async function deleteSocialUserData(db: DbExecutor, userId: string): Prom
   await deleteNotificationsUserData(db, userId);
   await deleteNudgesUserData(db, userId);
   await deleteFriendsUserData(db, userId);
+  await deleteGroupsUserData(db, userId);
 }

@@ -7,6 +7,7 @@ import { DailyResponseSchema } from '../src/contracts';
 import { fallbackAssignment } from '../src/db/schema';
 import { importContent } from '../src/modules/content';
 import { pickFallback } from '../src/modules/daily';
+import dailyOriginals from '../content/quizzes/daily-originals.json';
 import { openTestDatabase, truncateAll } from './db';
 import { createTestApp } from './auth';
 
@@ -16,6 +17,8 @@ const NOW = new Date('2026-11-16T12:00:00Z');
 const { app } = createTestApp(db, { now: () => NOW });
 const REPO_CONTENT = new URL('../content', import.meta.url).pathname;
 const POOL = ['earth-atmosphere', 'first-modern-olympics', 'http-meaning', 'largest-desert', 'lotr-oscars', 'moby-dick-opening', 'thriller-album'];
+/** Every published question of the repo's Daily pool. */
+const PUBLISHED = (dailyOriginals.questions as { slug: string; status: string }[]).filter((item) => item.status === 'published').map((item) => item.slug);
 let dir: string;
 
 async function writeSchedule(schedule: unknown) {
@@ -64,13 +67,13 @@ describe('Daily fallback (Story 6.2, FR-37)', () => {
     expect(await dailySlug('2026-11-16')).toBe('lotr-oscars');
     expect(await stored()).toEqual([]);
 
-    const unused = POOL.filter((slug) => slug !== 'lotr-oscars');
+    const unused = PUBLISHED.filter((slug) => slug !== 'lotr-oscars');
     const first = await dailySlug('2026-11-15');
-    expect(first).toBe(pickFallback(POOL, new Set(['lotr-oscars']), '2026-11-15'));
+    expect(first).toBe(pickFallback(PUBLISHED, new Set(['lotr-oscars']), '2026-11-15'));
     expect(unused).toContain(first);
     expect(await dailySlug('2026-11-15')).toBe(first);
     const second = await dailySlug('2026-11-14');
-    expect(second).toBe(pickFallback(POOL, new Set(['lotr-oscars', first]), '2026-11-14'));
+    expect(second).toBe(pickFallback(PUBLISHED, new Set(['lotr-oscars', first]), '2026-11-14'));
     expect(second).not.toBe(first);
     expect((await stored()).map((row) => [row.dailyDate, row.questionSlug])).toEqual([
       ['2026-11-14', second],

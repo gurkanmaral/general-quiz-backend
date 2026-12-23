@@ -117,7 +117,7 @@ describe('Friends list with Daily status (Story 4.3, FR-23)', () => {
     expect((await answer(bob, '2026-11-15')).status).toBe(200);
     expect((await answer(bob, '2026-11-16', 2)).status).toBe(200);
     const [bobRow] = (await list(ada)).friends;
-    expect(bobRow).toEqual({ id: ids.Bob, username: 'Bob', avatar: 'owl', title: null, streak: 2, playedToday: true, nudged: false, canNudge: false });
+    expect(bobRow).toEqual({ id: ids.Bob, username: 'Bob', avatar: 'owl', title: null, streak: 2, sharedStreak: 0, playedToday: true, nudged: false, canNudge: false });
     const bobs = await list(bob);
     expect(bobs.friends.map((item) => [item.username, item.streak, item.playedToday])).toEqual([
       ['Ada', 0, false],

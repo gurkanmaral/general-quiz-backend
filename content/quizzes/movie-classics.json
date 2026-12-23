@@ -1,6 +1,6 @@
 {
   "slug": "movie-classics",
-  "status": "pending",
+  "status": "published",
   "kind": "quiz",
   "category": "Movies",
   "theme": "crimson",
@@ -16,7 +16,7 @@
   "questions": [
     {
       "slug": "movies-titanic-director",
-      "status": "pending",
+      "status": "published",
       "difficulty": "standard",
       "eyebrow": {
         "en": "King of the world",
@@ -92,7 +92,7 @@
     },
     {
       "slug": "movies-jaws-director",
-      "status": "pending",
+      "status": "published",
       "difficulty": "standard",
       "eyebrow": {
         "en": "Out of the water",
@@ -168,7 +168,7 @@
     },
     {
       "slug": "movies-ruby-slippers",
-      "status": "pending",
+      "status": "published",
       "difficulty": "standard",
       "eyebrow": {
         "en": "No place like home",
@@ -244,7 +244,7 @@
     },
     {
       "slug": "movies-luke-father",
-      "status": "pending",
+      "status": "published",
       "difficulty": "standard",
       "eyebrow": {
         "en": "A famous twist",
@@ -320,7 +320,7 @@
     },
     {
       "slug": "movies-toy-story",
-      "status": "pending",
+      "status": "published",
       "difficulty": "standard",
       "eyebrow": {
         "en": "To infinity and beyond",
@@ -396,7 +396,7 @@
     },
     {
       "slug": "movies-psycho-director",
-      "status": "pending",
+      "status": "published",
       "difficulty": "standard",
       "eyebrow": {
         "en": "The Bates Motel",
@@ -472,7 +472,7 @@
     },
     {
       "slug": "movies-simba-father",
-      "status": "pending",
+      "status": "published",
       "difficulty": "standard",
       "eyebrow": {
         "en": "The circle of life",
@@ -548,7 +548,7 @@
     },
     {
       "slug": "movies-forrest-gump",
-      "status": "pending",
+      "status": "published",
       "difficulty": "standard",
       "eyebrow": {
         "en": "A box of chocolates",
@@ -624,7 +624,7 @@
     },
     {
       "slug": "movies-parasite",
-      "status": "pending",
+      "status": "published",
       "difficulty": "expert",
       "eyebrow": {
         "en": "Oscar history",
@@ -700,7 +700,7 @@
     },
     {
       "slug": "movies-casablanca-song",
-      "status": "pending",
+      "status": "published",
       "difficulty": "expert",
       "eyebrow": {
         "en": "Play it, Sam",
@@ -776,7 +776,7 @@
     },
     {
       "slug": "movies-spirited-away",
-      "status": "pending",
+      "status": "published",
       "difficulty": "expert",
       "eyebrow": {
         "en": "The bathhouse",
@@ -852,7 +852,7 @@
     },
     {
       "slug": "movies-godfather-author",
-      "status": "pending",
+      "status": "published",
       "difficulty": "expert",
       "eyebrow": {
         "en": "From page to screen",
@@ -930,7 +930,7 @@
   "badges": [
     {
       "slug": "movies-film-buff",
-      "status": "pending",
+      "status": "published",
       "name": {
         "en": "Film Buff",
         "tr": "Sinemasever"
@@ -949,7 +949,7 @@
   "titles": [
     {
       "slug": "movies-director",
-      "status": "pending",
+      "status": "published",
       "name": {
         "en": "Director",
         "tr": "Yönetmen"
@@ -966,7 +966,7 @@
     },
     {
       "slug": "movies-extra",
-      "status": "pending",
+      "status": "published",
       "name": {
         "en": "Movie Extra",
         "tr": "Figüran"

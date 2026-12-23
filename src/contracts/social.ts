@@ -28,6 +28,8 @@ export type FriendRequest = z.infer<typeof FriendRequestSchema>;
  */
 export const FriendSchema = PlayerCardSchema.extend({
   streak: z.number().int().min(0),
+  /** Days in a row on which both this Friend and the viewer finished the Daily. */
+  sharedStreak: z.number().int().min(0).optional(),
   playedToday: z.boolean(),
   /** The viewer already nudged this Friend for today (FR-24: once per Daily Date). */
   nudged: z.boolean(),

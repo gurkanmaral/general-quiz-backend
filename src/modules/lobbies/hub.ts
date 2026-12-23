@@ -1,7 +1,8 @@
 import { randomInt } from 'node:crypto';
-import { LOBBY_CODE_ALPHABET, LOBBY_QUESTION_COUNT, LOBBY_TIME_LIMIT_S, type LobbyReaction, type LobbyRemoved, type LobbyState, type PlayerCard } from '../../contracts';
+import { LOBBY_MAX_PLAYERS, LOBBY_CODE_ALPHABET, LOBBY_QUESTION_COUNT, LOBBY_TIME_LIMIT_S, type LobbyReaction, type LobbyRemoved, type LobbyState, type PlayerCard } from '../../contracts';
 import { LobbyActor, systemClock, type Clock, type GameQuestion, type GameResult, type LobbyEnv, type LobbyQuiz } from './actor';
 import type { UnlockedAward } from '../../contracts';
+import { createGuests } from './guests';
 
 export type HubDeps = {
   clock?: Clock;
@@ -23,11 +24,14 @@ export type LobbyTransport = {
 
 export type CreateResult = { ok: true; code: string } | { ok: false; reason: 'quizNotFound' | 'profileIncomplete' };
 
+export type GuestResult = { ok: true; token: string } | { ok: false; reason: 'notFound' | 'inProgress' | 'full' };
+
 /** Every live Lobby on this API instance (AD-8: one instance, Lobbies live in memory). */
 export function createLobbyHub(deps: HubDeps) {
   const clock = deps.clock ?? systemClock;
   const randomIndex = deps.randomIndex ?? ((max: number) => randomInt(max));
   const lobbies = new Map<string, LobbyActor>();
+  const guests = createGuests();
   let transport: LobbyTransport = { publish: () => {}, removed: () => {} };
 
   function newCode(): string {
@@ -40,7 +44,7 @@ export function createLobbyHub(deps: HubDeps) {
   function envFor(code: string): LobbyEnv {
     return {
       clock,
-      playerCard: deps.playerCard,
+      playerCard: async (userId) => guests.card(code, userId) ?? (await deps.playerCard(userId)),
       quiz: deps.quiz,
       questions: deps.questions,
       recordGame: deps.recordGame,
@@ -48,7 +52,10 @@ export function createLobbyHub(deps: HubDeps) {
       publish: (userId, state) => transport.publish(code, userId, state),
       removed: (userId, event) => transport.removed(code, userId, event),
       reaction: (userId, event) => transport.reaction?.(code, userId, event),
-      closed: () => lobbies.delete(code),
+      closed: () => {
+        lobbies.delete(code);
+        guests.forget(code);
+      },
     };
   }
 
@@ -70,6 +77,18 @@ export function createLobbyHub(deps: HubDeps) {
     get(code: string): LobbyActor | undefined {
       return lobbies.get(code);
     },
+
+    /** Lets someone without an account into one open Lobby; the token is their way in. */
+    addGuest(code: string, name: string): GuestResult {
+      const lobby = lobbies.get(code);
+      if (!lobby) return { ok: false, reason: 'notFound' };
+      if (lobby.phase !== 'waiting') return { ok: false, reason: 'inProgress' };
+      if (lobby.players.size >= LOBBY_MAX_PLAYERS) return { ok: false, reason: 'full' };
+      return { ok: true, token: guests.add(code, name).token };
+    },
+
+    /** The guest a token belongs to, while their Lobby is open. */
+    guestId: (token: string) => guests.idOf(token),
 
     /** True when both players are in one live Lobby (Lobby co-players may see Profiles, FR-20). */
     together(a: string, b: string): boolean {

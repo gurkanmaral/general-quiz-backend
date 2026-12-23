@@ -1,6 +1,6 @@
 {
   "slug": "great-inventions",
-  "status": "pending",
+  "status": "published",
   "kind": "quiz",
   "category": "Technology",
   "theme": "cyan",
@@ -16,7 +16,7 @@
   "questions": [
     {
       "slug": "inventions-telephone",
-      "status": "pending",
+      "status": "published",
       "difficulty": "standard",
       "eyebrow": {
         "en": "Hello?",
@@ -92,7 +92,7 @@
     },
     {
       "slug": "inventions-airplane",
-      "status": "pending",
+      "status": "published",
       "difficulty": "standard",
       "eyebrow": {
         "en": "Twelve seconds",
@@ -168,7 +168,7 @@
     },
     {
       "slug": "inventions-gutenberg",
-      "status": "pending",
+      "status": "published",
       "difficulty": "standard",
       "eyebrow": {
         "en": "Letter by letter",
@@ -244,7 +244,7 @@
     },
     {
       "slug": "inventions-penicillin",
-      "status": "pending",
+      "status": "published",
       "difficulty": "standard",
       "eyebrow": {
         "en": "A mouldy dish",
@@ -320,7 +320,7 @@
     },
     {
       "slug": "inventions-dynamite",
-      "status": "pending",
+      "status": "published",
       "difficulty": "standard",
       "eyebrow": {
         "en": "An explosive idea",
@@ -396,7 +396,7 @@
     },
     {
       "slug": "inventions-velcro",
-      "status": "pending",
+      "status": "published",
       "difficulty": "standard",
       "eyebrow": {
         "en": "Stuck to the dog",
@@ -472,7 +472,7 @@
     },
     {
       "slug": "inventions-paper",
-      "status": "pending",
+      "status": "published",
       "difficulty": "standard",
       "eyebrow": {
         "en": "Before notebooks",
@@ -548,7 +548,7 @@
     },
     {
       "slug": "inventions-microwave",
-      "status": "pending",
+      "status": "published",
       "difficulty": "standard",
       "eyebrow": {
         "en": "A melted clue",
@@ -624,7 +624,7 @@
     },
     {
       "slug": "inventions-first-vaccine",
-      "status": "pending",
+      "status": "published",
       "difficulty": "expert",
       "eyebrow": {
         "en": "Help from cowpox",
@@ -700,7 +700,7 @@
     },
     {
       "slug": "inventions-x-rays",
-      "status": "pending",
+      "status": "published",
       "difficulty": "expert",
       "eyebrow": {
         "en": "A mysterious ray",
@@ -776,7 +776,7 @@
     },
     {
       "slug": "inventions-hedy-lamarr",
-      "status": "pending",
+      "status": "published",
       "difficulty": "expert",
       "eyebrow": {
         "en": "Hollywood inventor",
@@ -852,7 +852,7 @@
     },
     {
       "slug": "inventions-transistor",
-      "status": "pending",
+      "status": "published",
       "difficulty": "expert",
       "eyebrow": {
         "en": "Tiny switches",
@@ -930,7 +930,7 @@
   "badges": [
     {
       "slug": "inventions-tinkerer",
-      "status": "pending",
+      "status": "published",
       "name": {
         "en": "Tinkerer",
         "tr": "Kurcalayan"
@@ -949,7 +949,7 @@
   "titles": [
     {
       "slug": "inventions-inventor",
-      "status": "pending",
+      "status": "published",
       "name": {
         "en": "Inventor",
         "tr": "Mucit"
@@ -966,7 +966,7 @@
     },
     {
       "slug": "inventions-apprentice",
-      "status": "pending",
+      "status": "published",
       "name": {
         "en": "Apprentice",
         "tr": "Çırak"

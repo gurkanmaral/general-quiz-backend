@@ -44,13 +44,16 @@ export type RateLimiter = ReturnType<typeof createRateLimiter>;
 
 const HOUR = 60 * 60 * 1000;
 
-/** Per-account limits (Stories 6.1, 6.3); generous for people, tight for scripts. */
+/** Per-account (guests: per-Lobby) limits (Stories 6.1, 6.3); generous for people, tight for scripts. */
 export const RATE_LIMITS = {
   report: { limit: 10, windowMs: HOUR },
   friendRequest: { limit: 20, windowMs: HOUR },
   nudge: { limit: 30, windowMs: HOUR },
   lobbyCreate: { limit: 10, windowMs: HOUR },
   duelCreate: { limit: 20, windowMs: HOUR },
+  groupCreate: { limit: 10, windowMs: HOUR },
+  /** Counted per Lobby: guests have no account. */
+  lobbyGuest: { limit: 60, windowMs: HOUR },
 } satisfies Record<string, RateLimitRule>;
 export type RateLimitBucket = keyof typeof RATE_LIMITS;
 

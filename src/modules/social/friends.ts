@@ -1,10 +1,10 @@
 import { randomBytes } from 'node:crypto';
 import { and, asc, eq, or } from 'drizzle-orm';
-import type { EquippedTitle, Friend, FriendRequest, FriendsBoardResponse, FriendsResponse, PlayerCard, SendFriendRequestBody } from '../../contracts';
+import type { EquippedTitle, Friend, FriendRequest, FriendsBoardResponse, FriendsBoardRow, FriendsResponse, PlayerCard, SendFriendRequestBody } from '../../contracts';
 import type { Db, DbExecutor } from '../../db/client';
 import { uuidv7 } from '../../db/ids';
 import type { PublicPlayer } from '../accounts';
-import { dailyStatusOf, dailyWeekOf, weekStartOf } from '../daily';
+import { dailyStatusOf, dailyWeekOf, sharedStreak, weekStartOf, type DailyWeek } from '../daily';
 import { friendRequest, friendship, playerLink } from './schema';
 
 const TOKEN_ALPHABET = 'ABCDEFGHJKLMNPQRSTUVWXYZabcdefghijkmnopqrstuvwxyz23456789';
@@ -57,6 +57,17 @@ async function befriend(tx: DbExecutor, a: string, b: string, at: Date): Promise
     .where(or(and(eq(friendRequest.fromUserId, a), eq(friendRequest.toUserId, b)), and(eq(friendRequest.fromUserId, b), eq(friendRequest.toUserId, a))));
 }
 
+/** A weekly board: best week first, equal counts share a rank. */
+export function boardRows(ids: readonly string[], viewerId: string, players: ReadonlyMap<string, PlayerCard>, weeks: ReadonlyMap<string, DailyWeek>): FriendsBoardRow[] {
+  const sorted = ids
+    .flatMap((id) => {
+      const player = players.get(id);
+      return player ? [{ player, me: id === viewerId, ...weeks.get(id)! }] : [];
+    })
+    .sort((a, b) => b.week.correct - a.week.correct || a.player.username.localeCompare(b.player.username, undefined, { sensitivity: 'base' }));
+  return sorted.map((row) => ({ ...row, rank: 1 + sorted.filter((other) => other.week.correct > row.week.correct).length }));
+}
+
 /** Nudge state the Friends list shows (Story 4.4), supplied by the nudges service. */
 export type NudgeView = {
   nudgedBy: (senderId: string, dailyDate: string) => Promise<Set<string>>;
@@ -107,7 +118,7 @@ export function createFriends(db: Db, directory: PlayerDirectory, now: () => Dat
       const other = (row: (typeof requests)[number]) => (row.fromUserId === userId ? row.toUserId : row.fromUserId);
       const [byId, status, nudged, receives] = await Promise.all([
         cards([...ids, ...requests.map(other)]),
-        dailyStatusOf(db, ids, today),
+        dailyStatusOf(db, [userId, ...ids], today),
         nudgeView ? nudgeView.nudgedBy(userId, today) : new Set<string>(),
         nudgeView ? nudgeView.receivesNudges(ids) : new Map<string, boolean>(),
       ]);
@@ -123,7 +134,7 @@ export function createFriends(db: Db, directory: PlayerDirectory, now: () => Dat
             if (!card) return [];
             const playedToday = daily?.played ?? false;
             const wasNudged = nudged.has(id);
-            return [{ ...card, streak: daily?.streak.current ?? 0, playedToday, nudged: wasNudged, canNudge: !playedToday && !wasNudged && (receives.get(id) ?? false) }];
+            return [{ ...card, streak: daily?.streak.current ?? 0, sharedStreak: daily ? sharedStreak(status.get(userId)!, daily, today) : 0, playedToday, nudged: wasNudged, canNudge: !playedToday && !wasNudged && (receives.get(id) ?? false) }];
           })
           .sort((a, b) => a.username.localeCompare(b.username, undefined, { sensitivity: 'base' })),
         incoming: requests.filter((row) => row.toUserId === userId).flatMap(toRequest).reverse(),
@@ -136,16 +147,7 @@ export function createFriends(db: Db, directory: PlayerDirectory, now: () => Dat
     async board(userId: string, today: string): Promise<FriendsBoardResponse> {
       const ids = [userId, ...(await friendIds(db, userId))];
       const [byId, weeks] = await Promise.all([cards(ids), dailyWeekOf(db, ids, today)]);
-      const sorted = ids
-        .flatMap((id) => {
-          const player = byId.get(id);
-          return player ? [{ player, me: id === userId, ...weeks.get(id)! }] : [];
-        })
-        .sort((a, b) => b.week.correct - a.week.correct || a.player.username.localeCompare(b.player.username, undefined, { sensitivity: 'base' }));
-      return {
-        weekStart: weekStartOf(today),
-        rows: sorted.map((row) => ({ ...row, rank: 1 + sorted.filter((other) => other.week.correct > row.week.correct).length })),
-      };
+      return { weekStart: weekStartOf(today), rows: boardRows(ids, userId, byId, weeks) };
     },
 
     /**

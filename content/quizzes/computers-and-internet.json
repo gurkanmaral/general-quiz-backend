@@ -1,6 +1,6 @@
 {
   "slug": "computers-and-internet",
-  "status": "pending",
+  "status": "published",
   "kind": "quiz",
   "category": "Technology",
   "theme": "violet",
@@ -16,7 +16,7 @@
   "questions": [
     {
       "slug": "tech-www-inventor",
-      "status": "pending",
+      "status": "published",
       "difficulty": "standard",
       "eyebrow": {
         "en": "www",
@@ -92,7 +92,7 @@
     },
     {
       "slug": "tech-cpu",
-      "status": "pending",
+      "status": "published",
       "difficulty": "standard",
       "eyebrow": {
         "en": "The brain of a computer",
@@ -168,7 +168,7 @@
     },
     {
       "slug": "tech-byte-bits",
-      "status": "pending",
+      "status": "published",
       "difficulty": "standard",
       "eyebrow": {
         "en": "Ones and zeros",
@@ -244,7 +244,7 @@
     },
     {
       "slug": "tech-apple-founded",
-      "status": "pending",
+      "status": "published",
       "difficulty": "standard",
       "eyebrow": {
         "en": "In a garage",
@@ -320,7 +320,7 @@
     },
     {
       "slug": "tech-ada-lovelace",
-      "status": "pending",
+      "status": "published",
       "difficulty": "standard",
       "eyebrow": {
         "en": "The first program",
@@ -396,7 +396,7 @@
     },
     {
       "slug": "tech-googol",
-      "status": "pending",
+      "status": "published",
       "difficulty": "standard",
       "eyebrow": {
         "en": "What's in a name",
@@ -472,7 +472,7 @@
     },
     {
       "slug": "tech-qwerty",
-      "status": "pending",
+      "status": "published",
       "difficulty": "standard",
       "eyebrow": {
         "en": "On your keyboard",
@@ -548,7 +548,7 @@
     },
     {
       "slug": "tech-tux",
-      "status": "pending",
+      "status": "published",
       "difficulty": "standard",
       "eyebrow": {
         "en": "Mascots",
@@ -624,7 +624,7 @@
     },
     {
       "slug": "tech-bletchley-park",
-      "status": "pending",
+      "status": "published",
       "difficulty": "expert",
       "eyebrow": {
         "en": "Codebreakers",
@@ -700,7 +700,7 @@
     },
     {
       "slug": "tech-arpanet-lo",
-      "status": "pending",
+      "status": "published",
       "difficulty": "expert",
       "eyebrow": {
         "en": "\"LO\"",
@@ -776,7 +776,7 @@
     },
     {
       "slug": "tech-python-name",
-      "status": "pending",
+      "status": "published",
       "difficulty": "expert",
       "eyebrow": {
         "en": "Not the snake",
@@ -852,7 +852,7 @@
     },
     {
       "slug": "tech-moores-law",
-      "status": "pending",
+      "status": "published",
       "difficulty": "expert",
       "eyebrow": {
         "en": "Smaller and faster",
@@ -930,7 +930,7 @@
   "badges": [
     {
       "slug": "tech-power-user",
-      "status": "pending",
+      "status": "published",
       "name": {
         "en": "Power User",
         "tr": "Bilgisayar Kurdu"
@@ -949,7 +949,7 @@
   "titles": [
     {
       "slug": "tech-hacker",
-      "status": "pending",
+      "status": "published",
       "name": {
         "en": "Hacker",
         "tr": "Hacker"
@@ -966,7 +966,7 @@
     },
     {
       "slug": "tech-sysadmin",
-      "status": "pending",
+      "status": "published",
       "name": {
         "en": "Sysadmin",
         "tr": "Sistem Yöneticisi"

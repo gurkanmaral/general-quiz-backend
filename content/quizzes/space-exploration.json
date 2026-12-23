@@ -1,6 +1,6 @@
 {
   "slug": "space-exploration",
-  "status": "pending",
+  "status": "published",
   "kind": "quiz",
   "category": "Science",
   "theme": "blue",
@@ -16,7 +16,7 @@
   "questions": [
     {
       "slug": "space-sputnik",
-      "status": "pending",
+      "status": "published",
       "difficulty": "standard",
       "eyebrow": {
         "en": "Beep, beep",
@@ -92,7 +92,7 @@
     },
     {
       "slug": "space-gagarin",
-      "status": "pending",
+      "status": "published",
       "difficulty": "standard",
       "eyebrow": {
         "en": "Let's go!",
@@ -168,7 +168,7 @@
     },
     {
       "slug": "space-apollo-11",
-      "status": "pending",
+      "status": "published",
       "difficulty": "standard",
       "eyebrow": {
         "en": "The Eagle has landed",
@@ -244,7 +244,7 @@
     },
     {
       "slug": "space-iss-orbit",
-      "status": "pending",
+      "status": "published",
       "difficulty": "standard",
       "eyebrow": {
         "en": "Sixteen sunrises",
@@ -320,7 +320,7 @@
     },
     {
       "slug": "space-laika",
-      "status": "pending",
+      "status": "published",
       "difficulty": "standard",
       "eyebrow": {
         "en": "A passenger on Sputnik 2",
@@ -396,7 +396,7 @@
     },
     {
       "slug": "space-webb-infrared",
-      "status": "pending",
+      "status": "published",
       "difficulty": "standard",
       "eyebrow": {
         "en": "Seeing the invisible",
@@ -472,7 +472,7 @@
     },
     {
       "slug": "space-tereshkova",
-      "status": "pending",
+      "status": "published",
       "difficulty": "standard",
       "eyebrow": {
         "en": "Call sign: Seagull",
@@ -548,7 +548,7 @@
     },
     {
       "slug": "space-ingenuity",
-      "status": "pending",
+      "status": "published",
       "difficulty": "standard",
       "eyebrow": {
         "en": "Flying on Mars",
@@ -624,7 +624,7 @@
     },
     {
       "slug": "space-voyager-1",
-      "status": "pending",
+      "status": "published",
       "difficulty": "expert",
       "eyebrow": {
         "en": "Far from home",
@@ -700,7 +700,7 @@
     },
     {
       "slug": "space-philae",
-      "status": "pending",
+      "status": "published",
       "difficulty": "expert",
       "eyebrow": {
         "en": "Bouncing on a comet",
@@ -776,7 +776,7 @@
     },
     {
       "slug": "space-first-spacewalk",
-      "status": "pending",
+      "status": "published",
       "difficulty": "expert",
       "eyebrow": {
         "en": "Outside the airlock",
@@ -852,7 +852,7 @@
     },
     {
       "slug": "space-new-horizons",
-      "status": "pending",
+      "status": "published",
       "difficulty": "expert",
       "eyebrow": {
         "en": "A heart on Pluto",
@@ -930,7 +930,7 @@
   "badges": [
     {
       "slug": "space-mission-control",
-      "status": "pending",
+      "status": "published",
       "name": {
         "en": "Mission Control",
         "tr": "Görev Kontrol"
@@ -949,7 +949,7 @@
   "titles": [
     {
       "slug": "space-commander",
-      "status": "pending",
+      "status": "published",
       "name": {
         "en": "Commander",
         "tr": "Komutan"
@@ -966,7 +966,7 @@
     },
     {
       "slug": "space-cadet",
-      "status": "pending",
+      "status": "published",
       "name": {
         "en": "Space Cadet",
         "tr": "Uzay Öğrencisi"

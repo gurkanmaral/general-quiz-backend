@@ -1,6 +1,6 @@
 {
   "slug": "food-around-the-world",
-  "status": "pending",
+  "status": "published",
   "kind": "quiz",
   "category": "World",
   "theme": "coral",
@@ -16,7 +16,7 @@
   "questions": [
     {
       "slug": "food-sushi-rice",
-      "status": "pending",
+      "status": "published",
       "difficulty": "standard",
       "eyebrow": {
         "en": "More than fish",
@@ -92,7 +92,7 @@
     },
     {
       "slug": "food-hummus",
-      "status": "pending",
+      "status": "published",
       "difficulty": "standard",
       "eyebrow": {
         "en": "A dip to share",
@@ -168,7 +168,7 @@
     },
     {
       "slug": "food-guacamole",
-      "status": "pending",
+      "status": "published",
       "difficulty": "standard",
       "eyebrow": {
         "en": "Green and creamy",
@@ -244,7 +244,7 @@
     },
     {
       "slug": "food-paella",
-      "status": "pending",
+      "status": "published",
       "difficulty": "standard",
       "eyebrow": {
         "en": "One big pan",
@@ -320,7 +320,7 @@
     },
     {
       "slug": "food-saffron",
-      "status": "pending",
+      "status": "published",
       "difficulty": "standard",
       "eyebrow": {
         "en": "Red gold",
@@ -396,7 +396,7 @@
     },
     {
       "slug": "food-tofu",
-      "status": "pending",
+      "status": "published",
       "difficulty": "standard",
       "eyebrow": {
         "en": "From bean to block",
@@ -472,7 +472,7 @@
     },
     {
       "slug": "food-margherita",
-      "status": "pending",
+      "status": "published",
       "difficulty": "standard",
       "eyebrow": {
         "en": "Red, white and green",
@@ -548,7 +548,7 @@
     },
     {
       "slug": "food-chocolate",
-      "status": "pending",
+      "status": "published",
       "difficulty": "standard",
       "eyebrow": {
         "en": "It grows on trees",
@@ -624,7 +624,7 @@
     },
     {
       "slug": "food-kimjang",
-      "status": "pending",
+      "status": "published",
       "difficulty": "expert",
       "eyebrow": {
         "en": "Made together",
@@ -700,7 +700,7 @@
     },
     {
       "slug": "food-injera",
-      "status": "pending",
+      "status": "published",
       "difficulty": "expert",
       "eyebrow": {
         "en": "Bread for a plate",
@@ -776,7 +776,7 @@
     },
     {
       "slug": "food-roquefort",
-      "status": "pending",
+      "status": "published",
       "difficulty": "expert",
       "eyebrow": {
         "en": "Cheese from the caves",
@@ -852,7 +852,7 @@
     },
     {
       "slug": "food-vanilla",
-      "status": "pending",
+      "status": "published",
       "difficulty": "expert",
       "eyebrow": {
         "en": "A flower's flavour",
@@ -930,7 +930,7 @@
   "badges": [
     {
       "slug": "food-foodie",
-      "status": "pending",
+      "status": "published",
       "name": {
         "en": "Foodie",
         "tr": "Gurme"
@@ -949,7 +949,7 @@
   "titles": [
     {
       "slug": "food-head-chef",
-      "status": "pending",
+      "status": "published",
       "name": {
         "en": "Head Chef",
         "tr": "Baş Şef"
@@ -966,7 +966,7 @@
     },
     {
       "slug": "food-taste-tester",
-      "status": "pending",
+      "status": "published",
       "name": {
         "en": "Taste Tester",
         "tr": "Çeşnici"

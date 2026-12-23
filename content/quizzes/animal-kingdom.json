@@ -1,6 +1,6 @@
 {
   "slug": "animal-kingdom",
-  "status": "pending",
+  "status": "published",
   "kind": "quiz",
   "category": "Science",
   "theme": "emerald",
@@ -16,7 +16,7 @@
   "questions": [
     {
       "slug": "animals-fastest-land",
-      "status": "pending",
+      "status": "published",
       "difficulty": "standard",
       "eyebrow": {
         "en": "Built for speed",
@@ -92,7 +92,7 @@
     },
     {
       "slug": "animals-largest-ever",
-      "status": "pending",
+      "status": "published",
       "difficulty": "standard",
       "eyebrow": {
         "en": "Giant of the ocean",
@@ -168,7 +168,7 @@
     },
     {
       "slug": "animals-octopus-hearts",
-      "status": "pending",
+      "status": "published",
       "difficulty": "standard",
       "eyebrow": {
         "en": "Blue blood",
@@ -244,7 +244,7 @@
     },
     {
       "slug": "animals-panda-diet",
-      "status": "pending",
+      "status": "published",
       "difficulty": "standard",
       "eyebrow": {
         "en": "Black and white",
@@ -320,7 +320,7 @@
     },
     {
       "slug": "animals-bats-fly",
-      "status": "pending",
+      "status": "published",
       "difficulty": "standard",
       "eyebrow": {
         "en": "Night flyers",
@@ -396,7 +396,7 @@
     },
     {
       "slug": "animals-spider-legs",
-      "status": "pending",
+      "status": "published",
       "difficulty": "standard",
       "eyebrow": {
         "en": "Eight of them",
@@ -472,7 +472,7 @@
     },
     {
       "slug": "animals-tallest",
-      "status": "pending",
+      "status": "published",
       "difficulty": "standard",
       "eyebrow": {
         "en": "Head and shoulders",
@@ -548,7 +548,7 @@
     },
     {
       "slug": "animals-crows-group",
-      "status": "pending",
+      "status": "published",
       "difficulty": "standard",
       "eyebrow": {
         "en": "Collective nouns",
@@ -624,7 +624,7 @@
     },
     {
       "slug": "animals-platypus",
-      "status": "pending",
+      "status": "published",
       "difficulty": "expert",
       "eyebrow": {
         "en": "Odd one out",
@@ -700,7 +700,7 @@
     },
     {
       "slug": "animals-tardigrade",
-      "status": "pending",
+      "status": "published",
       "difficulty": "expert",
       "eyebrow": {
         "en": "Tiny survivors",
@@ -776,7 +776,7 @@
     },
     {
       "slug": "animals-axolotl",
-      "status": "pending",
+      "status": "published",
       "difficulty": "expert",
       "eyebrow": {
         "en": "The walking fish",
@@ -852,7 +852,7 @@
     },
     {
       "slug": "animals-greenland-shark",
-      "status": "pending",
+      "status": "published",
       "difficulty": "expert",
       "eyebrow": {
         "en": "Old timer",
@@ -930,7 +930,7 @@
   "badges": [
     {
       "slug": "animals-naturalist",
-      "status": "pending",
+      "status": "published",
       "name": {
         "en": "Naturalist",
         "tr": "Doğa Bilimci"
@@ -949,7 +949,7 @@
   "titles": [
     {
       "slug": "animals-zoologist",
-      "status": "pending",
+      "status": "published",
       "name": {
         "en": "Zoologist",
         "tr": "Zoolog"
@@ -966,7 +966,7 @@
     },
     {
       "slug": "animals-ranger",
-      "status": "pending",
+      "status": "published",
       "name": {
         "en": "Park Ranger",
         "tr": "Park Bekçisi"

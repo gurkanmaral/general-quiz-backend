@@ -43,7 +43,19 @@ export type CreateLobbyResponse = z.infer<typeof CreateLobbyResponseSchema>;
 /** `POST /api/v1/lobbies/{code}/invites`: invite a Friend (FR-29). */
 export const LobbyInviteBodySchema = z.object({ userId: z.string().min(1) });
 
-export const LobbyPlayerSchema = PlayerCardSchema.extend({
+/** `POST /api/v1/lobbies/{code}/guests`: play this Lobby without an account; the reply sets a cookie. */
+export const GUEST_NAME_MAX_LENGTH = 20;
+export const GuestNameSchema = z
+  .string()
+  .transform((value) => value.replace(/[\p{C}\s]+/gu, ' ').trim())
+  .pipe(z.string().min(2).max(GUEST_NAME_MAX_LENGTH));
+export const JoinAsGuestBodySchema = z.object({ name: GuestNameSchema });
+
+/** A player's card in a Lobby; guests have no account behind their name. */
+export const LobbyPlayerCardSchema = PlayerCardSchema.extend({ guest: z.boolean().optional() });
+export type LobbyPlayerCard = z.infer<typeof LobbyPlayerCardSchema>;
+
+export const LobbyPlayerSchema = LobbyPlayerCardSchema.extend({
   /** False while the player's connection is lost (they can rejoin, FR-33). */
   connected: z.boolean(),
   /** Points in the current game. */

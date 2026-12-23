@@ -1,6 +1,6 @@
 {
   "slug": "ancient-egypt",
-  "status": "pending",
+  "status": "published",
   "kind": "quiz",
   "category": "History",
   "theme": "amber",
@@ -16,7 +16,7 @@
   "questions": [
     {
       "slug": "egypt-great-pyramid",
-      "status": "pending",
+      "status": "published",
       "difficulty": "standard",
       "eyebrow": {
         "en": "The last wonder standing",
@@ -92,7 +92,7 @@
     },
     {
       "slug": "egypt-nile",
-      "status": "pending",
+      "status": "published",
       "difficulty": "standard",
       "eyebrow": {
         "en": "Lifeline",
@@ -168,7 +168,7 @@
     },
     {
       "slug": "egypt-hieroglyphs",
-      "status": "pending",
+      "status": "published",
       "difficulty": "standard",
       "eyebrow": {
         "en": "Sacred carvings",
@@ -244,7 +244,7 @@
     },
     {
       "slug": "egypt-rosetta-stone",
-      "status": "pending",
+      "status": "published",
       "difficulty": "standard",
       "eyebrow": {
         "en": "The key",
@@ -320,7 +320,7 @@
     },
     {
       "slug": "egypt-tutankhamun-carter",
-      "status": "pending",
+      "status": "published",
       "difficulty": "standard",
       "eyebrow": {
         "en": "Wonderful things",
@@ -396,7 +396,7 @@
     },
     {
       "slug": "egypt-sphinx",
-      "status": "pending",
+      "status": "published",
       "difficulty": "standard",
       "eyebrow": {
         "en": "Riddle of the desert",
@@ -472,7 +472,7 @@
     },
     {
       "slug": "egypt-canopic-jars",
-      "status": "pending",
+      "status": "published",
       "difficulty": "standard",
       "eyebrow": {
         "en": "Mummification",
@@ -548,7 +548,7 @@
     },
     {
       "slug": "egypt-cleopatra-dynasty",
-      "status": "pending",
+      "status": "published",
       "difficulty": "standard",
       "eyebrow": {
         "en": "The last pharaoh",
@@ -624,7 +624,7 @@
     },
     {
       "slug": "egypt-anubis",
-      "status": "pending",
+      "status": "published",
       "difficulty": "expert",
       "eyebrow": {
         "en": "Gods",
@@ -700,7 +700,7 @@
     },
     {
       "slug": "egypt-hatshepsut",
-      "status": "pending",
+      "status": "published",
       "difficulty": "expert",
       "eyebrow": {
         "en": "She was king",
@@ -776,7 +776,7 @@
     },
     {
       "slug": "egypt-memphis",
-      "status": "pending",
+      "status": "published",
       "difficulty": "expert",
       "eyebrow": {
         "en": "Old Kingdom",
@@ -852,7 +852,7 @@
     },
     {
       "slug": "egypt-pyramid-record",
-      "status": "pending",
+      "status": "published",
       "difficulty": "expert",
       "eyebrow": {
         "en": "Record holder",
@@ -930,7 +930,7 @@
   "badges": [
     {
       "slug": "egypt-scribe",
-      "status": "pending",
+      "status": "published",
       "name": {
         "en": "Royal Scribe",
         "tr": "Kraliyet Kâtibi"
@@ -949,7 +949,7 @@
   "titles": [
     {
       "slug": "egypt-pharaoh",
-      "status": "pending",
+      "status": "published",
       "name": {
         "en": "Pharaoh",
         "tr": "Firavun"
@@ -966,7 +966,7 @@
     },
     {
       "slug": "egypt-explorer",
-      "status": "pending",
+      "status": "published",
       "name": {
         "en": "Explorer",
         "tr": "Kâşif"

@@ -1,6 +1,6 @@
 {
   "slug": "music-legends",
-  "status": "pending",
+  "status": "published",
   "kind": "quiz",
   "category": "Music",
   "theme": "coral",
@@ -16,7 +16,7 @@
   "questions": [
     {
       "slug": "music-beatles-city",
-      "status": "pending",
+      "status": "published",
       "difficulty": "standard",
       "eyebrow": {
         "en": "Four lads",
@@ -50,8 +50,8 @@
         "tr": "The Beatles Liverpool'dandı."
       },
       "summary": {
-        "en": "John Lennon, Paul McCartney, George Harrison and Ringo Starr played hundreds of early shows at Liverpool's Cavern Club before conquering the world.",
-        "tr": "John Lennon, Paul McCartney, George Harrison ve Ringo Starr, dünyayı fethetmeden önce Liverpool'daki Cavern Club'da yüzlerce erken konser verdi."
+        "en": "John Lennon, Paul McCartney and George Harrison came up through Liverpool's clubs. The band played hundreds of early shows at the Cavern Club, and Ringo Starr joined in 1962, just before they conquered the world.",
+        "tr": "John Lennon, Paul McCartney ve George Harrison, Liverpool'un kulüplerinde yetişti. Grup, Cavern Club'da yüzlerce erken konser verdi; Ringo Starr 1962'de, dünyayı fethetmelerinden hemen önce katıldı."
       },
       "facts": [
         {
@@ -92,7 +92,7 @@
     },
     {
       "slug": "music-mozart-birthplace",
-      "status": "pending",
+      "status": "published",
       "difficulty": "standard",
       "eyebrow": {
         "en": "A child prodigy",
@@ -168,7 +168,7 @@
     },
     {
       "slug": "music-king-rock-and-roll",
-      "status": "pending",
+      "status": "published",
       "difficulty": "standard",
       "eyebrow": {
         "en": "The King",
@@ -244,7 +244,7 @@
     },
     {
       "slug": "music-beethoven-deaf",
-      "status": "pending",
+      "status": "published",
       "difficulty": "standard",
       "eyebrow": {
         "en": "Music he couldn't hear",
@@ -320,7 +320,7 @@
     },
     {
       "slug": "music-piano-keys",
-      "status": "pending",
+      "status": "published",
       "difficulty": "standard",
       "eyebrow": {
         "en": "Black and white",
@@ -396,7 +396,7 @@
     },
     {
       "slug": "music-bohemian-rhapsody",
-      "status": "pending",
+      "status": "published",
       "difficulty": "standard",
       "eyebrow": {
         "en": "Is this the real life?",
@@ -472,7 +472,7 @@
     },
     {
       "slug": "music-four-seasons",
-      "status": "pending",
+      "status": "published",
       "difficulty": "standard",
       "eyebrow": {
         "en": "Spring, summer, autumn, winter",
@@ -548,7 +548,7 @@
     },
     {
       "slug": "music-double-bass",
-      "status": "pending",
+      "status": "published",
       "difficulty": "standard",
       "eyebrow": {
         "en": "The low end",
@@ -624,7 +624,7 @@
     },
     {
       "slug": "music-dylan-nobel",
-      "status": "pending",
+      "status": "published",
       "difficulty": "expert",
       "eyebrow": {
         "en": "A prize for songs",
@@ -700,7 +700,7 @@
     },
     {
       "slug": "music-woodstock-year",
-      "status": "pending",
+      "status": "published",
       "difficulty": "expert",
       "eyebrow": {
         "en": "Three days of peace and music",
@@ -776,7 +776,7 @@
     },
     {
       "slug": "music-swan-lake",
-      "status": "pending",
+      "status": "published",
       "difficulty": "expert",
       "eyebrow": {
         "en": "On pointe",
@@ -852,7 +852,7 @@
     },
     {
       "slug": "music-abba-eurovision",
-      "status": "pending",
+      "status": "published",
       "difficulty": "expert",
       "eyebrow": {
         "en": "Brighton, 1974",
@@ -930,7 +930,7 @@
   "badges": [
     {
       "slug": "music-buff",
-      "status": "pending",
+      "status": "published",
       "name": {
         "en": "Music Buff",
         "tr": "Müziksever"
@@ -949,7 +949,7 @@
   "titles": [
     {
       "slug": "music-maestro",
-      "status": "pending",
+      "status": "published",
       "name": {
         "en": "Maestro",
         "tr": "Maestro"
@@ -966,7 +966,7 @@
     },
     {
       "slug": "music-roadie",
-      "status": "pending",
+      "status": "published",
       "name": {
         "en": "Roadie",
         "tr": "Turne Görevlisi"

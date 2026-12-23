@@ -1,6 +1,6 @@
 {
   "slug": "classic-novels",
-  "status": "pending",
+  "status": "published",
   "kind": "quiz",
   "category": "Books",
   "theme": "violet",
@@ -16,7 +16,7 @@
   "questions": [
     {
       "slug": "books-pride-prejudice",
-      "status": "pending",
+      "status": "published",
       "difficulty": "standard",
       "eyebrow": {
         "en": "A truth universally acknowledged",
@@ -92,7 +92,7 @@
     },
     {
       "slug": "books-1984",
-      "status": "pending",
+      "status": "published",
       "difficulty": "standard",
       "eyebrow": {
         "en": "Big Brother is watching",
@@ -168,7 +168,7 @@
     },
     {
       "slug": "books-frankenstein",
-      "status": "pending",
+      "status": "published",
       "difficulty": "standard",
       "eyebrow": {
         "en": "It's alive",
@@ -244,7 +244,7 @@
     },
     {
       "slug": "books-don-quixote",
-      "status": "pending",
+      "status": "published",
       "difficulty": "standard",
       "eyebrow": {
         "en": "Tilting at windmills",
@@ -320,7 +320,7 @@
     },
     {
       "slug": "books-sherlock-address",
-      "status": "pending",
+      "status": "published",
       "difficulty": "standard",
       "eyebrow": {
         "en": "The detective's door",
@@ -396,7 +396,7 @@
     },
     {
       "slug": "books-mockingbird",
-      "status": "pending",
+      "status": "published",
       "difficulty": "standard",
       "eyebrow": {
         "en": "Scout and Atticus",
@@ -472,7 +472,7 @@
     },
     {
       "slug": "books-war-and-peace",
-      "status": "pending",
+      "status": "published",
       "difficulty": "standard",
       "eyebrow": {
         "en": "A long read",
@@ -548,7 +548,7 @@
     },
     {
       "slug": "books-gatsby-narrator",
-      "status": "pending",
+      "status": "published",
       "difficulty": "standard",
       "eyebrow": {
         "en": "Old sport",
@@ -624,7 +624,7 @@
     },
     {
       "slug": "books-dracula-whitby",
-      "status": "pending",
+      "status": "published",
       "difficulty": "expert",
       "eyebrow": {
         "en": "A ship runs aground",
@@ -700,7 +700,7 @@
     },
     {
       "slug": "books-macondo",
-      "status": "pending",
+      "status": "published",
       "difficulty": "expert",
       "eyebrow": {
         "en": "Magical realism",
@@ -776,7 +776,7 @@
     },
     {
       "slug": "books-raskolnikov",
-      "status": "pending",
+      "status": "published",
       "difficulty": "expert",
       "eyebrow": {
         "en": "Guilty conscience",
@@ -852,7 +852,7 @@
     },
     {
       "slug": "books-bloomsday",
-      "status": "pending",
+      "status": "published",
       "difficulty": "expert",
       "eyebrow": {
         "en": "One day in Dublin",
@@ -930,7 +930,7 @@
   "badges": [
     {
       "slug": "books-bookworm",
-      "status": "pending",
+      "status": "published",
       "name": {
         "en": "Bookworm",
         "tr": "Kitap Kurdu"
@@ -949,7 +949,7 @@
   "titles": [
     {
       "slug": "books-librarian",
-      "status": "pending",
+      "status": "published",
       "name": {
         "en": "Head Librarian",
         "tr": "Baş Kütüphaneci"
@@ -966,7 +966,7 @@
     },
     {
       "slug": "books-reader",
-      "status": "pending",
+      "status": "published",
       "name": {
         "en": "Avid Reader",
         "tr": "Hevesli Okur"

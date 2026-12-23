@@ -1,5 +1,5 @@
-import { and, asc, desc, eq, inArray, or } from 'drizzle-orm';
-import { DUEL_SIZE, type DuelAnswerBody, type DuelAnswerResponse, type DuelResponse, type DuelSummary, type LocalizedText, type PlayerCard } from '../../contracts';
+import { and, asc, desc, eq, inArray, isNotNull, isNull, or } from 'drizzle-orm';
+import { DUEL_SIZE, type DuelAnswerBody, type DuelAnswerResponse, type DuelPreview, type DuelResponse, type DuelSummary, type LocalizedText, type PlayerCard } from '../../contracts';
 import type { Db, DbExecutor } from '../../db/client';
 import { uuidv7 } from '../../db/ids';
 import type { PublishedQuestion } from '../quizzes';
@@ -17,6 +17,7 @@ export type DuelDeps = {
   titles: (slugs: readonly string[]) => Promise<Map<string, LocalizedText>>;
   draw: (quizSlug: string, count: number) => Promise<{ slug: string }[]>;
   questions: (db: DbExecutor, slugs: readonly string[]) => Promise<Map<string, PublishedQuestion>>;
+  newToken: () => string;
   notify: (toId: string, fromId: string, data: { duelId: string; event: 'challenge' | 'finished'; quizTitle: LocalizedText }) => Promise<void>;
   onMissed: (db: DbExecutor, userId: string, questionSlug: string, at: Date) => Promise<void>;
 };
@@ -24,6 +25,7 @@ export type DuelDeps = {
 type Row = typeof duel.$inferSelect;
 type AnswerRow = typeof duelAnswer.$inferSelect;
 export type CreateDuelResult = { ok: true; id: string } | { ok: false; reason: 'notFriend' | 'quizNotFound' };
+export type AcceptDuelResult = { ok: true; id: string } | { ok: false; reason: 'notFound' | 'taken' | 'profileIncomplete' };
 export type DuelAnswerResult = { ok: true; response: DuelAnswerResponse } | { ok: false; reason: 'notFound' | 'wrongPosition' | 'alreadyAnswered' };
 
 const otherOf = (row: Row, userId: string) => (row.challengerId === userId ? row.opponentId : row.challengerId);
@@ -34,23 +36,25 @@ export function createDuels(db: Db, deps: DuelDeps) {
   }
 
   async function summaries(userId: string, rows: readonly Row[], answers: readonly AnswerRow[]): Promise<DuelSummary[]> {
-    const [players, titles] = await Promise.all([deps.cards(rows.map((row) => otherOf(row, userId))), titlesOf(rows)]);
+    const [players, titles] = await Promise.all([deps.cards(rows.flatMap((row) => otherOf(row, userId) ?? [])), titlesOf(rows)]);
     return rows.flatMap((row): DuelSummary[] => {
-      const opponent = players.get(otherOf(row, userId));
-      if (!opponent) return [];
+      const otherId = otherOf(row, userId);
+      const opponent = otherId ? players.get(otherId) : null;
+      if (opponent === undefined) return [];
       const total = row.questionSlugs.length;
-      const side = (id: string) => {
+      const side = (id: string | null) => {
         const own = answers.filter((item) => item.duelId === row.id && item.userId === id);
         return { answered: own.length, score: own.filter((item) => item.correct).length };
       };
       const mine = side(userId);
-      const theirs = side(opponent.id);
+      const theirs = side(otherId);
       const done = mine.answered >= total && theirs.answered >= total;
       return [
         {
           id: row.id,
           quiz: { slug: row.quizSlug, title: titles.get(row.quizSlug) ?? { en: row.quizSlug } },
           opponent,
+          linkToken: opponent ? null : row.linkToken,
           sent: row.challengerId === userId,
           total,
           mine,
@@ -65,23 +69,59 @@ export function createDuels(db: Db, deps: DuelDeps) {
   const ownDuel = (userId: string, id: string) => and(eq(duel.id, id), or(eq(duel.challengerId, userId), eq(duel.opponentId, userId)));
 
   return {
-    async create(userId: string, friendId: string, quizSlug: string): Promise<CreateDuelResult> {
-      if (!(await deps.areFriends(userId, friendId))) return { ok: false, reason: 'notFriend' };
+    /** Challenges a Friend; without one, the Duel waits for whoever opens its link first. */
+    async create(userId: string, friendId: string | null, quizSlug: string): Promise<CreateDuelResult> {
+      if (friendId && !(await deps.areFriends(userId, friendId))) return { ok: false, reason: 'notFriend' };
       const quiz = await deps.quiz(quizSlug);
       const drawn = quiz ? await deps.draw(quizSlug, DUEL_SIZE) : [];
       if (!quiz || drawn.length === 0) return { ok: false, reason: 'quizNotFound' };
       const at = deps.now();
       const id = uuidv7(at.getTime());
-      await db.insert(duel).values({ id, quizSlug, questionSlugs: drawn.map((item) => item.slug), challengerId: userId, opponentId: friendId, createdAt: at });
-      await deps.notify(friendId, userId, { duelId: id, event: 'challenge', quizTitle: quiz.title });
+      await db.insert(duel).values({ id, quizSlug, questionSlugs: drawn.map((item) => item.slug), challengerId: userId, opponentId: friendId, linkToken: friendId ? null : deps.newToken(), createdAt: at });
+      if (friendId) await deps.notify(friendId, userId, { duelId: id, event: 'challenge', quizTitle: quiz.title });
       return { ok: true, id };
     },
 
-    async list(userId: string): Promise<DuelSummary[]> {
+    /** What a Duel link shows, also signed out. The challenger's score is the one to beat. */
+    async preview(token: string, viewerId?: string): Promise<DuelPreview | undefined> {
+      const [row] = await db.select().from(duel).where(eq(duel.linkToken, token)).limit(1);
+      if (!row) return undefined;
+      const [players, titles, answers] = await Promise.all([
+        deps.cards([row.challengerId]),
+        titlesOf([row]),
+        db.select().from(duelAnswer).where(and(eq(duelAnswer.duelId, row.id), eq(duelAnswer.userId, row.challengerId))),
+      ]);
+      const challenger = players.get(row.challengerId);
+      if (!challenger) return undefined;
+      const total = row.questionSlugs.length;
+      return {
+        challenger: { username: challenger.username, avatar: challenger.avatar },
+        quiz: { slug: row.quizSlug, title: titles.get(row.quizSlug) ?? { en: row.quizSlug } },
+        total,
+        score: answers.length >= total ? answers.filter((item) => item.correct).length : null,
+        taken: row.opponentId !== null,
+        duelId: viewerId && (viewerId === row.challengerId || viewerId === row.opponentId) ? row.id : null,
+      };
+    },
+
+    /** Takes a Duel by its link: the first other player gets it. For its two players it just opens. */
+    async accept(userId: string, token: string): Promise<AcceptDuelResult> {
+      const [row] = await db.select().from(duel).where(eq(duel.linkToken, token)).limit(1);
+      if (!row) return { ok: false, reason: 'notFound' };
+      if (row.challengerId === userId || row.opponentId === userId) return { ok: true, id: row.id };
+      if (!(await deps.cards([userId])).has(userId)) return { ok: false, reason: 'profileIncomplete' };
+      const taken = await db.update(duel).set({ opponentId: userId }).where(and(eq(duel.id, row.id), isNull(duel.opponentId))).returning({ id: duel.id });
+      if (taken.length > 0) return { ok: true, id: row.id };
+      const [now] = await db.select({ opponentId: duel.opponentId }).from(duel).where(eq(duel.id, row.id)).limit(1);
+      return now?.opponentId === userId ? { ok: true, id: row.id } : { ok: false, reason: 'taken' };
+    },
+
+    /** `open`: include Duels nobody has taken yet (clients that can show them ask for them). */
+    async list(userId: string, open = false): Promise<DuelSummary[]> {
       const rows = await db
         .select()
         .from(duel)
-        .where(or(eq(duel.challengerId, userId), eq(duel.opponentId, userId)))
+        .where(and(or(eq(duel.challengerId, userId), eq(duel.opponentId, userId)), open ? undefined : isNotNull(duel.opponentId)))
         .orderBy(desc(duel.id))
         .limit(DUEL_LIST_SIZE);
       if (rows.length === 0) return [];
@@ -106,7 +146,7 @@ export function createDuels(db: Db, deps: DuelDeps) {
           return { position, slug, difficulty, eyebrow, text, options };
         }),
         mine: resultsOf(userId),
-        theirs: summary.outcome ? resultsOf(otherOf(row, userId)) : null,
+        theirs: summary.outcome ? resultsOf(otherOf(row, userId)!) : null,
       };
     },
 
@@ -148,9 +188,10 @@ export function createDuels(db: Db, deps: DuelDeps) {
         } as const;
       });
       if (!outcome.ok) return outcome;
-      if (outcome.tellOther) {
+      const otherId = otherOf(outcome.row, userId);
+      if (outcome.tellOther && otherId) {
         const quizTitle = (await titlesOf([outcome.row])).get(outcome.row.quizSlug) ?? { en: outcome.row.quizSlug };
-        await deps.notify(otherOf(outcome.row, userId), userId, { duelId: id, event: 'finished', quizTitle });
+        await deps.notify(otherId, userId, { duelId: id, event: 'finished', quizTitle });
       }
       return { ok: true, response: outcome.response };
     },

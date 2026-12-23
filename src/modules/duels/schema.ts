@@ -8,7 +8,7 @@ const userRef = (name: string) =>
     .notNull()
     .references(() => accountsUserTable.id, { onDelete: 'cascade' });
 
-/** Two Friends, the same Questions in the same order. Quizzes and Questions by slug only (AD-2). */
+/** Two players, the same Questions in the same order. Quizzes and Questions by slug only (AD-2). */
 export const duel = knoDuels.table(
   'duel',
   {
@@ -16,7 +16,10 @@ export const duel = knoDuels.table(
     quizSlug: text('quiz_slug').notNull(),
     questionSlugs: text('question_slugs').array().notNull(),
     challengerId: userRef('challenger_id'),
-    opponentId: userRef('opponent_id'),
+    /** Null while a Duel sent as a link waits for someone to take it. */
+    opponentId: text('opponent_id').references(() => accountsUserTable.id, { onDelete: 'cascade' }),
+    /** The link `/d/<token>`; null for a Duel sent to a Friend. */
+    linkToken: text('link_token').unique(),
     createdAt: timestamp('created_at', { withTimezone: true }).notNull(),
   },
   (table) => [index('duel_challenger_idx').on(table.challengerId), index('duel_opponent_idx').on(table.opponentId)],

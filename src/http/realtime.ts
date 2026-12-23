@@ -1,7 +1,8 @@
 import type { IncomingHttpHeaders, Server as HttpServer } from 'node:http';
 import { Server, type Socket } from 'socket.io';
 import { LOBBY_NAMESPACE, NOTIFICATION_EVENT, NOTIFICATIONS_NAMESPACE, SOCKET_PATH, UNREAD_EVENT } from '../contracts';
-import { attachLobbySockets } from '../modules/lobbies';
+import { parse } from 'hono/utils/cookie';
+import { GUEST_COOKIE, attachLobbySockets } from '../modules/lobbies';
 import type { Logger } from '../logger';
 import type { createApp } from './app';
 
@@ -39,16 +40,18 @@ function originAllowed(origin: string | undefined, host: string | undefined, tru
   }
 }
 
-/** The player's Better Auth session (cookie, or `auth.token` as a bearer token for native clients). */
-export function socketAuth(app: App) {
+/** The player's Better Auth session (cookie, or `auth.token` as a bearer token for native clients); Lobbies also take guests by their cookie. */
+export function socketAuth(app: App, options: { guests?: boolean } = {}) {
   return async (socket: Socket, next: (error?: Error) => void) => {
     try {
       const headers = toHeaders(socket.request.headers);
       const token = (socket.handshake.auth as { token?: unknown } | undefined)?.token;
       if (typeof token === 'string' && token) headers.set('authorization', `Bearer ${token}`);
       const user = await app.accounts.service.sessionUser(headers);
-      if (!user) return next(new Error('accounts.unauthorized'));
-      socket.data.userId = user.id;
+      const guestToken = options.guests ? parse(headers.get('cookie') ?? '', GUEST_COOKIE)[GUEST_COOKIE] : undefined;
+      const userId = user?.id ?? (guestToken && app.lobbies.guestId(guestToken));
+      if (!userId) return next(new Error('accounts.unauthorized'));
+      socket.data.userId = userId;
       next();
     } catch {
       next(new Error('accounts.unauthorized'));
@@ -78,7 +81,7 @@ export function attachRealtime(httpServer: HttpServer, app: App, options: Realti
 
   // Lobbies (AD-8): one namespace, each Lobby a server actor.
   const lobby = io.of(LOBBY_NAMESPACE);
-  lobby.use(socketAuth(app));
+  lobby.use(socketAuth(app, { guests: true }));
   attachLobbySockets(lobby, app.lobbies);
 
   options.logger?.debug('realtime attached');

@@ -77,3 +77,24 @@ export const socialSettings = knoSocial.table('settings', {
   receiveNudges: boolean('receive_nudges').notNull().default(true),
   updatedAt: timestamp('updated_at', { withTimezone: true }).notNull().defaultNow(),
 });
+
+/** A Group: a named circle with a weekly Daily race. Its longest-standing member runs it. */
+export const group = knoSocial.table('group', {
+  id: text('id').primaryKey(),
+  name: text('name').notNull(),
+  /** The invite link `/g/<token>`. */
+  linkToken: text('link_token').notNull().unique(),
+  createdAt: timestamp('created_at', { withTimezone: true }).notNull(),
+});
+
+export const groupMember = knoSocial.table(
+  'group_member',
+  {
+    groupId: text('group_id')
+      .notNull()
+      .references(() => group.id, { onDelete: 'cascade' }),
+    userId: userRef('user_id'),
+    joinedAt: timestamp('joined_at', { withTimezone: true }).notNull(),
+  },
+  (table) => [primaryKey({ columns: [table.groupId, table.userId] }), index('group_member_user_idx').on(table.userId)],
+);

@@ -1,6 +1,6 @@
 {
   "slug": "greek-mythology",
-  "status": "pending",
+  "status": "published",
   "kind": "quiz",
   "category": "Books",
   "theme": "amber",
@@ -16,7 +16,7 @@
   "questions": [
     {
       "slug": "myths-zeus",
-      "status": "pending",
+      "status": "published",
       "difficulty": "standard",
       "eyebrow": {
         "en": "Thunder on Olympus",
@@ -92,7 +92,7 @@
     },
     {
       "slug": "myths-medusa",
-      "status": "pending",
+      "status": "published",
       "difficulty": "standard",
       "eyebrow": {
         "en": "Don't look",
@@ -168,7 +168,7 @@
     },
     {
       "slug": "myths-minotaur",
-      "status": "pending",
+      "status": "published",
       "difficulty": "standard",
       "eyebrow": {
         "en": "Lost in the Labyrinth",
@@ -244,7 +244,7 @@
     },
     {
       "slug": "myths-trojan-horse",
-      "status": "pending",
+      "status": "published",
       "difficulty": "standard",
       "eyebrow": {
         "en": "Beware of gifts",
@@ -320,7 +320,7 @@
     },
     {
       "slug": "myths-hades",
-      "status": "pending",
+      "status": "published",
       "difficulty": "standard",
       "eyebrow": {
         "en": "Below the earth",
@@ -396,7 +396,7 @@
     },
     {
       "slug": "myths-achilles-heel",
-      "status": "pending",
+      "status": "published",
       "difficulty": "standard",
       "eyebrow": {
         "en": "One weak spot",
@@ -472,7 +472,7 @@
     },
     {
       "slug": "myths-icarus",
-      "status": "pending",
+      "status": "published",
       "difficulty": "standard",
       "eyebrow": {
         "en": "A father's warning",
@@ -548,7 +548,7 @@
     },
     {
       "slug": "myths-athena-owl",
-      "status": "pending",
+      "status": "published",
       "difficulty": "standard",
       "eyebrow": {
         "en": "Wisdom with wings",
@@ -624,7 +624,7 @@
     },
     {
       "slug": "myths-orpheus",
-      "status": "pending",
+      "status": "published",
       "difficulty": "expert",
       "eyebrow": {
         "en": "Don't look back",
@@ -700,7 +700,7 @@
     },
     {
       "slug": "myths-cerberus",
-      "status": "pending",
+      "status": "published",
       "difficulty": "expert",
       "eyebrow": {
         "en": "A very good guard dog",
@@ -776,7 +776,7 @@
     },
     {
       "slug": "myths-penelope",
-      "status": "pending",
+      "status": "published",
       "difficulty": "expert",
       "eyebrow": {
         "en": "Weaving for time",
@@ -852,7 +852,7 @@
     },
     {
       "slug": "myths-charon",
-      "status": "pending",
+      "status": "published",
       "difficulty": "expert",
       "eyebrow": {
         "en": "Have a coin ready",
@@ -930,7 +930,7 @@
   "badges": [
     {
       "slug": "myths-storyteller",
-      "status": "pending",
+      "status": "published",
       "name": {
         "en": "Storyteller",
         "tr": "Hikâye Anlatıcısı"
@@ -949,7 +949,7 @@
   "titles": [
     {
       "slug": "myths-oracle",
-      "status": "pending",
+      "status": "published",
       "name": {
         "en": "Oracle",
         "tr": "Kâhin"
@@ -966,7 +966,7 @@
     },
     {
       "slug": "myths-hero",
-      "status": "pending",
+      "status": "published",
       "name": {
         "en": "Young Hero",
         "tr": "Genç Kahraman"

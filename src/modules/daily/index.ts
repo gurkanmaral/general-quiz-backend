@@ -6,6 +6,8 @@ export {
   dailyStatusOf,
   dailyWeekOf,
   weekStartOf,
+  sharedStreak,
+  type DailyWeek,
   type DailyStatus,
   deleteDailyUserData,
   isAcceptableDailyDate,

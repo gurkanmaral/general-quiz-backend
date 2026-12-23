@@ -701,7 +701,7 @@
     },
     {
       "slug": "honey-never-spoils",
-      "status": "pending",
+      "status": "published",
       "difficulty": "standard",
       "eyebrow": {
         "en": "From the pharaohs' tombs",
@@ -779,7 +779,7 @@
     },
     {
       "slug": "eiffel-tower-summer",
-      "status": "pending",
+      "status": "published",
       "difficulty": "standard",
       "eyebrow": {
         "en": "A taller tower in July",
@@ -857,7 +857,7 @@
     },
     {
       "slug": "great-wall-from-moon",
-      "status": "pending",
+      "status": "published",
       "difficulty": "standard",
       "eyebrow": {
         "en": "A famous myth",
@@ -935,38 +935,38 @@
     },
     {
       "slug": "venus-day-year",
-      "status": "pending",
+      "status": "published",
       "difficulty": "standard",
       "eyebrow": {
         "en": "A slow spin",
         "tr": "Yavaş bir dönüş"
       },
       "text": {
-        "en": "On Venus, which lasts longer?",
+        "en": "On Venus, which takes longer?",
         "tr": "Venüs'te hangisi daha uzun sürer?"
       },
       "options": [
         {
-          "en": "A year",
-          "tr": "Bir yıl"
+          "en": "One orbit around the Sun",
+          "tr": "Güneş'in çevresinde bir tur"
         },
         {
-          "en": "A day",
-          "tr": "Bir gün"
+          "en": "One spin on its axis",
+          "tr": "Kendi çevresinde bir dönüş"
         },
         {
-          "en": "They are exactly equal",
-          "tr": "Tamamen eşitler"
+          "en": "They take exactly the same time",
+          "tr": "İkisi de tam olarak aynı sürer"
         },
         {
-          "en": "Venus has no days",
-          "tr": "Venüs'te gün yoktur"
+          "en": "Venus doesn't spin at all",
+          "tr": "Venüs hiç dönmez"
         }
       ],
       "correctIndex": 1,
       "answerTitle": {
-        "en": "A day.",
-        "tr": "Bir gün."
+        "en": "One spin takes longer.",
+        "tr": "Bir dönüşü daha uzun sürer."
       },
       "summary": {
         "en": "Venus takes 243 Earth days to spin once, but only 225 Earth days to orbit the Sun. It also spins backwards compared with most planets.",
@@ -1013,7 +1013,7 @@
     },
     {
       "slug": "mona-lisa-theft",
-      "status": "pending",
+      "status": "published",
       "difficulty": "expert",
       "eyebrow": {
         "en": "Missing from the Louvre",
@@ -1091,7 +1091,7 @@
     },
     {
       "slug": "banana-berry",
-      "status": "pending",
+      "status": "published",
       "difficulty": "standard",
       "eyebrow": {
         "en": "Botany surprise",
@@ -1169,7 +1169,7 @@
     },
     {
       "slug": "cleopatra-moon-landing",
-      "status": "pending",
+      "status": "published",
       "difficulty": "expert",
       "eyebrow": {
         "en": "Time is strange",
@@ -1247,7 +1247,7 @@
     },
     {
       "slug": "everest-height",
-      "status": "pending",
+      "status": "published",
       "difficulty": "standard",
       "eyebrow": {
         "en": "Top of the world",
@@ -1325,7 +1325,7 @@
     },
     {
       "slug": "shortest-war",
-      "status": "pending",
+      "status": "published",
       "difficulty": "expert",
       "eyebrow": {
         "en": "Over before lunch",
@@ -1403,7 +1403,7 @@
     },
     {
       "slug": "koala-fingerprints",
-      "status": "pending",
+      "status": "published",
       "difficulty": "expert",
       "eyebrow": {
         "en": "Crime scene confusion",
@@ -1481,7 +1481,7 @@
     },
     {
       "slug": "agatha-christie-bestseller",
-      "status": "pending",
+      "status": "published",
       "difficulty": "standard",
       "eyebrow": {
         "en": "Queen of Crime",
@@ -1559,7 +1559,7 @@
     },
     {
       "slug": "first-best-picture",
-      "status": "pending",
+      "status": "published",
       "difficulty": "expert",
       "eyebrow": {
         "en": "The very first Oscar",
@@ -1637,7 +1637,7 @@
     },
     {
       "slug": "oldest-instrument",
-      "status": "pending",
+      "status": "published",
       "difficulty": "expert",
       "eyebrow": {
         "en": "The first music",
@@ -1715,7 +1715,7 @@
     },
     {
       "slug": "qr-code-origin",
-      "status": "pending",
+      "status": "published",
       "difficulty": "standard",
       "eyebrow": {
         "en": "Scan me",
@@ -1793,7 +1793,7 @@
     },
     {
       "slug": "hamlet-to-be",
-      "status": "pending",
+      "status": "published",
       "difficulty": "standard",
       "eyebrow": {
         "en": "That is the question",
@@ -1871,7 +1871,7 @@
     },
     {
       "slug": "boiling-on-mountain",
-      "status": "pending",
+      "status": "published",
       "difficulty": "standard",
       "eyebrow": {
         "en": "Tea at the top",
@@ -1949,7 +1949,7 @@
     },
     {
       "slug": "most-time-zones",
-      "status": "pending",
+      "status": "published",
       "difficulty": "expert",
       "eyebrow": {
         "en": "What time is it?",
@@ -2027,7 +2027,7 @@
     },
     {
       "slug": "sound-fastest",
-      "status": "pending",
+      "status": "published",
       "difficulty": "standard",
       "eyebrow": {
         "en": "Listen closely",
@@ -2105,7 +2105,7 @@
     },
     {
       "slug": "wombat-poo",
-      "status": "pending",
+      "status": "published",
       "difficulty": "expert",
       "eyebrow": {
         "en": "A very odd shape",
@@ -2183,7 +2183,7 @@
     },
     {
       "slug": "computer-moth",
-      "status": "pending",
+      "status": "published",
       "difficulty": "standard",
       "eyebrow": {
         "en": "Found: one bug",
@@ -2261,7 +2261,7 @@
     },
     {
       "slug": "disney-first-feature",
-      "status": "pending",
+      "status": "published",
       "difficulty": "standard",
       "eyebrow": {
         "en": "Once upon a time",
@@ -2339,7 +2339,7 @@
     },
     {
       "slug": "theremin-no-touch",
-      "status": "pending",
+      "status": "published",
       "difficulty": "expert",
       "eyebrow": {
         "en": "Music from thin air",
@@ -2417,7 +2417,7 @@
     },
     {
       "slug": "wonder-of-alexandria",
-      "status": "pending",
+      "status": "published",
       "difficulty": "standard",
       "eyebrow": {
         "en": "A light for ships",
@@ -2495,7 +2495,7 @@
     },
     {
       "slug": "little-prince-author",
-      "status": "pending",
+      "status": "published",
       "difficulty": "standard",
       "eyebrow": {
         "en": "Draw me a sheep",
@@ -2573,7 +2573,7 @@
     },
     {
       "slug": "tungsten-melting-point",
-      "status": "pending",
+      "status": "published",
       "difficulty": "expert",
       "category": "Science",
       "theme": "emerald",
@@ -2651,7 +2651,7 @@
     },
     {
       "slug": "ab-plasma-donor",
-      "status": "pending",
+      "status": "published",
       "difficulty": "expert",
       "category": "Science",
       "theme": "emerald",
@@ -2729,7 +2729,7 @@
     },
     {
       "slug": "first-email-year",
-      "status": "pending",
+      "status": "published",
       "difficulty": "expert",
       "category": "Technology",
       "theme": "violet",
@@ -2807,7 +2807,7 @@
     },
     {
       "slug": "first-dot-com",
-      "status": "pending",
+      "status": "published",
       "difficulty": "expert",
       "category": "Technology",
       "theme": "violet",
@@ -2885,7 +2885,7 @@
     },
     {
       "slug": "big-five-first",
-      "status": "pending",
+      "status": "published",
       "difficulty": "expert",
       "category": "Movies",
       "theme": "crimson",
@@ -2963,7 +2963,7 @@
     },
     {
       "slug": "psycho-composer",
-      "status": "pending",
+      "status": "published",
       "difficulty": "expert",
       "category": "Movies",
       "theme": "crimson",
@@ -3041,7 +3041,7 @@
     },
     {
       "slug": "a-cappella-meaning",
-      "status": "pending",
+      "status": "published",
       "difficulty": "expert",
       "category": "Music",
       "theme": "coral",
@@ -3119,7 +3119,7 @@
     },
     {
       "slug": "charlie-parker-instrument",
-      "status": "pending",
+      "status": "published",
       "difficulty": "expert",
       "category": "Music",
       "theme": "coral",
@@ -3197,7 +3197,7 @@
     },
     {
       "slug": "first-women-vote",
-      "status": "pending",
+      "status": "published",
       "difficulty": "expert",
       "category": "History",
       "theme": "amber",
@@ -3275,7 +3275,7 @@
     },
     {
       "slug": "hundred-years-war-length",
-      "status": "pending",
+      "status": "published",
       "difficulty": "expert",
       "category": "History",
       "theme": "amber",
@@ -3353,7 +3353,7 @@
     },
     {
       "slug": "orwell-real-name",
-      "status": "pending",
+      "status": "published",
       "difficulty": "expert",
       "category": "Books",
       "theme": "amber",
@@ -3431,7 +3431,7 @@
     },
     {
       "slug": "raskolnikov-novel",
-      "status": "pending",
+      "status": "published",
       "difficulty": "expert",
       "category": "Books",
       "theme": "amber",
@@ -3509,7 +3509,7 @@
     },
     {
       "slug": "nepal-flag-shape",
-      "status": "pending",
+      "status": "published",
       "difficulty": "expert",
       "category": "World",
       "theme": "blue",
@@ -3587,7 +3587,7 @@
     },
     {
       "slug": "sudan-pyramids",
-      "status": "pending",
+      "status": "published",
       "difficulty": "expert",
       "category": "World",
       "theme": "blue",
@@ -3665,7 +3665,7 @@
     },
     {
       "slug": "lightning-hotter-than-sun",
-      "status": "pending",
+      "status": "published",
       "difficulty": "standard",
       "eyebrow": {
         "en": "A flash in the sky",
@@ -3743,7 +3743,7 @@
     },
     {
       "slug": "diamond-element",
-      "status": "pending",
+      "status": "published",
       "difficulty": "standard",
       "eyebrow": {
         "en": "A very hard question",
@@ -3821,7 +3821,7 @@
     },
     {
       "slug": "helium-found-in-sun",
-      "status": "pending",
+      "status": "published",
       "difficulty": "expert",
       "eyebrow": {
         "en": "Found in sunlight",
@@ -3899,7 +3899,7 @@
     },
     {
       "slug": "flamingo-pink",
-      "status": "pending",
+      "status": "published",
       "difficulty": "standard",
       "eyebrow": {
         "en": "Dressed in pink",
@@ -3977,7 +3977,7 @@
     },
     {
       "slug": "absolute-zero",
-      "status": "pending",
+      "status": "published",
       "difficulty": "expert",
       "eyebrow": {
         "en": "The coldest cold",
@@ -4055,7 +4055,7 @@
     },
     {
       "slug": "immortal-jellyfish",
-      "status": "pending",
+      "status": "published",
       "difficulty": "expert",
       "eyebrow": {
         "en": "Starting over",
@@ -4133,7 +4133,7 @@
     },
     {
       "slug": "pinocchio-author",
-      "status": "pending",
+      "status": "published",
       "difficulty": "standard",
       "eyebrow": {
         "en": "No lies, please",
@@ -4211,7 +4211,7 @@
     },
     {
       "slug": "tale-of-genji-author",
-      "status": "pending",
+      "status": "published",
       "difficulty": "expert",
       "eyebrow": {
         "en": "A thousand years ago",
@@ -4289,7 +4289,7 @@
     },
     {
       "slug": "pamuk-nobel",
-      "status": "pending",
+      "status": "published",
       "difficulty": "standard",
       "eyebrow": {
         "en": "From Istanbul to Stockholm",
@@ -4367,7 +4367,7 @@
     },
     {
       "slug": "jekyll-hyde-author",
-      "status": "pending",
+      "status": "published",
       "difficulty": "expert",
       "eyebrow": {
         "en": "Two faces",
@@ -4445,7 +4445,7 @@
     },
     {
       "slug": "metamorphosis-author",
-      "status": "pending",
+      "status": "published",
       "difficulty": "standard",
       "eyebrow": {
         "en": "A bad morning",
@@ -4523,7 +4523,7 @@
     },
     {
       "slug": "passepartout-servant",
-      "status": "pending",
+      "status": "published",
       "difficulty": "expert",
       "eyebrow": {
         "en": "A bet at the Reform Club",
@@ -4601,7 +4601,7 @@
     },
     {
       "slug": "gobekli-tepe-country",
-      "status": "pending",
+      "status": "published",
       "difficulty": "standard",
       "eyebrow": {
         "en": "Older than the pyramids",
@@ -4679,7 +4679,7 @@
     },
     {
       "slug": "cuneiform-people",
-      "status": "pending",
+      "status": "published",
       "difficulty": "standard",
       "eyebrow": {
         "en": "Marks in clay",
@@ -4757,7 +4757,7 @@
     },
     {
       "slug": "genghis-khan-birth-name",
-      "status": "pending",
+      "status": "published",
       "difficulty": "expert",
       "eyebrow": {
         "en": "Before the title",
@@ -4835,7 +4835,7 @@
     },
     {
       "slug": "tulip-mania",
-      "status": "pending",
+      "status": "published",
       "difficulty": "standard",
       "eyebrow": {
         "en": "A costly flower",
@@ -4913,7 +4913,7 @@
     },
     {
       "slug": "treaty-of-kadesh",
-      "status": "pending",
+      "status": "published",
       "difficulty": "expert",
       "eyebrow": {
         "en": "Peace on a tablet",
@@ -4991,7 +4991,7 @@
     },
     {
       "slug": "emu-war",
-      "status": "pending",
+      "status": "published",
       "difficulty": "standard",
       "eyebrow": {
         "en": "Birds 1, army 0",
@@ -5069,7 +5069,7 @@
     },
     {
       "slug": "winter-sleep-director",
-      "status": "pending",
+      "status": "published",
       "difficulty": "expert",
       "eyebrow": {
         "en": "A winter in Cappadocia",
@@ -5147,7 +5147,7 @@
     },
     {
       "slug": "lumiere-first-screening",
-      "status": "pending",
+      "status": "published",
       "difficulty": "standard",
       "eyebrow": {
         "en": "Lights down",
@@ -5225,7 +5225,7 @@
     },
     {
       "slug": "matrix-red-pill",
-      "status": "pending",
+      "status": "published",
       "difficulty": "standard",
       "eyebrow": {
         "en": "A choice of two",
@@ -5303,7 +5303,7 @@
     },
     {
       "slug": "delorean-time-machine",
-      "status": "pending",
+      "status": "published",
       "difficulty": "standard",
       "eyebrow": {
         "en": "Where we're going…",
@@ -5381,7 +5381,7 @@
     },
     {
       "slug": "joker-two-oscars",
-      "status": "pending",
+      "status": "published",
       "difficulty": "expert",
       "eyebrow": {
         "en": "One role, two Oscars",
@@ -5459,7 +5459,7 @@
     },
     {
       "slug": "jazz-singer-talkie",
-      "status": "pending",
+      "status": "published",
       "difficulty": "expert",
       "eyebrow": {
         "en": "And then they spoke",
@@ -5537,7 +5537,7 @@
     },
     {
       "slug": "saxophone-inventor-country",
-      "status": "pending",
+      "status": "published",
       "difficulty": "expert",
       "eyebrow": {
         "en": "Named after its maker",
@@ -5615,7 +5615,7 @@
     },
     {
       "slug": "eu-anthem-composer",
-      "status": "pending",
+      "status": "published",
       "difficulty": "standard",
       "eyebrow": {
         "en": "Ode to Joy",
@@ -5693,7 +5693,7 @@
     },
     {
       "slug": "baglama-ashik",
-      "status": "pending",
+      "status": "published",
       "difficulty": "standard",
       "eyebrow": {
         "en": "Songs of the road",
@@ -5771,7 +5771,7 @@
     },
     {
       "slug": "dark-side-of-the-moon",
-      "status": "pending",
+      "status": "published",
       "difficulty": "standard",
       "eyebrow": {
         "en": "Light through a prism",
@@ -5849,7 +5849,7 @@
     },
     {
       "slug": "cage-silent-piece",
-      "status": "pending",
+      "status": "published",
       "difficulty": "expert",
       "eyebrow": {
         "en": "Shh…",
@@ -5927,7 +5927,7 @@
     },
     {
       "slug": "piano-name-meaning",
-      "status": "pending",
+      "status": "published",
       "difficulty": "expert",
       "eyebrow": {
         "en": "A name in two words",
@@ -6005,7 +6005,7 @@
     },
     {
       "slug": "first-text-message",
-      "status": "pending",
+      "status": "published",
       "difficulty": "standard",
       "eyebrow": {
         "en": "One small beep",
@@ -6083,7 +6083,7 @@
     },
     {
       "slug": "bluetooth-name",
-      "status": "pending",
+      "status": "published",
       "difficulty": "standard",
       "eyebrow": {
         "en": "A Viking in your pocket",
@@ -6161,7 +6161,7 @@
     },
     {
       "slug": "first-youtube-video",
-      "status": "pending",
+      "status": "published",
       "difficulty": "standard",
       "eyebrow": {
         "en": "19 seconds",
@@ -6239,7 +6239,7 @@
     },
     {
       "slug": "first-iphone-year",
-      "status": "pending",
+      "status": "published",
       "difficulty": "standard",
       "eyebrow": {
         "en": "One more thing",
@@ -6317,7 +6317,7 @@
     },
     {
       "slug": "first-webcam-coffee",
-      "status": "pending",
+      "status": "published",
       "difficulty": "expert",
       "eyebrow": {
         "en": "Is there any left?",
@@ -6395,7 +6395,7 @@
     },
     {
       "slug": "deep-blue-kasparov",
-      "status": "pending",
+      "status": "published",
       "difficulty": "expert",
       "eyebrow": {
         "en": "Checkmate, human",
@@ -6473,7 +6473,7 @@
     },
     {
       "slug": "most-islands-country",
-      "status": "pending",
+      "status": "published",
       "difficulty": "expert",
       "eyebrow": {
         "en": "Island hopping",
@@ -6551,7 +6551,7 @@
     },
     {
       "slug": "largest-salt-flat",
-      "status": "pending",
+      "status": "published",
       "difficulty": "expert",
       "eyebrow": {
         "en": "A mirror for the sky",
@@ -6629,7 +6629,7 @@
     },
     {
       "slug": "country-most-lakes",
-      "status": "pending",
+      "status": "published",
       "difficulty": "standard",
       "eyebrow": {
         "en": "Water everywhere",
@@ -6707,7 +6707,7 @@
     },
     {
       "slug": "most-native-speakers",
-      "status": "pending",
+      "status": "published",
       "difficulty": "standard",
       "eyebrow": {
         "en": "Mother tongues",
@@ -6785,7 +6785,7 @@
     },
     {
       "slug": "longest-land-border",
-      "status": "pending",
+      "status": "published",
       "difficulty": "standard",
       "eyebrow": {
         "en": "A very long line",
@@ -6863,7 +6863,7 @@
     },
     {
       "slug": "sea-without-coast",
-      "status": "pending",
+      "status": "published",
       "difficulty": "expert",
       "eyebrow": {
         "en": "No beach here",

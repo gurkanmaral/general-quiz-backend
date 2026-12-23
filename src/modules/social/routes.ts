@@ -1,5 +1,10 @@
 import { Hono, type Context } from 'hono';
 import {
+  CreateGroupBodySchema,
+  GROUP_PROBLEM_CODES,
+  type GroupIdResponse,
+  type GroupPreview,
+  type GroupsResponse,
   NudgeBodySchema,
   SocialSettingsSchema,
   type SocialSettings,
@@ -114,6 +119,50 @@ export function linkRoutes({ social, optionalUser }: Pick<SocialRouteDeps, 'soci
     const connected = viewer ? viewer.id === owner.id || (await social.areFriends(viewer.id, owner.id)) : false;
     return c.json({ player: { username: owner.username, avatar: owner.avatar }, connected } satisfies LinkOwnerResponse);
   });
+}
+
+const GROUP_REASONS = {
+  notFound: { status: 404, code: GROUP_PROBLEM_CODES.notFound, title: 'Group not found' },
+  full: { status: 409, code: GROUP_PROBLEM_CODES.full, title: 'Group is full' },
+  tooMany: { status: 409, code: GROUP_PROBLEM_CODES.tooMany, title: 'Too many Groups', detail: 'Leave a Group first.' },
+  notOwner: { status: 403, code: GROUP_PROBLEM_CODES.notOwner, title: 'Only the Group owner can remove others' },
+  profileIncomplete: { status: 409, code: GROUP_PROBLEM_CODES.profileIncomplete, title: 'Finish your profile first' },
+} as const;
+
+/** `/api/v1/groups`: Groups with a weekly race, joined by link. */
+export function groupRoutes({ social, requireUser, optionalUser, isToday, rateLimit }: SocialRouteDeps & { optionalUser: (c: Context) => Promise<{ id: string } | undefined> }) {
+  return new Hono()
+    .get('/', async (c) => {
+      const user = await requireUser(c);
+      const query = FriendsQuerySchema.safeParse(c.req.query());
+      if (!query.success || !isToday(query.data.today)) {
+        return problem(c, { status: 400, code: SOCIAL_PROBLEM_CODES.invalidToday, title: 'Invalid local date', detail: 'today must be your local date as YYYY-MM-DD.' });
+      }
+      return c.json((await social.groups.list(user.id, query.data.today)) satisfies GroupsResponse);
+    })
+    .post('/', async (c) => {
+      const user = await requireUser(c);
+      rateLimit(c, user.id, 'groupCreate');
+      const body = CreateGroupBodySchema.safeParse(await c.req.json().catch(() => undefined));
+      if (!body.success) return problem(c, { status: 400, code: GROUP_PROBLEM_CODES.invalid, title: 'Invalid Group', detail: 'Send { "name": "<2 to 30 characters>" }.' });
+      const result = await social.groups.create(user.id, body.data.name);
+      return result.ok ? c.json({ id: result.id } satisfies GroupIdResponse, 201) : problem(c, GROUP_REASONS[result.reason]);
+    })
+    .get('/links/:token', async (c) => {
+      const viewer = await optionalUser(c);
+      const preview = await social.groups.preview(c.req.param('token'), viewer?.id);
+      return preview ? c.json(preview satisfies GroupPreview) : problem(c, GROUP_REASONS.notFound);
+    })
+    .post('/links/:token/join', async (c) => {
+      const user = await requireUser(c);
+      const result = await social.groups.join(user.id, c.req.param('token'));
+      return result.ok ? c.json({ id: result.id } satisfies GroupIdResponse) : problem(c, GROUP_REASONS[result.reason]);
+    })
+    .delete('/:id/members/:userId', async (c) => {
+      const user = await requireUser(c);
+      const result = await social.groups.removeMember(user.id, c.req.param('id'), c.req.param('userId'));
+      return result.ok ? c.body(null, 204) : problem(c, GROUP_REASONS[result.reason]);
+    });
 }
 
 /** `/api/v1/social/settings`: turn receiving Nudges on or off (FR-24). */

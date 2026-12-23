@@ -1,6 +1,6 @@
 {
   "slug": "world-history",
-  "status": "pending",
+  "status": "published",
   "kind": "quiz",
   "category": "History",
   "theme": "crimson",
@@ -16,7 +16,7 @@
   "questions": [
     {
       "slug": "history-berlin-wall",
-      "status": "pending",
+      "status": "published",
       "difficulty": "standard",
       "eyebrow": {
         "en": "A city reunited",
@@ -92,7 +92,7 @@
     },
     {
       "slug": "history-titanic",
-      "status": "pending",
+      "status": "published",
       "difficulty": "standard",
       "eyebrow": {
         "en": "A first and final voyage",
@@ -168,7 +168,7 @@
     },
     {
       "slug": "history-bastille",
-      "status": "pending",
+      "status": "published",
       "difficulty": "standard",
       "eyebrow": {
         "en": "14 July 1789",
@@ -244,7 +244,7 @@
     },
     {
       "slug": "history-first-us-president",
-      "status": "pending",
+      "status": "published",
       "difficulty": "standard",
       "eyebrow": {
         "en": "A new country",
@@ -320,7 +320,7 @@
     },
     {
       "slug": "history-mandela",
-      "status": "pending",
+      "status": "published",
       "difficulty": "standard",
       "eyebrow": {
         "en": "A long walk",
@@ -396,7 +396,7 @@
     },
     {
       "slug": "history-machu-picchu",
-      "status": "pending",
+      "status": "published",
       "difficulty": "standard",
       "eyebrow": {
         "en": "High in the Andes",
@@ -472,7 +472,7 @@
     },
     {
       "slug": "history-constantinople",
-      "status": "pending",
+      "status": "published",
       "difficulty": "standard",
       "eyebrow": {
         "en": "The end of an empire",
@@ -548,7 +548,7 @@
     },
     {
       "slug": "history-sarajevo",
-      "status": "pending",
+      "status": "published",
       "difficulty": "standard",
       "eyebrow": {
         "en": "The road to war",
@@ -624,7 +624,7 @@
     },
     {
       "slug": "history-magna-carta",
-      "status": "pending",
+      "status": "published",
       "difficulty": "expert",
       "eyebrow": {
         "en": "Limits on a king",
@@ -700,7 +700,7 @@
     },
     {
       "slug": "history-womens-vote",
-      "status": "pending",
+      "status": "published",
       "difficulty": "expert",
       "eyebrow": {
         "en": "A first for the vote",
@@ -776,7 +776,7 @@
     },
     {
       "slug": "history-black-death",
-      "status": "pending",
+      "status": "published",
       "difficulty": "expert",
       "eyebrow": {
         "en": "A deadly pandemic",
@@ -852,7 +852,7 @@
     },
     {
       "slug": "history-versailles",
-      "status": "pending",
+      "status": "published",
       "difficulty": "expert",
       "eyebrow": {
         "en": "The Hall of Mirrors",
@@ -930,7 +930,7 @@
   "badges": [
     {
       "slug": "history-time-traveller",
-      "status": "pending",
+      "status": "published",
       "name": {
         "en": "Time Traveller",
         "tr": "Zaman Yolcusu"
@@ -949,7 +949,7 @@
   "titles": [
     {
       "slug": "history-historian",
-      "status": "pending",
+      "status": "published",
       "name": {
         "en": "Historian",
         "tr": "Tarihçi"
@@ -966,7 +966,7 @@
     },
     {
       "slug": "history-archivist",
-      "status": "pending",
+      "status": "published",
       "name": {
         "en": "Archivist",
         "tr": "Arşivci"

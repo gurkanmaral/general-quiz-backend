@@ -72,6 +72,11 @@ export function completeDates(plays: readonly DailyPlay[], setSizes: ReadonlyMap
 
 /** The Streak counts complete Daily Dates only, on the day the last of their questions was answered. */
 function streakOf(plays: readonly DailyPlay[], complete: readonly string[], today: string): Streak {
+  return streakFrom(finishedDates(plays, complete), today);
+}
+
+/** Each complete Daily Date with the local day its last question was answered. */
+function finishedDates(plays: readonly DailyPlay[], complete: readonly string[]): Map<string, string> {
   const done = new Set(complete);
   const finishedOn = new Map<string, string>();
   for (const play of plays) {
@@ -79,7 +84,21 @@ function streakOf(plays: readonly DailyPlay[], complete: readonly string[], toda
     const seen = finishedOn.get(play.dailyDate);
     if (!seen || play.playedOn > seen) finishedOn.set(play.dailyDate, play.playedOn);
   }
-  return computeStreak([...finishedOn].map(([dailyDate, playedOn]) => ({ dailyDate, playedOn })), today);
+  return finishedOn;
+}
+
+function streakFrom(finished: ReadonlyMap<string, string>, today: string): Streak {
+  return computeStreak([...finished].map(([dailyDate, playedOn]) => ({ dailyDate, playedOn })), today);
+}
+
+/** Days in a row that both players finished, by the same rules as one player's Streak. */
+export function sharedStreak(a: DailyStatus, b: DailyStatus, today: string): number {
+  const both = new Map<string, string>();
+  for (const [date, on] of a.finished) {
+    const other = b.finished.get(date);
+    if (other) both.set(date, on > other ? on : other);
+  }
+  return streakFrom(both, today).current;
 }
 
 /** Stored set sizes for the given Daily Dates. */
@@ -184,13 +203,14 @@ async function readRotation(db: DbExecutor): Promise<DailyRotation | undefined> 
 
 /**
  * Candidate slugs in priority order: the explicit schedule entry, a fallback already stored for
- * the date (so a played fallback Daily never changes), then the rotation.
+ * the date (so a played fallback Daily never changes), then (before DAILY_FIVE_SINCE) the rotation.
  */
 export async function scheduledSlugs(db: DbExecutor, dailyDate: string): Promise<string[]> {
   const [entry] = await db.select().from(scheduleEntry).where(eq(scheduleEntry.dailyDate, dailyDate)).limit(1);
   const [fallback] = await db.select().from(fallbackAssignment).where(eq(fallbackAssignment.dailyDate, dailyDate)).limit(1);
   const current = await readRotation(db);
-  const fromRotation = current ? rotationSlug(current, dailyDate) : undefined;
+  // Five-question Dailies start from the whole pool instead (`firstQuestion`), so days don't repeat weekly.
+  const fromRotation = current && dailyDate < DAILY_FIVE_SINCE ? rotationSlug(current, dailyDate) : undefined;
   return [entry?.questionSlug, fallback?.questionSlug, fromRotation].filter((slug): slug is string => Boolean(slug));
 }
 
@@ -236,12 +256,16 @@ export function createDailyService(db: DbExecutor, lookupQuestion: QuestionLooku
 
   /** How often each question already appears in a stored set, and the slugs pinned to later dates (past ones may fill sets again). */
   async function usage(dailyDate: string): Promise<{ uses: Map<string, number>; reserved: Set<string> }> {
-    const [counts, pinned] = await Promise.all([
+    const [counts, pinned, rotated] = await Promise.all([
       db.select({ slug: dailySet.questionSlug, uses: sql<number>`count(*)::int` }).from(dailySet).groupBy(dailySet.questionSlug),
       db.select({ slug: scheduleEntry.questionSlug, dailyDate: scheduleEntry.dailyDate }).from(scheduleEntry),
+      db.select({ slug: rotation.questionSlug }).from(rotation),
     ]);
+    // The rotation's questions were already asked week after week, so they start one use behind the rest.
+    const uses = new Map(rotated.map((row) => [row.slug, 1]));
+    for (const row of counts) uses.set(row.slug, (uses.get(row.slug) ?? 0) + row.uses);
     return {
-      uses: new Map(counts.map((row) => [row.slug, row.uses])),
+      uses,
       reserved: new Set(pinned.filter((row) => row.dailyDate > dailyDate).map((row) => row.slug)),
     };
   }
@@ -280,11 +304,21 @@ export function createDailyService(db: DbExecutor, lookupQuestion: QuestionLooku
     return questions.length ? questions : [first];
   }
 
+  /** The first question of a five-question Daily nobody scheduled: the stored set's, or the least-used pool question. */
+  async function poolFirst(dailyDate: string): Promise<DailyQuestion | undefined> {
+    const [stored] = await db.select().from(dailySet).where(eq(dailySet.dailyDate, dailyDate)).orderBy(asc(dailySet.position)).limit(1);
+    const kept = stored ? await lookupQuestion(stored.questionSlug) : undefined;
+    if (kept) return kept;
+    const { uses, reserved } = await usage(dailyDate);
+    const [slug] = pickDailySet({ slug: '', category: '' }, await candidates(), uses, reserved, dailyDate, 2).slice(1);
+    return slug ? lookupQuestion(slug) : undefined;
+  }
+
   return {
     /**
      * The Daily for a date: an entry whose Question is no longer published falls back to the
-     * stored fallback, then the rotation; with none of these a fallback is picked and stored
-     * (FR-37). Callers validate the date first (AD-5), so future dates never get one.
+     * stored fallback, then the rotation (before DAILY_FIVE_SINCE) or the least-used pool question;
+     * with none of these a fallback is picked and stored (FR-37). Callers validate the date first (AD-5), so future dates never get one.
      */
     async getDaily(dailyDate: string): Promise<DailyResponse | undefined> {
       const first = await this.firstQuestion(dailyDate);
@@ -294,12 +328,13 @@ export function createDailyService(db: DbExecutor, lookupQuestion: QuestionLooku
       return { dailyDate, question: questions[0]!, questions };
     },
 
-    /** The scheduled (first) question of a date: entry, stored fallback, rotation, or a new fallback. */
+    /** The scheduled (first) question of a date: entry, stored fallback, rotation or pool, or a new fallback. */
     async firstQuestion(dailyDate: string): Promise<DailyQuestion | undefined> {
       for (const slug of await scheduledSlugs(db, dailyDate)) {
         const question = await lookupQuestion(slug);
         if (question) return question;
       }
+      if (dailyDate >= DAILY_FIVE_SINCE) return poolFirst(dailyDate);
       // A stored fallback whose Question was unpublished is replaced (only that stale row).
       const [stale] = await db.select().from(fallbackAssignment).where(eq(fallbackAssignment.dailyDate, dailyDate)).limit(1);
       if (stale) {
@@ -462,7 +497,7 @@ export async function syncSchedule(db: DbExecutor, input: ScheduleInput): Promis
 }
 
 /** What Friends may see of a player's Daily (FR-23): the Streak and whether `today` is played — never the answer. */
-export type DailyStatus = { streak: Streak; played: boolean };
+export type DailyStatus = { streak: Streak; played: boolean; finished: ReadonlyMap<string, string> };
 
 /** Daily status of several players as of the viewer's local `today` (AD-5). */
 export async function dailyStatusOf(db: DbExecutor, userIds: readonly string[], today: string): Promise<Map<string, DailyStatus>> {
@@ -474,7 +509,8 @@ export async function dailyStatusOf(db: DbExecutor, userIds: readonly string[], 
   const sizes = await setSizesOf(db, rows.map((row) => row.dailyDate));
   for (const [id, list] of plays) {
     const complete = completeDates(list, sizes);
-    result.set(id, { streak: streakOf(list, complete, today), played: complete.includes(today) });
+    const finished = finishedDates(list, complete);
+    result.set(id, { streak: streakFrom(finished, today), played: complete.includes(today), finished });
   }
   return result;
 }
