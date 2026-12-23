@@ -1,4 +1,4 @@
-import { and, asc, eq, gte, inArray, notInArray, sql } from 'drizzle-orm';
+import { and, asc, eq, gte, inArray, lte, notInArray, sql } from 'drizzle-orm';
 import { DAILY_FIVE_SINCE, DAILY_QUESTION_COUNT, isCalendarDate, type DailyPlay, type DailyQuestion, type DailyResponse, type Streak } from '../../contracts';
 import { computeStreak, dayNumber, daysBetween, rotationSlug, type DailyRotation } from '../../shared';
 import type { DbExecutor } from '../../db/client';
@@ -115,7 +115,7 @@ function hashOf(text: string): number {
 /**
  * The questions of a five-question Daily: `first` (the scheduled one), then pool questions from
  * islands not yet in the set, least used first; when there are not enough islands, any least-used
- * question fills the rest. Questions pinned to other dates (`reserved`) are used only as a last
+ * question fills the rest. Questions pinned to later dates (`reserved`) are used only as a last
  * resort. Deterministic for the same inputs.
  */
 export function pickDailySet(
@@ -218,7 +218,7 @@ async function usedSlugs(db: DbExecutor): Promise<Set<string>> {
   return new Set([...entries, ...rotated, ...fallbacks].map((row) => row.slug));
 }
 
-export function createDailyService(db: DbExecutor, lookupQuestion: QuestionLookup, dailyPool: DailyPool = async () => []) {
+export function createDailyService(db: DbExecutor, lookupQuestion: QuestionLookup, dailyPool: DailyPool = async () => [], onMissed?: (db: DbExecutor, userId: string, questionSlug: string, at: Date) => Promise<void>) {
   /** Stores a fallback for `dailyDate`; a concurrent request that stored one first wins. */
   async function assignFallback(dailyDate: string): Promise<DailyQuestion | undefined> {
     const slug = pickFallback(await dailyPool(), await usedSlugs(db), dailyDate);
@@ -234,7 +234,7 @@ export function createDailyService(db: DbExecutor, lookupQuestion: QuestionLooku
     return found.flatMap(({ slug, question }) => (question ? [{ slug, category: question.category }] : []));
   }
 
-  /** How often each question already appears in a stored set, and the slugs pinned to other dates. */
+  /** How often each question already appears in a stored set, and the slugs pinned to later dates (past ones may fill sets again). */
   async function usage(dailyDate: string): Promise<{ uses: Map<string, number>; reserved: Set<string> }> {
     const [counts, pinned] = await Promise.all([
       db.select({ slug: dailySet.questionSlug, uses: sql<number>`count(*)::int` }).from(dailySet).groupBy(dailySet.questionSlug),
@@ -242,7 +242,7 @@ export function createDailyService(db: DbExecutor, lookupQuestion: QuestionLooku
     ]);
     return {
       uses: new Map(counts.map((row) => [row.slug, row.uses])),
-      reserved: new Set(pinned.filter((row) => row.dailyDate !== dailyDate).map((row) => row.slug)),
+      reserved: new Set(pinned.filter((row) => row.dailyDate > dailyDate).map((row) => row.slug)),
     };
   }
 
@@ -342,6 +342,7 @@ export function createDailyService(db: DbExecutor, lookupQuestion: QuestionLooku
         .returning();
       const row = inserted[0];
       if (!row) return { ok: false, reason: 'alreadyAnswered' };
+      if (!row.correct) await onMissed?.(db, userId, question.slug, now);
       const { streak } = await this.getHistory(userId, input.playedOn);
       return { ok: true, play: toPlay(row), correctIndex: question.correctIndex, streak };
     },
@@ -395,8 +396,9 @@ export function createDailyService(db: DbExecutor, lookupQuestion: QuestionLooku
             },
             setWhere: sql`excluded.answered_at < ${answer.answeredAt}`,
           })
-          .returning({ dailyDate: answer.dailyDate });
+          .returning({ questionSlug: answer.questionSlug, correct: answer.correct });
         merged = written.length;
+        for (const row of written) if (!row.correct) await onMissed?.(db, userId, row.questionSlug, now);
       }
       const history = await this.getHistory(userId, today);
       return { ...history, merged, skipped };
@@ -473,6 +475,42 @@ export async function dailyStatusOf(db: DbExecutor, userIds: readonly string[], 
   for (const [id, list] of plays) {
     const complete = completeDates(list, sizes);
     result.set(id, { streak: streakOf(list, complete, today), played: complete.includes(today) });
+  }
+  return result;
+}
+
+/** Monday of the week `date` is in. */
+export function weekStartOf(date: string): string {
+  const at = new Date(`${date}T00:00:00Z`);
+  at.setUTCDate(at.getUTCDate() - ((at.getUTCDay() + 6) % 7));
+  return at.toISOString().slice(0, 10);
+}
+
+export type DailyWeek = { today: { score: number; total: number } | null; week: { correct: number; answered: number } };
+
+/** Daily results of several players from Monday to `today`; `today` counts once it is complete. */
+export async function dailyWeekOf(db: DbExecutor, userIds: readonly string[], today: string): Promise<Map<string, DailyWeek>> {
+  const result = new Map<string, DailyWeek>(userIds.map((id) => [id, { today: null, week: { correct: 0, answered: 0 } }]));
+  if (userIds.length === 0) return result;
+  const [rows, sizes] = await Promise.all([
+    db
+      .select({
+        userId: answer.userId,
+        dailyDate: answer.dailyDate,
+        answered: sql<number>`count(*)::int`,
+        correct: sql<number>`(count(*) filter (where ${answer.correct}))::int`,
+      })
+      .from(answer)
+      .where(and(inArray(answer.userId, [...new Set(userIds)]), gte(answer.dailyDate, weekStartOf(today)), lte(answer.dailyDate, today)))
+      .groupBy(answer.userId, answer.dailyDate),
+    setSizesOf(db, [today]),
+  ]);
+  const size = sizes.get(today) ?? 1;
+  for (const row of rows) {
+    const entry = result.get(row.userId)!;
+    entry.week.correct += row.correct;
+    entry.week.answered += row.answered;
+    if (row.dailyDate === today && row.answered >= size) entry.today = { score: row.correct, total: size };
   }
   return result;
 }

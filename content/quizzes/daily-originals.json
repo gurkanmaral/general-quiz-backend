@@ -2199,8 +2199,8 @@
           "tr": "Bir örümcek"
         },
         {
-          "en": "A beetle",
-          "tr": "Bir böcek"
+          "en": "A cockroach",
+          "tr": "Bir hamam böceği"
         },
         {
           "en": "A fly",
@@ -2637,8 +2637,8 @@
             "tr": "1.768 °C"
           },
           "detail": {
-            "en": "Less than half as hot.",
-            "tr": "Yarısı kadar bile değil."
+            "en": "About half as high.",
+            "tr": "Yaklaşık yarısı kadar."
           }
         }
       ],
@@ -3155,8 +3155,8 @@
         "tr": "Alto saksafon."
       },
       "summary": {
-        "en": "Parker, nicknamed Bird, helped invent bebop in the 1940s with fast, complex lines that changed jazz. He recorded classics such as Ko-Ko and Ornithology alongside trumpeter Dizzy Gillespie.",
-        "tr": "Bird lakaplı Parker, 1940'larda cazı değiştiren hızlı ve karmaşık cümlelerle bebop'un doğuşunda başrol oynadı. Trompetçi Dizzy Gillespie ile Ko-Ko ve Ornithology gibi klasikleri kaydetti."
+        "en": "Parker, nicknamed Bird, helped invent bebop in the 1940s with fast, complex lines that changed jazz. He recorded classics such as Ko-Ko and Salt Peanuts alongside trumpeter Dizzy Gillespie.",
+        "tr": "Bird lakaplı Parker, 1940'larda cazı değiştiren hızlı ve karmaşık cümlelerle bebop'un doğuşunda başrol oynadı. Trompetçi Dizzy Gillespie ile Ko-Ko ve Salt Peanuts gibi klasikleri kaydetti."
       },
       "facts": [
         {
@@ -3662,6 +3662,3282 @@
         },
         "url": "https://en.wikipedia.org/wiki/Nubian_pyramids"
       }
+    },
+    {
+      "slug": "lightning-hotter-than-sun",
+      "status": "pending",
+      "difficulty": "standard",
+      "eyebrow": {
+        "en": "A flash in the sky",
+        "tr": "Gökte bir parıltı"
+      },
+      "text": {
+        "en": "How hot can lightning make the air around it?",
+        "tr": "Yıldırım çevresindeki havayı ne kadar ısıtabilir?"
+      },
+      "options": [
+        {
+          "en": "As hot as boiling water",
+          "tr": "Kaynar su kadar"
+        },
+        {
+          "en": "As hot as a pizza oven",
+          "tr": "Pizza fırını kadar"
+        },
+        {
+          "en": "As hot as molten lava",
+          "tr": "Erimiş lav kadar"
+        },
+        {
+          "en": "Hotter than the Sun's surface",
+          "tr": "Güneş'in yüzeyinden daha sıcak"
+        }
+      ],
+      "correctIndex": 3,
+      "answerTitle": {
+        "en": "Hotter than the Sun's surface.",
+        "tr": "Güneş'in yüzeyinden daha sıcak."
+      },
+      "summary": {
+        "en": "A lightning bolt can heat the air to about 28,000 °C, roughly five times hotter than the surface of the Sun. The air expands so suddenly that it makes a shock wave: thunder.",
+        "tr": "Bir yıldırım havayı yaklaşık 28.000 °C'ye kadar ısıtabilir; bu, Güneş'in yüzeyinden kabaca beş kat daha sıcaktır. Hava öyle ani genleşir ki bir şok dalgası oluşur: gök gürültüsü."
+      },
+      "facts": [
+        {
+          "label": {
+            "en": "Lightning",
+            "tr": "Yıldırım"
+          },
+          "value": {
+            "en": "≈ 28,000 °C",
+            "tr": "≈ 28.000 °C"
+          },
+          "detail": {
+            "en": "For a tiny fraction of a second.",
+            "tr": "Saniyenin çok küçük bir bölümünde."
+          }
+        },
+        {
+          "label": {
+            "en": "The Sun's surface",
+            "tr": "Güneş'in yüzeyi"
+          },
+          "value": {
+            "en": "≈ 5,500 °C",
+            "tr": "≈ 5.500 °C"
+          },
+          "detail": {
+            "en": "Its core is far hotter.",
+            "tr": "Çekirdeği çok daha sıcaktır."
+          }
+        }
+      ],
+      "source": {
+        "label": {
+          "en": "US National Weather Service — How hot is lightning?"
+        },
+        "url": "https://www.weather.gov/safety/lightning-temperature"
+      },
+      "category": "Science",
+      "theme": "cyan"
+    },
+    {
+      "slug": "diamond-element",
+      "status": "pending",
+      "difficulty": "standard",
+      "eyebrow": {
+        "en": "A very hard question",
+        "tr": "Çok sert bir soru"
+      },
+      "text": {
+        "en": "Which element are diamonds made of?",
+        "tr": "Elmas hangi elementten oluşur?"
+      },
+      "options": [
+        {
+          "en": "Carbon",
+          "tr": "Karbon"
+        },
+        {
+          "en": "Silicon",
+          "tr": "Silisyum"
+        },
+        {
+          "en": "Calcium",
+          "tr": "Kalsiyum"
+        },
+        {
+          "en": "Aluminium",
+          "tr": "Alüminyum"
+        }
+      ],
+      "correctIndex": 0,
+      "answerTitle": {
+        "en": "Carbon.",
+        "tr": "Karbon."
+      },
+      "summary": {
+        "en": "Diamond and the soft graphite in a pencil are both pure carbon. Only the arrangement of the atoms differs: in diamond, each atom is locked to four others in a rigid 3D lattice.",
+        "tr": "Elmas da kurşun kalemdeki yumuşak grafit de saf karbondur. Tek fark atomların dizilişidir: elmasta her atom, sert bir üç boyutlu örgüde dört başka atoma bağlıdır."
+      },
+      "facts": [
+        {
+          "label": {
+            "en": "Hardness",
+            "tr": "Sertlik"
+          },
+          "value": {
+            "en": "10",
+            "tr": "10"
+          },
+          "detail": {
+            "en": "The top of the Mohs scale.",
+            "tr": "Mohs ölçeğinin zirvesi."
+          }
+        },
+        {
+          "label": {
+            "en": "Same element",
+            "tr": "Aynı element"
+          },
+          "value": {
+            "en": "Graphite",
+            "tr": "Grafit"
+          },
+          "detail": {
+            "en": "The \"lead\" in pencils.",
+            "tr": "Kurşun kalemin ucu."
+          }
+        }
+      ],
+      "source": {
+        "label": {
+          "en": "Wikipedia — Diamond"
+        },
+        "url": "https://en.wikipedia.org/wiki/Diamond"
+      },
+      "category": "Science",
+      "theme": "cyan"
+    },
+    {
+      "slug": "helium-found-in-sun",
+      "status": "pending",
+      "difficulty": "expert",
+      "eyebrow": {
+        "en": "Found in sunlight",
+        "tr": "Güneş ışığında bulundu"
+      },
+      "text": {
+        "en": "Which element was discovered in the Sun before it was found on Earth?",
+        "tr": "Hangi element Dünya'da bulunmadan önce Güneş'te keşfedildi?"
+      },
+      "options": [
+        {
+          "en": "Hydrogen",
+          "tr": "Hidrojen"
+        },
+        {
+          "en": "Neon",
+          "tr": "Neon"
+        },
+        {
+          "en": "Helium",
+          "tr": "Helyum"
+        },
+        {
+          "en": "Radium",
+          "tr": "Radyum"
+        }
+      ],
+      "correctIndex": 2,
+      "answerTitle": {
+        "en": "Helium.",
+        "tr": "Helyum."
+      },
+      "summary": {
+        "en": "In 1868 astronomers saw an unknown yellow line in the Sun's light. The new element was named after Helios, the Greek god of the Sun. William Ramsay isolated it on Earth only in 1895.",
+        "tr": "1868'de gökbilimciler Güneş ışığında bilinmeyen sarı bir çizgi gördü. Yeni elemente Yunan güneş tanrısı Helios'un adı verildi. William Ramsay onu Dünya'da ancak 1895'te elde etti."
+      },
+      "facts": [
+        {
+          "label": {
+            "en": "Seen in the Sun",
+            "tr": "Güneş'te görüldü"
+          },
+          "value": {
+            "en": "1868",
+            "tr": "1868"
+          },
+          "detail": {
+            "en": "During a solar eclipse.",
+            "tr": "Bir güneş tutulması sırasında."
+          }
+        },
+        {
+          "label": {
+            "en": "Isolated on Earth",
+            "tr": "Dünya'da elde edildi"
+          },
+          "value": {
+            "en": "1895",
+            "tr": "1895"
+          },
+          "detail": {
+            "en": "From a uranium mineral.",
+            "tr": "Bir uranyum mineralinden."
+          }
+        }
+      ],
+      "source": {
+        "label": {
+          "en": "Wikipedia — Helium"
+        },
+        "url": "https://en.wikipedia.org/wiki/Helium"
+      },
+      "category": "Science",
+      "theme": "cyan"
+    },
+    {
+      "slug": "flamingo-pink",
+      "status": "pending",
+      "difficulty": "standard",
+      "eyebrow": {
+        "en": "Dressed in pink",
+        "tr": "Pembeler içinde"
+      },
+      "text": {
+        "en": "Why are flamingos pink?",
+        "tr": "Flamingolar neden pembedir?"
+      },
+      "options": [
+        {
+          "en": "They get sunburnt",
+          "tr": "Güneşten yanarlar"
+        },
+        {
+          "en": "Because of their food",
+          "tr": "Yedikleri yüzünden"
+        },
+        {
+          "en": "They are born that way",
+          "tr": "Öyle doğarlar"
+        },
+        {
+          "en": "To hide in flowers",
+          "tr": "Çiçeklerde saklanmak için"
+        }
+      ],
+      "correctIndex": 1,
+      "answerTitle": {
+        "en": "Because of their food.",
+        "tr": "Yedikleri yüzünden."
+      },
+      "summary": {
+        "en": "The algae and brine shrimp they eat are rich in pigments called carotenoids, which colour their feathers. Without these foods, flamingos turn pale.",
+        "tr": "Yedikleri algler ve tuzlu su karidesleri, tüylerini renklendiren karotenoit adlı pigmentler açısından zengindir. Bu besinler olmadan flamingoların rengi solar."
+      },
+      "facts": [
+        {
+          "label": {
+            "en": "Chicks",
+            "tr": "Yavrular"
+          },
+          "value": {
+            "en": "Grey",
+            "tr": "Gri"
+          },
+          "detail": {
+            "en": "The pink comes with time.",
+            "tr": "Pembe renk zamanla gelir."
+          }
+        },
+        {
+          "label": {
+            "en": "The pigments",
+            "tr": "Pigmentler"
+          },
+          "value": {
+            "en": "Carotenoids",
+            "tr": "Karotenoitler"
+          },
+          "detail": {
+            "en": "They also make carrots orange.",
+            "tr": "Havucu turuncu yapan da onlardır."
+          }
+        }
+      ],
+      "source": {
+        "label": {
+          "en": "Wikipedia — Flamingo"
+        },
+        "url": "https://en.wikipedia.org/wiki/Flamingo"
+      },
+      "category": "Science",
+      "theme": "cyan"
+    },
+    {
+      "slug": "absolute-zero",
+      "status": "pending",
+      "difficulty": "expert",
+      "eyebrow": {
+        "en": "The coldest cold",
+        "tr": "Soğuğun son noktası"
+      },
+      "text": {
+        "en": "What temperature is absolute zero?",
+        "tr": "Mutlak sıfır kaç derecedir?"
+      },
+      "options": [
+        {
+          "en": "−100 °C",
+          "tr": "−100 °C"
+        },
+        {
+          "en": "−196 °C",
+          "tr": "−196 °C"
+        },
+        {
+          "en": "−273.15 °C",
+          "tr": "−273,15 °C"
+        },
+        {
+          "en": "−459.67 °C",
+          "tr": "−459,67 °C"
+        }
+      ],
+      "correctIndex": 2,
+      "answerTitle": {
+        "en": "−273.15 °C.",
+        "tr": "−273,15 °C."
+      },
+      "summary": {
+        "en": "It is the lowest possible temperature, where particles have the least energy they can have. It is the zero of the Kelvin scale. Scientists can get extremely close to it, but never quite reach it.",
+        "tr": "Mümkün olan en düşük sıcaklıktır; parçacıkların enerjisi burada olabilecek en düşük düzeydedir. Kelvin ölçeğinin sıfırıdır. Bilim insanları ona son derece yaklaşabilir ama tam olarak ulaşamaz."
+      },
+      "facts": [
+        {
+          "label": {
+            "en": "In kelvin",
+            "tr": "Kelvin olarak"
+          },
+          "value": {
+            "en": "0 K",
+            "tr": "0 K"
+          },
+          "detail": {
+            "en": "The scale starts here.",
+            "tr": "Ölçek buradan başlar."
+          }
+        },
+        {
+          "label": {
+            "en": "In Fahrenheit",
+            "tr": "Fahrenhayt olarak"
+          },
+          "value": {
+            "en": "−459.67 °F",
+            "tr": "−459,67 °F"
+          },
+          "detail": {
+            "en": "The same temperature.",
+            "tr": "Aynı sıcaklık."
+          }
+        }
+      ],
+      "source": {
+        "label": {
+          "en": "Wikipedia — Absolute zero"
+        },
+        "url": "https://en.wikipedia.org/wiki/Absolute_zero"
+      },
+      "category": "Science",
+      "theme": "cyan"
+    },
+    {
+      "slug": "immortal-jellyfish",
+      "status": "pending",
+      "difficulty": "expert",
+      "eyebrow": {
+        "en": "Starting over",
+        "tr": "Baştan başlamak"
+      },
+      "text": {
+        "en": "Which animal can turn its adult body back into its youngest stage?",
+        "tr": "Hangi hayvan yetişkin bedenini yeniden en genç evresine döndürebilir?"
+      },
+      "options": [
+        {
+          "en": "A jellyfish",
+          "tr": "Bir denizanası"
+        },
+        {
+          "en": "A sea turtle",
+          "tr": "Bir deniz kaplumbağası"
+        },
+        {
+          "en": "A lobster",
+          "tr": "Bir ıstakoz"
+        },
+        {
+          "en": "A clownfish",
+          "tr": "Bir palyaço balığı"
+        }
+      ],
+      "correctIndex": 0,
+      "answerTitle": {
+        "en": "The \"immortal jellyfish\".",
+        "tr": "\"Ölümsüz denizanası\"."
+      },
+      "summary": {
+        "en": "When hurt or starving, Turritopsis dohrnii can change from an adult back into a polyp and grow up again. It is not truly immortal: most are still eaten or fall ill.",
+        "tr": "Turritopsis dohrnii yaralandığında ya da aç kaldığında yetişkinken yeniden polibe dönüşüp baştan büyüyebilir. Aslında ölümsüz değildir: çoğu yine de yem olur ya da hastalanır."
+      },
+      "facts": [
+        {
+          "label": {
+            "en": "Scientific name",
+            "tr": "Bilimsel adı"
+          },
+          "value": {
+            "en": "Turritopsis dohrnii",
+            "tr": "Turritopsis dohrnii"
+          },
+          "detail": {
+            "en": "First described in the 1880s.",
+            "tr": "İlk kez 1880'lerde tanımlandı."
+          }
+        },
+        {
+          "label": {
+            "en": "Size",
+            "tr": "Boyu"
+          },
+          "value": {
+            "en": "≈ 4.5 mm",
+            "tr": "≈ 4,5 mm"
+          },
+          "detail": {
+            "en": "Smaller than a fingernail.",
+            "tr": "Bir tırnaktan küçük."
+          }
+        }
+      ],
+      "source": {
+        "label": {
+          "en": "Wikipedia — Turritopsis dohrnii"
+        },
+        "url": "https://en.wikipedia.org/wiki/Turritopsis_dohrnii"
+      },
+      "category": "Science",
+      "theme": "cyan"
+    },
+    {
+      "slug": "pinocchio-author",
+      "status": "pending",
+      "difficulty": "standard",
+      "eyebrow": {
+        "en": "No lies, please",
+        "tr": "Yalan yok, lütfen"
+      },
+      "text": {
+        "en": "Who wrote The Adventures of Pinocchio?",
+        "tr": "Pinokyo'nun Maceraları'nı kim yazdı?"
+      },
+      "options": [
+        {
+          "en": "Hans Christian Andersen",
+          "tr": "Hans Christian Andersen"
+        },
+        {
+          "en": "Lewis Carroll",
+          "tr": "Lewis Carroll"
+        },
+        {
+          "en": "Roald Dahl",
+          "tr": "Roald Dahl"
+        },
+        {
+          "en": "Carlo Collodi",
+          "tr": "Carlo Collodi"
+        }
+      ],
+      "correctIndex": 3,
+      "answerTitle": {
+        "en": "Carlo Collodi.",
+        "tr": "Carlo Collodi."
+      },
+      "summary": {
+        "en": "The Italian author began the story in a children's magazine in 1881 and meant to end it with Pinocchio's death. Readers wanted more, so the puppet came back.",
+        "tr": "İtalyan yazar hikâyeye 1881'de bir çocuk dergisinde başladı ve onu Pinokyo'nun ölümüyle bitirmeyi düşünüyordu. Okurlar devamını isteyince kukla geri döndü."
+      },
+      "facts": [
+        {
+          "label": {
+            "en": "Book published",
+            "tr": "Kitap yayımlandı"
+          },
+          "value": {
+            "en": "1883",
+            "tr": "1883"
+          },
+          "detail": {
+            "en": "In Florence.",
+            "tr": "Floransa'da."
+          }
+        },
+        {
+          "label": {
+            "en": "Real name",
+            "tr": "Gerçek adı"
+          },
+          "value": {
+            "en": "Carlo Lorenzini",
+            "tr": "Carlo Lorenzini"
+          },
+          "detail": {
+            "en": "Collodi was his mother's home town.",
+            "tr": "Collodi, annesinin memleketiydi."
+          }
+        }
+      ],
+      "source": {
+        "label": {
+          "en": "Wikipedia — The Adventures of Pinocchio"
+        },
+        "url": "https://en.wikipedia.org/wiki/The_Adventures_of_Pinocchio"
+      },
+      "category": "Books",
+      "theme": "crimson"
+    },
+    {
+      "slug": "tale-of-genji-author",
+      "status": "pending",
+      "difficulty": "expert",
+      "eyebrow": {
+        "en": "A thousand years ago",
+        "tr": "Bin yıl önce"
+      },
+      "text": {
+        "en": "Who wrote The Tale of Genji, often called the world's first novel?",
+        "tr": "Sık sık dünyanın ilk romanı sayılan Genji'nin Hikâyesi'ni kim yazdı?"
+      },
+      "options": [
+        {
+          "en": "Sei Shōnagon",
+          "tr": "Sei Shōnagon"
+        },
+        {
+          "en": "Murasaki Shikibu",
+          "tr": "Murasaki Shikibu"
+        },
+        {
+          "en": "Matsuo Bashō",
+          "tr": "Matsuo Bashō"
+        },
+        {
+          "en": "Yukio Mishima",
+          "tr": "Yukio Mishima"
+        }
+      ],
+      "correctIndex": 1,
+      "answerTitle": {
+        "en": "Murasaki Shikibu.",
+        "tr": "Murasaki Shikibu."
+      },
+      "summary": {
+        "en": "She was a lady-in-waiting at the Japanese imperial court and wrote the book in the early 11th century. It follows the loves and life of Prince Genji.",
+        "tr": "Japon imparatorluk sarayında nedimeydi ve kitabı 11. yüzyılın başında yazdı. Kitap, Prens Genji'nin aşklarını ve yaşamını anlatır."
+      },
+      "facts": [
+        {
+          "label": {
+            "en": "Written",
+            "tr": "Yazıldığı dönem"
+          },
+          "value": {
+            "en": "Early 11th century",
+            "tr": "11. yüzyıl başı"
+          },
+          "detail": {
+            "en": "In the Heian period.",
+            "tr": "Heian döneminde."
+          }
+        },
+        {
+          "label": {
+            "en": "Chapters",
+            "tr": "Bölüm"
+          },
+          "value": {
+            "en": "54",
+            "tr": "54"
+          },
+          "detail": {
+            "en": "Over 1,000 pages in translation.",
+            "tr": "Çevirisi 1.000 sayfayı aşar."
+          }
+        }
+      ],
+      "source": {
+        "label": {
+          "en": "Wikipedia — The Tale of Genji"
+        },
+        "url": "https://en.wikipedia.org/wiki/The_Tale_of_Genji"
+      },
+      "category": "Books",
+      "theme": "crimson"
+    },
+    {
+      "slug": "pamuk-nobel",
+      "status": "pending",
+      "difficulty": "standard",
+      "eyebrow": {
+        "en": "From Istanbul to Stockholm",
+        "tr": "İstanbul'dan Stockholm'e"
+      },
+      "text": {
+        "en": "Which Turkish author won the Nobel Prize in Literature in 2006?",
+        "tr": "2006'da Nobel Edebiyat Ödülü'nü hangi Türk yazar kazandı?"
+      },
+      "options": [
+        {
+          "en": "Orhan Pamuk",
+          "tr": "Orhan Pamuk"
+        },
+        {
+          "en": "Yaşar Kemal",
+          "tr": "Yaşar Kemal"
+        },
+        {
+          "en": "Elif Shafak",
+          "tr": "Elif Şafak"
+        },
+        {
+          "en": "Ahmet Hamdi Tanpınar",
+          "tr": "Ahmet Hamdi Tanpınar"
+        }
+      ],
+      "correctIndex": 0,
+      "answerTitle": {
+        "en": "Orhan Pamuk.",
+        "tr": "Orhan Pamuk."
+      },
+      "summary": {
+        "en": "He was the first Turkish Nobel laureate. His novels include My Name Is Red, Snow and The Museum of Innocence, which also became a real museum in Istanbul.",
+        "tr": "Nobel kazanan ilk Türk oldu. Romanları arasında Benim Adım Kırmızı, Kar ve İstanbul'da gerçek bir müzeye de dönüşen Masumiyet Müzesi var."
+      },
+      "facts": [
+        {
+          "label": {
+            "en": "Born",
+            "tr": "Doğum"
+          },
+          "value": {
+            "en": "1952, Istanbul",
+            "tr": "1952, İstanbul"
+          },
+          "detail": {
+            "en": "The city fills his books.",
+            "tr": "Kitapları bu şehirle dolu."
+          }
+        },
+        {
+          "label": {
+            "en": "The museum",
+            "tr": "Müze"
+          },
+          "value": {
+            "en": "2012",
+            "tr": "2012"
+          },
+          "detail": {
+            "en": "Opened in Çukurcuma.",
+            "tr": "Çukurcuma'da açıldı."
+          }
+        }
+      ],
+      "source": {
+        "label": {
+          "en": "Nobel Prize — Orhan Pamuk"
+        },
+        "url": "https://www.nobelprize.org/prizes/literature/2006/pamuk/facts/"
+      },
+      "category": "Books",
+      "theme": "crimson"
+    },
+    {
+      "slug": "jekyll-hyde-author",
+      "status": "pending",
+      "difficulty": "expert",
+      "eyebrow": {
+        "en": "Two faces",
+        "tr": "İki yüz"
+      },
+      "text": {
+        "en": "Who wrote Strange Case of Dr Jekyll and Mr Hyde?",
+        "tr": "Dr. Jekyll ve Bay Hyde'ı kim yazdı?"
+      },
+      "options": [
+        {
+          "en": "Oscar Wilde",
+          "tr": "Oscar Wilde"
+        },
+        {
+          "en": "Bram Stoker",
+          "tr": "Bram Stoker"
+        },
+        {
+          "en": "Robert Louis Stevenson",
+          "tr": "Robert Louis Stevenson"
+        },
+        {
+          "en": "H. G. Wells",
+          "tr": "H. G. Wells"
+        }
+      ],
+      "correctIndex": 2,
+      "answerTitle": {
+        "en": "Robert Louis Stevenson.",
+        "tr": "Robert Louis Stevenson."
+      },
+      "summary": {
+        "en": "The Scottish author of Treasure Island published it in 1886. \"Jekyll and Hyde\" is now an everyday English phrase for someone with two very different sides.",
+        "tr": "Define Adası'nın İskoç yazarı kitabı 1886'da yayımladı. \"Jekyll ve Hyde\" bugün, birbirinden çok farklı iki yüzü olan kişiler için kullanılıyor."
+      },
+      "facts": [
+        {
+          "label": {
+            "en": "Published",
+            "tr": "Yayımlandı"
+          },
+          "value": {
+            "en": "1886",
+            "tr": "1886"
+          },
+          "detail": {
+            "en": "A short novel.",
+            "tr": "Kısa bir roman."
+          }
+        },
+        {
+          "label": {
+            "en": "Also by him",
+            "tr": "Diğer eseri"
+          },
+          "value": {
+            "en": "Treasure Island",
+            "tr": "Define Adası"
+          },
+          "detail": {
+            "en": "Published as a book in 1883.",
+            "tr": "1883'te kitap olarak çıktı."
+          }
+        }
+      ],
+      "source": {
+        "label": {
+          "en": "Wikipedia — Strange Case of Dr Jekyll and Mr Hyde"
+        },
+        "url": "https://en.wikipedia.org/wiki/Strange_Case_of_Dr_Jekyll_and_Mr_Hyde"
+      },
+      "category": "Books",
+      "theme": "crimson"
+    },
+    {
+      "slug": "metamorphosis-author",
+      "status": "pending",
+      "difficulty": "standard",
+      "eyebrow": {
+        "en": "A bad morning",
+        "tr": "Kötü bir sabah"
+      },
+      "text": {
+        "en": "Who wrote the story of Gregor Samsa, who wakes up as a giant insect?",
+        "tr": "Dev bir böcek olarak uyanan Gregor Samsa'nın öyküsünü kim yazdı?"
+      },
+      "options": [
+        {
+          "en": "Hermann Hesse",
+          "tr": "Hermann Hesse"
+        },
+        {
+          "en": "Franz Kafka",
+          "tr": "Franz Kafka"
+        },
+        {
+          "en": "Thomas Mann",
+          "tr": "Thomas Mann"
+        },
+        {
+          "en": "Stefan Zweig",
+          "tr": "Stefan Zweig"
+        }
+      ],
+      "correctIndex": 1,
+      "answerTitle": {
+        "en": "Franz Kafka, in The Metamorphosis.",
+        "tr": "Franz Kafka, Dönüşüm'de."
+      },
+      "summary": {
+        "en": "Kafka never says exactly what Gregor becomes, and he asked his publisher not to draw the insect on the cover.",
+        "tr": "Kafka, Gregor'un tam olarak neye dönüştüğünü hiç söylemez; yayıncısından da kapağa böceği çizdirmemesini istemişti."
+      },
+      "facts": [
+        {
+          "label": {
+            "en": "Published",
+            "tr": "Yayımlandı"
+          },
+          "value": {
+            "en": "1915",
+            "tr": "1915"
+          },
+          "detail": {
+            "en": "In German.",
+            "tr": "Almanca olarak."
+          }
+        },
+        {
+          "label": {
+            "en": "Kafka's city",
+            "tr": "Kafka'nın şehri"
+          },
+          "value": {
+            "en": "Prague",
+            "tr": "Prag"
+          },
+          "detail": {
+            "en": "He was born there in 1883.",
+            "tr": "1883'te orada doğdu."
+          }
+        }
+      ],
+      "source": {
+        "label": {
+          "en": "Wikipedia — The Metamorphosis"
+        },
+        "url": "https://en.wikipedia.org/wiki/The_Metamorphosis"
+      },
+      "category": "Books",
+      "theme": "crimson"
+    },
+    {
+      "slug": "passepartout-servant",
+      "status": "pending",
+      "difficulty": "expert",
+      "eyebrow": {
+        "en": "A bet at the Reform Club",
+        "tr": "Bir kulüpte iddia"
+      },
+      "text": {
+        "en": "In Around the World in Eighty Days, who is Phileas Fogg's servant?",
+        "tr": "Seksen Günde Devriâlem'de Phileas Fogg'un uşağı kimdir?"
+      },
+      "options": [
+        {
+          "en": "Passepartout",
+          "tr": "Passepartout"
+        },
+        {
+          "en": "Captain Nemo",
+          "tr": "Kaptan Nemo"
+        },
+        {
+          "en": "Sancho Panza",
+          "tr": "Sanço Panza"
+        },
+        {
+          "en": "Planchet",
+          "tr": "Planchet"
+        }
+      ],
+      "correctIndex": 0,
+      "answerTitle": {
+        "en": "Passepartout.",
+        "tr": "Passepartout."
+      },
+      "summary": {
+        "en": "Jules Verne's French valet hoped for a quiet life, but was hired on the very day Fogg made his bet. His name suggests someone who can get in anywhere.",
+        "tr": "Jules Verne'in Fransız uşağı sakin bir hayat umuyordu ama tam da Fogg'un iddiaya girdiği gün işe alındı. Adı, her yere girebilen birini çağrıştırır."
+      },
+      "facts": [
+        {
+          "label": {
+            "en": "First printed",
+            "tr": "İlk basım"
+          },
+          "value": {
+            "en": "1872",
+            "tr": "1872"
+          },
+          "detail": {
+            "en": "In a newspaper, in parts.",
+            "tr": "Bir gazetede, bölümler hâlinde."
+          }
+        },
+        {
+          "label": {
+            "en": "The bet",
+            "tr": "İddia"
+          },
+          "value": {
+            "en": "£20,000",
+            "tr": "20.000 sterlin"
+          },
+          "detail": {
+            "en": "Half of Fogg's fortune.",
+            "tr": "Fogg'un servetinin yarısı."
+          }
+        }
+      ],
+      "source": {
+        "label": {
+          "en": "Wikipedia — Around the World in Eighty Days"
+        },
+        "url": "https://en.wikipedia.org/wiki/Around_the_World_in_Eighty_Days"
+      },
+      "category": "Books",
+      "theme": "crimson"
+    },
+    {
+      "slug": "gobekli-tepe-country",
+      "status": "pending",
+      "difficulty": "standard",
+      "eyebrow": {
+        "en": "Older than the pyramids",
+        "tr": "Piramitlerden eski"
+      },
+      "text": {
+        "en": "In which country is Göbekli Tepe, one of the oldest known monumental sites?",
+        "tr": "Bilinen en eski anıtsal alanlardan Göbekli Tepe hangi ülkededir?"
+      },
+      "options": [
+        {
+          "en": "Greece",
+          "tr": "Yunanistan"
+        },
+        {
+          "en": "Iraq",
+          "tr": "Irak"
+        },
+        {
+          "en": "Türkiye",
+          "tr": "Türkiye"
+        },
+        {
+          "en": "Egypt",
+          "tr": "Mısır"
+        }
+      ],
+      "correctIndex": 2,
+      "answerTitle": {
+        "en": "Türkiye.",
+        "tr": "Türkiye."
+      },
+      "summary": {
+        "en": "Its carved T-shaped pillars near Şanlıurfa were raised from about 9500 BC, some 6,000 years before Stonehenge. Pottery had not yet been invented there.",
+        "tr": "Şanlıurfa yakınlarındaki T biçimli oymalı dikilitaşlar MÖ 9500 dolaylarından itibaren, yani Stonehenge'den yaklaşık 6.000 yıl önce dikildi. Orada henüz çanak çömlek bile yoktu."
+      },
+      "facts": [
+        {
+          "label": {
+            "en": "Begun",
+            "tr": "Başlangıç"
+          },
+          "value": {
+            "en": "≈ 9500 BC",
+            "tr": "≈ MÖ 9500"
+          },
+          "detail": {
+            "en": "Before pottery.",
+            "tr": "Çanak çömlekten önce."
+          }
+        },
+        {
+          "label": {
+            "en": "World Heritage",
+            "tr": "Dünya Mirası"
+          },
+          "value": {
+            "en": "2018",
+            "tr": "2018"
+          },
+          "detail": {
+            "en": "On the UNESCO list.",
+            "tr": "UNESCO listesinde."
+          }
+        }
+      ],
+      "source": {
+        "label": {
+          "en": "UNESCO — Göbekli Tepe"
+        },
+        "url": "https://whc.unesco.org/en/list/1572/"
+      },
+      "category": "History",
+      "theme": "amber"
+    },
+    {
+      "slug": "cuneiform-people",
+      "status": "pending",
+      "difficulty": "standard",
+      "eyebrow": {
+        "en": "Marks in clay",
+        "tr": "Kildeki izler"
+      },
+      "text": {
+        "en": "Which people developed cuneiform, one of the earliest writing systems?",
+        "tr": "En eski yazı sistemlerinden çivi yazısını hangi halk geliştirdi?"
+      },
+      "options": [
+        {
+          "en": "The Phoenicians",
+          "tr": "Fenikeliler"
+        },
+        {
+          "en": "The Persians",
+          "tr": "Persler"
+        },
+        {
+          "en": "The Minoans",
+          "tr": "Minoslular"
+        },
+        {
+          "en": "The Sumerians",
+          "tr": "Sümerler"
+        }
+      ],
+      "correctIndex": 3,
+      "answerTitle": {
+        "en": "The Sumerians.",
+        "tr": "Sümerler."
+      },
+      "summary": {
+        "en": "They pressed cut reeds into wet clay in what is now Iraq, over 5,000 years ago. The earliest tablets are mostly accounts: grain, animals and workers.",
+        "tr": "5.000 yıldan uzun süre önce, bugünkü Irak'ta kesilmiş kamışları ıslak kile bastırıyorlardı. En eski tabletlerin çoğu hesap kaydıdır: tahıl, hayvan ve işçiler."
+      },
+      "facts": [
+        {
+          "label": {
+            "en": "The name",
+            "tr": "Adı"
+          },
+          "value": {
+            "en": "Wedge-shaped",
+            "tr": "Kama biçimli"
+          },
+          "detail": {
+            "en": "From Latin cuneus, \"wedge\".",
+            "tr": "Latince cuneus, \"kama\"dan."
+          }
+        },
+        {
+          "label": {
+            "en": "In use for",
+            "tr": "Kullanım süresi"
+          },
+          "value": {
+            "en": "3,000+ years",
+            "tr": "3.000+ yıl"
+          },
+          "detail": {
+            "en": "By many peoples and languages.",
+            "tr": "Birçok halk ve dil tarafından."
+          }
+        }
+      ],
+      "source": {
+        "label": {
+          "en": "Wikipedia — Cuneiform"
+        },
+        "url": "https://en.wikipedia.org/wiki/Cuneiform"
+      },
+      "category": "History",
+      "theme": "amber"
+    },
+    {
+      "slug": "genghis-khan-birth-name",
+      "status": "pending",
+      "difficulty": "expert",
+      "eyebrow": {
+        "en": "Before the title",
+        "tr": "Unvandan önce"
+      },
+      "text": {
+        "en": "What was Genghis Khan's birth name?",
+        "tr": "Cengiz Han'ın doğumdaki adı neydi?"
+      },
+      "options": [
+        {
+          "en": "Kublai",
+          "tr": "Kubilay"
+        },
+        {
+          "en": "Temüjin",
+          "tr": "Temuçin"
+        },
+        {
+          "en": "Ögedei",
+          "tr": "Ögeday"
+        },
+        {
+          "en": "Batu",
+          "tr": "Batu"
+        }
+      ],
+      "correctIndex": 1,
+      "answerTitle": {
+        "en": "Temüjin.",
+        "tr": "Temuçin."
+      },
+      "summary": {
+        "en": "He took the title Genghis Khan in 1206, after uniting the Mongol tribes. Ögedei was his son; Kublai and Batu were his grandsons.",
+        "tr": "Moğol boylarını birleştirdikten sonra 1206'da Cengiz Han unvanını aldı. Ögeday oğlu, Kubilay ile Batu ise torunlarıydı."
+      },
+      "facts": [
+        {
+          "label": {
+            "en": "Took the title",
+            "tr": "Unvanı aldı"
+          },
+          "value": {
+            "en": "1206",
+            "tr": "1206"
+          },
+          "detail": {
+            "en": "At a great assembly.",
+            "tr": "Büyük bir kurultayda."
+          }
+        },
+        {
+          "label": {
+            "en": "Died",
+            "tr": "Ölümü"
+          },
+          "value": {
+            "en": "1227",
+            "tr": "1227"
+          },
+          "detail": {
+            "en": "His grave has never been found.",
+            "tr": "Mezarı hiç bulunamadı."
+          }
+        }
+      ],
+      "source": {
+        "label": {
+          "en": "Wikipedia — Genghis Khan"
+        },
+        "url": "https://en.wikipedia.org/wiki/Genghis_Khan"
+      },
+      "category": "History",
+      "theme": "amber"
+    },
+    {
+      "slug": "tulip-mania",
+      "status": "pending",
+      "difficulty": "standard",
+      "eyebrow": {
+        "en": "A costly flower",
+        "tr": "Pahalı bir çiçek"
+      },
+      "text": {
+        "en": "Which flower caused a price frenzy in the Netherlands in the 1630s?",
+        "tr": "1630'larda Hollanda'da hangi çiçek fiyat çılgınlığına yol açtı?"
+      },
+      "options": [
+        {
+          "en": "The tulip",
+          "tr": "Lale"
+        },
+        {
+          "en": "The rose",
+          "tr": "Gül"
+        },
+        {
+          "en": "The orchid",
+          "tr": "Orkide"
+        },
+        {
+          "en": "The daffodil",
+          "tr": "Nergis"
+        }
+      ],
+      "correctIndex": 0,
+      "answerTitle": {
+        "en": "The tulip.",
+        "tr": "Lale."
+      },
+      "summary": {
+        "en": "At the peak, single rare bulbs sold for more than ten times a skilled worker's yearly pay. The market collapsed in February 1637. Tulips had come to Europe from the Ottoman Empire the century before.",
+        "tr": "Zirvede tek bir nadir soğan, usta bir işçinin yıllık kazancının on katından fazlasına satılıyordu. Piyasa Şubat 1637'de çöktü. Laleler Avrupa'ya bir yüzyıl önce Osmanlı İmparatorluğu'ndan gelmişti."
+      },
+      "facts": [
+        {
+          "label": {
+            "en": "The crash",
+            "tr": "Çöküş"
+          },
+          "value": {
+            "en": "February 1637",
+            "tr": "Şubat 1637"
+          },
+          "detail": {
+            "en": "Buyers stopped turning up.",
+            "tr": "Alıcılar gelmez oldu."
+          }
+        },
+        {
+          "label": {
+            "en": "Came from",
+            "tr": "Geldiği yer"
+          },
+          "value": {
+            "en": "Ottoman Empire",
+            "tr": "Osmanlı"
+          },
+          "detail": {
+            "en": "In the 16th century.",
+            "tr": "16. yüzyılda."
+          }
+        }
+      ],
+      "source": {
+        "label": {
+          "en": "Wikipedia — Tulip mania"
+        },
+        "url": "https://en.wikipedia.org/wiki/Tulip_mania"
+      },
+      "category": "History",
+      "theme": "amber"
+    },
+    {
+      "slug": "treaty-of-kadesh",
+      "status": "pending",
+      "difficulty": "expert",
+      "eyebrow": {
+        "en": "Peace on a tablet",
+        "tr": "Tablette barış"
+      },
+      "text": {
+        "en": "The Treaty of Kadesh, one of the oldest surviving peace treaties, was between Egypt and whom?",
+        "tr": "Günümüze ulaşan en eski barış antlaşmalarından Kadeş, Mısır ile kimin arasındaydı?"
+      },
+      "options": [
+        {
+          "en": "The Assyrians",
+          "tr": "Asurlular"
+        },
+        {
+          "en": "The Babylonians",
+          "tr": "Babilliler"
+        },
+        {
+          "en": "The Trojans",
+          "tr": "Truvalılar"
+        },
+        {
+          "en": "The Hittites",
+          "tr": "Hititler"
+        }
+      ],
+      "correctIndex": 3,
+      "answerTitle": {
+        "en": "The Hittites.",
+        "tr": "Hititler."
+      },
+      "summary": {
+        "en": "Ramesses II and the Hittite king Hattusili III agreed to it around 1259 BC, years after the Battle of Kadesh. Both sides' versions have survived.",
+        "tr": "II. Ramses ile Hitit kralı III. Hattuşili, Kadeş Savaşı'ndan yıllar sonra, MÖ 1259 dolaylarında anlaştı. İki tarafın metni de günümüze ulaştı."
+      },
+      "facts": [
+        {
+          "label": {
+            "en": "Signed",
+            "tr": "Tarihi"
+          },
+          "value": {
+            "en": "≈ 1259 BC",
+            "tr": "≈ MÖ 1259"
+          },
+          "detail": {
+            "en": "About 15 years after the battle.",
+            "tr": "Savaştan yaklaşık 15 yıl sonra."
+          }
+        },
+        {
+          "label": {
+            "en": "On show",
+            "tr": "Sergilendiği yer"
+          },
+          "value": {
+            "en": "Istanbul",
+            "tr": "İstanbul"
+          },
+          "detail": {
+            "en": "A copy hangs at the UN in New York.",
+            "tr": "Bir kopyası New York'taki BM binasında."
+          }
+        }
+      ],
+      "source": {
+        "label": {
+          "en": "Wikipedia — Egyptian–Hittite peace treaty"
+        },
+        "url": "https://en.wikipedia.org/wiki/Egyptian–Hittite_peace_treaty"
+      },
+      "category": "History",
+      "theme": "amber"
+    },
+    {
+      "slug": "emu-war",
+      "status": "pending",
+      "difficulty": "standard",
+      "eyebrow": {
+        "en": "Birds 1, army 0",
+        "tr": "Kuşlar 1, ordu 0"
+      },
+      "text": {
+        "en": "In 1932, Australia sent soldiers with machine guns against which animal?",
+        "tr": "Avustralya 1932'de makineli tüfekli askerleri hangi hayvana karşı gönderdi?"
+      },
+      "options": [
+        {
+          "en": "Kangaroos",
+          "tr": "Kanguru"
+        },
+        {
+          "en": "Emus",
+          "tr": "Emu"
+        },
+        {
+          "en": "Rabbits",
+          "tr": "Tavşan"
+        },
+        {
+          "en": "Dingoes",
+          "tr": "Dingo"
+        }
+      ],
+      "correctIndex": 1,
+      "answerTitle": {
+        "en": "Emus.",
+        "tr": "Emu."
+      },
+      "summary": {
+        "en": "About 20,000 emus were eating the wheat in Western Australia. The fast, scattered birds were hard to hit, the soldiers were withdrawn and the press called it the \"Emu War\".",
+        "tr": "Batı Avustralya'da yaklaşık 20.000 emu buğdayları yiyordu. Hızlı ve dağınık kuşları vurmak zordu; askerler geri çekildi ve basın olaya \"Emu Savaşı\" dedi."
+      },
+      "facts": [
+        {
+          "label": {
+            "en": "The birds",
+            "tr": "Kuşlar"
+          },
+          "value": {
+            "en": "≈ 20,000",
+            "tr": "≈ 20.000"
+          },
+          "detail": {
+            "en": "Looking for food and water.",
+            "tr": "Yiyecek ve su arıyorlardı."
+          }
+        },
+        {
+          "label": {
+            "en": "Top speed",
+            "tr": "En yüksek hız"
+          },
+          "value": {
+            "en": "≈ 50 km/h",
+            "tr": "≈ 50 km/sa"
+          },
+          "detail": {
+            "en": "Emus cannot fly.",
+            "tr": "Emular uçamaz."
+          }
+        }
+      ],
+      "source": {
+        "label": {
+          "en": "Wikipedia — Emu War"
+        },
+        "url": "https://en.wikipedia.org/wiki/Emu_War"
+      },
+      "category": "History",
+      "theme": "amber"
+    },
+    {
+      "slug": "winter-sleep-director",
+      "status": "pending",
+      "difficulty": "expert",
+      "eyebrow": {
+        "en": "A winter in Cappadocia",
+        "tr": "Kapadokya'da bir kış"
+      },
+      "text": {
+        "en": "Which director won the 2014 Palme d'Or at Cannes with Winter Sleep?",
+        "tr": "Kış Uykusu ile 2014'te Cannes'da Altın Palmiye'yi hangi yönetmen kazandı?"
+      },
+      "options": [
+        {
+          "en": "Nuri Bilge Ceylan",
+          "tr": "Nuri Bilge Ceylan"
+        },
+        {
+          "en": "Fatih Akın",
+          "tr": "Fatih Akın"
+        },
+        {
+          "en": "Ferzan Özpetek",
+          "tr": "Ferzan Özpetek"
+        },
+        {
+          "en": "Zeki Demirkubuz",
+          "tr": "Zeki Demirkubuz"
+        }
+      ],
+      "correctIndex": 0,
+      "answerTitle": {
+        "en": "Nuri Bilge Ceylan.",
+        "tr": "Nuri Bilge Ceylan."
+      },
+      "summary": {
+        "en": "The film follows a former actor who runs a small hotel in snowy Cappadocia. It was the second Palme d'Or for a Turkish film, after Yol in 1982.",
+        "tr": "Film, karlı Kapadokya'da küçük bir otel işleten eski bir oyuncuyu anlatır. 1982'deki Yol'dan sonra bir Türk filminin aldığı ikinci Altın Palmiye oldu."
+      },
+      "facts": [
+        {
+          "label": {
+            "en": "Running time",
+            "tr": "Süre"
+          },
+          "value": {
+            "en": "196 min",
+            "tr": "196 dk"
+          },
+          "detail": {
+            "en": "More than three hours.",
+            "tr": "Üç saatten uzun."
+          }
+        },
+        {
+          "label": {
+            "en": "Inspired by",
+            "tr": "Esin kaynağı"
+          },
+          "value": {
+            "en": "Chekhov",
+            "tr": "Çehov"
+          },
+          "detail": {
+            "en": "Especially his short story The Wife.",
+            "tr": "Özellikle Karım öyküsü."
+          }
+        }
+      ],
+      "source": {
+        "label": {
+          "en": "Wikipedia — Winter Sleep (film)"
+        },
+        "url": "https://en.wikipedia.org/wiki/Winter_Sleep_(film)"
+      },
+      "category": "Movies",
+      "theme": "violet"
+    },
+    {
+      "slug": "lumiere-first-screening",
+      "status": "pending",
+      "difficulty": "standard",
+      "eyebrow": {
+        "en": "Lights down",
+        "tr": "Işıklar sönüyor"
+      },
+      "text": {
+        "en": "Who held a famous first paid film screening in Paris in 1895?",
+        "tr": "1895'te Paris'te ünlü ilk ücretli film gösterimini kim yaptı?"
+      },
+      "options": [
+        {
+          "en": "The Warner brothers",
+          "tr": "Warner kardeşler"
+        },
+        {
+          "en": "The Wright brothers",
+          "tr": "Wright kardeşler"
+        },
+        {
+          "en": "The Lumière brothers",
+          "tr": "Lumière kardeşler"
+        },
+        {
+          "en": "The Marx Brothers",
+          "tr": "Marx Kardeşler"
+        }
+      ],
+      "correctIndex": 2,
+      "answerTitle": {
+        "en": "The Lumière brothers.",
+        "tr": "Lumière kardeşler."
+      },
+      "summary": {
+        "en": "On 28 December 1895 Auguste and Louis Lumière showed ten short films at the Grand Café. Each lasted less than a minute.",
+        "tr": "28 Aralık 1895'te Auguste ve Louis Lumière, Grand Café'de on kısa film gösterdi. Her biri bir dakikadan kısaydı."
+      },
+      "facts": [
+        {
+          "label": {
+            "en": "Date",
+            "tr": "Tarih"
+          },
+          "value": {
+            "en": "28 Dec 1895",
+            "tr": "28 Aralık 1895"
+          },
+          "detail": {
+            "en": "Often called cinema's birthday.",
+            "tr": "Sık sık sinemanın doğum günü sayılır."
+          }
+        },
+        {
+          "label": {
+            "en": "Films shown",
+            "tr": "Gösterilen film"
+          },
+          "value": {
+            "en": "10",
+            "tr": "10"
+          },
+          "detail": {
+            "en": "One showed workers leaving a factory.",
+            "tr": "Biri fabrikadan çıkan işçileri gösteriyordu."
+          }
+        }
+      ],
+      "source": {
+        "label": {
+          "en": "Wikipedia — Auguste and Louis Lumière"
+        },
+        "url": "https://en.wikipedia.org/wiki/Auguste_and_Louis_Lumière"
+      },
+      "category": "Movies",
+      "theme": "violet"
+    },
+    {
+      "slug": "matrix-red-pill",
+      "status": "pending",
+      "difficulty": "standard",
+      "eyebrow": {
+        "en": "A choice of two",
+        "tr": "İki seçenek"
+      },
+      "text": {
+        "en": "In The Matrix, which pill does Neo take to learn the truth?",
+        "tr": "Matrix'te Neo gerçeği öğrenmek için hangi hapı alır?"
+      },
+      "options": [
+        {
+          "en": "Blue",
+          "tr": "Mavi"
+        },
+        {
+          "en": "Green",
+          "tr": "Yeşil"
+        },
+        {
+          "en": "White",
+          "tr": "Beyaz"
+        },
+        {
+          "en": "Red",
+          "tr": "Kırmızı"
+        }
+      ],
+      "correctIndex": 3,
+      "answerTitle": {
+        "en": "The red pill.",
+        "tr": "Kırmızı hapı."
+      },
+      "summary": {
+        "en": "Morpheus offers two pills: the blue one lets Neo forget everything, the red one shows him \"how deep the rabbit hole goes\", a nod to Alice in Wonderland.",
+        "tr": "Morpheus iki hap sunar: mavi olan Neo'nun her şeyi unutmasını sağlar, kırmızı olan ona \"tavşan deliğinin ne kadar derin olduğunu\" gösterir. Bu, Alice Harikalar Diyarında'ya bir göndermedir."
+      },
+      "facts": [
+        {
+          "label": {
+            "en": "Released",
+            "tr": "Vizyon"
+          },
+          "value": {
+            "en": "1999",
+            "tr": "1999"
+          },
+          "detail": {
+            "en": "Directed by the Wachowskis.",
+            "tr": "Yönetmenler: Wachowski kardeşler."
+          }
+        },
+        {
+          "label": {
+            "en": "Academy Awards",
+            "tr": "Oscar"
+          },
+          "value": {
+            "en": "4",
+            "tr": "4"
+          },
+          "detail": {
+            "en": "It won every one it was nominated for.",
+            "tr": "Aday olduğu dalların hepsini kazandı."
+          }
+        }
+      ],
+      "source": {
+        "label": {
+          "en": "Wikipedia — The Matrix"
+        },
+        "url": "https://en.wikipedia.org/wiki/The_Matrix"
+      },
+      "category": "Movies",
+      "theme": "violet"
+    },
+    {
+      "slug": "delorean-time-machine",
+      "status": "pending",
+      "difficulty": "standard",
+      "eyebrow": {
+        "en": "Where we're going…",
+        "tr": "Gideceğimiz yerde…"
+      },
+      "text": {
+        "en": "Which car becomes a time machine in Back to the Future?",
+        "tr": "Geleceğe Dönüş'te hangi araba zaman makinesine dönüşür?"
+      },
+      "options": [
+        {
+          "en": "Ford Mustang",
+          "tr": "Ford Mustang"
+        },
+        {
+          "en": "DeLorean",
+          "tr": "DeLorean"
+        },
+        {
+          "en": "Aston Martin DB5",
+          "tr": "Aston Martin DB5"
+        },
+        {
+          "en": "Volkswagen Beetle",
+          "tr": "Volkswagen Kaplumbağa"
+        }
+      ],
+      "correctIndex": 1,
+      "answerTitle": {
+        "en": "A DeLorean.",
+        "tr": "DeLorean."
+      },
+      "summary": {
+        "en": "In early drafts the time machine was a refrigerator. The makers chose a car so it could move, and the DeLorean's gull-wing doors made it look like a spaceship.",
+        "tr": "İlk taslaklarda zaman makinesi bir buzdolabıydı. Yapımcılar hareket edebilsin diye arabayı seçti; DeLorean'ın yukarı açılan kapıları da onu uzay gemisine benzetiyordu."
+      },
+      "facts": [
+        {
+          "label": {
+            "en": "Speed needed",
+            "tr": "Gereken hız"
+          },
+          "value": {
+            "en": "88 mph",
+            "tr": "88 mph"
+          },
+          "detail": {
+            "en": "About 142 km/h.",
+            "tr": "Yaklaşık 142 km/sa."
+          }
+        },
+        {
+          "label": {
+            "en": "Released",
+            "tr": "Vizyon"
+          },
+          "value": {
+            "en": "1985",
+            "tr": "1985"
+          },
+          "detail": {
+            "en": "The biggest hit of the year.",
+            "tr": "Yılın en çok hasılat yapan filmi."
+          }
+        }
+      ],
+      "source": {
+        "label": {
+          "en": "Wikipedia — DeLorean time machine"
+        },
+        "url": "https://en.wikipedia.org/wiki/DeLorean_time_machine"
+      },
+      "category": "Movies",
+      "theme": "violet"
+    },
+    {
+      "slug": "joker-two-oscars",
+      "status": "pending",
+      "difficulty": "expert",
+      "eyebrow": {
+        "en": "One role, two Oscars",
+        "tr": "Tek rol, iki Oscar"
+      },
+      "text": {
+        "en": "Heath Ledger and Joaquin Phoenix both won Oscars for playing which character?",
+        "tr": "Heath Ledger ve Joaquin Phoenix hangi karakterle Oscar kazandı?"
+      },
+      "options": [
+        {
+          "en": "Hannibal Lecter",
+          "tr": "Hannibal Lecter"
+        },
+        {
+          "en": "Vito Corleone",
+          "tr": "Vito Corleone"
+        },
+        {
+          "en": "The Joker",
+          "tr": "Joker"
+        },
+        {
+          "en": "Dracula",
+          "tr": "Drakula"
+        }
+      ],
+      "correctIndex": 2,
+      "answerTitle": {
+        "en": "The Joker.",
+        "tr": "Joker."
+      },
+      "summary": {
+        "en": "Ledger won Best Supporting Actor for The Dark Knight, after his death. Phoenix won Best Actor for Joker. Vito Corleone had done it before them, with Marlon Brando and Robert De Niro.",
+        "tr": "Ledger, Kara Şövalye ile ölümünün ardından En İyi Yardımcı Erkek Oyuncu; Phoenix ise Joker ile En İyi Erkek Oyuncu ödülünü aldı. Onlardan önce Vito Corleone rolü de Marlon Brando ve Robert De Niro'ya Oscar getirmişti."
+      },
+      "facts": [
+        {
+          "label": {
+            "en": "Heath Ledger",
+            "tr": "Heath Ledger"
+          },
+          "value": {
+            "en": "2009",
+            "tr": "2009"
+          },
+          "detail": {
+            "en": "For The Dark Knight.",
+            "tr": "Kara Şövalye ile."
+          }
+        },
+        {
+          "label": {
+            "en": "Joaquin Phoenix",
+            "tr": "Joaquin Phoenix"
+          },
+          "value": {
+            "en": "2020",
+            "tr": "2020"
+          },
+          "detail": {
+            "en": "For Joker.",
+            "tr": "Joker ile."
+          }
+        }
+      ],
+      "source": {
+        "label": {
+          "en": "Wikipedia — Joker (character)"
+        },
+        "url": "https://en.wikipedia.org/wiki/Joker_(character)"
+      },
+      "category": "Movies",
+      "theme": "violet"
+    },
+    {
+      "slug": "jazz-singer-talkie",
+      "status": "pending",
+      "difficulty": "expert",
+      "eyebrow": {
+        "en": "And then they spoke",
+        "tr": "Ve konuştular"
+      },
+      "text": {
+        "en": "Which 1927 film is famous as the first feature-length \"talkie\"?",
+        "tr": "1927 yapımı hangi film ilk uzun metrajlı \"sesli film\" olarak ünlüdür?"
+      },
+      "options": [
+        {
+          "en": "The Jazz Singer",
+          "tr": "Caz Şarkıcısı"
+        },
+        {
+          "en": "City Lights",
+          "tr": "Şehir Işıkları"
+        },
+        {
+          "en": "Metropolis",
+          "tr": "Metropolis"
+        },
+        {
+          "en": "King Kong",
+          "tr": "King Kong"
+        }
+      ],
+      "correctIndex": 0,
+      "answerTitle": {
+        "en": "The Jazz Singer.",
+        "tr": "Caz Şarkıcısı."
+      },
+      "summary": {
+        "en": "Only parts of it have recorded speech and singing; the rest uses title cards like a silent film. Its success pushed Hollywood to switch to sound within a few years.",
+        "tr": "Filmin yalnızca bazı bölümlerinde kayıtlı konuşma ve şarkı vardır; geri kalanı sessiz filmler gibi ara yazılıdır. Başarısı, Hollywood'un birkaç yıl içinde sesli filme geçmesini sağladı."
+      },
+      "facts": [
+        {
+          "label": {
+            "en": "Star",
+            "tr": "Başrol"
+          },
+          "value": {
+            "en": "Al Jolson",
+            "tr": "Al Jolson"
+          },
+          "detail": {
+            "en": "A huge stage star of the time.",
+            "tr": "Dönemin büyük sahne yıldızı."
+          }
+        },
+        {
+          "label": {
+            "en": "Studio",
+            "tr": "Stüdyo"
+          },
+          "value": {
+            "en": "Warner Bros.",
+            "tr": "Warner Bros."
+          },
+          "detail": {
+            "en": "It used the Vitaphone sound system.",
+            "tr": "Vitaphone ses sistemini kullandı."
+          }
+        }
+      ],
+      "source": {
+        "label": {
+          "en": "Wikipedia — The Jazz Singer"
+        },
+        "url": "https://en.wikipedia.org/wiki/The_Jazz_Singer"
+      },
+      "category": "Movies",
+      "theme": "violet"
+    },
+    {
+      "slug": "saxophone-inventor-country",
+      "status": "pending",
+      "difficulty": "expert",
+      "eyebrow": {
+        "en": "Named after its maker",
+        "tr": "Adını mucidinden aldı"
+      },
+      "text": {
+        "en": "Adolphe Sax, who invented the saxophone, was born in which country?",
+        "tr": "Saksafonu icat eden Adolphe Sax hangi ülkede doğdu?"
+      },
+      "options": [
+        {
+          "en": "France",
+          "tr": "Fransa"
+        },
+        {
+          "en": "Belgium",
+          "tr": "Belçika"
+        },
+        {
+          "en": "Germany",
+          "tr": "Almanya"
+        },
+        {
+          "en": "The United States",
+          "tr": "ABD"
+        }
+      ],
+      "correctIndex": 1,
+      "answerTitle": {
+        "en": "Belgium.",
+        "tr": "Belçika."
+      },
+      "summary": {
+        "en": "Sax was born in Dinant in 1814 and patented the saxophone in Paris in 1846. It is made of brass but counts as a woodwind, because a reed makes the sound.",
+        "tr": "Sax 1814'te Dinant'ta doğdu ve saksafonun patentini 1846'da Paris'te aldı. Çalgı pirinçten yapılır ama sesi bir kamış çıkardığı için tahta üflemeli sayılır."
+      },
+      "facts": [
+        {
+          "label": {
+            "en": "Patent",
+            "tr": "Patent"
+          },
+          "value": {
+            "en": "1846",
+            "tr": "1846"
+          },
+          "detail": {
+            "en": "In Paris.",
+            "tr": "Paris'te."
+          }
+        },
+        {
+          "label": {
+            "en": "Family",
+            "tr": "Ailesi"
+          },
+          "value": {
+            "en": "Woodwind",
+            "tr": "Tahta üflemeli"
+          },
+          "detail": {
+            "en": "Thanks to its reed.",
+            "tr": "Kamışı sayesinde."
+          }
+        }
+      ],
+      "source": {
+        "label": {
+          "en": "Wikipedia — Adolphe Sax"
+        },
+        "url": "https://en.wikipedia.org/wiki/Adolphe_Sax"
+      },
+      "category": "Music",
+      "theme": "coral"
+    },
+    {
+      "slug": "eu-anthem-composer",
+      "status": "pending",
+      "difficulty": "standard",
+      "eyebrow": {
+        "en": "Ode to Joy",
+        "tr": "Neşeye Övgü"
+      },
+      "text": {
+        "en": "Whose music is the anthem of the European Union?",
+        "tr": "Avrupa Birliği'nin marşı kimin müziğidir?"
+      },
+      "options": [
+        {
+          "en": "Mozart",
+          "tr": "Mozart"
+        },
+        {
+          "en": "Bach",
+          "tr": "Bach"
+        },
+        {
+          "en": "Beethoven",
+          "tr": "Beethoven"
+        },
+        {
+          "en": "Wagner",
+          "tr": "Wagner"
+        }
+      ],
+      "correctIndex": 2,
+      "answerTitle": {
+        "en": "Beethoven.",
+        "tr": "Beethoven."
+      },
+      "summary": {
+        "en": "It is the \"Ode to Joy\" melody from his Ninth Symphony. The symphony sets a poem by Friedrich Schiller, but the anthem officially has no words.",
+        "tr": "Dokuzuncu Senfoni'sindeki \"Neşeye Övgü\" ezgisidir. Senfonide Friedrich Schiller'in bir şiiri söylenir, ama marşın resmî sözü yoktur."
+      },
+      "facts": [
+        {
+          "label": {
+            "en": "Premiere",
+            "tr": "İlk seslendiriliş"
+          },
+          "value": {
+            "en": "1824",
+            "tr": "1824"
+          },
+          "detail": {
+            "en": "In Vienna.",
+            "tr": "Viyana'da."
+          }
+        },
+        {
+          "label": {
+            "en": "EU anthem since",
+            "tr": "AB marşı oluşu"
+          },
+          "value": {
+            "en": "1985",
+            "tr": "1985"
+          },
+          "detail": {
+            "en": "The Council of Europe chose it first.",
+            "tr": "Onu önce Avrupa Konseyi seçti."
+          }
+        }
+      ],
+      "source": {
+        "label": {
+          "en": "Wikipedia — Anthem of Europe"
+        },
+        "url": "https://en.wikipedia.org/wiki/Anthem_of_Europe"
+      },
+      "category": "Music",
+      "theme": "coral"
+    },
+    {
+      "slug": "baglama-ashik",
+      "status": "pending",
+      "difficulty": "standard",
+      "eyebrow": {
+        "en": "Songs of the road",
+        "tr": "Yolların türküleri"
+      },
+      "text": {
+        "en": "Which instrument do Türkiye's âşıks, wandering poet-singers, traditionally play?",
+        "tr": "Türkiye'nin âşıkları geleneksel olarak hangi çalgıyı çalar?"
+      },
+      "options": [
+        {
+          "en": "Ney",
+          "tr": "Ney"
+        },
+        {
+          "en": "Qanun",
+          "tr": "Kanun"
+        },
+        {
+          "en": "Kemenche",
+          "tr": "Kemençe"
+        },
+        {
+          "en": "Bağlama (saz)",
+          "tr": "Bağlama (saz)"
+        }
+      ],
+      "correctIndex": 3,
+      "answerTitle": {
+        "en": "The bağlama, or saz.",
+        "tr": "Bağlama ya da saz."
+      },
+      "summary": {
+        "en": "This long-necked lute is the heart of Turkish folk music. Âşık Veysel, who lost his sight as a child, became one of its best-loved masters.",
+        "tr": "Bu uzun saplı telli çalgı Türk halk müziğinin kalbidir. Çocukken görme yetisini kaybeden Âşık Veysel, en sevilen ustalarından biri oldu."
+      },
+      "facts": [
+        {
+          "label": {
+            "en": "Strings",
+            "tr": "Teller"
+          },
+          "value": {
+            "en": "Usually 7",
+            "tr": "Genellikle 7"
+          },
+          "detail": {
+            "en": "In three groups.",
+            "tr": "Üç grup hâlinde."
+          }
+        },
+        {
+          "label": {
+            "en": "UNESCO list",
+            "tr": "UNESCO listesi"
+          },
+          "value": {
+            "en": "2009",
+            "tr": "2009"
+          },
+          "detail": {
+            "en": "For the âşık tradition.",
+            "tr": "Âşıklık geleneği."
+          }
+        }
+      ],
+      "source": {
+        "label": {
+          "en": "Wikipedia — Bağlama"
+        },
+        "url": "https://en.wikipedia.org/wiki/Bağlama"
+      },
+      "category": "Music",
+      "theme": "coral"
+    },
+    {
+      "slug": "dark-side-of-the-moon",
+      "status": "pending",
+      "difficulty": "standard",
+      "eyebrow": {
+        "en": "Light through a prism",
+        "tr": "Prizmadan geçen ışık"
+      },
+      "text": {
+        "en": "Which band made The Dark Side of the Moon?",
+        "tr": "The Dark Side of the Moon albümünü hangi grup yaptı?"
+      },
+      "options": [
+        {
+          "en": "Pink Floyd",
+          "tr": "Pink Floyd"
+        },
+        {
+          "en": "Led Zeppelin",
+          "tr": "Led Zeppelin"
+        },
+        {
+          "en": "Genesis",
+          "tr": "Genesis"
+        },
+        {
+          "en": "The Who",
+          "tr": "The Who"
+        }
+      ],
+      "correctIndex": 0,
+      "answerTitle": {
+        "en": "Pink Floyd.",
+        "tr": "Pink Floyd."
+      },
+      "summary": {
+        "en": "The 1973 album stayed on the US chart for more than 700 weeks. Its prism cover is one of the most recognised in rock.",
+        "tr": "1973 tarihli albüm ABD listesinde 700 haftadan uzun kaldı. Prizmalı kapağı rock müziğin en tanınan kapaklarından biridir."
+      },
+      "facts": [
+        {
+          "label": {
+            "en": "Released",
+            "tr": "Çıkışı"
+          },
+          "value": {
+            "en": "March 1973",
+            "tr": "Mart 1973"
+          },
+          "detail": {
+            "en": "Recorded at Abbey Road.",
+            "tr": "Abbey Road'da kaydedildi."
+          }
+        },
+        {
+          "label": {
+            "en": "Sound engineer",
+            "tr": "Ses mühendisi"
+          },
+          "value": {
+            "en": "Alan Parsons",
+            "tr": "Alan Parsons"
+          },
+          "detail": {
+            "en": "He later led his own band.",
+            "tr": "Sonradan kendi grubunu kurdu."
+          }
+        }
+      ],
+      "source": {
+        "label": {
+          "en": "Wikipedia — The Dark Side of the Moon"
+        },
+        "url": "https://en.wikipedia.org/wiki/The_Dark_Side_of_the_Moon"
+      },
+      "category": "Music",
+      "theme": "coral"
+    },
+    {
+      "slug": "cage-silent-piece",
+      "status": "pending",
+      "difficulty": "expert",
+      "eyebrow": {
+        "en": "Shh…",
+        "tr": "Şşş…"
+      },
+      "text": {
+        "en": "What does the performer play in John Cage's 4′33″?",
+        "tr": "John Cage'in 4′33″ adlı eserinde icracı ne çalar?"
+      },
+      "options": [
+        {
+          "en": "The same note",
+          "tr": "Hep aynı notayı"
+        },
+        {
+          "en": "Nothing",
+          "tr": "Hiçbir şey"
+        },
+        {
+          "en": "A piece backwards",
+          "tr": "Bir parçayı tersten"
+        },
+        {
+          "en": "Only the black keys",
+          "tr": "Yalnızca siyah tuşları"
+        }
+      ],
+      "correctIndex": 1,
+      "answerTitle": {
+        "en": "Nothing at all.",
+        "tr": "Hiçbir şey."
+      },
+      "summary": {
+        "en": "The performer stays silent for four minutes and thirty-three seconds. The music is whatever the audience hears: coughs, rain, the room itself.",
+        "tr": "İcracı dört dakika otuz üç saniye boyunca susar. Müzik, dinleyicinin o anda duyduklarıdır: öksürükler, yağmur, salonun kendisi."
+      },
+      "facts": [
+        {
+          "label": {
+            "en": "Premiere",
+            "tr": "İlk icra"
+          },
+          "value": {
+            "en": "1952",
+            "tr": "1952"
+          },
+          "detail": {
+            "en": "By the pianist David Tudor.",
+            "tr": "Piyanist David Tudor tarafından."
+          }
+        },
+        {
+          "label": {
+            "en": "Movements",
+            "tr": "Bölüm"
+          },
+          "value": {
+            "en": "3",
+            "tr": "3"
+          },
+          "detail": {
+            "en": "All of them silent.",
+            "tr": "Hepsi sessiz."
+          }
+        }
+      ],
+      "source": {
+        "label": {
+          "en": "Wikipedia — 4′33″"
+        },
+        "url": "https://en.wikipedia.org/wiki/4′33″"
+      },
+      "category": "Music",
+      "theme": "coral"
+    },
+    {
+      "slug": "piano-name-meaning",
+      "status": "pending",
+      "difficulty": "expert",
+      "eyebrow": {
+        "en": "A name in two words",
+        "tr": "İki sözcüklük ad"
+      },
+      "text": {
+        "en": "\"Piano\" is short for \"pianoforte\". What does that mean in Italian?",
+        "tr": "\"Piyano\", \"pianoforte\"nin kısaltmasıdır. Bu İtalyancada ne demektir?"
+      },
+      "options": [
+        {
+          "en": "Black and white",
+          "tr": "Siyah beyaz"
+        },
+        {
+          "en": "Large harp",
+          "tr": "Büyük arp"
+        },
+        {
+          "en": "Soft-loud",
+          "tr": "Yumuşak-güçlü"
+        },
+        {
+          "en": "Many strings",
+          "tr": "Çok telli"
+        }
+      ],
+      "correctIndex": 2,
+      "answerTitle": {
+        "en": "Soft-loud.",
+        "tr": "Yumuşak-güçlü."
+      },
+      "summary": {
+        "en": "A harpsichord plucks its strings at one volume. Around 1700 Bartolomeo Cristofori built a keyboard with hammers, so players could play softly or loudly by touch.",
+        "tr": "Klavsen telleri hep aynı şiddette çeker. 1700 dolaylarında Bartolomeo Cristofori çekiçli bir klavyeli çalgı yaptı; böylece çalan kişi dokunuşuyla yumuşak ya da güçlü çalabildi."
+      },
+      "facts": [
+        {
+          "label": {
+            "en": "Inventor",
+            "tr": "Mucidi"
+          },
+          "value": {
+            "en": "Bartolomeo Cristofori",
+            "tr": "Bartolomeo Cristofori"
+          },
+          "detail": {
+            "en": "He worked for the Medici in Florence.",
+            "tr": "Floransa'da Mediciler için çalıştı."
+          }
+        },
+        {
+          "label": {
+            "en": "Oldest one left",
+            "tr": "Kalan en eskisi"
+          },
+          "value": {
+            "en": "1720",
+            "tr": "1720"
+          },
+          "detail": {
+            "en": "In the Met Museum, New York.",
+            "tr": "New York'taki Met Müzesi'nde."
+          }
+        }
+      ],
+      "source": {
+        "label": {
+          "en": "Wikipedia — Piano"
+        },
+        "url": "https://en.wikipedia.org/wiki/Piano"
+      },
+      "category": "Music",
+      "theme": "coral"
+    },
+    {
+      "slug": "first-text-message",
+      "status": "pending",
+      "difficulty": "standard",
+      "eyebrow": {
+        "en": "One small beep",
+        "tr": "Küçük bir bip"
+      },
+      "text": {
+        "en": "What did the first SMS text message, sent in 1992, say?",
+        "tr": "1992'de gönderilen ilk SMS'te ne yazıyordu?"
+      },
+      "options": [
+        {
+          "en": "Hello, world",
+          "tr": "Merhaba dünya"
+        },
+        {
+          "en": "Test 1 2 3",
+          "tr": "Deneme 1 2 3"
+        },
+        {
+          "en": "Call me",
+          "tr": "Beni ara"
+        },
+        {
+          "en": "Merry Christmas",
+          "tr": "Mutlu Noeller"
+        }
+      ],
+      "correctIndex": 3,
+      "answerTitle": {
+        "en": "\"Merry Christmas\".",
+        "tr": "\"Mutlu Noeller\"."
+      },
+      "summary": {
+        "en": "Engineer Neil Papworth sent it from a computer on 3 December 1992 to Richard Jarvis of Vodafone. Jarvis couldn't text back: his phone had no way to write one.",
+        "tr": "Mühendis Neil Papworth onu 3 Aralık 1992'de bir bilgisayardan Vodafone'dan Richard Jarvis'e gönderdi. Jarvis cevap yazamadı, çünkü telefonunda mesaj yazma özelliği yoktu."
+      },
+      "facts": [
+        {
+          "label": {
+            "en": "Sent",
+            "tr": "Gönderildi"
+          },
+          "value": {
+            "en": "3 Dec 1992",
+            "tr": "3 Aralık 1992"
+          },
+          "detail": {
+            "en": "In the United Kingdom.",
+            "tr": "Birleşik Krallık'ta."
+          }
+        },
+        {
+          "label": {
+            "en": "Classic limit",
+            "tr": "Klasik sınır"
+          },
+          "value": {
+            "en": "160 characters",
+            "tr": "160 karakter"
+          },
+          "detail": {
+            "en": "For a single SMS.",
+            "tr": "Tek bir SMS için."
+          }
+        }
+      ],
+      "source": {
+        "label": {
+          "en": "Wikipedia — SMS"
+        },
+        "url": "https://en.wikipedia.org/wiki/SMS"
+      },
+      "category": "Technology",
+      "theme": "blue"
+    },
+    {
+      "slug": "bluetooth-name",
+      "status": "pending",
+      "difficulty": "standard",
+      "eyebrow": {
+        "en": "A Viking in your pocket",
+        "tr": "Cebinizdeki Viking"
+      },
+      "text": {
+        "en": "Bluetooth is named after what?",
+        "tr": "Bluetooth adını nereden alır?"
+      },
+      "options": [
+        {
+          "en": "A Danish king",
+          "tr": "Bir Danimarka kralından"
+        },
+        {
+          "en": "A blue LED",
+          "tr": "Mavi bir LED ışıktan"
+        },
+        {
+          "en": "A type of whale",
+          "tr": "Bir balina türünden"
+        },
+        {
+          "en": "A sound wave",
+          "tr": "Bir ses dalgasından"
+        }
+      ],
+      "correctIndex": 0,
+      "answerTitle": {
+        "en": "A Danish king, Harald Bluetooth.",
+        "tr": "Danimarka kralı Harald Bluetooth'tan."
+      },
+      "summary": {
+        "en": "The 10th-century king united parts of Scandinavia, as the technology was meant to unite devices. The logo joins the runes for his initials, H and B.",
+        "tr": "10. yüzyıl kralı İskandinavya'nın bölgelerini birleştirmişti; teknolojinin de cihazları birleştirmesi amaçlanıyordu. Logo, adının baş harfleri H ve B'nin rünlerini birleştirir."
+      },
+      "facts": [
+        {
+          "label": {
+            "en": "The king",
+            "tr": "Kral"
+          },
+          "value": {
+            "en": "Harald Bluetooth",
+            "tr": "Harald Bluetooth"
+          },
+          "detail": {
+            "en": "He died around 985.",
+            "tr": "985 dolaylarında öldü."
+          }
+        },
+        {
+          "label": {
+            "en": "The logo",
+            "tr": "Logo"
+          },
+          "value": {
+            "en": "ᚼ + ᛒ",
+            "tr": "ᚼ + ᛒ"
+          },
+          "detail": {
+            "en": "Runes for H and B.",
+            "tr": "H ve B rünleri."
+          }
+        }
+      ],
+      "source": {
+        "label": {
+          "en": "Wikipedia — Bluetooth"
+        },
+        "url": "https://en.wikipedia.org/wiki/Bluetooth"
+      },
+      "category": "Technology",
+      "theme": "blue"
+    },
+    {
+      "slug": "first-youtube-video",
+      "status": "pending",
+      "difficulty": "standard",
+      "eyebrow": {
+        "en": "19 seconds",
+        "tr": "19 saniye"
+      },
+      "text": {
+        "en": "Where was the first YouTube video filmed?",
+        "tr": "İlk YouTube videosu nerede çekildi?"
+      },
+      "options": [
+        {
+          "en": "In a garage",
+          "tr": "Bir garajda"
+        },
+        {
+          "en": "At a zoo",
+          "tr": "Hayvanat bahçesinde"
+        },
+        {
+          "en": "On a beach",
+          "tr": "Bir plajda"
+        },
+        {
+          "en": "At a concert",
+          "tr": "Bir konserde"
+        }
+      ],
+      "correctIndex": 1,
+      "answerTitle": {
+        "en": "At the San Diego Zoo.",
+        "tr": "San Diego Hayvanat Bahçesi'nde."
+      },
+      "summary": {
+        "en": "In \"Me at the zoo\", co-founder Jawed Karim stands in front of the elephants and talks about their trunks. It was uploaded on 23 April 2005.",
+        "tr": "\"Me at the zoo\" videosunda kurucu ortak Jawed Karim fillerin önünde durup hortumlarından söz eder. Video 23 Nisan 2005'te yüklendi."
+      },
+      "facts": [
+        {
+          "label": {
+            "en": "Length",
+            "tr": "Süre"
+          },
+          "value": {
+            "en": "19 s",
+            "tr": "19 sn"
+          },
+          "detail": {
+            "en": "One short clip.",
+            "tr": "Kısacık bir klip."
+          }
+        },
+        {
+          "label": {
+            "en": "Uploaded",
+            "tr": "Yüklendi"
+          },
+          "value": {
+            "en": "23 Apr 2005",
+            "tr": "23 Nisan 2005"
+          },
+          "detail": {
+            "en": "By Jawed Karim.",
+            "tr": "Jawed Karim tarafından."
+          }
+        }
+      ],
+      "source": {
+        "label": {
+          "en": "Wikipedia — Me at the zoo"
+        },
+        "url": "https://en.wikipedia.org/wiki/Me_at_the_zoo"
+      },
+      "category": "Technology",
+      "theme": "blue"
+    },
+    {
+      "slug": "first-iphone-year",
+      "status": "pending",
+      "difficulty": "standard",
+      "eyebrow": {
+        "en": "One more thing",
+        "tr": "Bir şey daha"
+      },
+      "text": {
+        "en": "In which year did the first iPhone go on sale?",
+        "tr": "İlk iPhone hangi yıl satışa çıktı?"
+      },
+      "options": [
+        {
+          "en": "2003",
+          "tr": "2003"
+        },
+        {
+          "en": "2005",
+          "tr": "2005"
+        },
+        {
+          "en": "2007",
+          "tr": "2007"
+        },
+        {
+          "en": "2010",
+          "tr": "2010"
+        }
+      ],
+      "correctIndex": 2,
+      "answerTitle": {
+        "en": "2007.",
+        "tr": "2007."
+      },
+      "summary": {
+        "en": "Steve Jobs presented it that January as an iPod, a phone and an internet device in one. The first model had no App Store; that came a year later.",
+        "tr": "Steve Jobs onu o yılın ocak ayında iPod, telefon ve internet cihazı bir arada diye tanıttı. İlk modelde App Store yoktu; o bir yıl sonra geldi."
+      },
+      "facts": [
+        {
+          "label": {
+            "en": "On sale",
+            "tr": "Satışa çıkış"
+          },
+          "value": {
+            "en": "29 June 2007",
+            "tr": "29 Haziran 2007"
+          },
+          "detail": {
+            "en": "In the United States.",
+            "tr": "ABD'de."
+          }
+        },
+        {
+          "label": {
+            "en": "App Store",
+            "tr": "App Store"
+          },
+          "value": {
+            "en": "2008",
+            "tr": "2008"
+          },
+          "detail": {
+            "en": "It opened with 500 apps.",
+            "tr": "500 uygulamayla açıldı."
+          }
+        }
+      ],
+      "source": {
+        "label": {
+          "en": "Wikipedia — IPhone (1st generation)"
+        },
+        "url": "https://en.wikipedia.org/wiki/IPhone_(1st_generation)"
+      },
+      "category": "Technology",
+      "theme": "blue"
+    },
+    {
+      "slug": "first-webcam-coffee",
+      "status": "pending",
+      "difficulty": "expert",
+      "eyebrow": {
+        "en": "Is there any left?",
+        "tr": "Kaldı mı acaba?"
+      },
+      "text": {
+        "en": "What did the first webcam, at the University of Cambridge, watch?",
+        "tr": "Cambridge Üniversitesi'ndeki ilk web kamerası neyi izliyordu?"
+      },
+      "options": [
+        {
+          "en": "A car park",
+          "tr": "Bir otoparkı"
+        },
+        {
+          "en": "A front door",
+          "tr": "Bir giriş kapısını"
+        },
+        {
+          "en": "A fish tank",
+          "tr": "Bir akvaryumu"
+        },
+        {
+          "en": "A coffee pot",
+          "tr": "Bir kahve makinesini"
+        }
+      ],
+      "correctIndex": 3,
+      "answerTitle": {
+        "en": "A coffee pot.",
+        "tr": "Bir kahve makinesini."
+      },
+      "summary": {
+        "en": "In 1991 researchers pointed a camera at the pot in the Trojan Room, so nobody would walk there and find it empty. In 1993 it went on the web and became famous.",
+        "tr": "1991'de araştırmacılar, kimse boşuna yürümesin diye Trojan Room'daki kahve makinesine bir kamera çevirdi. Görüntü 1993'te web'e açıldı ve ünlendi."
+      },
+      "facts": [
+        {
+          "label": {
+            "en": "On the web",
+            "tr": "Web'de"
+          },
+          "value": {
+            "en": "1993–2001",
+            "tr": "1993–2001"
+          },
+          "detail": {
+            "en": "Then it was switched off.",
+            "tr": "Sonra kapatıldı."
+          }
+        },
+        {
+          "label": {
+            "en": "Picture",
+            "tr": "Görüntü"
+          },
+          "value": {
+            "en": "128 × 128",
+            "tr": "128 × 128"
+          },
+          "detail": {
+            "en": "In shades of grey.",
+            "tr": "Gri tonlarında."
+          }
+        }
+      ],
+      "source": {
+        "label": {
+          "en": "Wikipedia — Trojan Room coffee pot"
+        },
+        "url": "https://en.wikipedia.org/wiki/Trojan_Room_coffee_pot"
+      },
+      "category": "Technology",
+      "theme": "blue"
+    },
+    {
+      "slug": "deep-blue-kasparov",
+      "status": "pending",
+      "difficulty": "expert",
+      "eyebrow": {
+        "en": "Checkmate, human",
+        "tr": "Şah mat, insan"
+      },
+      "text": {
+        "en": "In 1997 the computer Deep Blue beat which world champion?",
+        "tr": "Deep Blue adlı bilgisayar 1997'de hangi dünya şampiyonunu yendi?"
+      },
+      "options": [
+        {
+          "en": "Garry Kasparov",
+          "tr": "Garry Kasparov"
+        },
+        {
+          "en": "Bobby Fischer",
+          "tr": "Bobby Fischer"
+        },
+        {
+          "en": "Magnus Carlsen",
+          "tr": "Magnus Carlsen"
+        },
+        {
+          "en": "Anatoly Karpov",
+          "tr": "Anatoli Karpov"
+        }
+      ],
+      "correctIndex": 0,
+      "answerTitle": {
+        "en": "Garry Kasparov.",
+        "tr": "Garri Kasparov."
+      },
+      "summary": {
+        "en": "IBM's chess computer won the six-game rematch 3½–2½. Kasparov had won their first match a year earlier.",
+        "tr": "IBM'in satranç bilgisayarı altı oyunluk rövanşı 3½–2½ kazandı. Bir yıl önceki ilk karşılaşmayı Kasparov kazanmıştı."
+      },
+      "facts": [
+        {
+          "label": {
+            "en": "Speed",
+            "tr": "Hız"
+          },
+          "value": {
+            "en": "200 million/s",
+            "tr": "200 milyon/sn"
+          },
+          "detail": {
+            "en": "Chess positions examined.",
+            "tr": "İncelenen satranç konumu."
+          }
+        },
+        {
+          "label": {
+            "en": "Maker",
+            "tr": "Üretici"
+          },
+          "value": {
+            "en": "IBM",
+            "tr": "IBM"
+          },
+          "detail": {
+            "en": "It never played again.",
+            "tr": "Bir daha hiç oynamadı."
+          }
+        }
+      ],
+      "source": {
+        "label": {
+          "en": "Wikipedia — Deep Blue versus Garry Kasparov"
+        },
+        "url": "https://en.wikipedia.org/wiki/Deep_Blue_versus_Garry_Kasparov"
+      },
+      "category": "Technology",
+      "theme": "blue"
+    },
+    {
+      "slug": "most-islands-country",
+      "status": "pending",
+      "difficulty": "expert",
+      "eyebrow": {
+        "en": "Island hopping",
+        "tr": "Adadan adaya"
+      },
+      "text": {
+        "en": "Which country is usually said to have the most islands?",
+        "tr": "En çok adası olduğu söylenen ülke hangisidir?"
+      },
+      "options": [
+        {
+          "en": "Indonesia",
+          "tr": "Endonezya"
+        },
+        {
+          "en": "Sweden",
+          "tr": "İsveç"
+        },
+        {
+          "en": "The Philippines",
+          "tr": "Filipinler"
+        },
+        {
+          "en": "Greece",
+          "tr": "Yunanistan"
+        }
+      ],
+      "correctIndex": 1,
+      "answerTitle": {
+        "en": "Sweden, with about 267,000.",
+        "tr": "İsveç, yaklaşık 267.000 adayla."
+      },
+      "summary": {
+        "en": "Most are tiny and rocky, and fewer than 1,000 have people living on them. Indonesia has far fewer islands, about 17,000, but they are much larger.",
+        "tr": "Çoğu küçük ve kayalıktır; 1.000'den azında insan yaşar. Endonezya'nın adaları çok daha azdır, yaklaşık 17.000; ama çok daha büyüktür."
+      },
+      "facts": [
+        {
+          "label": {
+            "en": "Sweden",
+            "tr": "İsveç"
+          },
+          "value": {
+            "en": "≈ 267,000",
+            "tr": "≈ 267.000"
+          },
+          "detail": {
+            "en": "Counting very small ones.",
+            "tr": "Çok küçükler de sayılınca."
+          }
+        },
+        {
+          "label": {
+            "en": "Indonesia",
+            "tr": "Endonezya"
+          },
+          "value": {
+            "en": "≈ 17,000",
+            "tr": "≈ 17.000"
+          },
+          "detail": {
+            "en": "The largest island country.",
+            "tr": "En büyük ada ülkesi."
+          }
+        }
+      ],
+      "source": {
+        "label": {
+          "en": "Wikipedia — List of islands of Sweden"
+        },
+        "url": "https://en.wikipedia.org/wiki/List_of_islands_of_Sweden"
+      },
+      "category": "World",
+      "theme": "emerald"
+    },
+    {
+      "slug": "largest-salt-flat",
+      "status": "pending",
+      "difficulty": "expert",
+      "eyebrow": {
+        "en": "A mirror for the sky",
+        "tr": "Gökyüzünün aynası"
+      },
+      "text": {
+        "en": "In which country is Salar de Uyuni, the world's largest salt flat?",
+        "tr": "Dünyanın en büyük tuz düzlüğü Salar de Uyuni hangi ülkededir?"
+      },
+      "options": [
+        {
+          "en": "Chile",
+          "tr": "Şili"
+        },
+        {
+          "en": "Peru",
+          "tr": "Peru"
+        },
+        {
+          "en": "Argentina",
+          "tr": "Arjantin"
+        },
+        {
+          "en": "Bolivia",
+          "tr": "Bolivya"
+        }
+      ],
+      "correctIndex": 3,
+      "answerTitle": {
+        "en": "Bolivia.",
+        "tr": "Bolivya."
+      },
+      "summary": {
+        "en": "It covers more than 10,000 km² high in the Andes. In the rainy season a thin layer of water turns it into a giant mirror.",
+        "tr": "And Dağları'nın yükseklerinde 10.000 km²'den geniş bir alanı kaplar. Yağmur mevsiminde ince bir su tabakası onu dev bir aynaya çevirir."
+      },
+      "facts": [
+        {
+          "label": {
+            "en": "Height",
+            "tr": "Yükseklik"
+          },
+          "value": {
+            "en": "≈ 3,650 m",
+            "tr": "≈ 3.650 m"
+          },
+          "detail": {
+            "en": "Above sea level.",
+            "tr": "Deniz seviyesinden."
+          }
+        },
+        {
+          "label": {
+            "en": "Beneath it",
+            "tr": "Altında"
+          },
+          "value": {
+            "en": "Lithium",
+            "tr": "Lityum"
+          },
+          "detail": {
+            "en": "One of the largest known deposits.",
+            "tr": "Bilinen en büyük yataklardan biri."
+          }
+        }
+      ],
+      "source": {
+        "label": {
+          "en": "Wikipedia — Salar de Uyuni"
+        },
+        "url": "https://en.wikipedia.org/wiki/Salar_de_Uyuni"
+      },
+      "category": "World",
+      "theme": "emerald"
+    },
+    {
+      "slug": "country-most-lakes",
+      "status": "pending",
+      "difficulty": "standard",
+      "eyebrow": {
+        "en": "Water everywhere",
+        "tr": "Her yer su"
+      },
+      "text": {
+        "en": "Which country has the most lakes?",
+        "tr": "En çok gölü olan ülke hangisidir?"
+      },
+      "options": [
+        {
+          "en": "Canada",
+          "tr": "Kanada"
+        },
+        {
+          "en": "Finland",
+          "tr": "Finlandiya"
+        },
+        {
+          "en": "Brazil",
+          "tr": "Brezilya"
+        },
+        {
+          "en": "Russia",
+          "tr": "Rusya"
+        }
+      ],
+      "correctIndex": 0,
+      "answerTitle": {
+        "en": "Canada.",
+        "tr": "Kanada."
+      },
+      "summary": {
+        "en": "Ice Age glaciers scraped hundreds of thousands of hollows that later filled with water. Finland is nicknamed the \"land of a thousand lakes\", but Canada has far more.",
+        "tr": "Buzul Çağı'nın buzulları, sonradan suyla dolan yüz binlerce çukur açtı. \"Bin göller ülkesi\" lakabı Finlandiya'nındır ama Kanada'da çok daha fazla göl vardır."
+      },
+      "facts": [
+        {
+          "label": {
+            "en": "Large lakes",
+            "tr": "Büyük göller"
+          },
+          "value": {
+            "en": "31,000+",
+            "tr": "31.000+"
+          },
+          "detail": {
+            "en": "Larger than 3 km².",
+            "tr": "3 km²'den büyük."
+          }
+        },
+        {
+          "label": {
+            "en": "Shared with the US",
+            "tr": "ABD ile ortak"
+          },
+          "value": {
+            "en": "4 Great Lakes",
+            "tr": "4 Büyük Göl"
+          },
+          "detail": {
+            "en": "Only Lake Michigan is all American.",
+            "tr": "Yalnızca Michigan tümüyle ABD'dedir."
+          }
+        }
+      ],
+      "source": {
+        "label": {
+          "en": "Wikipedia — List of lakes of Canada"
+        },
+        "url": "https://en.wikipedia.org/wiki/List_of_lakes_of_Canada"
+      },
+      "category": "World",
+      "theme": "emerald"
+    },
+    {
+      "slug": "most-native-speakers",
+      "status": "pending",
+      "difficulty": "standard",
+      "eyebrow": {
+        "en": "Mother tongues",
+        "tr": "Ana diller"
+      },
+      "text": {
+        "en": "Which language has the most native speakers?",
+        "tr": "En çok kişinin ana dili olan dil hangisidir?"
+      },
+      "options": [
+        {
+          "en": "English",
+          "tr": "İngilizce"
+        },
+        {
+          "en": "Spanish",
+          "tr": "İspanyolca"
+        },
+        {
+          "en": "Mandarin Chinese",
+          "tr": "Mandarin Çincesi"
+        },
+        {
+          "en": "Hindi",
+          "tr": "Hintçe"
+        }
+      ],
+      "correctIndex": 2,
+      "answerTitle": {
+        "en": "Mandarin Chinese.",
+        "tr": "Mandarin Çincesi."
+      },
+      "summary": {
+        "en": "More than 900 million people grew up speaking it. English has more speakers in total, because so many people learn it as a second language.",
+        "tr": "900 milyondan fazla kişinin ana dilidir. Toplam konuşan sayısında ise İngilizce öndedir, çünkü pek çok kişi onu ikinci dil olarak öğrenir."
+      },
+      "facts": [
+        {
+          "label": {
+            "en": "Mandarin",
+            "tr": "Mandarin"
+          },
+          "value": {
+            "en": "900 million+",
+            "tr": "900 milyon+"
+          },
+          "detail": {
+            "en": "Native speakers.",
+            "tr": "Ana dili olarak."
+          }
+        },
+        {
+          "label": {
+            "en": "In second place",
+            "tr": "İkinci sırada"
+          },
+          "value": {
+            "en": "Spanish",
+            "tr": "İspanyolca"
+          },
+          "detail": {
+            "en": "Close to 500 million.",
+            "tr": "500 milyona yakın."
+          }
+        }
+      ],
+      "source": {
+        "label": {
+          "en": "Wikipedia — List of languages by number of native speakers"
+        },
+        "url": "https://en.wikipedia.org/wiki/List_of_languages_by_number_of_native_speakers"
+      },
+      "category": "World",
+      "theme": "emerald"
+    },
+    {
+      "slug": "longest-land-border",
+      "status": "pending",
+      "difficulty": "standard",
+      "eyebrow": {
+        "en": "A very long line",
+        "tr": "Çok uzun bir çizgi"
+      },
+      "text": {
+        "en": "Which two countries share the longest land border?",
+        "tr": "En uzun kara sınırını hangi iki ülke paylaşır?"
+      },
+      "options": [
+        {
+          "en": "Russia and China",
+          "tr": "Rusya ve Çin"
+        },
+        {
+          "en": "Canada and the USA",
+          "tr": "Kanada ve ABD"
+        },
+        {
+          "en": "Argentina and Chile",
+          "tr": "Arjantin ve Şili"
+        },
+        {
+          "en": "India and Bangladesh",
+          "tr": "Hindistan ve Bangladeş"
+        }
+      ],
+      "correctIndex": 1,
+      "answerTitle": {
+        "en": "Canada and the United States.",
+        "tr": "Kanada ve ABD."
+      },
+      "summary": {
+        "en": "It runs for about 8,890 km, including the border with Alaska. In one town, Derby Line, it even passes through a library.",
+        "tr": "Alaska sınırı dâhil yaklaşık 8.890 km uzanır. Derby Line kasabasında bir kütüphanenin içinden bile geçer."
+      },
+      "facts": [
+        {
+          "label": {
+            "en": "Length",
+            "tr": "Uzunluk"
+          },
+          "value": {
+            "en": "≈ 8,890 km",
+            "tr": "≈ 8.890 km"
+          },
+          "detail": {
+            "en": "With Alaska.",
+            "tr": "Alaska dâhil."
+          }
+        },
+        {
+          "label": {
+            "en": "With Alaska alone",
+            "tr": "Yalnızca Alaska"
+          },
+          "value": {
+            "en": "≈ 2,475 km",
+            "tr": "≈ 2.475 km"
+          },
+          "detail": {
+            "en": "Part of the total.",
+            "tr": "Toplamın bir bölümü."
+          }
+        }
+      ],
+      "source": {
+        "label": {
+          "en": "Wikipedia — Canada–United States border"
+        },
+        "url": "https://en.wikipedia.org/wiki/Canada–United_States_border"
+      },
+      "category": "World",
+      "theme": "emerald"
+    },
+    {
+      "slug": "sea-without-coast",
+      "status": "pending",
+      "difficulty": "expert",
+      "eyebrow": {
+        "en": "No beach here",
+        "tr": "Burada plaj yok"
+      },
+      "text": {
+        "en": "Which sea has no coastline?",
+        "tr": "Hangi denizin kıyısı yoktur?"
+      },
+      "options": [
+        {
+          "en": "The Sargasso Sea",
+          "tr": "Sargasso Denizi"
+        },
+        {
+          "en": "The Coral Sea",
+          "tr": "Mercan Denizi"
+        },
+        {
+          "en": "The Tasman Sea",
+          "tr": "Tasman Denizi"
+        },
+        {
+          "en": "The Red Sea",
+          "tr": "Kızıldeniz"
+        }
+      ],
+      "correctIndex": 0,
+      "answerTitle": {
+        "en": "The Sargasso Sea.",
+        "tr": "Sargasso Denizi."
+      },
+      "summary": {
+        "en": "It lies in the middle of the North Atlantic, and its borders are ocean currents. It is named after the golden-brown sargassum seaweed that floats there.",
+        "tr": "Kuzey Atlantik'in ortasındadır ve sınırlarını okyanus akıntıları çizer. Adını, orada yüzen altın-kahverengi sargassum yosunundan alır."
+      },
+      "facts": [
+        {
+          "label": {
+            "en": "Its borders",
+            "tr": "Sınırları"
+          },
+          "value": {
+            "en": "4 currents",
+            "tr": "4 akıntı"
+          },
+          "detail": {
+            "en": "They turn clockwise around it.",
+            "tr": "Çevresinde saat yönünde dönerler."
+          }
+        },
+        {
+          "label": {
+            "en": "Born here",
+            "tr": "Burada doğarlar"
+          },
+          "value": {
+            "en": "Eels",
+            "tr": "Yılan balıkları"
+          },
+          "detail": {
+            "en": "European and American eels spawn here.",
+            "tr": "Avrupa ve Amerika yılan balıkları burada ürer."
+          }
+        }
+      ],
+      "source": {
+        "label": {
+          "en": "Wikipedia — Sargasso Sea"
+        },
+        "url": "https://en.wikipedia.org/wiki/Sargasso_Sea"
+      },
+      "category": "World",
+      "theme": "emerald"
     }
   ]
 }

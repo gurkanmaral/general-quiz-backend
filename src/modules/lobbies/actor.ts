@@ -12,6 +12,9 @@ import {
   type LobbySettings,
   type LobbySettingsUpdate,
   type LobbyState,
+  type LobbyReaction,
+  type LobbyTeam,
+  LOBBY_TEAMS,
   type LocalizedText,
   type PlayerCard,
 } from '../../contracts';
@@ -31,6 +34,10 @@ export const systemClock: Clock = {
 
 /** A disconnected player is kept this long before leaving the waiting room (refreshes, flaky networks). */
 export const DISCONNECT_GRACE_MS = 30_000;
+/** A dropped player's Question stays open this long, so a refresh or a network blip doesn't cost it. */
+export const DROP_GRACE_MS = 4_000;
+/** At most one emoji per player in this time. */
+export const REACTION_GAP_MS = 500;
 /** A Lobby with nobody connected closes after this long. */
 export const IDLE_CLOSE_MS = 10 * 60_000;
 
@@ -53,7 +60,7 @@ export type GameQuestion = {
 
 type Answer = { selectedIndex: number; elapsedMs: number };
 /** One player's game: points, correct count, and per-Question outcomes for Quiz Records. */
-type PlayerGame = { card: PlayerCard; score: number; correct: number; outcomes: { questionSlug: string; correct: boolean }[] };
+type PlayerGame = { card: PlayerCard; team: LobbyTeam; score: number; correct: number; outcomes: { questionSlug: string; correct: boolean }[] };
 
 /** A finished game as the app records it: Quiz Records through `progress`, results in `lobbies`. */
 export type GameResult = {
@@ -98,6 +105,8 @@ export type LobbyEnv = {
   publish: (userId: string, state: LobbyState) => void;
   /** Tells a player they are no longer in the Lobby. */
   removed: (userId: string, event: LobbyRemoved) => void;
+  /** Shows one player's emoji to a player. */
+  reaction?: (userId: string, event: LobbyReaction) => void;
   /** Called once when the Lobby closes (last player gone, or idle). */
   closed: () => void;
 };
@@ -108,6 +117,10 @@ type Player = {
   seq: number;
   sockets: Set<string>;
   graceTimer: unknown;
+  team: LobbyTeam;
+  /** When the last socket went away. */
+  droppedAt: number;
+  reactedAt: number;
 };
 
 const fail = (code: LobbyProblemCode): LobbyAck => ({ ok: false, code });
@@ -166,7 +179,10 @@ export class LobbyActor {
   }
 
   private addPlayer(card: PlayerCard): Player {
-    const player: Player = { card, seq: this.seq++, sockets: new Set(), graceTimer: undefined };
+    // New players even out the teams, also while teams are off (the Host may turn them on later).
+    const blue = [...this.players.values()].filter((player) => player.team === LOBBY_TEAMS[0]).length;
+    const team = blue * 2 > this.players.size ? LOBBY_TEAMS[1] : LOBBY_TEAMS[0];
+    const player: Player = { card, seq: this.seq++, sockets: new Set(), graceTimer: undefined, team, droppedAt: 0, reactedAt: 0 };
     this.players.set(card.id, player);
     return player;
   }
@@ -197,9 +213,10 @@ export class LobbyActor {
       const player = this.players.get(userId);
       if (!player?.sockets.delete(socketId) || player.sockets.size > 0) return;
       player.graceTimer = this.env.clock.setTimeout(() => void this.expire(userId), DISCONNECT_GRACE_MS);
+      player.droppedAt = this.env.clock.now();
       this.changed();
-      // Nobody waits for a player who dropped mid-Question.
-      this.endIfAllAnswered();
+      // Nobody waits long for a player who dropped mid-Question.
+      if (this.phase === 'question') this.env.clock.setTimeout(() => void this.run(() => this.endIfAllAnswered()), DROP_GRACE_MS);
     });
   }
 
@@ -231,7 +248,7 @@ export class LobbyActor {
       if (this.phase !== 'waiting') return fail(LOBBY_PROBLEM_CODES.wrongPhase);
       const questions = await this.env.questions(this.quiz.slug, this.settings.questionCount);
       if (questions.length === 0) return fail(LOBBY_PROBLEM_CODES.noQuestions);
-      const players = new Map<string, PlayerGame>([...this.players.entries()].map(([id, player]) => [id, { card: player.card, score: 0, correct: 0, outcomes: [] }]));
+      const players = new Map<string, PlayerGame>([...this.players.entries()].map(([id, player]) => [id, { card: player.card, team: player.team, score: 0, correct: 0, outcomes: [] }]));
       this.podium = null;
       this.game = { questions, index: -1, limitMs: this.settings.timeLimitS * 1000, startedAt: 0, deadline: 0, answers: new Map(), players, lastResults: new Map(), nextAt: 0, timer: undefined };
       this.beginQuestion(0);
@@ -275,7 +292,11 @@ export class LobbyActor {
   private endIfAllAnswered(): void {
     const game = this.game;
     if (!game || this.phase !== 'question') return;
-    const waiting = [...game.players.keys()].some((id) => (this.players.get(id)?.sockets.size ?? 0) > 0 && !game.answers.has(id));
+    const waiting = [...game.players.keys()].some((id) => {
+      const player = this.players.get(id);
+      if (!player || game.answers.has(id)) return false;
+      return player.sockets.size > 0 || this.env.clock.now() - player.droppedAt < DROP_GRACE_MS;
+    });
     if (!waiting) this.endQuestion(game.index);
   }
 
@@ -398,6 +419,44 @@ export class LobbyActor {
     });
   }
 
+  /** Moves the player to a team, while waiting and teams are on. */
+  pickTeam(userId: string, team: LobbyTeam): Promise<LobbyAck> {
+    return this.run(() => {
+      const player = this.players.get(userId);
+      if (!player) return fail(LOBBY_PROBLEM_CODES.notInLobby);
+      if (this.phase !== 'waiting' || !this.settings.teams) return fail(LOBBY_PROBLEM_CODES.wrongPhase);
+      player.team = team;
+      this.changed();
+      return OK;
+    });
+  }
+
+  /** Shows an emoji to everyone in the Lobby, the sender included. */
+  react(userId: string, emoji: LobbyReaction['emoji']): Promise<LobbyAck> {
+    return this.run(() => {
+      const player = this.players.get(userId);
+      if (!player) return fail(LOBBY_PROBLEM_CODES.notInLobby);
+      const at = this.env.clock.now();
+      if (at - player.reactedAt < REACTION_GAP_MS) return fail(LOBBY_PROBLEM_CODES.tooFast);
+      player.reactedAt = at;
+      for (const [id, other] of this.players) if (other.sockets.size > 0) this.env.reaction?.(id, { userId, emoji });
+      return OK;
+    });
+  }
+
+  /** Average points per team, so uneven teams stay fair. */
+  private teamStandings(): LobbyState['teams'] {
+    if (!this.settings.teams) return null;
+    const members = this.game
+      ? [...this.game.players.values()]
+      : [...this.players.values()].map(({ team }) => ({ team, score: 0 }));
+    return LOBBY_TEAMS.map((team) => {
+      const own = members.filter((member) => member.team === team);
+      const sum = own.reduce((total, member) => total + member.score, 0);
+      return { team, players: own.length, score: own.length ? Math.round(sum / own.length) : 0 };
+    }).sort((a, b) => b.score - a.score);
+  }
+
   /** Host only: removes a player, who cannot come back to this Lobby (FR-30). */
   kick(userId: string, targetId: string): Promise<LobbyAck> {
     return this.run(() => {
@@ -480,6 +539,7 @@ export class LobbyActor {
         connected: player.sockets.size > 0,
         score: this.phase === 'waiting' ? 0 : (game?.players.get(player.card.id)?.score ?? 0),
         answered: this.phase === 'question' && Boolean(game?.answers.has(player.card.id)),
+        team: this.settings.teams ? (game?.players.get(player.card.id)?.team ?? player.team) : null,
       }));
   }
 
@@ -534,6 +594,7 @@ export class LobbyActor {
       reveal,
       leaderboard: this.phase === 'waiting' ? [] : this.standings(),
       podium: this.phase === 'podium' ? this.podium : null,
+      teams: this.teamStandings(),
     };
   }
 }

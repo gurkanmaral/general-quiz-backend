@@ -5,4 +5,7 @@ export * from './quizzes';
 export * from './progress';
 export * from './social';
 export * from './lobbies';
+export * from './duels';
+export * from './review';
+export * from './push';
 export * from './content';

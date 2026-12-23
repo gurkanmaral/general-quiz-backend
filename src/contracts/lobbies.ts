@@ -8,6 +8,12 @@ import { UnlockedAwardSchema } from './progress';
 // Lobbies (Epic 5, FR-27–FR-34). One Socket.IO namespace; each Lobby is a server actor (AD-8).
 
 export const LOBBY_NAMESPACE = '/lobby';
+/** Instead of a Quiz: Questions from every published Quiz. It has no Quiz Record. */
+export const MIXED_QUIZ_SLUG = 'mixed';
+export const LOBBY_REACTIONS = ['👏', '😂', '🔥', '😱', '🤔', '❤️'] as const;
+export const LOBBY_TEAMS = ['blue', 'coral'] as const;
+export const LobbyTeamSchema = z.enum(LOBBY_TEAMS);
+export type LobbyTeam = z.infer<typeof LobbyTeamSchema>;
 export const LOBBY_MAX_PLAYERS = 20;
 export const LOBBY_QUESTION_COUNT = { min: 5, max: 20, default: 10 } as const;
 export const LOBBY_TIME_LIMIT_S = { min: 10, max: 30, default: 20 } as const;
@@ -24,6 +30,8 @@ export const LobbySettingsSchema = z.object({
   quizSlug: z.string().min(1),
   questionCount: z.number().int().min(LOBBY_QUESTION_COUNT.min).max(LOBBY_QUESTION_COUNT.max),
   timeLimitS: z.number().int().min(LOBBY_TIME_LIMIT_S.min).max(LOBBY_TIME_LIMIT_S.max),
+  /** Two teams; a team's points are the average of its players'. */
+  teams: z.boolean().optional(),
 });
 export type LobbySettings = z.infer<typeof LobbySettingsSchema>;
 
@@ -42,6 +50,8 @@ export const LobbyPlayerSchema = PlayerCardSchema.extend({
   score: z.number().int().min(0),
   /** Answered the current Question (never which option, until the reveal). */
   answered: z.boolean(),
+  /** Set while teams are on. */
+  team: LobbyTeamSchema.nullish(),
 });
 export type LobbyPlayer = z.infer<typeof LobbyPlayerSchema>;
 
@@ -141,6 +151,8 @@ export const LobbyStateSchema = z.object({
   leaderboard: z.array(LobbyStandingSchema),
   /** Set once the last Question ended. */
   podium: LobbyPodiumSchema.nullable(),
+  /** Team points in the current or last game, best first; set while teams are on. */
+  teams: z.array(z.object({ team: LobbyTeamSchema, score: z.number().int().min(0), players: z.number().int().min(0) })).nullish(),
 });
 export type LobbyState = z.infer<typeof LobbyStateSchema>;
 
@@ -153,6 +165,8 @@ export const LOBBY_COMMANDS = {
   start: 'lobby:start',
   answer: 'lobby:answer',
   playAgain: 'lobby:playAgain',
+  team: 'lobby:team',
+  react: 'lobby:react',
 } as const;
 export const LobbyJoinSchema = z.object({ code: LobbyCodeSchema });
 export const LobbySettingsUpdateSchema = LobbySettingsSchema.partial();
@@ -164,12 +178,20 @@ export const LobbyAnswerSchema = z.object({
   selectedIndex: z.number().int().min(0).max(OPTIONS_PER_DAILY_QUESTION - 1),
 });
 
+/** Picks the player's own team in the waiting room. */
+export const LobbyTeamPickSchema = z.object({ team: LobbyTeamSchema });
+export const LobbyReactSchema = z.object({ emoji: z.enum(LOBBY_REACTIONS) });
+
 /** Server → client events. */
 export const LOBBY_EVENTS = {
   state: 'lobby:state',
   /** The player is no longer in the Lobby (removed by the Host, or the Lobby closed). */
   removed: 'lobby:removed',
+  /** Someone in the Lobby sent an emoji. */
+  reaction: 'lobby:reaction',
 } as const;
+export const LobbyReactionSchema = z.object({ userId: z.string(), emoji: z.enum(LOBBY_REACTIONS) });
+export type LobbyReaction = z.infer<typeof LobbyReactionSchema>;
 export const LobbyRemovedSchema = z.object({ reason: z.enum(['kicked', 'closed']) });
 export type LobbyRemoved = z.infer<typeof LobbyRemovedSchema>;
 
@@ -188,6 +210,8 @@ export const LOBBY_PROBLEM_CODES = {
   alreadyAnswered: 'lobby.alreadyAnswered',
   tooLate: 'lobby.tooLate',
   noQuestions: 'lobby.noQuestions',
+  /** Emojis are coming too fast. */
+  tooFast: 'lobby.tooFast',
 } as const;
 export type LobbyProblemCode = (typeof LOBBY_PROBLEM_CODES)[keyof typeof LOBBY_PROBLEM_CODES];
 

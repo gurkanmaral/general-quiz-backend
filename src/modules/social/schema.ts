@@ -50,7 +50,7 @@ export const notification = knoSocial.table(
   {
     id: text('id').primaryKey(),
     userId: userRef('user_id'),
-    kind: text('kind', { enum: ['friendRequest', 'nudge', 'lobbyInvite'] }).notNull(),
+    kind: text('kind', { enum: ['friendRequest', 'nudge', 'lobbyInvite', 'duel'] }).notNull(),
     actorId: userRef('actor_id'),
     data: jsonb('data').$type<Record<string, unknown>>().notNull().default({}),
     createdAt: timestamp('created_at', { withTimezone: true }).notNull().defaultNow(),

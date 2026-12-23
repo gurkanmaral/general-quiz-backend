@@ -8,6 +8,7 @@ import { attachRealtime } from './http/realtime';
 import { createMailer } from './modules/accounts';
 import { importContent } from './modules/content';
 import { startRarityJob } from './modules/progress';
+import { createWebPushSender, startPushJob } from './modules/push';
 
 const env = loadEnv();
 const logger = createLogger(env.LOG_LEVEL);
@@ -34,6 +35,13 @@ const app = createApp({
   db: database.db,
   logger,
   webDir: webDir && existsSync(webDir) ? webDir : undefined,
+  push:
+    env.VAPID_PUBLIC_KEY && env.VAPID_PRIVATE_KEY
+      ? {
+          publicKey: env.VAPID_PUBLIC_KEY,
+          sender: createWebPushSender({ publicKey: env.VAPID_PUBLIC_KEY, privateKey: env.VAPID_PRIVATE_KEY, subject: env.VAPID_SUBJECT ?? env.BETTER_AUTH_URL }),
+        }
+      : undefined,
   auth: {
     baseURL: env.BETTER_AUTH_URL,
     secret: env.BETTER_AUTH_SECRET,
@@ -49,6 +57,8 @@ const app = createApp({
 // Rarity is precomputed at startup and every 24 h (FR-19, AD-11).
 const rarityJob = startRarityJob(app.progress.computeRarity, logger);
 
+const pushJob = startPushJob(app.push, logger);
+
 const server = serve({ fetch: app.fetch, port: env.PORT }, (info) => {
   logger.info({ port: info.port, web: Boolean(webDir) }, 'KNO. API listening');
 });
@@ -60,6 +70,7 @@ const shutdown = () => {
   if (shuttingDown) return; // a second Ctrl-C must not end the pool twice
   shuttingDown = true;
   rarityJob.stop();
+  pushJob.stop();
   io.disconnectSockets(true);
   server.close(() => void database.close().then(() => process.exit(0)));
 };

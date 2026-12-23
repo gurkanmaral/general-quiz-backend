@@ -27,6 +27,7 @@ In development the email confirmation code is always `490909` and no mail is sen
 - `src/modules/*` — one module per domain (accounts, daily, quizzes, awards, friends, lobbies, content), each with its own Postgres schema.
 - `src/contracts` — zod request/response schemas. The web app keeps an identical copy (along with `src/shared/knoStreak.ts` and `knoSchedule*.ts`); its CI fails when the two drift, so copy every change across.
 - `src/shared` — streak and daily-rotation rules.
+- Daily reminders (Web Push) are off until `VAPID_PUBLIC_KEY`, `VAPID_PRIVATE_KEY` and `VAPID_SUBJECT` are set; `npm run kno -- vapid` prints a key pair. Changing the keys later makes every player turn reminders on again.
 - `content/` — quizzes and daily schedule as JSON; `npm run kno -- import` loads them.
 
 ## Scripts

@@ -1,5 +1,5 @@
 import { randomInt } from 'node:crypto';
-import { LOBBY_CODE_ALPHABET, LOBBY_QUESTION_COUNT, LOBBY_TIME_LIMIT_S, type LobbyRemoved, type LobbyState, type PlayerCard } from '../../contracts';
+import { LOBBY_CODE_ALPHABET, LOBBY_QUESTION_COUNT, LOBBY_TIME_LIMIT_S, type LobbyReaction, type LobbyRemoved, type LobbyState, type PlayerCard } from '../../contracts';
 import { LobbyActor, systemClock, type Clock, type GameQuestion, type GameResult, type LobbyEnv, type LobbyQuiz } from './actor';
 import type { UnlockedAward } from '../../contracts';
 
@@ -18,6 +18,7 @@ export type HubDeps = {
 export type LobbyTransport = {
   publish: (code: string, userId: string, state: LobbyState) => void;
   removed: (code: string, userId: string, event: LobbyRemoved) => void;
+  reaction?: (code: string, userId: string, event: LobbyReaction) => void;
 };
 
 export type CreateResult = { ok: true; code: string } | { ok: false; reason: 'quizNotFound' | 'profileIncomplete' };
@@ -46,6 +47,7 @@ export function createLobbyHub(deps: HubDeps) {
       onError: deps.onError,
       publish: (userId, state) => transport.publish(code, userId, state),
       removed: (userId, event) => transport.removed(code, userId, event),
+      reaction: (userId, event) => transport.reaction?.(code, userId, event),
       closed: () => lobbies.delete(code),
     };
   }

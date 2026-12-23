@@ -1,3 +1,4 @@
+import { inArray } from 'drizzle-orm';
 import { afterAll, beforeAll, beforeEach, describe, expect, it } from 'vitest';
 import { DailyResponseSchema, ProblemSchema } from '../src/contracts';
 import { rotationSlug } from '../src/shared';
@@ -72,6 +73,27 @@ describe('GET /api/v1/daily/:dailyDate', () => {
     await database.db.insert(scheduleEntry).values({ dailyDate: '2026-11-15', questionSlug: 'no-longer-published' });
     const body = DailyResponseSchema.parse(await (await getDaily('2026-11-15')).json());
     expect(body.question.slug).toBe(rotationSlug(schedule.rotation, '2026-11-15'));
+  });
+});
+
+describe('the questions that fill a Daily', () => {
+  it('may be pinned to an earlier date, but not to a later one', async () => {
+    const later = createApp({ db: database.db, logger: createLogger('silent'), now: () => new Date('2026-12-24T12:00:00Z') });
+    const first = rotationSlug(schedule.rotation, '2026-12-24');
+    const [pastA, pastB, laterA, laterB, freeA, freeB] = schedule.rotation.questions.filter((slug) => slug !== first) as [string, string, string, string, string, string];
+    const pins = [
+      { dailyDate: '2026-12-22', questionSlug: pastA },
+      { dailyDate: '2026-12-23', questionSlug: pastB },
+      { dailyDate: '2026-12-26', questionSlug: laterA },
+      { dailyDate: '2026-12-27', questionSlug: laterB },
+    ];
+    await database.db.insert(scheduleEntry).values(pins);
+    try {
+      const body = DailyResponseSchema.parse(await (await later.request('/api/v1/daily/2026-12-24')).json());
+      expect(body.questions?.map((question) => question.slug).sort()).toEqual([first, pastA, pastB, freeA, freeB].sort());
+    } finally {
+      await database.db.delete(scheduleEntry).where(inArray(scheduleEntry.dailyDate, pins.map((pin) => pin.dailyDate)));
+    }
   });
 });
 

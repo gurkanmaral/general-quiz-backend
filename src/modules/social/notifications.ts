@@ -1,5 +1,5 @@
 import { EventEmitter } from 'node:events';
-import { and, count, desc, eq, isNull, or } from 'drizzle-orm';
+import { and, count, desc, eq, isNull, ne, or } from 'drizzle-orm';
 import { NotificationSchema, type Notification, type NotificationEvent, type NotificationKind, type NotificationsResponse } from '../../contracts';
 import type { Db, DbExecutor } from '../../db/client';
 import { uuidv7 } from '../../db/ids';
@@ -66,11 +66,12 @@ export function createNotifications(db: Db, directory: Pick<PlayerDirectory, 'fi
       if (item) bus.emit('notification', userId, { notification: item, unread: await unreadCount(userId) });
     },
 
-    async list(userId: string): Promise<NotificationsResponse> {
+    /** `duels`: include Duel notifications (clients that know the kind ask for them). */
+    async list(userId: string, duels = false): Promise<NotificationsResponse> {
       const rows = await db
         .select()
         .from(notification)
-        .where(eq(notification.userId, userId))
+        .where(and(eq(notification.userId, userId), duels ? undefined : ne(notification.kind, 'duel')))
         .orderBy(desc(notification.id))
         .limit(NOTIFICATION_LIST_SIZE);
       return { notifications: await toNotifications(rows), unread: await unreadCount(userId) };

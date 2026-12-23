@@ -7,6 +7,7 @@ describe('kno CLI arguments', () => {
     expect(parseArgs(['import', '--dir', '/abs/content'], '/repo')).toEqual({ command: 'import', dir: '/abs/content' });
     expect(parseArgs(['import'], '/repo')).toEqual({ command: 'import' });
     expect(parseArgs(['migrate'], '/repo')).toEqual({ command: 'migrate' });
+    expect(parseArgs(['vapid'], '/repo')).toEqual({ command: 'vapid' });
     expect(parseArgs(['reports'], '/repo')).toEqual({ command: 'reports' });
     expect(parseArgs(['reports', 'resolve', 'abc'], '/repo')).toEqual({ command: 'resolveReport', id: 'abc' });
   });

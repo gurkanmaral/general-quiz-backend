@@ -67,3 +67,17 @@ export const equippedTitle = knoProgress.table('equipped_title', {
   awardSlug: text('award_slug').notNull(),
   updatedAt: timestamp('updated_at', { withTimezone: true }).notNull().defaultNow(),
 });
+
+/** A missed Question on its way back ("My mistakes"): due at `dueAt`, after `step` correct reviews. */
+export const reviewItem = knoProgress.table(
+  'review_item',
+  {
+    userId: text('user_id')
+      .notNull()
+      .references(() => accountsUserTable.id, { onDelete: 'cascade' }),
+    questionSlug: text('question_slug').notNull(),
+    step: integer('step').notNull().default(0),
+    dueAt: timestamp('due_at', { withTimezone: true }).notNull(),
+  },
+  (table) => [primaryKey({ columns: [table.userId, table.questionSlug] }), index('review_item_due_idx').on(table.userId, table.dueAt)],
+);

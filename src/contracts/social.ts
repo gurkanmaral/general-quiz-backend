@@ -77,6 +77,23 @@ export const LinkOwnerResponseSchema = z.object({
 });
 export type LinkOwnerResponse = z.infer<typeof LinkOwnerResponseSchema>;
 
+/** A player on the Friends board: today's Daily result and this week's right answers, never which ones. */
+export const FriendsBoardRowSchema = z.object({
+  player: PlayerCardSchema,
+  me: z.boolean(),
+  /** Today's Daily, once every question is answered. */
+  today: z.object({ score: z.number().int().min(0), total: z.number().int().min(1) }).nullable(),
+  /** Dailies from Monday to today. */
+  week: z.object({ correct: z.number().int().min(0), answered: z.number().int().min(0) }),
+  /** By right answers this week; equal counts share a rank. */
+  rank: z.number().int().min(1),
+});
+export type FriendsBoardRow = z.infer<typeof FriendsBoardRowSchema>;
+
+/** `GET /api/v1/friends/board?today=`: the player and their Friends, best week first. */
+export const FriendsBoardResponseSchema = z.object({ weekStart: z.string(), rows: z.array(FriendsBoardRowSchema) });
+export type FriendsBoardResponse = z.infer<typeof FriendsBoardResponseSchema>;
+
 export const SOCIAL_PROBLEM_CODES = {
   invalidRequest: 'social.invalidRequest',
   playerNotFound: 'social.playerNotFound',
@@ -115,11 +132,16 @@ export const NotificationSchema = z.discriminatedUnion('kind', [
   z.object({ ...notificationBase, kind: z.literal('nudge'), dailyDate: z.string(), streak: z.number().int().min(0) }),
   /** Opens the Lobby (Story 5.1). */
   z.object({ ...notificationBase, kind: z.literal('lobbyInvite'), code: z.string().min(1), quizTitle: LocalizedTextSchema }),
+  /** Opens the Duel: a Friend's challenge, or the other side finished. */
+  z.object({ ...notificationBase, kind: z.literal('duel'), duelId: z.string().min(1), event: z.enum(['challenge', 'finished']), quizTitle: LocalizedTextSchema }),
 ]);
 export type Notification = z.infer<typeof NotificationSchema>;
 export type NotificationKind = Notification['kind'];
 
-/** `GET /api/v1/notifications`: newest first, with the unread count. */
+/**
+ * `GET /api/v1/notifications`: newest first, with the unread count. Duel notifications are listed
+ * only for clients that ask with `?duels=1`: older apps do not know the kind.
+ */
 export const NotificationsResponseSchema = z.object({
   notifications: z.array(NotificationSchema),
   unread: z.number().int().min(0),

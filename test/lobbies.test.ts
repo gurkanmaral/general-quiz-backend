@@ -12,7 +12,7 @@ import {
 import { eq } from 'drizzle-orm';
 import { question } from '../src/db/schema';
 import { importContent } from '../src/modules/content';
-import { DISCONNECT_GRACE_MS, IDLE_CLOSE_MS, LobbyActor, REVEAL_MS, type LobbyEnv } from '../src/modules/lobbies';
+import { DISCONNECT_GRACE_MS, DROP_GRACE_MS, IDLE_CLOSE_MS, LobbyActor, REVEAL_MS, type LobbyEnv } from '../src/modules/lobbies';
 import { openTestDatabase } from './db';
 import { completeProfile, createSignedInUser, createTestApp, jsonRequest } from './auth';
 import { ManualClock, settle } from './clock';
@@ -80,7 +80,7 @@ describe('create a Lobby (Story 5.1, FR-27)', () => {
       quiz: { slug: 'lord-of-the-rings', title: { en: 'The Lord of the Rings' } },
       settings: { quizSlug: 'lord-of-the-rings', questionCount: 10, timeLimitS: 20 },
     });
-    expect(ada.state.players).toEqual([{ id: ids.Ada, username: 'Ada', avatar: 'owl', title: null, connected: true, score: 0, answered: false }]);
+    expect(ada.state.players).toEqual([{ id: ids.Ada, username: 'Ada', avatar: 'owl', title: null, connected: true, score: 0, answered: false, team: null }]);
     ada.close();
   });
 
@@ -236,6 +236,8 @@ describe('rejoin, podium and progress over sockets (Story 5.3, FR-33, FR-34)', (
       }
       await ada.ok(LOBBY_COMMANDS.answer, { index, selectedIndex: right });
       if (index === 0 || index >= 3) await bob.ok(LOBBY_COMMANDS.answer, { index, selectedIndex: (right + 1) % 4 });
+      // The Question Bob dropped in stays open for a moment in case he is back.
+      if (index === 1) await clock.advance(DROP_GRACE_MS);
       await until(() => expect(ada.state.phase).toBe('reveal'));
       await clock.advance(REVEAL_MS);
     }

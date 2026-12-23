@@ -16,6 +16,8 @@ export {
 export {
   getPublishedQuestion,
   playableQuiz,
+  questionsBySlug,
+  MIXED_QUIZ_TITLE,
   listPublishedQuizzes,
   publishedQuestionIndex,
   quizAwards,

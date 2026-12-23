@@ -7,6 +7,7 @@ import {
   LinkTokenSchema,
   SOCIAL_PROBLEM_CODES,
   SendFriendRequestBodySchema,
+  type FriendsBoardResponse,
   type FriendsResponse,
   type LinkOwnerResponse,
   type NotificationsResponse,
@@ -50,6 +51,14 @@ export function friendsRoutes({ social, requireUser, isToday, rateLimit }: Socia
         return problem(c, { status: 400, code: SOCIAL_PROBLEM_CODES.invalidToday, title: 'Invalid local date', detail: 'today must be your local date as YYYY-MM-DD.' });
       }
       return c.json((await social.friendsList(user.id, query.data.today)) satisfies FriendsResponse);
+    })
+    .get('/board', async (c) => {
+      const user = await requireUser(c);
+      const query = FriendsQuerySchema.safeParse(c.req.query());
+      if (!query.success || !isToday(query.data.today)) {
+        return problem(c, { status: 400, code: SOCIAL_PROBLEM_CODES.invalidToday, title: 'Invalid local date', detail: 'today must be your local date as YYYY-MM-DD.' });
+      }
+      return c.json((await social.friends.board(user.id, query.data.today)) satisfies FriendsBoardResponse);
     })
     .post('/requests', async (c) => {
       const user = await requireUser(c);
@@ -127,7 +136,7 @@ export function notificationRoutes({ social, requireUser }: Omit<SocialRouteDeps
   return new Hono()
     .get('/', async (c) => {
       const user = await requireUser(c);
-      return c.json((await social.notifications.list(user.id)) satisfies NotificationsResponse);
+      return c.json((await social.notifications.list(user.id, c.req.query('duels') === '1')) satisfies NotificationsResponse);
     })
     .post('/read', async (c) => {
       const user = await requireUser(c);

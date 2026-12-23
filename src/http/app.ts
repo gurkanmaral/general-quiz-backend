@@ -1,15 +1,17 @@
 import { Hono } from 'hono';
 import { HTTPException } from 'hono/http-exception';
-import { RATE_LIMITED_CODE, type HealthResponse, type UnlockedAward } from '../contracts';
-import { pingDatabase, type Db } from '../db/client';
+import { MIXED_QUIZ_SLUG, RATE_LIMITED_CODE, type HealthResponse, type UnlockedAward } from '../contracts';
+import { pingDatabase, type Db, type DbExecutor } from '../db/client';
 import type { Logger } from '../logger';
 import { DEFAULT_AUTH_URL, DEV_AUTH_SECRET } from '../env';
 import { AUTH_BASE_PATH, createAccounts, createDevMailer, type AuthConfig } from '../modules/accounts';
-import { createDailyService, dailyPlayerIds, dailyRoutes, deleteDailyUserData, isTodaySomewhere } from '../modules/daily';
-import { createProgress, deleteProgressUserData, playerRoutes, profileRoutes, type Progress, type RecordedGameResult } from '../modules/progress';
+import { createDailyService, dailyPlayerIds, dailyRoutes, dailyStatusOf, deleteDailyUserData, isTodaySomewhere } from '../modules/daily';
+import { addMissed, createProgress, deleteProgressUserData, playerRoutes, profileRoutes, reviewRoutes, type Progress, type RecordedGameResult } from '../modules/progress';
 import { createSocial, deleteSocialUserData, friendsRoutes, linkRoutes, notificationRoutes, socialSettingsRoutes } from '../modules/social';
 import { createLobbyHub, deleteLobbiesUserData, lobbyPlayerIds, lobbyRoutes, playedTogether, saveLobbyGame, type Clock } from '../modules/lobbies';
-import { createSoloGames, deleteQuizzesUserData, drawQuestions, getPublishedQuestion, publishedDailyPoolSlugs, playableQuiz, quizzesRoutes, soloGameRoutes, soloPlayerIds, type Random } from '../modules/quizzes';
+import { createDuels, deleteDuelsUserData, duelRoutes } from '../modules/duels';
+import { createPush, deletePushUserData, pushRoutes, type PushSender } from '../modules/push';
+import { MIXED_QUIZ_TITLE, questionsBySlug, quizTitles, createSoloGames, deleteQuizzesUserData, drawQuestions, getPublishedQuestion, publishedDailyPoolSlugs, playableQuiz, quizzesRoutes, soloGameRoutes, soloPlayerIds, type Random } from '../modules/quizzes';
 import { problem } from './problem';
 import { createRateLimiter, rateLimitWith } from './rateLimit';
 import { serveWeb } from './static';
@@ -26,22 +28,26 @@ export type AppDeps = {
   lobbyClock?: Clock;
   /** The built web app to serve on the same origin (production, Story 6.4). */
   webDir?: string;
+  /** Web Push: the public key browsers subscribe with, and how messages are sent. */
+  push?: { publicKey: string; sender: PushSender };
   /** Better Auth settings; defaults suit tests and local dev (dev mailer, dev secret). */
   auth?: Partial<AuthConfig>;
 };
 
 /** Builds the HTTP app without listening, so tests call `app.request(...)` directly. */
-export function createApp({ db, logger, now = () => new Date(), random, auth, lobbyClock, webDir }: AppDeps) {
+export function createApp({ db, logger, now = () => new Date(), random, auth, lobbyClock, webDir, push: pushConfig }: AppDeps) {
   const accounts = createAccounts(
     db,
     { baseURL: DEFAULT_AUTH_URL, secret: DEV_AUTH_SECRET, ...auth, mailer: auth?.mailer ?? createDevMailer(logger) },
     logger,
     // Every module with per-player rows (FR-4).
-    [deleteDailyUserData, deleteQuizzesUserData, deleteProgressUserData, deleteSocialUserData, deleteLobbiesUserData],
+    [deleteDailyUserData, deleteQuizzesUserData, deleteProgressUserData, deleteSocialUserData, deleteLobbiesUserData, deleteDuelsUserData, deletePushUserData],
     // `/me` shows the equipped Title (FR-18); progress is created below, so look it up lazily.
     { equippedTitle: (userId) => progress.equippedTitle(userId) },
   );
-  const daily = createDailyService(db, (slug) => getPublishedQuestion(db, slug), () => publishedDailyPoolSlugs(db));
+  // Every wrong answer, wherever it was given, comes back in "My mistakes".
+  const onMissed = (tx: DbExecutor, userId: string, questionSlug: string, at: Date) => addMissed(tx, userId, [questionSlug], at);
+  const daily = createDailyService(db, (slug) => getPublishedQuestion(db, slug), () => publishedDailyPoolSlugs(db), onMissed);
   // Ranked Accounts: finished a Daily, a Solo Game or a Lobby Game.
   const progress: Progress = createProgress(db, [dailyPlayerIds, soloPlayerIds, lobbyPlayerIds]);
   const games = createSoloGames(db, {
@@ -53,6 +59,7 @@ export function createApp({ db, logger, now = () => new Date(), random, auth, lo
       return { has: (slug: string) => !correct.has(slug) };
     },
     onGameEnded: (tx, game) => progress.recordGame(tx, game),
+    onMissed,
   });
   const social = createSocial(db, {
     now,
@@ -85,6 +92,9 @@ export function createApp({ db, logger, now = () => new Date(), random, auth, lo
         for (const standing of result.standings) {
           const answers = result.outcomes.get(standing.userId) ?? [];
           if (answers.length === 0) continue;
+          await addMissed(tx, standing.userId, answers.filter((item) => !item.correct).map((item) => item.questionSlug), endedAt);
+          // Mixed Questions belong to many Quizzes: no Quiz Record, Badges or Titles.
+          if (result.quizSlug === MIXED_QUIZ_SLUG) continue;
           const recorded = await progress.recordGame(tx, {
             userId: standing.userId,
             quizSlug: result.quizSlug,
@@ -99,6 +109,23 @@ export function createApp({ db, logger, now = () => new Date(), random, auth, lo
         return unlocks;
       }),
     onError: (error) => logger.error({ err: error }, 'lobby game could not be recorded'),
+  });
+  const duels = createDuels(db, {
+    now,
+    areFriends: social.areFriends,
+    cards: social.friends.cards,
+    quiz: (slug) => playableQuiz(db, slug),
+    titles: async (slugs) => new Map([...(await quizTitles(db, slugs)), [MIXED_QUIZ_SLUG, MIXED_QUIZ_TITLE]]),
+    draw: (slug, count) => drawQuestions(db, slug, count, random),
+    questions: questionsBySlug,
+    notify: (toId, fromId, data) => social.notifications.notify(toId, 'duel', fromId, data),
+    onMissed,
+  });
+  const push = createPush(db, {
+    now,
+    logger,
+    sender: pushConfig?.sender,
+    dailyStatus: async (userId, today) => (await dailyStatusOf(db, [userId], today)).get(userId),
   });
   const quizzesDeps = {
     db,
@@ -159,6 +186,9 @@ export function createApp({ db, logger, now = () => new Date(), random, auth, lo
   app.route('/api/v1/friends', friendsRoutes({ social, requireUser: accounts.requireUser, isToday: (date) => isTodaySomewhere(date, now()), rateLimit }));
   app.route('/api/v1/links', linkRoutes({ social, optionalUser: accounts.optionalUser }));
   app.route('/api/v1/lobbies', lobbyRoutes({ hub: lobbies, requireUser: accounts.requireUser, invite: social.inviteToLobby, rateLimit }));
+  app.route('/api/v1/duels', duelRoutes({ duels, requireUser: accounts.requireUser, rateLimit }));
+  app.route('/api/v1/review', reviewRoutes({ db, now, requireUser: accounts.requireUser }));
+  app.route('/api/v1/push', pushRoutes({ push, publicKey: pushConfig?.publicKey, requireUser: accounts.requireUser }));
   app.route('/api/v1/social', socialSettingsRoutes({ social, requireUser: accounts.requireUser }));
   app.route(
     '/api/v1/reports',
@@ -176,5 +206,5 @@ export function createApp({ db, logger, now = () => new Date(), random, auth, lo
     return problem(c, { status: 500, code: 'http.internal', title: 'Internal server error' });
   });
 
-  return Object.assign(app, { accounts, progress, social, lobbies, limiter });
+  return Object.assign(app, { accounts, progress, social, lobbies, push, limiter });
 }

@@ -1,10 +1,10 @@
 import { randomBytes } from 'node:crypto';
 import { and, asc, eq, or } from 'drizzle-orm';
-import type { EquippedTitle, Friend, FriendRequest, FriendsResponse, PlayerCard, SendFriendRequestBody } from '../../contracts';
+import type { EquippedTitle, Friend, FriendRequest, FriendsBoardResponse, FriendsResponse, PlayerCard, SendFriendRequestBody } from '../../contracts';
 import type { Db, DbExecutor } from '../../db/client';
 import { uuidv7 } from '../../db/ids';
 import type { PublicPlayer } from '../accounts';
-import { dailyStatusOf } from '../daily';
+import { dailyStatusOf, dailyWeekOf, weekStartOf } from '../daily';
 import { friendRequest, friendship, playerLink } from './schema';
 
 const TOKEN_ALPHABET = 'ABCDEFGHJKLMNPQRSTUVWXYZabcdefghijkmnopqrstuvwxyz23456789';
@@ -129,6 +129,22 @@ export function createFriends(db: Db, directory: PlayerDirectory, now: () => Dat
         incoming: requests.filter((row) => row.toUserId === userId).flatMap(toRequest).reverse(),
         outgoing: requests.filter((row) => row.fromUserId === userId).flatMap(toRequest).reverse(),
         linkToken: token,
+      };
+    },
+
+    /** The player and their Friends by right Daily answers this week. */
+    async board(userId: string, today: string): Promise<FriendsBoardResponse> {
+      const ids = [userId, ...(await friendIds(db, userId))];
+      const [byId, weeks] = await Promise.all([cards(ids), dailyWeekOf(db, ids, today)]);
+      const sorted = ids
+        .flatMap((id) => {
+          const player = byId.get(id);
+          return player ? [{ player, me: id === userId, ...weeks.get(id)! }] : [];
+        })
+        .sort((a, b) => b.week.correct - a.week.correct || a.player.username.localeCompare(b.player.username, undefined, { sensitivity: 'base' }));
+      return {
+        weekStart: weekStartOf(today),
+        rows: sorted.map((row) => ({ ...row, rank: 1 + sorted.filter((other) => other.week.correct > row.week.correct).length })),
       };
     },
 

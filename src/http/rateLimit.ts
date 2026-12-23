@@ -50,6 +50,7 @@ export const RATE_LIMITS = {
   friendRequest: { limit: 20, windowMs: HOUR },
   nudge: { limit: 30, windowMs: HOUR },
   lobbyCreate: { limit: 10, windowMs: HOUR },
+  duelCreate: { limit: 20, windowMs: HOUR },
 } satisfies Record<string, RateLimitRule>;
 export type RateLimitBucket = keyof typeof RATE_LIMITS;
 

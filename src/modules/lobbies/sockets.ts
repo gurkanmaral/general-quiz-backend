@@ -6,7 +6,9 @@ import {
   LobbyAnswerSchema,
   LobbyJoinSchema,
   LobbyKickSchema,
+  LobbyReactSchema,
   LobbySettingsUpdateSchema,
+  LobbyTeamPickSchema,
   type LobbyAck,
 } from '../../contracts';
 import type { LobbyActor } from './actor';
@@ -22,6 +24,7 @@ type Ack = (ack: LobbyAck) => void;
 export function attachLobbySockets(nsp: Namespace, hub: LobbyHub): void {
   hub.setTransport({
     publish: (code, userId, state) => nsp.to(room(code, userId)).emit(LOBBY_EVENTS.state, state),
+    reaction: (code, userId, event) => nsp.to(room(code, userId)).emit(LOBBY_EVENTS.reaction, event),
     removed: (code, userId, event) => {
       nsp.to(room(code, userId)).emit(LOBBY_EVENTS.removed, event);
       nsp.in(room(code, userId)).socketsLeave(room(code, userId));
@@ -103,6 +106,22 @@ export function attachLobbySockets(nsp: Namespace, hub: LobbyHub): void {
       inLobby(async (actor, payload) => {
         const parsed = LobbyAnswerSchema.safeParse(payload);
         return parsed.success ? actor.answer(userId, parsed.data.index, parsed.data.selectedIndex) : { ok: false, code: LOBBY_PROBLEM_CODES.invalid };
+      }),
+    );
+
+    on(
+      LOBBY_COMMANDS.team,
+      inLobby(async (actor, payload) => {
+        const parsed = LobbyTeamPickSchema.safeParse(payload);
+        return parsed.success ? actor.pickTeam(userId, parsed.data.team) : { ok: false, code: LOBBY_PROBLEM_CODES.invalid };
+      }),
+    );
+
+    on(
+      LOBBY_COMMANDS.react,
+      inLobby(async (actor, payload) => {
+        const parsed = LobbyReactSchema.safeParse(payload);
+        return parsed.success ? actor.react(userId, parsed.data.emoji) : { ok: false, code: LOBBY_PROBLEM_CODES.invalid };
       }),
     );
 

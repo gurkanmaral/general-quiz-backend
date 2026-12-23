@@ -90,7 +90,12 @@ describe('POST /api/v1/solo-games/:gameId/answers (Story 2.3)', () => {
     expect(row).toMatchObject({ status: 'finished', answered: 10, score: 8 });
     expect(row!.endedAt).toBeInstanceOf(Date);
 
-    await expectProblem(await answer(bob, game.gameId, 9, 0), 409, 'quizzes.gameOver');
+    const last = right.get(game.questions[9]!.slug)!;
+    await expectProblem(await answer(bob, game.gameId, 9, (last + 1) % 4), 409, 'quizzes.gameOver');
+    // A lost reply to the last answer: the same pick again gets the result, and counts once.
+    const again = await answer(bob, game.gameId, 9, last);
+    expect(again.status).toBe(200);
+    expect(SoloAnswerResponseSchema.parse(await again.json())).toMatchObject({ score: 8, result: { score: 8, total: 10 }, record: { gamesPlayed: 1 }, unlocks: [] });
   });
 
   it("shows the player's best finished game on the Quizzes page", async () => {
@@ -107,6 +112,12 @@ describe('POST /api/v1/solo-games/:gameId/answers (Story 2.3)', () => {
     await expectProblem(await answer(ada, game.gameId, 1, 0), 422, 'quizzes.wrongPosition');
     expect((await answer(ada, game.gameId, 0, 0)).status).toBe(200);
     await expectProblem(await answer(ada, game.gameId, 0, 1), 409, 'quizzes.alreadyAnswered');
+    // The same pick again repeats the reveal without advancing the game.
+    const again = await answer(ada, game.gameId, 0, 0);
+    expect(again.status).toBe(200);
+    expect(SoloAnswerResponseSchema.parse(await again.json())).toMatchObject({ position: 0, result: null });
+    const [row] = await database.db.select().from(soloGame).where(eq(soloGame.id, game.gameId));
+    expect(row).toMatchObject({ status: 'active', answered: 1 });
     await expectProblem(await answer(bob, game.gameId, 1, 0), 404, 'quizzes.gameNotFound');
     await expectProblem(await answer(ada, 'not-a-game', 0, 0), 404, 'quizzes.gameNotFound');
     await expectProblem(await answer(ada, game.gameId, 1, 4), 400, 'quizzes.invalidAnswer');

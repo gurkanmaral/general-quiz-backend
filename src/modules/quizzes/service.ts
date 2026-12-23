@@ -1,5 +1,5 @@
 import { and, eq, inArray, notInArray, sql } from 'drizzle-orm';
-import { QUESTION_CATEGORIES, type AwardKind, type AwardSummary, type UnlockRule, type DailyQuestion, type LocalizedText, type QuestionCategory, type QuestionDifficulty, type QuestionTheme, type QuizSummary } from '../../contracts';
+import { MIXED_QUIZ_SLUG, QUESTION_CATEGORIES, type AwardKind, type AwardSummary, type UnlockRule, type DailyQuestion, type LocalizedText, type QuestionCategory, type QuestionDifficulty, type QuestionTheme, type QuizSummary } from '../../contracts';
 import type { DbExecutor } from '../../db/client';
 import { anyChanged, excluded } from '../../db/upsert';
 import { award, question, quiz } from './schema';
@@ -298,8 +298,18 @@ export async function quizTitles(db: DbExecutor, slugs: readonly string[]): Prom
   return new Map(rows.map((row) => [row.slug, row.title]));
 }
 
-/** A published, listed Quiz with at least one published Question (playable in a Lobby), or undefined. */
+export const MIXED_QUIZ_TITLE: LocalizedText = { en: 'Mixed topics', tr: 'Karışık konular' };
+
+/** Questions by slug, published or not: a game already drawn stays playable. */
+export async function questionsBySlug(db: DbExecutor, slugs: readonly string[]): Promise<Map<string, PublishedQuestion>> {
+  if (slugs.length === 0) return new Map();
+  const rows = await db.select().from(question).where(inArray(question.slug, [...slugs]));
+  return new Map(rows.map((row) => [row.slug, { ...toDailyQuestion(row), difficulty: row.difficulty }]));
+}
+
+/** A published, listed Quiz with at least one published Question (or the mixed one), playable in a Lobby or Duel. */
 export async function playableQuiz(db: DbExecutor, slug: string): Promise<{ slug: string; title: LocalizedText } | undefined> {
+  if (slug === MIXED_QUIZ_SLUG) return { slug, title: MIXED_QUIZ_TITLE };
   const [found] = await db
     .select({ slug: quiz.slug, title: quiz.title })
     .from(quiz)

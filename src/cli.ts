@@ -1,3 +1,4 @@
+import { generateVAPIDKeys } from 'web-push';
 import { parseArgs } from './cliArgs';
 import { createDatabase, runMigrations } from './db/client';
 import { loadEnv } from './env';
@@ -9,13 +10,19 @@ Commands:
   import [--dir <path>]  apply migrations, then upsert published content from content/ (default CONTENT_DIR)
   migrate                apply database migrations only
   reports                list open reports of wrong Questions, grouped by Question
-  reports resolve <id>   close one report by id (or every open report of a Question by its slug)`;
+  reports resolve <id>   close one report by id (or every open report of a Question by its slug)
+  vapid                  print a new key pair for daily reminders (put it in the environment)`;
 
 async function main(argv: string[]): Promise<number> {
   const args = parseArgs(argv, process.env.INIT_CWD ?? process.cwd());
   if (args.command === 'help' || args.command === 'usageError') {
     console.error(USAGE);
     return args.command === 'help' ? 0 : 1;
+  }
+  if (args.command === 'vapid') {
+    const keys = generateVAPIDKeys();
+    console.log(`VAPID_PUBLIC_KEY=${keys.publicKey}\nVAPID_PRIVATE_KEY=${keys.privateKey}`);
+    return 0;
   }
   const env = loadEnv();
   const database = createDatabase(env.DATABASE_URL);

@@ -49,7 +49,7 @@ const ANSWER_PROBLEMS = {
 } as const;
 
 /** `/api/v1/solo-games`: answering a Solo Game (signed in, own games only). */
-export function soloGameRoutes<T>({ games, requireUser, endedResponse }: QuizzesRouteDeps<T>) {
+export function soloGameRoutes<T>({ games, requireUser, quizRecords, endedResponse }: QuizzesRouteDeps<T>) {
   return new Hono().post('/:gameId/answers', async (c) => {
     const user = await requireUser(c);
     const body = SoloAnswerBodySchema.safeParse(await c.req.json().catch(() => undefined));
@@ -59,6 +59,10 @@ export function soloGameRoutes<T>({ games, requireUser, endedResponse }: Quizzes
     const outcome = await games.answer(user.id, c.req.param('gameId'), body.data);
     if (!outcome.ok) return problem(c, ANSWER_PROBLEMS[outcome.reason]);
     const extra = outcome.ended !== undefined && endedResponse ? endedResponse(outcome.ended) : {};
+    if (outcome.repeated && outcome.response.result) {
+      const records = await quizRecords?.(user.id);
+      return c.json({ ...outcome.response, record: records?.get(outcome.repeated.quizSlug) ?? null } satisfies SoloAnswerResponse);
+    }
     return c.json({ ...outcome.response, ...extra } satisfies SoloAnswerResponse);
   });
 }

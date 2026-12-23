@@ -31,6 +31,10 @@ services:
       BETTER_AUTH_URL: http://localhost:5180
       # Apply migrations and load content/ on every start.
       IMPORT_ON_START: 'true'
+      # Daily reminders: taken from .env when set there (npm run kno -- vapid).
+      VAPID_PUBLIC_KEY: ${VAPID_PUBLIC_KEY:-}
+      VAPID_PRIVATE_KEY: ${VAPID_PRIVATE_KEY:-}
+      VAPID_SUBJECT: ${VAPID_SUBJECT:-}
     ports:
       - '8787:8787'
     volumes:

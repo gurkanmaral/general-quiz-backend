@@ -1,5 +1,6 @@
 import { and, eq, inArray, sql } from 'drizzle-orm';
 import {
+  MIXED_QUIZ_SLUG,
   SOLO_GAME_SIZE,
   type BestResult,
   type LocalizedText,
@@ -68,7 +69,7 @@ export type EndedSoloGame = {
 export type GameEndedHook<T> = (db: DbExecutor, game: EndedSoloGame) => Promise<T>;
 
 export type AnswerOutcome<T> =
-  | { ok: true; response: SoloAnswerResponse; ended?: T }
+  | { ok: true; response: SoloAnswerResponse; ended?: T; /** Set when a stored answer's reply is sent again. */ repeated?: { quizSlug: string } }
   | { ok: false; reason: 'gameNotFound' | 'gameOver' | 'alreadyAnswered' | 'wrongPosition' };
 
 export type SoloGamesDeps<T> = {
@@ -77,9 +78,28 @@ export type SoloGamesDeps<T> = {
   /** Questions to draw first for a player (e.g. not yet answered correctly). */
   preferredQuestions?: (db: DbExecutor, userId: string, quizSlug: string) => Promise<{ has: (slug: string) => boolean }>;
   onGameEnded?: GameEndedHook<T>;
+  /** Called inside the transaction for every wrong answer. */
+  onMissed?: (db: DbExecutor, userId: string, questionSlug: string, at: Date) => Promise<void>;
 };
 
 type GameRow = typeof soloGame.$inferSelect;
+
+/** The reveal of an answered Question; the last one of a finished game carries the result. */
+function revealOf(row: typeof question.$inferSelect, game: GameRow, position: number, correct: boolean): SoloAnswerResponse {
+  return {
+    position,
+    correct,
+    correctIndex: row.correctIndex,
+    answerTitle: row.content.answerTitle,
+    summary: row.content.summary,
+    facts: row.content.facts,
+    source: row.content.source,
+    score: game.score,
+    result: game.status === 'finished' ? { score: game.score, total: game.questionSlugs.length } : null,
+    record: null,
+    unlocks: [],
+  };
+}
 
 export function createSoloGames<T = undefined>(db: Db, deps: SoloGamesDeps<T> = {}) {
   const now = deps.now ?? (() => new Date());
@@ -156,6 +176,19 @@ export function createSoloGames<T = undefined>(db: Db, deps: SoloGamesDeps<T> = 
           .for('update')
           .limit(1);
         if (!game) return { ok: false, reason: 'gameNotFound' };
+        // The same pick for the last answered Question again: the reply got lost, so repeat it.
+        if (game.status !== 'abandoned' && body.position === game.answered - 1) {
+          const [stored] = await tx
+            .select()
+            .from(soloAnswer)
+            .where(and(eq(soloAnswer.gameId, gameId), eq(soloAnswer.position, body.position)))
+            .limit(1);
+          if (stored?.selectedIndex === body.selectedIndex) {
+            const [row] = await tx.select().from(question).where(eq(question.slug, stored.questionSlug)).limit(1);
+            if (!row) throw new Error(`Solo game ${gameId} names an unknown question ${stored.questionSlug}`);
+            return { ok: true, repeated: { quizSlug: game.quizSlug }, response: revealOf(row, game, body.position, stored.correct) };
+          }
+        }
         if (game.status !== 'active') return { ok: false, reason: 'gameOver' };
         if (body.position < game.answered) return { ok: false, reason: 'alreadyAnswered' };
         if (body.position > game.answered || body.position >= game.questionSlugs.length) return { ok: false, reason: 'wrongPosition' };
@@ -166,6 +199,7 @@ export function createSoloGames<T = undefined>(db: Db, deps: SoloGamesDeps<T> = 
         const correct = body.selectedIndex === row.correctIndex;
         const at = now();
         await tx.insert(soloAnswer).values({ gameId, position: body.position, questionSlug, selectedIndex: body.selectedIndex, correct, answeredAt: at });
+        if (!correct) await deps.onMissed?.(tx, userId, questionSlug, at);
 
         const finished = body.position + 1 === game.questionSlugs.length;
         const [updated] = await tx
@@ -181,19 +215,7 @@ export function createSoloGames<T = undefined>(db: Db, deps: SoloGamesDeps<T> = 
         return {
           ok: true,
           ended,
-          response: {
-            position: body.position,
-            correct,
-            correctIndex: row.correctIndex,
-            answerTitle: row.content.answerTitle,
-            summary: row.content.summary,
-            facts: row.content.facts,
-            source: row.content.source,
-            score: updated!.score,
-            result: finished ? { score: updated!.score, total: updated!.questionSlugs.length } : null,
-            record: null,
-            unlocks: [],
-          },
+          response: revealOf(row, updated!, body.position, correct),
         };
       });
     },
@@ -245,16 +267,17 @@ export type DrawnQuestion = {
 
 /** Draws up to `count` published Questions of a Quiz with its Expert share, for a Lobby Game (FR-31). */
 export async function drawQuestions(db: DbExecutor, quizSlug: string, count: number, random: Random = Math.random): Promise<DrawnQuestion[]> {
-  const [found] = await db
-    .select({ expertShare: quiz.expertShare })
+  const mixed = quizSlug === MIXED_QUIZ_SLUG;
+  const sources = await db
+    .select({ slug: quiz.slug, expertShare: quiz.expertShare })
     .from(quiz)
-    .where(and(eq(quiz.slug, quizSlug), eq(quiz.status, 'published'), eq(quiz.kind, 'quiz')))
-    .limit(1);
+    .where(and(mixed ? undefined : eq(quiz.slug, quizSlug), eq(quiz.status, 'published'), eq(quiz.kind, 'quiz')));
+  const [found] = sources;
   if (!found) return [];
   const rows = await db
     .select()
     .from(question)
-    .where(and(eq(question.quizSlug, quizSlug), eq(question.status, 'published')));
+    .where(and(inArray(question.quizSlug, sources.map((source) => source.slug)), eq(question.status, 'published')));
   const bySlug = new Map(rows.map((row) => [row.slug, row]));
   const slugs = pickQuestions(rows, found.expertShare, random, undefined, count);
   return slugs.map((slug) => {

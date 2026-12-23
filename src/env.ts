@@ -33,6 +33,11 @@ const EnvSchema = z.object({
   /** Sends sign-in emails through Resend when set; otherwise links are only logged (dev). */
   RESEND_API_KEY: optionalText,
   MAIL_FROM: z.string().min(3).default('KNO. <no-reply@kno.example>'),
+  /** Web Push keys (`npm run kno -- vapid` prints a pair); daily reminders are offered only when both are set. */
+  VAPID_PUBLIC_KEY: optionalText,
+  VAPID_PRIVATE_KEY: optionalText,
+  /** Contact for push services: a mailto: or https: address. Defaults to BETTER_AUTH_URL. */
+  VAPID_SUBJECT: optionalText,
   /** Optionally serve a built web app (the general-quiz repo's apps/web/dist) from this folder on the same origin. */
   WEB_DIR: optionalText,
   /** Run migrations and `kno import` on start (behind an advisory lock); defaults to on in production. */

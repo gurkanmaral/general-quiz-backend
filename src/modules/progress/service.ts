@@ -2,7 +2,7 @@ import { and, eq, inArray, sql } from 'drizzle-orm';
 import type { QuestionDifficulty, QuizRecord, UnlockedAward } from '../../contracts';
 import type { Db, DbExecutor } from '../../db/client';
 import { publishedQuestionIndex, quizAwards, type EndedSoloGame } from '../quizzes';
-import { correctQuestion, equippedTitle, quizRecord, userAward } from './schema';
+import { correctQuestion, equippedTitle, quizRecord, reviewItem, userAward } from './schema';
 import { isRuleMet } from './unlocks';
 import { computeRarity, rarityOf, type RankedAccountSource } from './rarity';
 import { getEquippedTitle, getEquippedTitles } from './profile';
@@ -131,6 +131,7 @@ export async function recordGame(db: DbExecutor, game: RecordedGame): Promise<Re
 
 /** Account deletion (FR-4): every progress row of the player. */
 export async function deleteProgressUserData(db: DbExecutor, userId: string): Promise<void> {
+  await db.delete(reviewItem).where(eq(reviewItem.userId, userId));
   await db.delete(equippedTitle).where(eq(equippedTitle.userId, userId));
   await db.delete(userAward).where(eq(userAward.userId, userId));
   await db.delete(correctQuestion).where(eq(correctQuestion.userId, userId));

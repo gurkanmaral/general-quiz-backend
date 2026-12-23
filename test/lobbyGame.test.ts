@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import { LobbyStateSchema, lobbyPoints } from '../src/contracts';
-import { REVEAL_MS } from '../src/modules/lobbies';
+import { DROP_GRACE_MS, REVEAL_MS } from '../src/modules/lobbies';
 import { settle } from './clock';
 import { testLobby } from './lobbyActor';
 
@@ -161,12 +161,28 @@ describe('scoring, reveal and leaderboard (Story 5.2, FR-32)', () => {
     ]);
   });
 
+  it('a player who is back within the grace can still answer', async () => {
+    const { lobby, last, clock } = await started();
+    await lobby.answer('p0', 0, 1);
+    await lobby.answer('p1', 0, 1);
+    await lobby.disconnect('p2', 's-p2');
+    await clock.advance(DROP_GRACE_MS - 1000);
+    await lobby.join('p2', 's-p2-again');
+    await clock.advance(2000);
+    expect(last('p2').phase).toBe('question');
+    expect(await lobby.answer('p2', 0, 1)).toEqual({ ok: true });
+    expect(last('p2').phase).toBe('reveal');
+  });
+
   it("doesn't wait for a player who dropped mid-Question", async () => {
-    const { lobby, last } = await started();
+    const { lobby, last, clock } = await started();
     await lobby.answer('p0', 0, 1);
     await lobby.answer('p1', 0, 1);
     expect(last('p0').phase).toBe('question');
     await lobby.disconnect('p2', 's-p2');
+    // A short grace first, so a refresh doesn't cost the Question.
+    expect(last('p0').phase).toBe('question');
+    await clock.advance(DROP_GRACE_MS);
     expect(last('p0').phase).toBe('reveal');
     expect(last('p0').players.find((player) => player.id === 'p2')).toMatchObject({ connected: false });
   });

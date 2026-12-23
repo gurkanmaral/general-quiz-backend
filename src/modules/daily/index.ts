@@ -4,6 +4,8 @@ export {
   createDailyService,
   dailyPlayerIds,
   dailyStatusOf,
+  dailyWeekOf,
+  weekStartOf,
   type DailyStatus,
   deleteDailyUserData,
   isAcceptableDailyDate,
