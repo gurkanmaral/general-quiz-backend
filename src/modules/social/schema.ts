@@ -71,10 +71,12 @@ export const nudge = knoSocial.table(
   (table) => [primaryKey({ columns: [table.senderId, table.recipientId, table.dailyDate] })],
 );
 
-/** Social preferences; no row means the defaults (Nudges on). */
+/** Social preferences; no row means the defaults (all on). */
 export const socialSettings = knoSocial.table('settings', {
   userId: userRef('user_id').primaryKey(),
   receiveNudges: boolean('receive_nudges').notNull().default(true),
+  /** Whether Friends who answered the same Daily question see which option this player chose. */
+  shareAnswers: boolean('share_answers').notNull().default(true),
   updatedAt: timestamp('updated_at', { withTimezone: true }).notNull().defaultNow(),
 });
 

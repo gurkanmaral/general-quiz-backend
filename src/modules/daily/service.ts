@@ -522,11 +522,11 @@ export function weekStartOf(date: string): string {
   return at.toISOString().slice(0, 10);
 }
 
-export type DailyWeek = { today: { score: number; total: number } | null; week: { correct: number; answered: number } };
+export type DailyWeek = { today: { score: number; total: number } | null; answeredToday: number; week: { correct: number; answered: number } };
 
 /** Daily results of several players from Monday to `today`; `today` counts once it is complete. */
 export async function dailyWeekOf(db: DbExecutor, userIds: readonly string[], today: string): Promise<Map<string, DailyWeek>> {
-  const result = new Map<string, DailyWeek>(userIds.map((id) => [id, { today: null, week: { correct: 0, answered: 0 } }]));
+  const result = new Map<string, DailyWeek>(userIds.map((id) => [id, { today: null, answeredToday: 0, week: { correct: 0, answered: 0 } }]));
   if (userIds.length === 0) return result;
   const [rows, sizes] = await Promise.all([
     db
@@ -546,9 +546,21 @@ export async function dailyWeekOf(db: DbExecutor, userIds: readonly string[], to
     const entry = result.get(row.userId)!;
     entry.week.correct += row.correct;
     entry.week.answered += row.answered;
+    if (row.dailyDate === today) entry.answeredToday = row.answered;
     if (row.dailyDate === today && row.answered >= size) entry.today = { score: row.correct, total: size };
   }
   return result;
+}
+
+export type DailyChoice = { questionSlug: string; selectedIndex: number; correct: boolean };
+
+/** What several players chose for one Daily question. Callers decide who may see it. */
+export async function dailyChoicesOf(db: DbExecutor, userIds: readonly string[], dailyDate: string, position: number): Promise<Map<string, DailyChoice>> {
+  const rows = await db
+    .select({ userId: answer.userId, questionSlug: answer.questionSlug, selectedIndex: answer.selectedIndex, correct: answer.correct })
+    .from(answer)
+    .where(and(inArray(answer.userId, [...userIds]), eq(answer.dailyDate, dailyDate), eq(answer.position, position)));
+  return new Map(rows.map(({ userId, ...choice }) => [userId, choice]));
 }
 
 /** Removes every Daily answer of a player; runs inside the account-deletion transaction (FR-4). */

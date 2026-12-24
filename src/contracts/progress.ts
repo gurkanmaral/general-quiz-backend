@@ -1,7 +1,7 @@
 import { z } from 'zod';
 import { LocalizedTextSchema } from './common';
 import { AvatarIdSchema, EquippedTitleSchema } from './accounts';
-import { QuestionDifficultySchema, StreakSchema } from './daily';
+import { QuestionCategorySchema, QuestionDifficultySchema, StreakSchema } from './daily';
 
 // ---------------------------------------------------------------------------------------------
 // Quiz Record (Story 2.4, FR-15): computed and stored by the server only (AD-3).
@@ -92,12 +92,16 @@ export const ProfileAwardSchema = AwardSummarySchema.extend({
   earnedAt: z.iso.datetime({ offset: true }).nullable(),
   /** Set for unearned items on one's own Profile. */
   howToEarn: z.string().nullable(),
+  /** Right answers still missing, for unearned items that count them (own Profile only). */
+  remaining: z.number().int().min(1).optional(),
 });
 export type ProfileAward = z.infer<typeof ProfileAwardSchema>;
 
 export const ProfileQuizSchema = z.object({
   slug: z.string().min(1),
   title: LocalizedTextSchema,
+  /** Whose island the Quiz's awards belong to. */
+  category: QuestionCategorySchema.optional(),
   awards: z.array(ProfileAwardSchema),
 });
 export type ProfileQuiz = z.infer<typeof ProfileQuizSchema>;

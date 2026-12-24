@@ -137,6 +137,7 @@ export function createApp({ db, logger, now = () => new Date(), random, auth, lo
     optionalUser: accounts.optionalUser,
     requireUser: accounts.requireUser,
     quizRecords: progress.quizRecords,
+    friendsOf: async (userId: string) => social.friends.cards(await social.friends.friendIds(userId)),
     endedResponse: (ended: RecordedGameResult) => ({ record: ended.record, unlocks: ended.unlocks }),
   };
 

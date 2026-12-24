@@ -33,6 +33,15 @@ export function isRuleMet(rule: UnlockRule, context: RuleContext): boolean {
   }
 }
 
+/** How many more Questions must be answered correctly to meet a rule; undefined for rules that count games. */
+export function answersLeft(rule: UnlockRule, context: RuleContext): number | undefined {
+  if (rule.type === 'gamesWon') return undefined;
+  const pool = questionsOf(context, rule.difficulty);
+  const needed = rule.type === 'allCorrect' ? pool.length : Math.ceil(rule.min * pool.length - 1e-9);
+  const left = needed - pool.filter((slug) => context.correct.has(slug)).length;
+  return left > 0 ? left : undefined;
+}
+
 /** How to earn an item, for unearned Badges and Titles on one's own Profile (FR-20). */
 export function describeUnlockRule(rule: UnlockRule): string {
   switch (rule.type) {

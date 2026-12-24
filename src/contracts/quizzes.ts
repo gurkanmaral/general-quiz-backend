@@ -1,5 +1,6 @@
 import { z } from 'zod';
 import { LocalizedTextSchema } from './common';
+import { PlayerCardSchema } from './social';
 import { AwardSummarySchema, QuizRecordSchema, UnlockedAwardSchema } from './progress';
 import { OPTIONS_PER_DAILY_QUESTION, QuestionCategorySchema, QuestionDifficultySchema, QuestionFactSchema, QuestionThemeSchema } from './daily';
 
@@ -30,6 +31,8 @@ export const QuizSummarySchema = z.object({
   best: BestResultSchema.nullable(),
   /** The signed-in player's Quiz Record; null when signed out or never played. */
   record: QuizRecordSchema.nullable(),
+  /** The signed-in player's Friends with their best Solo Game here, best first; absent when none has finished one. */
+  friends: z.array(z.object({ player: PlayerCardSchema, best: BestResultSchema })).optional(),
 });
 export type QuizSummary = z.infer<typeof QuizSummarySchema>;
 

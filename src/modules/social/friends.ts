@@ -1,10 +1,10 @@
 import { randomBytes } from 'node:crypto';
 import { and, asc, eq, or } from 'drizzle-orm';
-import type { EquippedTitle, Friend, FriendRequest, FriendsBoardResponse, FriendsBoardRow, FriendsResponse, PlayerCard, SendFriendRequestBody } from '../../contracts';
+import type { EquippedTitle, Friend, FriendAnswersResponse, FriendRequest, FriendsBoardResponse, FriendsBoardRow, FriendsResponse, PlayerCard, SendFriendRequestBody } from '../../contracts';
 import type { Db, DbExecutor } from '../../db/client';
 import { uuidv7 } from '../../db/ids';
 import type { PublicPlayer } from '../accounts';
-import { dailyStatusOf, dailyWeekOf, sharedStreak, weekStartOf, type DailyWeek } from '../daily';
+import { dailyChoicesOf, dailyStatusOf, dailyWeekOf, sharedStreak, weekStartOf, type DailyWeek } from '../daily';
 import { friendRequest, friendship, playerLink } from './schema';
 
 const TOKEN_ALPHABET = 'ABCDEFGHJKLMNPQRSTUVWXYZabcdefghijkmnopqrstuvwxyz23456789';
@@ -72,6 +72,7 @@ export function boardRows(ids: readonly string[], viewerId: string, players: Rea
 export type NudgeView = {
   nudgedBy: (senderId: string, dailyDate: string) => Promise<Set<string>>;
   receivesNudges: (userIds: readonly string[]) => Promise<Map<string, boolean>>;
+  hidingAnswers: (userIds: readonly string[]) => Promise<Set<string>>;
 };
 
 export function createFriends(db: Db, directory: PlayerDirectory, now: () => Date = () => new Date(), nudgeView?: NudgeView) {
@@ -148,6 +149,22 @@ export function createFriends(db: Db, directory: PlayerDirectory, now: () => Dat
       const ids = [userId, ...(await friendIds(db, userId))];
       const [byId, weeks] = await Promise.all([cards(ids), dailyWeekOf(db, ids, today)]);
       return { weekStart: weekStartOf(today), rows: boardRows(ids, userId, byId, weeks) };
+    },
+
+    /** What Friends chose for a Daily question; undefined until the player has answered it too. */
+    async answers(userId: string, dailyDate: string, position: number): Promise<FriendAnswersResponse['answers'] | undefined> {
+      const ids = await friendIds(db, userId);
+      const choices = await dailyChoicesOf(db, [userId, ...ids], dailyDate, position);
+      const own = choices.get(userId);
+      if (!own) return undefined;
+      // A question replaced during the day may have been a different one for a Friend.
+      const same = ids.filter((id) => choices.get(id)?.questionSlug === own.questionSlug);
+      const [byId, hiding] = await Promise.all([cards(same), nudgeView ? nudgeView.hidingAnswers(same) : new Set<string>()]);
+      return same.flatMap((id) => {
+        const player = byId.get(id);
+        const choice = choices.get(id)!;
+        return player && !hiding.has(id) ? [{ player, selectedIndex: choice.selectedIndex, correct: choice.correct }] : [];
+      });
     },
 
     /**

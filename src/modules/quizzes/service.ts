@@ -202,7 +202,7 @@ export async function syncPublishedQuizzes(db: DbExecutor, published: readonly P
 }
 
 
-export type ListedQuiz = Omit<QuizSummary, 'best' | 'record'>;
+export type ListedQuiz = Omit<QuizSummary, 'best' | 'record' | 'friends'>;
 
 
 /** Published, listed Quizzes with their published Question counts (FR-13). Quizzes without Questions are hidden. */
@@ -296,6 +296,12 @@ export async function quizTitles(db: DbExecutor, slugs: readonly string[]): Prom
   if (slugs.length === 0) return new Map();
   const rows = await db.select({ slug: quiz.slug, title: quiz.title }).from(quiz).where(inArray(quiz.slug, [...slugs]));
   return new Map(rows.map((row) => [row.slug, row.title]));
+}
+
+export async function quizCategories(db: DbExecutor, slugs: readonly string[]): Promise<Map<string, QuestionCategory>> {
+  if (slugs.length === 0) return new Map();
+  const rows = await db.select({ slug: quiz.slug, category: quiz.category }).from(quiz).where(inArray(quiz.slug, [...slugs]));
+  return new Map(rows.flatMap((row) => (row.category ? [[row.slug, row.category as QuestionCategory] as const] : [])));
 }
 
 export const MIXED_QUIZ_TITLE: LocalizedText = { en: 'Mixed topics', tr: 'Karışık konular' };

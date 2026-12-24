@@ -1,6 +1,7 @@
 import { z } from 'zod';
-import { LocalizedTextSchema } from './common';
+import { DailyDateSchema, LocalizedTextSchema } from './common';
 import { AvatarIdSchema, EquippedTitleSchema, UsernameSchema } from './accounts';
+import { DailyPositionSchema, OPTIONS_PER_DAILY_QUESTION } from './daily';
 
 // ---------------------------------------------------------------------------------------------
 // Friends (Story 4.1, FR-21, FR-22): mutual friendships from accepted Friend Requests.
@@ -85,6 +86,8 @@ export const FriendsBoardRowSchema = z.object({
   me: z.boolean(),
   /** Today's Daily, once every question is answered. */
   today: z.object({ score: z.number().int().min(0), total: z.number().int().min(1) }).nullable(),
+  /** How many of today's questions are answered so far, never how well. */
+  answeredToday: z.number().int().min(0).optional(),
   /** Dailies from Monday to today. */
   week: z.object({ correct: z.number().int().min(0), answered: z.number().int().min(0) }),
   /** By right answers this week; equal counts share a rank. */
@@ -96,7 +99,24 @@ export type FriendsBoardRow = z.infer<typeof FriendsBoardRowSchema>;
 export const FriendsBoardResponseSchema = z.object({ weekStart: z.string(), rows: z.array(FriendsBoardRowSchema) });
 export type FriendsBoardResponse = z.infer<typeof FriendsBoardResponseSchema>;
 
+/** `GET /api/v1/friends/answers?dailyDate=&position=`: one Daily question the player has answered. */
+export const FriendAnswersQuerySchema = z.object({ dailyDate: DailyDateSchema, position: z.coerce.number().pipe(DailyPositionSchema) });
+
+/** What Friends chose for a question the player has answered too; Friends who hide their answers are left out. */
+export const FriendAnswersResponseSchema = z.object({
+  answers: z.array(
+    z.object({
+      player: PlayerCardSchema,
+      selectedIndex: z.number().int().min(0).max(OPTIONS_PER_DAILY_QUESTION - 1),
+      correct: z.boolean(),
+    }),
+  ),
+});
+export type FriendAnswersResponse = z.infer<typeof FriendAnswersResponseSchema>;
+
 export const SOCIAL_PROBLEM_CODES = {
+  /** Friends' answers open only once the player has answered the same question. */
+  answerFirst: 'social.answerFirst',
   invalidRequest: 'social.invalidRequest',
   playerNotFound: 'social.playerNotFound',
   /** You cannot befriend yourself. */
@@ -172,6 +192,12 @@ export const SOCKET_PATH = '/api/socket.io';
 export const NudgeBodySchema = z.object({ dailyDate: z.string() });
 export type NudgeBody = z.infer<typeof NudgeBodySchema>;
 
-/** `GET|PUT /api/v1/social/settings`: whether the player receives Nudges. */
-export const SocialSettingsSchema = z.object({ receiveNudges: z.boolean() });
+/** `GET /api/v1/social/settings`: whether the player receives Nudges, and shows Friends which answers they chose. */
+export const SocialSettingsSchema = z.object({ receiveNudges: z.boolean(), shareAnswers: z.boolean().default(true) });
 export type SocialSettings = z.infer<typeof SocialSettingsSchema>;
+
+/** `PUT /api/v1/social/settings`: only the settings to change. */
+export const SocialSettingsBodySchema = z
+  .object({ receiveNudges: z.boolean().optional(), shareAnswers: z.boolean().optional() })
+  .refine((body) => body.receiveNudges !== undefined || body.shareAnswers !== undefined);
+export type SocialSettingsBody = z.infer<typeof SocialSettingsBodySchema>;

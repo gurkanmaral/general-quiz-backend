@@ -8,6 +8,8 @@ import {
   DuelAnswerResponseSchema,
   DuelResponseSchema,
   DuelsResponseSchema,
+  FriendAnswersResponseSchema,
+  QuizListResponseSchema,
   FriendsBoardResponseSchema,
   MeResponseSchema,
   MIXED_QUIZ_SLUG,
@@ -18,7 +20,7 @@ import {
   type DuelAnswerResponse,
   type PushPayload,
 } from '../src/contracts';
-import { answer, dailySet, duel, pushSubscription, question, reviewItem } from '../src/db/schema';
+import { answer, dailySet, duel, pushSubscription, question, reviewItem, soloGame } from '../src/db/schema';
 import { importContent } from '../src/modules/content';
 import { weekStartOf } from '../src/modules/daily';
 import { createWebPushSender } from '../src/modules/push';
@@ -98,6 +100,7 @@ describe('Friends board', () => {
       [1, 'Bob', false, null, { correct: 5, answered: 7 }],
       [2, 'Ada', true, { score: 4, total: 5 }, { correct: 4, answered: 5 }],
     ]);
+    expect(result.rows.map((row) => row.answeredToday)).toEqual([2, 5]);
     expect((await board('Cyd')).rows).toHaveLength(1);
     expect(JSON.stringify(result)).not.toMatch(/selectedIndex|questionSlug|@example/);
   });
@@ -105,6 +108,58 @@ describe('Friends board', () => {
   it('needs a session and a real date', async () => {
     await expectProblem(await call('nobody', 'GET', '/friends/board?today=2026-11-18'), 401, 'accounts.unauthorized');
     await expectProblem(await call('Ada', 'GET', '/friends/board?today=2026-10-01'), 400, 'social.invalidToday');
+  });
+});
+
+describe("Friends' answers", () => {
+  const DAY = '2026-11-12';
+  const answers = (name: string, position = 0) => call(name, 'GET', `/friends/answers?dailyDate=${DAY}&position=${position}`);
+  const choose = (name: string, position: number, selectedIndex: number, questionSlug = `f${position}`) =>
+    db.insert(answer).values({ userId: ids[name]!, dailyDate: DAY, position, questionSlug, selectedIndex, correct: selectedIndex === 1, answeredAt: clock, playedOn: DAY });
+  const seen = async (name: string, position = 0) => {
+    const res = await answers(name, position);
+    expect(res.status).toBe(200);
+    return FriendAnswersResponseSchema.parse(await res.json()).answers.map((item) => [item.player.username, item.selectedIndex, item.correct]);
+  };
+
+  it('open only once the player has answered the same question', async () => {
+    await choose('Bob', 0, 2);
+    await choose('Cyd', 0, 1); // not a Friend
+    await expectProblem(await answers('nobody'), 401, 'accounts.unauthorized');
+    await expectProblem(await answers('Ada'), 403, 'social.answerFirst');
+    await expectProblem(await answers('Ada', 9), 400, 'social.invalidRequest');
+    await choose('Ada', 0, 1);
+    expect(await seen('Ada')).toEqual([['Bob', 2, false]]);
+    expect(await seen('Bob')).toEqual([['Ada', 1, true]]);
+    expect(await seen('Cyd')).toEqual([]);
+    // One answer opens one question only.
+    await choose('Bob', 1, 1);
+    await expectProblem(await answers('Ada', 1), 403, 'social.answerFirst');
+    // The question was swapped between the two answers.
+    await choose('Ada', 1, 1, 'replacement');
+    expect(await seen('Ada', 1)).toEqual([]);
+  });
+
+  it('stay hidden for a Friend who turned sharing off, without touching their Nudge setting', async () => {
+    expect(await (await call('Bob', 'PUT', '/social/settings', { shareAnswers: false })).json()).toEqual({ receiveNudges: true, shareAnswers: false });
+    expect(await seen('Ada')).toEqual([]);
+    expect(await (await call('Bob', 'PUT', '/social/settings', { receiveNudges: false })).json()).toEqual({ receiveNudges: false, shareAnswers: false });
+    await expectProblem(await call('Bob', 'PUT', '/social/settings', {}), 400, 'social.invalidSettings');
+    await call('Bob', 'PUT', '/social/settings', { receiveNudges: true, shareAnswers: true });
+    expect(await seen('Ada')).toHaveLength(1);
+  });
+});
+
+describe("Friends' best results on the Quizzes page", () => {
+  const friendsIn = async (name: string, slug: string) =>
+    QuizListResponseSchema.parse(await (await call(name, 'GET', '/quizzes')).json()).quizzes.find((item) => item.slug === slug)?.friends?.map((item) => [item.player.username, item.best]);
+
+  it('show Friends only, each with their best finished game', async () => {
+    const game = (name: string, score: number, status: 'finished' | 'abandoned' = 'finished') => ({ id: `fb-${name}-${score}-${status}`, userId: ids[name]!, quizSlug: 'solar-system', questionSlugs: ['a', 'b', 'c', 'd'], score, status, startedAt: clock, endedAt: clock });
+    await db.insert(soloGame).values([game('Bob', 1), game('Bob', 3), game('Bob', 4, 'abandoned'), game('Cyd', 4)]);
+    expect(await friendsIn('Ada', 'solar-system')).toEqual([['Bob', { score: 3, total: 4 }]]);
+    expect(await friendsIn('Bob', 'solar-system')).toBeUndefined();
+    expect(await friendsIn('nobody', 'solar-system')).toBeUndefined();
   });
 });
 

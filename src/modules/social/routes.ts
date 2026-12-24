@@ -6,7 +6,9 @@ import {
   type GroupPreview,
   type GroupsResponse,
   NudgeBodySchema,
-  SocialSettingsSchema,
+  FriendAnswersQuerySchema,
+  type FriendAnswersResponse,
+  SocialSettingsBodySchema,
   type SocialSettings,
   FriendsQuerySchema,
   LinkTokenSchema,
@@ -64,6 +66,14 @@ export function friendsRoutes({ social, requireUser, isToday, rateLimit }: Socia
         return problem(c, { status: 400, code: SOCIAL_PROBLEM_CODES.invalidToday, title: 'Invalid local date', detail: 'today must be your local date as YYYY-MM-DD.' });
       }
       return c.json((await social.friends.board(user.id, query.data.today)) satisfies FriendsBoardResponse);
+    })
+    .get('/answers', async (c) => {
+      const user = await requireUser(c);
+      const query = FriendAnswersQuerySchema.safeParse(c.req.query());
+      if (!query.success) return problem(c, { status: 400, code: SOCIAL_PROBLEM_CODES.invalidRequest, title: 'Invalid question', detail: 'Send dailyDate=YYYY-MM-DD and position=0-4.' });
+      const answers = await social.friends.answers(user.id, query.data.dailyDate, query.data.position);
+      if (!answers) return problem(c, { status: 403, code: SOCIAL_PROBLEM_CODES.answerFirst, title: 'Answer first', detail: 'Friends’ answers open once you have answered the same question.' });
+      return c.json({ answers } satisfies FriendAnswersResponse);
     })
     .post('/requests', async (c) => {
       const user = await requireUser(c);
@@ -174,9 +184,9 @@ export function socialSettingsRoutes({ social, requireUser }: Omit<SocialRouteDe
     })
     .put('/settings', async (c) => {
       const user = await requireUser(c);
-      const body = SocialSettingsSchema.safeParse(await c.req.json().catch(() => undefined));
-      if (!body.success) return problem(c, { status: 400, code: SOCIAL_PROBLEM_CODES.invalidSettings, title: 'Invalid settings', detail: 'Send { "receiveNudges": true|false }.' });
-      return c.json((await social.nudges.updateSettings(user.id, body.data.receiveNudges)) satisfies SocialSettings);
+      const body = SocialSettingsBodySchema.safeParse(await c.req.json().catch(() => undefined));
+      if (!body.success) return problem(c, { status: 400, code: SOCIAL_PROBLEM_CODES.invalidSettings, title: 'Invalid settings', detail: 'Send { "receiveNudges": true|false, "shareAnswers": true|false }, or one of them.' });
+      return c.json((await social.nudges.updateSettings(user.id, body.data)) satisfies SocialSettings);
     });
 }
 

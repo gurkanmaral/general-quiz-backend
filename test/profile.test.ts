@@ -79,6 +79,8 @@ describe('own Profile (Story 3.3)', () => {
     ]);
     expect(lotr[1]!.howToEarn).toBe('Answer every Expert question of this quiz correctly at least once.');
     expect(lotr[0]!.rarity).toEqual({ percent: null, label: 'New' });
+    expect(body.quizzes.find((item) => item.title.en === 'The Lord of the Rings')!.category).toBe('Movies');
+    expect(lotr[0]!.remaining).toBeGreaterThan(0);
   });
 
   it('shows earned items in colour with Rarity, keeping the how-to-earn for the rest', async () => {

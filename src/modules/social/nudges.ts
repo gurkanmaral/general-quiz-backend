@@ -1,4 +1,5 @@
 import { and, eq, inArray, or } from 'drizzle-orm';
+import type { SocialSettings, SocialSettingsBody } from '../../contracts';
 import type { Db, DbExecutor } from '../../db/client';
 import { dailyStatusOf } from '../daily';
 import { areFriends } from './friends';
@@ -48,16 +49,26 @@ export function createNudges(db: Db, notifications: Notifications, now: () => Da
       return { ok: true };
     },
 
-    async settings(userId: string): Promise<{ receiveNudges: boolean }> {
-      return { receiveNudges: (await receivesNudges([userId])).get(userId)! };
+    async settings(userId: string): Promise<SocialSettings> {
+      const [row] = await db.select().from(socialSettings).where(eq(socialSettings.userId, userId)).limit(1);
+      return { receiveNudges: row?.receiveNudges ?? true, shareAnswers: row?.shareAnswers ?? true };
     },
 
-    async updateSettings(userId: string, receiveNudges: boolean): Promise<{ receiveNudges: boolean }> {
-      await db
+    /** Changes only the settings given. */
+    async updateSettings(userId: string, change: SocialSettingsBody): Promise<SocialSettings> {
+      const [row] = await db
         .insert(socialSettings)
-        .values({ userId, receiveNudges, updatedAt: now() })
-        .onConflictDoUpdate({ target: socialSettings.userId, set: { receiveNudges, updatedAt: now() } });
-      return { receiveNudges };
+        .values({ userId, ...change, updatedAt: now() })
+        .onConflictDoUpdate({ target: socialSettings.userId, set: { ...change, updatedAt: now() } })
+        .returning();
+      return { receiveNudges: row!.receiveNudges, shareAnswers: row!.shareAnswers };
+    },
+
+    /** Of these players, the ones who hide which answers they chose. */
+    async hidingAnswers(userIds: readonly string[]): Promise<Set<string>> {
+      if (userIds.length === 0) return new Set();
+      const rows = await db.select({ id: socialSettings.userId }).from(socialSettings).where(and(inArray(socialSettings.userId, [...userIds]), eq(socialSettings.shareAnswers, false)));
+      return new Set(rows.map((row) => row.id));
     },
   };
 }

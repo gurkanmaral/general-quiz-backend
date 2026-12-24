@@ -10,7 +10,7 @@ export {
   type RecordedGame,
   type RecordedGameResult,
 } from './service';
-export { describeUnlockRule, isRuleMet, type RuleContext } from './unlocks';
+export { answersLeft, describeUnlockRule, isRuleMet, type RuleContext } from './unlocks';
 export { RARITY_INTERVAL_MS, computeRarity, rarityOf, startRarityJob, type RankedAccountSource, type RarityReport } from './rarity';
 export { equipTitle, getEquippedTitle, getEquippedTitles, profileAwards } from './profile';
 export { playerRoutes, profileRoutes, type ProfileRouteDeps } from './routes';

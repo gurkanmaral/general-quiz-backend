@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import type { QuestionDifficulty } from '../src/contracts';
-import { describeUnlockRule, isRuleMet, type RuleContext } from '../src/modules/progress';
+import { answersLeft, describeUnlockRule, isRuleMet, type RuleContext } from '../src/modules/progress';
 
 // A Quiz with 4 Standard (s1–s4) and 2 Expert (e1, e2) published Questions.
 const published = new Map<string, QuestionDifficulty>([
@@ -44,6 +44,15 @@ describe('Unlock Rule evaluator (Story 3.1, AD-10)', () => {
   it('gamesWon: met at or above the number of games won', () => {
     expect(isRuleMet({ type: 'gamesWon', min: 3 }, context([], 3))).toBe(true);
     expect(isRuleMet({ type: 'gamesWon', min: 3 }, context([], 2))).toBe(false);
+  });
+
+  it('counts the right answers still missing', () => {
+    // 80% of 6 Questions rounds up to 5.
+    expect(answersLeft({ type: 'correctShare', min: 0.8 }, context(['s1', 's2']))).toBe(3);
+    expect(answersLeft({ type: 'correctShare', min: 0.5, difficulty: 'expert' }, context(['s1']))).toBe(1);
+    expect(answersLeft({ type: 'allCorrect', difficulty: 'standard' }, context(['s1', 'e1']))).toBe(3);
+    expect(answersLeft({ type: 'allCorrect', difficulty: 'expert' }, context(['e1', 'e2']))).toBeUndefined();
+    expect(answersLeft({ type: 'gamesWon', min: 3 }, context([]))).toBeUndefined();
   });
 
   it('describes how to earn each rule type', () => {

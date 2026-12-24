@@ -78,11 +78,11 @@ describe('Nudge (Story 4.4, FR-24)', () => {
 
 describe('turning Nudges off (FR-24)', () => {
   it('reads and updates the setting', async () => {
-    expect(SocialSettingsSchema.parse(await (await app.request('/api/v1/social/settings', jsonRequest('GET', undefined, ada))).json())).toEqual({ receiveNudges: true });
+    expect(SocialSettingsSchema.parse(await (await app.request('/api/v1/social/settings', jsonRequest('GET', undefined, ada))).json())).toEqual({ receiveNudges: true, shareAnswers: true });
     await expectProblem(await app.request('/api/v1/social/settings', jsonRequest('PUT', { receiveNudges: 'no' }, ada)), 400, 'social.invalidSettings');
     await expectProblem(await app.request('/api/v1/social/settings', jsonRequest('PUT', { receiveNudges: false })), 401, 'accounts.unauthorized');
     const res = await app.request('/api/v1/social/settings', jsonRequest('PUT', { receiveNudges: false }, ada));
-    expect(await res.json()).toEqual({ receiveNudges: false });
+    expect(await res.json()).toEqual({ receiveNudges: false, shareAnswers: true });
   });
 
   it('hides Nudge and refuses Nudges to a player who turned them off', async () => {

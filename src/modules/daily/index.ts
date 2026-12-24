@@ -5,6 +5,7 @@ export {
   dailyPlayerIds,
   dailyStatusOf,
   dailyWeekOf,
+  dailyChoicesOf,
   weekStartOf,
   sharedStreak,
   type DailyWeek,

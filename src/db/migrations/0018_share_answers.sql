@@ -1,0 +1,1 @@
+ALTER TABLE "kno_social"."settings" ADD COLUMN "share_answers" boolean DEFAULT true NOT NULL;

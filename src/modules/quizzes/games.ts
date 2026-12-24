@@ -222,22 +222,33 @@ export function createSoloGames<T = undefined>(db: Db, deps: SoloGamesDeps<T> = 
 
     /** The player's best finished Solo Game per Quiz (highest share correct, then most recent). */
     async bestResults(userId: string): Promise<Map<string, BestResult>> {
-      const rows = await db
-        .selectDistinctOn([soloGame.quizSlug], {
-          quizSlug: soloGame.quizSlug,
-          score: soloGame.score,
-          total: sql<number>`cardinality(${soloGame.questionSlugs})`.mapWith(Number),
-        })
-        .from(soloGame)
-        .where(and(eq(soloGame.userId, userId), eq(soloGame.status, 'finished')))
-        .orderBy(
-          soloGame.quizSlug,
-          sql`${soloGame.score}::float / cardinality(${soloGame.questionSlugs}) desc`,
-          sql`${soloGame.endedAt} desc`,
-        );
-      return new Map(rows.map((row) => [row.quizSlug, { score: row.score, total: row.total }]));
+      return new Map((await bestGames(db, [userId])).map((row) => [row.quizSlug, { score: row.score, total: row.total }]));
+    },
+
+    /** The same for several players, best first within each Quiz. */
+    async bestResultsOf(userIds: readonly string[]): Promise<Map<string, { userId: string; best: BestResult }[]>> {
+      const result = new Map<string, { userId: string; best: BestResult }[]>();
+      for (const { userId, quizSlug, score, total } of await bestGames(db, userIds)) {
+        result.set(quizSlug, [...(result.get(quizSlug) ?? []), { userId, best: { score, total } }]);
+      }
+      for (const list of result.values()) list.sort((a, b) => b.best.score / b.best.total - a.best.score / a.best.total);
+      return result;
     },
   };
+}
+
+async function bestGames(db: DbExecutor, userIds: readonly string[]) {
+  if (userIds.length === 0) return [];
+  return db
+    .selectDistinctOn([soloGame.userId, soloGame.quizSlug], {
+      userId: soloGame.userId,
+      quizSlug: soloGame.quizSlug,
+      score: soloGame.score,
+      total: sql<number>`cardinality(${soloGame.questionSlugs})`.mapWith(Number),
+    })
+    .from(soloGame)
+    .where(and(inArray(soloGame.userId, [...userIds]), eq(soloGame.status, 'finished')))
+    .orderBy(soloGame.userId, soloGame.quizSlug, sql`${soloGame.score}::float / cardinality(${soloGame.questionSlugs}) desc`, sql`${soloGame.endedAt} desc`);
 }
 
 export type SoloGames<T = undefined> = ReturnType<typeof createSoloGames<T>>;

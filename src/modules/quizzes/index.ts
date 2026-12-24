@@ -23,6 +23,7 @@ export {
   quizAwards,
   awardDefinitions,
   quizTitles,
+  quizCategories,
   type AwardDefinition,
   type PublishedAward,
   publishedQuestionSlugs,
